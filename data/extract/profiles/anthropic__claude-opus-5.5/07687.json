@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "ZIJINNING Limited Partnership",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zijin Mining",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Zijin Mining, an existing Shareholder; its shares not counted towards public float",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Ultimately wholly owned by Zijin Mining, a sizeable multinational mining group dedicated to exploration and development of copper, gold, zinc, lithium...",
+      "source_page": 260
+    },
+    {
+      "name": "Aurora SF (in connection with the Arrangement)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "XCMG Construction Machinery Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Ultimate client Shanghai Jingshi Investment Management Center is 99.9652% held by Xuzhou XCMG IM, itself 99.99% held by listed XCMG Construction Machinery Co., Ltd.",
+      "source_page": 260
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited (Fidelity International)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Tianjin Eight Roads, an existing Shareholder",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Entered into agreement as fiduciary and agent for Fidelity China Special Situations PLC, Fidelity Funds sub-funds and others advised by Fidelity International",
+      "source_page": 261
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Investment advisor or investment manager for JPMorgan China, JPMorgan China Growth and Income, and other pooled funds and mandates",
+      "source_page": 261
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Discretionary investment manager for Barings Hong Kong China Fund (SFC-authorized) and a pension fund investment account",
+      "source_page": 261
+    },
+    {
+      "name": "Indus Select Master Fund, Ltd. and Vitruvius SICAV-Asian Equity (Indus Funds)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Indus Capital Partners, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Indus is a performance-driven Asia Pacific equities investment manager offering hedged and long-only strategies",
+      "source_page": 262
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Robert Jain",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Strategies: fundamental equities, rates and macro, equity arbitrage, credit, systematic and commodities",
+      "source_page": 262
+    },
+    {
+      "name": "Regal Partners Holdings Pty Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Regal Partners Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Trustee for Regal Partners Private Fund and Regal Tactical Opportunities Fund, which targets absolute returns regardless of markets and employs gearing",
+      "source_page": 262
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited (GF Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "AUM exceeding RMB2 trillion; subscribing as discretionary investment managers of certain funds under their management",
+      "source_page": 262
+    },
+    {
+      "name": "CDH Golden River, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CDH Investments",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "CDH Investments invests across private equity, venture and growth, private credit, public equities and real estate",
+      "source_page": 263
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Chris Fahy",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "Focuses on opportunistic and event-driven strategies across global public and private markets through private funds and managed accounts",
+      "source_page": 263
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts shown at high-end Offer Price (HK$87.92); lower at low/mid-point due to allocation limit. Aurora SF holds shares via OCBC total return swap arrangement for ultimate client Shanghai Jingshi (XCMG-controlled); classified by ultimate client as strategic corporate, though the chapter does not state XCMG's relationship to the issuer's industry. CDH domicile not stated (BVI vehicle). Fidelity ultimate parent not stated."
+}

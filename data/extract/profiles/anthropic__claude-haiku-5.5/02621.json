@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HiTai (Hong Kong) Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Management committee of Tianjin Binhai High-Tech Industrial Development Zone (91.1522% of Tianjin Haitai Group); Tianjin Finance Bureau (8.8478% indirectly)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party with no other business relationship with the Company; introduced to the Company by a local government department.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "HiTai HK is a wholly-owned subsidiary of Tianjin Haitai Capital, a wholly-owned subsidiary of Tianjin Haitai Group, a large-scale state-owned enterprise in Tianjin City, owned by the Binhai High-Tech Zone management committee and Tianjin Finance Bureau.",
+      "source_page": 381
+    },
+    {
+      "name": "Taller industrial Co., Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Gongqingcheng Luchi Nanjiang Vitality Entrepreneurship Investment Fund Partnership (Limited Partnership), managed by Shenzhen Luchi Nanjiang Private Equity Investment Fund Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party with no other business relationship with the Company; introduced by one of the Joint Sponsors.",
+      "investment_amount_text": "RMB10,000,000",
+      "evidence": "Luchi Nanjiang Vitality completed private fund filing with AMAC; its manager Shenzhen Luchi Nanjiang is an innovative private equity investment institution focused on hard technology, new energy, healthcare.",
+      "source_page": 381
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Cornerstone chapter lists two investors with a combined aggregate of about HK$49.56 million at the offer price. Investment amounts are given in the stated currency (US$ and RMB) per investor, with HK$ equivalents shown only in the table on page 380. Taller industrial's ultimate parent is a fund partnership, so the ultimate parent field reflects the fund and its manager as described; its LP controllers are not treated as the ultimate parent. Domicile for HiTai HK reflects its ultimate parent in mainland China."
+}

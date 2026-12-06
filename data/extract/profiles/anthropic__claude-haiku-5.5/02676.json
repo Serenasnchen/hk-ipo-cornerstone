@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Oriza Naxin International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no relationship with the issuer disclosed.",
+      "investment_amount_text": "US$90.00 million (HK$700.73 million)",
+      "evidence": "Oriza Naxin is a wholly-owned subsidiary of Suzhou Oriza Naxin Equity Investment Partnership; Oriza Holdings is controlled by Suzhou Industrial Park Economic Development Co., held 90% by Suzhou Industrial Park Administrative Committee.",
+      "source_page": 341
+    },
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no relationship with the issuer disclosed.",
+      "investment_amount_text": "US$9.88 million (HK$76.93 million)",
+      "evidence": "Golden Link is wholly owned by BYD (H.K.) Co., Limited, a wholly-owned subsidiary of BYD Company Limited, based in Shenzhen and principally engaged in automotive business.",
+      "source_page": 341
+    },
+    {
+      "name": "Hield International (H.K.) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sanhua Holding Group Co., Ltd. (ultimately controlled by Mr. Zhang Daocai, Mr. Zhang Yabo and Mr. Zhang Shaobo)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no relationship with the issuer disclosed.",
+      "investment_amount_text": "US$10.00 million (HK$77.86 million)",
+      "evidence": "Hield International is wholly owned by Sanhua Holding, primarily focused on R&D, production and investment of automotive components and household electrical appliances.",
+      "source_page": 342
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as investment advisor or manager on a discretionary basis for up to six funds/accounts (Perseverance Funds), each an Independent Third Party; investment strategy not stated.",
+      "investment_amount_text": "US$10.00 million (HK$77.86 million)",
+      "evidence": "Perseverance Asset Management acts as investment advisor or investment manager on a discretionary basis of no more than six investment funds and/or separately managed accounts.",
+      "source_page": 342
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei Wu",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes through 3W Global Fund; ultimately wholly owned by Mr. Weiwei Wu, described as an Independent Third Party.",
+      "investment_amount_text": "US$10.00 million (HK$77.86 million)",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth primarily through fundamental investment principle with value approach.",
+      "source_page": 342
+    },
+    {
+      "name": "Green Better Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no relationship with the issuer disclosed.",
+      "investment_amount_text": "US$5.00 million (HK$38.93 million)",
+      "evidence": "Green Better is a wholly-owned subsidiary of Xiaomi Corporation, listed on the Stock Exchange (stock code: 1810), principally engaged in smartphones, IoT and lifestyle products, and investment business.",
+      "source_page": 343
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Lan Kun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Umbrella fund primarily engaged in cornerstone investment, managed by Dream'ee (Hong Kong) Capital Limited, wholly owned by Lan Kun; H&T Intelligent Control holds about 32.6% of the participating sub-fund.",
+      "investment_amount_text": "US$5.00 million (HK$38.93 million)",
+      "evidence": "Dream'ee HK Fund is a private open-ended fund company incorporated in Hong Kong in August 2025 as an umbrella fund, primarily engaged in cornerstone investment; investment manager is licensed Type 9.",
+      "source_page": 343
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Hield International is HK-incorporated but the domicile of its ultimate parent Sanhua Holding is not stated; domicile set to hong_kong_or_macau by incorporation. Green Better's ultimate parent location is not stated (BVI incorporation). Perseverance's and Dream'ee HK Fund's investor types are not explicitly stated as long-only or hedge; classified by the best fit to the chapter description."
+}

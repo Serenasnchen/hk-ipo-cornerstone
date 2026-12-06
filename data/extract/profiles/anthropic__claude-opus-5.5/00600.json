@@ -1,0 +1,183 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "WILL semiconductor Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "OmniVision Integrated Circuits Group, Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder Mr. YU Renrong (1.12%), who holds >30% voting rights in OmniVision",
+      "investment_amount_text": "US$35.00 million",
+      "evidence": "principally engaged in the business of semiconductor design and sales; OmniVision is the third largest digital image sensor provider globally",
+      "source_page": 332
+    },
+    {
+      "name": "Xin Ma Apparel International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Youngor Fashion Co. Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$35.00 million",
+      "evidence": "wholly-owned subsidiary of Youngor Fashion Co. Ltd., leading enterprise of the national textile and apparel industry; explores investment opportunities in emerging industries",
+      "source_page": 332
+    },
+    {
+      "name": "JSC International Investment Fund SPC",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Ningbo Municipal SASAC and Ningbo Zhenhai District State-owned Assets Management Service Center",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Considered close associate of existing Shareholders ultimately controlled by Zhejiang government/state-owned authorities (e.g. Ningbo Zhenhai Weiyuan Zhenxin Phase I, 3.17%)",
+      "investment_amount_text": "US$27.00 million",
+      "evidence": "Yongxin Zhenxin Phase II owned ~49.77% each by vehicles ultimately held by Ningbo SASAC and Ningbo Zhenhai District State-owned Assets Management Service Center",
+      "source_page": 332
+    },
+    {
+      "name": "NGS Super Pty Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "trustee of NGS Super, a superannuation fund for education and community-based professionals",
+      "source_page": 333
+    },
+    {
+      "name": "Desay SV Automotive Singapore Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huizhou Desay SV Automotive Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Desay SV is one of the leading mobility technology companies focusing on intelligent cabin, intelligent driving and connect services",
+      "source_page": 333
+    },
+    {
+      "name": "Factorial Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Barun Agarwal",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "managed by Factorial Management Limited on a discretionary basis; FML licensed by SFC for Type 9 asset management",
+      "source_page": 333
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Yunmin Chai",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "investment objective is to preserve capital and seek risk adjusted absolute returns",
+      "source_page": 333
+    },
+    {
+      "name": "Valliance Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Lin Li",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "manager of Valliance Long Short Master Fund, which aims to provide an attractive long-term rate of return on an absolute basis",
+      "source_page": 333
+    },
+    {
+      "name": "Alphahill Capital Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Jiang Siliang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "investment manager acting for Alphahill Future Fund, Manifold Master Fund and York House Investment I Limited; principal business is asset management",
+      "source_page": 334
+    },
+    {
+      "name": "Joyson Electronics Holdings Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ningbo Joyson Electronic Corp.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "wholly owned by Ningbo Joyson Electronic Corp., a provider of intelligent automotive technology solutions incl. automotive electronics and safety",
+      "source_page": 334
+    },
+    {
+      "name": "Jupiter Global Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jupiter Research Capital Ltd. (owned 50/50 by QIU Huiming and XIE Huanyu)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Cayman exempted company; investment manager is Jupiter Research Capital (Asia) Limited",
+      "source_page": 334
+    },
+    {
+      "name": "GRANITE ASIA IX VCC (for the account of and on behalf of GX ACCESS)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Granite Asia Capital PTE. LTD. (Mr. Ji-Xun Foo and Ms. Lee Hong Wei Jenny)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Singapore VCC acting for sub-fund GX Access, managed/advised by Granite Asia Capital PTE. LTD.",
+      "source_page": 334
+    },
+    {
+      "name": "Longhorn and CICC Financial Trading Limited (in connection with Longhorn OTC Swaps)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "CHEN Qingfeng",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "CICC FT holds shares via TRS for ultimate client Longhorn Technology Group, a technology group providing intelligent products and solutions",
+      "source_page": 334
+    },
+    {
+      "name": "NonaVerse (Hong Kong) Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Guo Yirui",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "SFC Type 9 licensed investment manager for NonaVerse Master Fund, Concentration Fund and Variable Fund",
+      "source_page": 335
+    },
+    {
+      "name": "Qingdao Guanlan and Guotai Junan Investments (Hong Kong) Limited (in connection with Guanlan OTC Swaps)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "ZHANG Yanfeng",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "GTJA Investment holds via OTC swaps for Guanlan Investment Flexible Allocation No. 5 Private Securities Investment Fund managed by Qingdao Guanlan",
+      "source_page": 336
+    },
+    {
+      "name": "Jinyi Capital Multi-Strategy Fund SPC Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Fan Xiang",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Cayman segregated portfolio multi-strategy fund managed by JinYi (Tianjin) Asset Management; funding from Tsinghua University Education Foundation",
+      "source_page": 336
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter states each cornerstone is an Independent Third Party, yet WILL semiconductor and JSC International are close associates of existing shareholders (marked related). Two TRS structures: Longhorn via CICC FT (ultimate client an operating technology company, classified strategic though relationship to issuer's value chain not stated) and Guanlan via GTJA Investment (ultimate client a private securities fund, classified hedge fund); could alternatively be broker_or_bank_affiliate. Jinyi's capital comes from Tsinghua University Education Foundation (endowment). Joyson's independence not explicitly stated. Amounts are US$ equivalents; actual investments in HKD."
+}

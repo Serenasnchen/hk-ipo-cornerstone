@@ -1,0 +1,332 @@
+{
+  "offer_price_hkd": 22.6,
+  "offer_shares_total": 56755400,
+  "hk_public_offer_subscription_multiple": 963.56,
+  "international_offer_subscription_multiple": 19.77,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 93,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 7627200,
+      "pct_of_offer_shares": 13.44,
+      "pct_of_total_issued_shares_after": 2.24,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Loomis, Sayles & Company, L.P.",
+      "shares_allocated": 3266000,
+      "pct_of_offer_shares": 5.75,
+      "pct_of_total_issued_shares_after": 0.96,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Loomis Sayles Trust Company, LLC",
+      "shares_allocated": 1067600,
+      "pct_of_offer_shares": 1.88,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "RTW Master Fund, Ltd.",
+      "shares_allocated": 1443300,
+      "pct_of_offer_shares": 2.54,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "RTW Innovation Master Fund, Ltd.",
+      "shares_allocated": 1198400,
+      "pct_of_offer_shares": 2.11,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "RTW Biotech Opportunities Ltd.",
+      "shares_allocated": 131800,
+      "pct_of_offer_shares": 0.23,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "SymBiosis, LLC",
+      "shares_allocated": 2600200,
+      "pct_of_offer_shares": 4.58,
+      "pct_of_total_issued_shares_after": 0.77,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 1386700,
+      "pct_of_offer_shares": 2.44,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Perfect Ten Holding Limited",
+      "shares_allocated": 346700,
+      "pct_of_offer_shares": 0.61,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Cormorant Global Healthcare Master Fund, LP",
+      "shares_allocated": 1733400,
+      "pct_of_offer_shares": 3.05,
+      "pct_of_total_issued_shares_after": 0.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "shares_allocated": 1733400,
+      "pct_of_offer_shares": 3.05,
+      "pct_of_total_issued_shares_after": 0.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "shares_allocated": 866700,
+      "pct_of_offer_shares": 1.53,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 866700,
+      "pct_of_offer_shares": 1.53,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 6
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 1386700,
+      "pct_of_offer_shares": 2.44,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 1109400,
+      "pct_of_offer_shares": 1.95,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 277300,
+      "pct_of_offer_shares": 0.49,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund",
+      "shares_allocated": 404500,
+      "pct_of_offer_shares": 0.71,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Valley Global Limited",
+      "shares_allocated": 404400,
+      "pct_of_offer_shares": 0.71,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 6
+    },
+    {
+      "name": "Loyal Valley Capital Advantage Fund III LP",
+      "shares_allocated": 404500,
+      "pct_of_offer_shares": 0.71,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.78,
+  "waiver_allottees": [
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 7627200,
+      "pct_of_offer_shares": 13.44,
+      "relationship": "A cornerstone investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "SymBiosis, LLC",
+      "shares_allocated": 2600200,
+      "pct_of_offer_shares": 4.58,
+      "relationship": "A cornerstone investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 1386700,
+      "pct_of_offer_shares": 2.44,
+      "relationship": "A cornerstone investor and a close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund",
+      "shares_allocated": 404500,
+      "pct_of_offer_shares": 0.71,
+      "relationship": "A cornerstone investor and a close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Golden Valley Global Limited",
+      "shares_allocated": 404400,
+      "pct_of_offer_shares": 0.71,
+      "relationship": "A cornerstone investor and a close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Loyal Valley Capital Advantage Fund III LP",
+      "shares_allocated": 404500,
+      "pct_of_offer_shares": 0.71,
+      "relationship": "A cornerstone investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Perfect Ten Holding Limited",
+      "shares_allocated": 346700,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A cornerstone investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "LAV Star Limited",
+      "shares_allocated": 693360,
+      "pct_of_offer_shares": 1.22,
+      "relationship": "A placee and a close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "LAV Star Opportunity Limited",
+      "shares_allocated": 693360,
+      "pct_of_offer_shares": 1.22,
+      "relationship": "A placee and a close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Quan Venture Fund II, L.P.",
+      "shares_allocated": 520100,
+      "pct_of_offer_shares": 0.92,
+      "relationship": "A placee and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "LAV Public Equity Master Fund",
+      "shares_allocated": 346680,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A placee and a close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Worldwide Healthcare Partners LLC",
+      "shares_allocated": 260100,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "A placee and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "shares_allocated": 13000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A placee and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 2920300,
+      "pct_of_offer_shares": 5.15,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 4000,
+      "pct_of_offer_shares": 0.007,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 650000,
+      "pct_of_offer_shares": 1.15,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.44,
+  "top25_placees_pct_of_offer_shares": 99.03,
+  "notes": "Cornerstone lock-up dates are from the lock-up table on page 11 (all December 28, 2026). Placee concentration uses the no-over-allotment column; the Prospectus E Fund allocations were corrected in this announcement."
+}

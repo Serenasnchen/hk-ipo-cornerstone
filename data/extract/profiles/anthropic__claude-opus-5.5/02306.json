@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sun Mass Energy Development Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "China Ruyi Holdings Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through business network; potential business synergies cited",
+      "investment_amount_text": "US$7.9 million",
+      "evidence": "Wholly owned by China Ruyi Holdings Limited (stock code: 136), engaged in content production, online streaming and game business; potential business synergies between Ruyi and us",
+      "source_page": 283
+    },
+    {
+      "name": "Maoyan Entertainment (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Maoyan Entertainment",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through business network; potential business synergies cited",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Wholly-owned by Maoyan Entertainment (stock code: 1896), a leading 'technology + pan-entertainment' service provider in China; potential business synergies",
+      "source_page": 283
+    },
+    {
+      "name": "Mr. Ding Shijia",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Ding Shijia",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through business network",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Mr. Ding Shijia is the executive director and deputy chairman of ANTA Sports Products Limited, investing as an individual",
+      "source_page": 283
+    },
+    {
+      "name": "TradArt Investment SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Gu Wei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; introduced by one of the Joint Bookrunners",
+      "investment_amount_text": "US$2 million",
+      "evidence": "IPO Mixed Strategy Investment SP, a segregated portfolio managed on a discretionary basis by TradArt Asset Management (SFC type 4/9); AUM approx. US$30 million",
+      "source_page": 284
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Sun Mass Energy is BVI-incorporated; domicile based on parent Ruyi's Hong Kong listing (parent's base not stated). TradArt Investment SP classified as hedge fund given 'IPO Mixed Strategy' segregated portfolio structure; could alternatively be viewed as a small asset manager vehicle. Mr. Ding's domicile inferred from his role at Anta in China."
+}

@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "FUHUIDA (HK) LIMITED",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Zheng Xiaoling and Lin Xi (married couple, controlling shareholders of Fuhuida Co., Ltd.)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Fuhuida HK, together with Fuhuida Co., Ltd., is an independent third party of the Company, its subsidiaries, Directors, Controlling Shareholders, substantial and existing Shareholders and their close associates.",
+      "investment_amount_text": "RMB20.00 million (approximately HK$22.06 million)",
+      "evidence": "Wholly-owned subsidiary of Fuhuida Co., Ltd. (833532.NQ), primarily engaged in international import and export trade and supply chain management and services, focusing on agricultural products and consumer goods.",
+      "source_page": 162
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Single cornerstone investor. Investor type is uncertain: the chapter describes an operating trading and supply-chain company but does not state the issuer's industry, so it cannot be confirmed as a strategic industry corporate; classified as other_or_unclear. Chapter says Fuhuida Co. is the parent and lists Zheng Xiaoling and Lin Xi as controlling shareholders. Lock-up of six months from the Listing Date."
+}

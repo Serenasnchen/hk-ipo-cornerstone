@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Heda Jinyuan (HK) Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Hangzhou Qiantang New Area Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Heda HK is a close associate of existing shareholder Hangzhou Investment (held 90.59% by Hangzhou Municipal Finance Bureau); the chapter says it is controlled by a subordinate government agency of Hangzhou Municipal People's Government.",
+      "investment_amount_text": "US$25.00 million (HK$194.46 million)",
+      "evidence": "Heda HK is an entity controlled by a subordinate government agency (政府派出機構) under Hangzhou Municipal People's Government. Ultimately owned via Hangzhou Qiantang New Area Industrial Development Group, 90% by Hangzhou Qiantang New Area Management Committee.",
+      "source_page": 576
+    },
+    {
+      "name": "Fosun Industrial Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shanghai Fosun Pharmaceutical (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted through business cooperation; chapter describes it as independent third party.",
+      "investment_amount_text": "US$5.00 million (HK$38.89 million)",
+      "evidence": "Fosun Industrial is a wholly-owned subsidiary of Shanghai Fosun Pharmaceutical (Group) Co., Ltd., listed on Shanghai and Hong Kong stock exchanges; engaged in pharmaceuticals and healthcare.",
+      "source_page": 573
+    },
+    {
+      "name": "Hong Kong King-Friend Industrial Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Nanjing King-Friend Biochemical Pharmaceutical Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Nanjing King-Friend was one of the issuer's five largest suppliers for 2021-2023 and six months to June 2024.",
+      "investment_amount_text": "US$5.00 million (HK$38.89 million)",
+      "evidence": "Nanjing King-Friend is a biopharmaceutical group focusing on drug R&D, production and sales; it was one of our five largest suppliers.",
+      "source_page": 574
+    },
+    {
+      "name": "Alibaba Health (Hong Kong) Technology Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Alibaba Group Holding Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted through introduction by one of the Underwriters; chapter describes parent as independent third party.",
+      "investment_amount_text": "US$3.00 million (HK$23.34 million)",
+      "evidence": "Alibaba Health is the flagship platform of Alibaba Group for integrated online and offline medical and healthcare resources; Alibaba Group owns 63.83% of Alibaba Health.",
+      "source_page": 574
+    },
+    {
+      "name": "Jointown International Group Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Jointown Pharmaceutical Group Co., Ltd.",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through introduction by Jointown Pharmaceutical Group Co., Ltd. and one of the Underwriters; ultimate beneficial owners are independent third parties.",
+      "investment_amount_text": "US$3.00 million (HK$23.34 million)",
+      "evidence": "Jointown International is a BVI company, principal business investment management; wholly owned subsidiary of Jointown Pharmaceutical Group Co., Ltd. (Shanghai-listed, wholesale and retail of pharmaceuticals).",
+      "source_page": 574
+    },
+    {
+      "name": "Mr. Wu Qiyuan",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; subscribes through GF Securities Asset Management (Guangdong) Co., Ltd., a QDII, financed from own internal resources.",
+      "investment_amount_text": "HK$21.47 million",
+      "evidence": "Mr. Wu Qiyuan (吳啟元), an existing Shareholder and individual cornerstone investor, has over 25 years of experience in hotel management.",
+      "source_page": 575
+    },
+    {
+      "name": "Delta Capital Hong Kong Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Delta Capital Investment Holdings, Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through introduction by one of the Underwriters; ultimate beneficial owners Greg Ye and Quansheng Li are independent third parties.",
+      "investment_amount_text": "HK$12.00 million",
+      "evidence": "As a professional venture capital institution, Delta Capital has actively explored potential business opportunities connecting leading innovative technologies with the Chinese market.",
+      "source_page": 575
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Delta Capital HK is described as a professional venture capital institution, and Delta Capital HK domicile is Hong Kong (incorporated in Hong Kong, parent in BVI), so domicile set to other_asia as a reasonable reading of Hong Kong. Heda HK's ultimate parent is stated as Hangzhou Qiantang New Area Management Committee (90%) and Zhejiang Provincial Department of Finance (10%); Hangzhou Investment is a separate existing shareholder. Mr. Wu Qiyuan's subscription is via QDII GF Securities Asset Management (Guangdong), a broker-affiliated QDII, but he is an individual investor so classified as individual. Alibaba Health HK ultimate parent given as Alibaba Group per chapter; the chapter describes Alibaba Health as independent third party, so related_to_issuer false. Jointown International domicile is BVI, set to other."
+}

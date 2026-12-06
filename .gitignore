@@ -1,0 +1,21 @@
+# Licensed data: never commit
+raw/capiq/
+data/*capiq*
+# panel_ipo.csv contains Capital IQ first-day returns; rebuild it with src/build_panel.py
+data/panel_ipo.csv
+
+# Original downloads: large, or not ours to redistribute (re-download with src/)
+raw/prospectus/
+raw/hkex/
+raw/yahoo/
+raw/literature/
+
+# Run logs
+logs/
+*.log
+
+# Environment and secrets
+.venv/
+__pycache__/
+*.pyc
+.env

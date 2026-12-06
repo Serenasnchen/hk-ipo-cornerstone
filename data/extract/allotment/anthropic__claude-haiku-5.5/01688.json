@@ -1,0 +1,467 @@
+{
+  "offer_price_hkd": 10.18,
+  "offer_shares_total": 811811880,
+  "hk_public_offer_subscription_multiple": 96.16,
+  "international_offer_subscription_multiple": 10.27,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 152,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "shares_allocated": 24634500,
+      "pct_of_offer_shares": 3.03,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 7698240,
+      "pct_of_offer_shares": 0.95,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Kaide Global Investment Ltd",
+      "shares_allocated": 24634500,
+      "pct_of_offer_shares": 3.03,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Qube Master Fund Ltd",
+      "shares_allocated": 23094720,
+      "pct_of_offer_shares": 2.84,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Ti-Capital (HK) Pioneer Fund III and Ti-Capital (HK) Pioneer Fund IV",
+      "shares_allocated": 23094720,
+      "pct_of_offer_shares": 2.84,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 18860820,
+      "pct_of_offer_shares": 2.32,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Value Partners Limited",
+      "shares_allocated": 4233900,
+      "pct_of_offer_shares": 0.52,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Hongxing International Technology Limited",
+      "shares_allocated": 23094720,
+      "pct_of_offer_shares": 2.84,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 23017500,
+      "pct_of_offer_shares": 2.84,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 17705820,
+      "pct_of_offer_shares": 2.18,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 15396480,
+      "pct_of_offer_shares": 1.9,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Deliante Holdings Co., Ltd.",
+      "shares_allocated": 15396480,
+      "pct_of_offer_shares": 1.9,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Sunny Optical Capital Limited",
+      "shares_allocated": 15396480,
+      "pct_of_offer_shares": 1.9,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Honor Information Technology Co., Limited",
+      "shares_allocated": 11547360,
+      "pct_of_offer_shares": 1.42,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "shares_allocated": 11547360,
+      "pct_of_offer_shares": 1.42,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "shares_allocated": 11547360,
+      "pct_of_offer_shares": 1.42,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 11547360,
+      "pct_of_offer_shares": 1.42,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "shares_allocated": 7698240,
+      "pct_of_offer_shares": 0.95,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Everbright Wealth Management Co., Ltd.",
+      "shares_allocated": 7698240,
+      "pct_of_offer_shares": 0.95,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "GRANITE ASIA IX VCC",
+      "shares_allocated": 7698240,
+      "pct_of_offer_shares": 0.95,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "shares_allocated": 7698240,
+      "pct_of_offer_shares": 0.95,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 38.59,
+  "waiver_allottees": [
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "shares_allocated": 21170160,
+      "pct_of_offer_shares": 2.61,
+      "relationship": "Same entity as the Cornerstone Investor, which is also an Existing Minority A Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 11161920,
+      "pct_of_offer_shares": 1.37,
+      "relationship": "Same entity as the Cornerstone Investor, which is also a close associate of Existing Minority A Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Kaide Global Investment Ltd",
+      "shares_allocated": 49269000,
+      "pct_of_offer_shares": 6.07,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Qube Master Fund Ltd",
+      "shares_allocated": 12305700,
+      "pct_of_offer_shares": 1.52,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Ti-Capital Funds",
+      "shares_allocated": 23094060,
+      "pct_of_offer_shares": 2.84,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Value Partners Limited",
+      "shares_allocated": 12305040,
+      "pct_of_offer_shares": 1.52,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 17706480,
+      "pct_of_offer_shares": 2.18,
+      "relationship": "Same entity as the Cornerstone Investor, which is also an Existing Minority A Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Hongxing International Technology Limited / HK Greenwoods",
+      "shares_allocated": 17707800,
+      "pct_of_offer_shares": 2.18,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd.",
+      "shares_allocated": 4614720,
+      "pct_of_offer_shares": 0.57,
+      "relationship": "Close associate of HK Greenwoods, one of the Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 7775460,
+      "pct_of_offer_shares": 0.96,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Want Power Holdings Limited",
+      "shares_allocated": 9237360,
+      "pct_of_offer_shares": 1.14,
+      "relationship": "Close associate of Deliante, one of the Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Sunny Optical Capital Limited",
+      "shares_allocated": 769560,
+      "pct_of_offer_shares": 0.09,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Honor Information Technology Co., Limited",
+      "shares_allocated": 11547360,
+      "pct_of_offer_shares": 1.42,
+      "relationship": "Same entity as the Cornerstone Investor, which is also a close associate of Existing Minority A Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "shares_allocated": 5388900,
+      "pct_of_offer_shares": 0.66,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "shares_allocated": 5388900,
+      "pct_of_offer_shares": 0.66,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 3849780,
+      "pct_of_offer_shares": 0.47,
+      "relationship": "Same entity as the Cornerstone Investor, which is also an Existing Minority A Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "shares_allocated": 2309340,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "Same entity as the Cornerstone Investor, which is also a close associate of Existing Minority A Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Everbright Wealth Management Co., Ltd.",
+      "shares_allocated": 2309340,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GRANITE ASIA IX VCC",
+      "shares_allocated": 2309340,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "shares_allocated": 2309340,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Shanghai Guotai Haitong Securities Asset Management Co., Ltd.",
+      "shares_allocated": 47520,
+      "pct_of_offer_shares": 0.006,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 192060,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 95700,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 3300,
+      "pct_of_offer_shares": 0.0004,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 3300,
+      "pct_of_offer_shares": 0.0004,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Limited",
+      "shares_allocated": 384780,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 18480,
+      "pct_of_offer_shares": 0.002,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 91027200,
+      "pct_of_offer_shares": 11.21,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 4518360,
+      "pct_of_offer_shares": 0.56,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 9.1,
+  "top25_placees_pct_of_offer_shares": 81.04,
+  "notes": "Claw-back shown as N/A and final HK and international allocations equal initial, so no reallocation is recorded. Cornerstone lock-up is a single date for all cornerstones (2026-12-25); the Hongxing International row in waiver list is not present and the 'HK Greenwoods' entry is labelled as its own row."
+}

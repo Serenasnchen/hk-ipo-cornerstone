@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 46.0,
+  "offer_shares_total": 12799000,
+  "hk_public_offer_subscription_multiple": 0.45,
+  "international_offer_subscription_multiple": 1.9,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 111,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "SMALLCAP World Fund, Inc.",
+      "shares_allocated": 2559800,
+      "pct_of_offer_shares": 20.0,
+      "relationship": "Existing minority shareholder of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 33.3,
+  "top25_placees_pct_of_offer_shares": 110.4,
+  "notes": "No cornerstone section exists in the document. Reallocation of 704,500 shares went from the Hong Kong public offering to the International Offering (no clawback to Hong Kong), so the flag is false. Top 25 placee percentages in the concentration table exceed 100% as stated, and are reported as given (assuming no exercise of the over-allotment option, using the total Offer Shares column)."
+}

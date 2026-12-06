@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiangsu Hengshun Vinegar Industry Co., Ltd. (江蘇恆順醋業股份有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Jiangsu Hengshun Group Co., Ltd. (江蘇恆順集團有限公司); Hengshun Group is ultimately controlled by the State-owned Assets Supervision and Administration Commission of Zhenjiang People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Listed on Shanghai Stock Exchange (600305.SH); described as an Independent Third Party. Controlled by Hengshun Group, which also wholly owns Profit Joy.",
+      "investment_amount_text": "USD6.5 million (HK$50.8 million)",
+      "evidence": "Jiangsu Hengshun Vinegar Industry Co., Ltd. is a company listed on the Shanghai Stock Exchange and is mainly engaged in the production and sales of vinegar and other condiments. It is controlled by Hengshun Group.",
+      "source_page": 275
+    },
+    {
+      "name": "Profit Joy (Hong Kong) Limited (欣鑫(香港)有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiangsu Hengshun Group Co., Ltd.; ultimately controlled by the State-owned Assets Supervision and Administration Commission of Zhenjiang People's Government",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Investment holding company incorporated in Hong Kong and wholly owned by Hengshun Group, a state-owned conglomerate. Described as an Independent Third Party.",
+      "investment_amount_text": "USD3.5 million (HK$27.4 million)",
+      "evidence": "Profit Joy (Hong Kong) Limited is an investment holding company incorporated in Hong Kong and is wholly owned by Hengshun Group. Hengshun Group is a state-owned conglomerate.",
+      "source_page": 275
+    },
+    {
+      "name": "Jinding Capital Management (Shenzhen) Co., Ltd. (錦鼎資本管理(深圳)有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Qin Yinglin and Ms. Qian Ying (through Muyuan Industry Group Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of Muyuan Group, an integrated pork industry chain operator. A subsidiary of Jinding Capital is one of the issuer's suppliers (fruit juice procurement on normal commercial terms).",
+      "investment_amount_text": "USD10.0 million (HK$78.2 million)",
+      "evidence": "Jinding Capital is an investment holding company incorporated in the PRC and is a wholly-owned subsidiary of Muyuan Industry Group Co., Ltd. A subsidiary of Jinding Capital is one of our suppliers.",
+      "source_page": 275
+    },
+    {
+      "name": "COFCO Capital Special Opportunity Fund 2 SP (held via Great Ceres Fund SPC)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "COFCO Capital Holdings Co., Ltd. (中糧資本控股股份有限公司), listed on Shenzhen Stock Exchange (002423.SZ); managed by COFCO Asset Management (International) Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Affiliates of the ultimate parent COFCO Capital Holdings are suppliers of the issuer (tomato paste, beverage and other products). The fund itself is described as an Independent Third Party.",
+      "investment_amount_text": "USD8.3 million (HK$64.9 million)",
+      "evidence": "COFCO Capital Fund is managed on an investment discretionary basis by COFCO Asset Management (International) Company Limited. Certain affiliates of COFCO Capital Holdings Co., Ltd are our suppliers.",
+      "source_page": 275
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not describe the issuer's own industry, so the strategic classification of Hengshun Vinegar and Jinding Capital rests on the supplier/industry context stated in the chapter. Hengshun Vinegar's investment is subscribed via a PRC QDII on a discretionary basis, as is Jinding Capital's. The fund type of COFCO Capital Fund is not described beyond its management structure, so its classification is unclear. Profit Joy and Hengshun Vinegar are both controlled by Hengshun Group. Hengshun Group's own profile is listed as the Hengshun Group entry, not as a separate investor. Investment amounts exclude brokerage, levies and trading fees."
+}

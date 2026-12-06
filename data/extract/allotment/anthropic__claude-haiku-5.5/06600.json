@@ -1,0 +1,188 @@
+{
+  "offer_price_hkd": 73.8,
+  "offer_shares_total": 22222300,
+  "hk_public_offer_subscription_multiple": 254.5,
+  "international_offer_subscription_multiple": 8.9,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 80,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HACF, L.P.",
+      "shares_allocated": 3162300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.42,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC — Bosideng Industry Investment Fund SP",
+      "shares_allocated": 2108200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.95,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 1581100,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    },
+    {
+      "name": "China Orient Enhanced Income Fund",
+      "shares_allocated": 737800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    },
+    {
+      "name": "China Orient Multi-Strategy Master Fund",
+      "shares_allocated": 316200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    },
+    {
+      "name": "Wind Sabre Fund SPC",
+      "shares_allocated": 527000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) Pte. Ltd.",
+      "shares_allocated": 524900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "shares_allocated": 316200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    },
+    {
+      "name": "Sage Sunshine 1 Limited",
+      "shares_allocated": 210800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 10
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 1054100,
+      "pct_of_offer_shares": 4.7,
+      "relationship": "A close associate of HACF, L.P. (HACF), a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Hillhouse Investment Management Limited",
+      "shares_allocated": 2108200,
+      "pct_of_offer_shares": 9.5,
+      "relationship": "A close associate of HACF, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC — Bosideng Industry Investment Fund SP",
+      "shares_allocated": 1054100,
+      "pct_of_offer_shares": 4.7,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 1581100,
+      "pct_of_offer_shares": 7.1,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "shares_allocated": 210800,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Hunter Ventures Limited",
+      "shares_allocated": 1328200,
+      "pct_of_offer_shares": 6.0,
+      "relationship": "A close associate of WS Fund, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "shares_allocated": 210800,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 548000,
+      "pct_of_offer_shares": 2.5,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Haitong International Asset Management (HK) Limited",
+      "shares_allocated": 2100,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 1832600,
+      "pct_of_offer_shares": 8.2,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 28.46,
+  "top25_placees_pct_of_offer_shares": 102.99,
+  "notes": "Claw-back is marked N/A with final HK shares equal to initial 2,222,300, so treated as no reallocation. Cornerstone lock-up table gives percentages of total issued H shares only, so offer-share percentages and a cornerstone total are null; the top-25 placee figure exceeds 100% as stated in the document."
+}

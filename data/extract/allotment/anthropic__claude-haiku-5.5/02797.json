@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 8.0,
+  "offer_shares_total": 25000000,
+  "hk_public_offer_subscription_multiple": 1688.1,
+  "international_offer_subscription_multiple": 1.51,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 85,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 24.75,
+  "top25_placees_pct_of_offer_shares": 80.66,
+  "notes": "No cornerstone section appears in the announcement; the lock-up table covers Controlling Shareholders only, not cornerstones. Top1 and Top25 percentages use the '% of total Offer Shares' column (the International Offering basis is 27.50% and 89.62%)."
+}

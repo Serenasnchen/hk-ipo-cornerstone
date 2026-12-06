@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiang Gang International Investment Company Limited (江港國際投資有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Office of Jiangyin People's Government, Jiangsu Province, PRC",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is an Independent Third Party with no past or present relationship with the Company. Its parent, Jiangyin State-owned Financial Investment, holds 3.5% of Wuxi Hundun, a connected person of the Company that supplies IT systems and services; the chapter describes this only as an indirect link.",
+      "investment_amount_text": "RMB50.0 million (or approximately HK$54.9 million)",
+      "evidence": "Jiang Gang International is wholly-owned by Jiangyin State-owned Capital Holding Group Financial Investment Company Limited, which is ultimately and beneficially owned by the State-owned Assets Supervision and Administration Office of Jiangyin People's Government, Jiangsu Province.",
+      "source_page": 573
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Only one cornerstone investor. The chapter says the investor is an Independent Third Party, but its parent's 3.5% stake in connected person Wuxi Hundun is an indirect link, so related_to_issuer is recorded as false with the link explained in relationship_note. The investor is incorporated in Hong Kong, but domicile reflects the PRC ultimate parent. Investment amount is stated in RMB with an approximate HK$ equivalent as given in the chapter's introduction."
+}

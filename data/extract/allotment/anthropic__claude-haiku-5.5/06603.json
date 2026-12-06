@@ -1,0 +1,224 @@
+{
+  "offer_price_hkd": 27.8,
+  "offer_shares_total": 41666800,
+  "hk_public_offer_subscription_multiple": 2682.35,
+  "international_offer_subscription_multiple": 22.93,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 102,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 2258400,
+      "pct_of_offer_shares": 5.42,
+      "pct_of_total_issued_shares_after": 0.85,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Black Dragon AP SPV1",
+      "shares_allocated": 988000,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Enreal China Master Fund and Forreal China Value Fund",
+      "shares_allocated": 988000,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "HCEP Master Fund and HCEP Long Only Master Fund",
+      "shares_allocated": 988000,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 846800,
+      "pct_of_offer_shares": 2.03,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 846800,
+      "pct_of_offer_shares": 2.03,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 6
+    },
+    {
+      "name": "Harvest Oriental SP",
+      "shares_allocated": 846800,
+      "pct_of_offer_shares": 2.03,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 6
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 846800,
+      "pct_of_offer_shares": 2.03,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 6
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "shares_allocated": 846800,
+      "pct_of_offer_shares": 2.03,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 6
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "shares_allocated": 846800,
+      "pct_of_offer_shares": 2.03,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 6
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 846800,
+      "pct_of_offer_shares": 2.03,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-29",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 26.76,
+  "waiver_allottees": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 423400,
+      "pct_of_offer_shares": 1.02,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Black Dragon AP SPV1",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 282200,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "HCEP Master Fund and HCEP Long Only Master Fund",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Harvest Oriental SP",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Invesco Great Wall Fund Management Co., Ltd.",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Jain Global Master Fund",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Jane Street Financial Limited",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Mega Prime",
+      "shares_allocated": 254000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 1193000,
+      "pct_of_offer_shares": 2.86,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.44,
+  "top25_placees_pct_of_offer_shares": 53.12,
+  "notes": "Percentages are the no-over-allotment figures. Cornerstone lock-up dates are all December 29, 2025 in the table. Pre-IPO investor lock-ups are not included as cornerstones."
+}

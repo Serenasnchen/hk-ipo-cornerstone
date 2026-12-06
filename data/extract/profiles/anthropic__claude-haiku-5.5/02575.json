@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Beijing Denov Ruilang Phase XV Equity Investment Fund Center (Limited Partnership) (北京德諾瑞朗十五期股權投資基金中心(有限合夥))",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lin Yunfeng (林雲峰)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor and its ultimate beneficial owner are Independent Third Parties. Company was first acquainted with it via Series B financing, when Shenzhen Denov No. 1 Investment Partnership, a fund under the same general partner, invested in the Company; that investment was later repurchased by Controlling Shareholders in 2024.",
+      "investment_amount_text": "HK$76,597,514",
+      "evidence": "Denov Ruilang Phase XV is a professional private equity investment fund duly established and registered in the PRC, focusing on investments in strategic emerging industries and high-growth enterprises.",
+      "source_page": 485
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Single cornerstone investor. Ultimate parent is taken from the chain Shenzhen Denov (wholly owned by DNV Capital, controlled by Lin Yunfeng); the chapter does not name a single ultimate parent for the fund itself. Related_to_issuer set to false based on the ITP statement, but the prior Series B link via a fund under the same general partner is noted and may warrant review. Limited partners Sichuan Puxin (Luzhou Laojiao SASAC-controlled) and Hong'an No. 9 are partners of the fund, not the cornerstone investor itself."
+}

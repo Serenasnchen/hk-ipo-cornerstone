@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiangbei Pharmaceutical Technology Hong Kong Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Nanjing Jiangbei New Area Management Committee (ultimately controlled by Nanjing government)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Jiangsu Shareholders (Nanjing Zijin, Jiangbei Fund, etc.), controlled by/associated with governmental bodies in Jiangsu",
+      "investment_amount_text": "RMB70.0 million",
+      "evidence": "Wholly-owned subsidiary of Nanjing Jiangbei New Area Overseas Listed Industrial Investment Fund; GP indirectly wholly owned by Nanjing Jiangbei Committee, ultimately controlled by Nanjing government",
+      "source_page": 436
+    },
+    {
+      "name": "Akeso, Inc.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Business partner; co-development agreement (March 2025) for Tinengotinib with Cadonilimab or Ivonescimab for advanced HCC",
+      "investment_amount_text": "HK$10.0 million",
+      "evidence": "Akeso, our business partner... listed on the Stock Exchange (9926.HK)... a biopharmaceutical company",
+      "source_page": 436
+    },
+    {
+      "name": "Sinohsc Honest Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ma Yangguang",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing shareholders Jiangsu Dunhe and Suzhou Dunxing",
+      "investment_amount_text": "RMB20.0 million",
+      "evidence": "Wholly-owned subsidiary of Suzhou Huasheng Nanyuan Dunxing Venture Capital Partnership; executive partner controlled by Ma Yangguang",
+      "source_page": 437
+    },
+    {
+      "name": "Pharmablock Horizon Capital Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "PharmaBlock",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of PharmaBlock, an existing shareholder",
+      "investment_amount_text": "RMB10.0 million",
+      "evidence": "Wholly-own subsidiary of PharmaBlock, one of our existing shareholders; PharmaBlock is listed",
+      "source_page": 437
+    },
+    {
+      "name": "Kelingan (Hong Kong) Technology Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Fan Ying",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Hefei Keying is one of the Group's five largest suppliers since 2021",
+      "investment_amount_text": "RMB10.0 million",
+      "evidence": "Hefei Keying... primarily providing R&D and consulting services of pharmaceutical products... one of our five largest suppliers",
+      "source_page": 437
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Kelingan text says Fan Ying holds >30% equity interest 'in Kelingan', likely meaning Hefei Keying. PharmaBlock's business not described in chapter; classified as strategic based on being an existing shareholder that is listed (likely pharma CRO). Akeso domicile set to mainland China though incorporated in Cayman; chapter does not state headquarters."
+}

@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 15.6,
+  "offer_shares_total": 19283500,
+  "hk_public_offer_subscription_multiple": 743.78,
+  "international_offer_subscription_multiple": 1.13,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 115,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Yizekangrui Medical (HK) Limited",
+      "shares_allocated": 9584500,
+      "pct_of_offer_shares": 49.7,
+      "pct_of_total_issued_shares_after": 2.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-26",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.7,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 49.7,
+  "top25_placees_pct_of_offer_shares": 49.77,
+  "notes": "The cornerstone lock-up date of 2025-11-26 is taken from the cornerstone lock-up table on page 15 and is tied to the Cornerstone Investment Agreement. The document does not state any placee allotments made under a waiver or consent, so waiver_allottees is empty."
+}

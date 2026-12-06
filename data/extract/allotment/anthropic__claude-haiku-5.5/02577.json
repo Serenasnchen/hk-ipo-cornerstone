@@ -1,0 +1,89 @@
+{
+  "offer_price_hkd": 30.86,
+  "offer_shares_total": 45364000,
+  "hk_public_offer_subscription_multiple": 2.87,
+  "international_offer_subscription_multiple": 1.41,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 133,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "STMicroelectronics Limited",
+      "shares_allocated": 12592100,
+      "pct_of_offer_shares": 27.76,
+      "pct_of_total_issued_shares_after": 1.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 3
+    },
+    {
+      "name": "Jiangsu Govtor Inno Technology Innovation Limited",
+      "shares_allocated": 6296000,
+      "pct_of_offer_shares": 13.88,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 3
+    },
+    {
+      "name": "HK InnoSC Limited",
+      "shares_allocated": 3116600,
+      "pct_of_offer_shares": 6.87,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 3
+    },
+    {
+      "name": "Inno CL. Limited",
+      "shares_allocated": 3116600,
+      "pct_of_offer_shares": 6.87,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 55.38,
+  "waiver_allottees": [
+    {
+      "name": "Jiangsu Govtor Inno Technology Innovation Limited",
+      "shares_allocated": 6296000,
+      "pct_of_offer_shares": 13.88,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 4
+    },
+    {
+      "name": "HK InnoSC Limited",
+      "shares_allocated": 3116600,
+      "pct_of_offer_shares": 6.87,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 4
+    },
+    {
+      "name": "Inno CL. Limited",
+      "shares_allocated": 3116600,
+      "pct_of_offer_shares": 6.87,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 4
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 25000,
+      "pct_of_offer_shares": 0.0551,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.76,
+  "top25_placees_pct_of_offer_shares": 94.09,
+  "notes": "All cornerstone shares are locked up until June 29, 2025 per the lock-up table. The top 25 placee figure is as stated in the placee concentration table and includes cornerstone allocations."
+}

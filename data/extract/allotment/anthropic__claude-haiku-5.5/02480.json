@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 32.8,
+  "offer_shares_total": 10386000,
+  "hk_public_offer_subscription_multiple": 3.25,
+  "international_offer_subscription_multiple": 1.33,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 168,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest High Yield SP",
+      "shares_allocated": 4786400,
+      "pct_of_offer_shares": 46.09,
+      "pct_of_total_issued_shares_after": 2.36,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-11-07",
+      "source_page": 13
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 46.09,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 46.09,
+  "top25_placees_pct_of_offer_shares": 104.39,
+  "notes": "The Top 25 placee figure of 104.39% is taken as stated in the placee concentration table, though it exceeds 100%; the document does not state any waiver allottees. Cornerstone lock-up is six months from listing with a single stated date of November 7, 2023."
+}

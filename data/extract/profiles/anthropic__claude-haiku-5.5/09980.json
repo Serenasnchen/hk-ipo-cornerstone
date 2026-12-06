@@ -1,0 +1,183 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Al-Rayyan Holding LLC",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Chapter says the Company became acquainted with each Cornerstone Investor through the Group's business network, business partners or the Overall Coordinators; no specific relationship stated.",
+      "investment_amount_text": "US$150.0 million (HK$1,169.57 million)",
+      "evidence": "Table on p.328 lists Al-Rayyan Holding LLC with subscription of US$150.0 million; no business description in the provided pages.",
+      "source_page": 328
+    },
+    {
+      "name": "Taibai Investments Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Footnote (3) referenced in the table but not included in the provided text; no specific relationship stated.",
+      "investment_amount_text": "US$56.0 million (HK$436.64 million)",
+      "evidence": "Table on p.328 lists Taibai Investments Pte. Ltd.(3) with subscription of US$56.0 million; no business description in the provided pages.",
+      "source_page": 328
+    },
+    {
+      "name": "True Light Investments H Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Footnote (3) referenced in the table but not included in the provided text; no specific relationship stated.",
+      "investment_amount_text": "US$14.0 million (HK$109.16 million)",
+      "evidence": "Table on p.328 lists True Light Investments H Pte. Ltd.(3) with subscription of US$14.0 million; no business description in the provided pages.",
+      "source_page": 328
+    },
+    {
+      "name": "BlackRock Funds",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Defined as 'BlackRock Funds' in the chapter; no specific relationship stated.",
+      "investment_amount_text": "US$60.0 million (HK$467.83 million)",
+      "evidence": "Table on p.328 lists 'BlackRock Funds (as defined below)' with subscription of US$60.0 million; classified by the asset manager name only.",
+      "source_page": 328
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$50.0 million (HK$389.86 million)",
+      "evidence": "Table on p.328 lists UBS Asset Management (Singapore) Ltd. with subscription of US$50.0 million; classified by the asset manager name only.",
+      "source_page": 328
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$50.0 million (HK$389.86 million)",
+      "evidence": "Table on p.328 lists Huang River Investment Limited with subscription of US$50.0 million; no business description in the provided pages.",
+      "source_page": 328
+    },
+    {
+      "name": "HSG Growth VII Holdco, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$40.0 million (HK$311.88 million)",
+      "evidence": "Table on p.328 lists HSG Growth VII Holdco, Ltd. with subscription of US$40.0 million; classified from the 'Growth' fund name only.",
+      "source_page": 328
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$30.0 million (HK$233.91 million)",
+      "evidence": "Table on p.328 lists JPMorgan Asset Management (Asia Pacific) Limited with subscription of US$30.0 million; classified by the asset manager name only.",
+      "source_page": 328
+    },
+    {
+      "name": "Azure Skylines Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$30.0 million (HK$233.91 million)",
+      "evidence": "Table on p.328 lists Azure Skylines Limited with subscription of US$30.0 million; no business description in the provided pages.",
+      "source_page": 328
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$30.0 million (HK$233.91 million)",
+      "evidence": "Table on p.328 lists Taikang Life Insurance Co., Ltd with subscription of US$30.0 million; classified from the 'Life Insurance' name only.",
+      "source_page": 328
+    },
+    {
+      "name": "Pacific Century Pines Investments 1 Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$30.0 million (HK$233.91 million)",
+      "evidence": "Table on p.328 lists Pacific Century Pines Investments 1 Limited with subscription of US$30.0 million; no business description in the provided pages.",
+      "source_page": 328
+    },
+    {
+      "name": "FMR Participating Funds",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Defined as 'FMR Participating Funds' in the chapter; no specific relationship stated.",
+      "investment_amount_text": "US$20.0 million (HK$155.94 million)",
+      "evidence": "Table on p.328 lists 'FMR Participating Funds (as defined below)' with subscription of US$20.0 million; classified by the asset manager name only.",
+      "source_page": 328
+    },
+    {
+      "name": "Velmar Company Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$20.0 million (HK$155.94 million)",
+      "evidence": "Table on p.328 lists Velmar Company Limited with subscription of US$20.0 million; no business description in the provided pages.",
+      "source_page": 328
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$20.0 million (HK$155.94 million)",
+      "evidence": "Table on p.328 lists Pinpoint Asset Management Limited with subscription of US$20.0 million; classified by the asset manager name only.",
+      "source_page": 328
+    },
+    {
+      "name": "Amazing Mountain Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$20.0 million (HK$155.94 million)",
+      "evidence": "Table on p.328 lists Amazing Mountain Limited with subscription of US$20.0 million; no business description in the provided pages.",
+      "source_page": 328
+    },
+    {
+      "name": "Great China Motivation Fund Phase II L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "No specific relationship stated.",
+      "investment_amount_text": "US$20.0 million (HK$155.94 million)",
+      "evidence": "Table on p.328 lists Great China Motivation Fund Phase II L.P. with subscription of US$20.0 million; no business description in the provided pages.",
+      "source_page": 328
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Only page 325 and the table on page 328 were provided; investor background descriptions (likely on pages 326-327) are missing, so most investor_type values rely on names alone or are other_or_unclear. Footnotes (1)-(3) are not included. Lock-up period not stated in the provided text. Table total is US$640.0 million for 15 investors. Relationship to issuer is not stated for individual investors, only a general acquaintance statement."
+}

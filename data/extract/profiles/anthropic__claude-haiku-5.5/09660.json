@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Alisoft China Holding Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Alibaba Group Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; acquaintance arose in ordinary course of business or previous financing.",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "Alisoft China is an indirect wholly-owned subsidiary of Alibaba Group Holding Limited, the holding company of certain PRC subsidiaries of Alibaba Group primarily involved in cloud computing business.",
+      "source_page": 340
+    },
+    {
+      "name": "Baidu (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Baidu, Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; acquaintance arose in ordinary course of business or previous financing.",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "Baidu (Hong Kong) Limited is indirectly wholly-owned by Baidu, Inc., listed on Nasdaq (BIDU) and the Stock Exchange (09888). Baidu, Inc. is a leading AI company with a strong Internet foundation.",
+      "source_page": 340
+    },
+    {
+      "name": "PARTICIPATIONS 1",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Merit France SAS, ultimately controlled by a family office from France",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; acquaintance arose in ordinary course of business or previous financing.",
+      "investment_amount_text": "US$9.9 million",
+      "evidence": "PARTICIPATIONS 1 is a simplified limited company established in December 2022 in France primarily engaged in investment activities, ultimately controlled by Merit France SAS, controlled by a French family office.",
+      "source_page": 340
+    },
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Ning Bo Yong Ning Gao Xin SP)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Ningbo Gaoxin Technology Industry Development District Management Committee and Ningbo Municipal SASAC (limited partner beneficial owners); Beijing Financial Holdings Group Limited (ultimate controller of general partner)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Ning Bo Yong Ning Gao Xin SP is an existing Shareholder and a close associate of JSC International Investment Fund SPC acting for Shan Xin SP, an existing Shareholder.",
+      "investment_amount_text": "US$109.9 million",
+      "evidence": "Indirectly held by JSC Gaoxin (Beijing) International Venture Capital Fund; LP mainly beneficially owned by Ningbo Gaoxin district management committee and Ningbo SASAC; GP ultimately controlled by Beijing Financial Holdings Group.",
+      "source_page": 340
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are from the 'Based on Offer Price of HK$3.73' table; amounts are the same across price points. Alibaba Group is Cayman-incorporated and Baidu, Inc. is listed in the US and HK; domicile for both subsidiaries is recorded as Hong Kong, the place of incorporation, since the chapter does not state headquarters. Chapter describes all four as Independent Third Parties, except Ning Bo Yong Ning Gao Xin SP which is noted as an existing shareholder related party. Lock-up is six months from Listing Date."
+}

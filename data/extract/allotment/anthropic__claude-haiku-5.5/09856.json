@@ -1,0 +1,566 @@
+{
+  "offer_price_hkd": 32.96,
+  "offer_shares_total": 172014700,
+  "hk_public_offer_subscription_multiple": 35.16,
+  "international_offer_subscription_multiple": 4.67,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 192,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Primavera Investment Fund",
+      "shares_allocated": 7136300,
+      "pct_of_offer_shares": 4.15,
+      "pct_of_total_issued_shares_after": 0.73,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "GBAHIL – Mega Prime",
+      "shares_allocated": 3568100,
+      "pct_of_offer_shares": 2.07,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "Poly Platinum",
+      "shares_allocated": 3568100,
+      "pct_of_offer_shares": 2.07,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "CFTC Paragon SP",
+      "shares_allocated": 7136300,
+      "pct_of_offer_shares": 4.15,
+      "pct_of_total_issued_shares_after": 0.73,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "HK BVF I LPF",
+      "shares_allocated": 7136300,
+      "pct_of_offer_shares": 4.15,
+      "pct_of_total_issued_shares_after": 0.73,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "Orient Asset Management",
+      "shares_allocated": 3568100,
+      "pct_of_offer_shares": 2.07,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "Mount Altai",
+      "shares_allocated": 3568100,
+      "pct_of_offer_shares": 2.07,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "Peak View Capital",
+      "shares_allocated": 3568100,
+      "pct_of_offer_shares": 2.07,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "Sinofortune International",
+      "shares_allocated": 3568100,
+      "pct_of_offer_shares": 2.07,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "Ambre Lau Trade Limited",
+      "shares_allocated": 3568100,
+      "pct_of_offer_shares": 2.07,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "SCV Delta",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "Mirae Asset Securities HK",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "PAG Capital Structure Opportunity Fund LP",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "Turquoise Hime (ORIX)",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 6
+    },
+    {
+      "name": "CSC OTC Swap",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    },
+    {
+      "name": "First Seafront Asset Management Limited",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    },
+    {
+      "name": "GaoTeng Global Asset Management Limited",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    },
+    {
+      "name": "GigaDevice",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    },
+    {
+      "name": "Amlogic Hong Kong",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    },
+    {
+      "name": "Atlas Venture Limited",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    },
+    {
+      "name": "Alphahill Capital",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    },
+    {
+      "name": "ODI Trust",
+      "shares_allocated": 2378700,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    },
+    {
+      "name": "Barings",
+      "shares_allocated": 1189300,
+      "pct_of_offer_shares": 0.69,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-21",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 47.02,
+  "waiver_allottees": [
+    {
+      "name": "Primavera Investment Fund",
+      "shares_allocated": 4040000,
+      "pct_of_offer_shares": 2.35,
+      "relationship": "A cornerstone investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CSC OTC Swap",
+      "shares_allocated": 237800,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "A cornerstone investor and a close associate of the Minority Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GBAHIL – Mega Prime",
+      "shares_allocated": 1783000,
+      "pct_of_offer_shares": 1.04,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Poly Platinum",
+      "shares_allocated": 1783000,
+      "pct_of_offer_shares": 1.04,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CFTC PARAMOUNT SP",
+      "shares_allocated": 2381400,
+      "pct_of_offer_shares": 1.38,
+      "relationship": "A close associate of a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "HK BVF I LPF",
+      "shares_allocated": 4750600,
+      "pct_of_offer_shares": 2.76,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Orient Asset Management",
+      "shares_allocated": 713300,
+      "pct_of_offer_shares": 0.41,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 1400000,
+      "pct_of_offer_shares": 0.81,
+      "relationship": "A close associate of a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Mount Altai",
+      "shares_allocated": 1189300,
+      "pct_of_offer_shares": 0.69,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Sinofortune International",
+      "shares_allocated": 1902900,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Ambre Lau Trade Limited",
+      "shares_allocated": 1165300,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "SCV Delta",
+      "shares_allocated": 1145300,
+      "pct_of_offer_shares": 0.67,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Mirae Asset Securities HK",
+      "shares_allocated": 1902900,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Turquoise Hime (ORIX)",
+      "shares_allocated": 713500,
+      "pct_of_offer_shares": 0.41,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GF Fund HK",
+      "shares_allocated": 713500,
+      "pct_of_offer_shares": 0.41,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 118900,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "A close associate of a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "GF Asset Management (Hong Kong) Limited",
+      "shares_allocated": 2378000,
+      "pct_of_offer_shares": 1.38,
+      "relationship": "A close associate of a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 677800,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 35700,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "First Seafront Asset Management Limited",
+      "shares_allocated": 1189100,
+      "pct_of_offer_shares": 0.69,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GigaDevice",
+      "shares_allocated": 1189300,
+      "pct_of_offer_shares": 0.69,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Alphahill Capital",
+      "shares_allocated": 1189300,
+      "pct_of_offer_shares": 0.69,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "ODI Trust",
+      "shares_allocated": 713500,
+      "pct_of_offer_shares": 0.41,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Barings",
+      "shares_allocated": 1189300,
+      "pct_of_offer_shares": 0.69,
+      "relationship": "A cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 712600,
+      "pct_of_offer_shares": 0.41,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 118900,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 59500,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 30400,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Value Partners Limited",
+      "shares_allocated": 951000,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "GF Asset Management (Hong Kong) Limited",
+      "shares_allocated": 2378000,
+      "pct_of_offer_shares": 1.38,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "GF Fund HK",
+      "shares_allocated": 713500,
+      "pct_of_offer_shares": 0.41,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 35700,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 677800,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 450000,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "China Merchants Fund Management Co., Ltd.",
+      "shares_allocated": 118100,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 5940000,
+      "pct_of_offer_shares": 3.45,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.91,
+  "top25_placees_pct_of_offer_shares": 73.64,
+  "notes": "Cornerstone lock-up dates are all 2027-03-21 (six months from listing). GF Fund and E Fund cornerstone rows are subtotals of two entities each; some placee rows (GF Securities AM, GFAM HK, GF Fund HK, E Fund entities) appear in both the consent section and the connected-client section."
+}

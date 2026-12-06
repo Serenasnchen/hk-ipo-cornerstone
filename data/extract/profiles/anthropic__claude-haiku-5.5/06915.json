@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Wealth Strategy Holding Limited (富策控股有限公司)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. KUNG Hung Ka",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; the chapter states the Cornerstone Investor and its ultimate beneficial owners are independent from the Group and are not existing Shareholders.",
+      "investment_amount_text": "HK$50,000,000",
+      "evidence": "WSH is incorporated in Hong Kong and wholly-owned by Wealth Strategy Group Limited (BVI), wholly-owned by Mr. KUNG Hung Ka, an Independent Third Party. WSH is principally engaged in investment holding.",
+      "source_page": 230
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The investor is a Hong Kong investment holding vehicle wholly owned by an individual technology entrepreneur; the chapter does not describe a fund or operating business, so classification as a personal holding vehicle is an inference from the ownership structure. Ultimate parent is an individual, so domicile is taken as Hong Kong, the place of incorporation of the investor. Lock-up is six months from the Listing Date."
+}

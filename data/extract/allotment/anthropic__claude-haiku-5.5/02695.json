@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 3.6,
+  "offer_shares_total": 36100000,
+  "hk_public_offer_subscription_multiple": 3397.48,
+  "international_offer_subscription_multiple": 1.91,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 109,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 7.69,
+  "top25_placees_pct_of_offer_shares": 75.77,
+  "notes": "No cornerstone section appears in the document; the lock-up table covers only controlling shareholders, not cornerstone investors. Over-allotment option not exercised, so offer shares remain 36,100,000. No waiver allottees are listed."
+}

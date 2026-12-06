@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Great Bay Investment SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Zheng Fuhua",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; introduced by certain Underwriters; HFM (owned 30% by DWS Investments Singapore, same group as Deutsche Bank AG Hong Kong Branch) is a connected client of DBHK",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Harvest is a fund established in February 2022, Cayman segregated portfolio company; HFM is one of the first ten public fund management companies in China; HGCI is an asset management business",
+      "source_page": 454
+    },
+    {
+      "name": "Wuxi Xinhongdi Venture Capital Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Government of Xinwu District of Wuxi",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; introduced by Finance Office of the Management Committee of Wuxi National High-Tech Industrial Development Zone, a governing authority of issuer's Wuxi operation",
+      "investment_amount_text": "US$2,200,000",
+      "evidence": "General partner Xingyuan PE owned by Wuxi Xinfa Industry (45%) owned via Wuxi Xinfa Group and Wuxi Gaofa, wholly owned by Government of Xinwu District of Wuxi",
+      "source_page": 455
+    },
+    {
+      "name": "So-Young Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "So-Young International Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; wholly owned by So-Young International Inc. (Nasdaq: SY), an online consumption healthcare services platform; acquainted during roadshow",
+      "investment_amount_text": "US$1,000,000",
+      "evidence": "So-Young HK is wholly owned by So-Young International Inc., a Cayman company operating an online platform on consumption healthcare services, listed on Nasdaq",
+      "source_page": 446
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for So-Young HK inferred from its parent's healthcare platform business; chapter does not explicitly say strategic. Xinhongdi VC is a PRC venture capital partnership; classified as local government platform because its ultimate control traces to a district government. Ultimate parent for Harvest stated as Zheng Fuhua (ultimate beneficial owner of NTL, sole participating shareholder). Investor descriptions for Harvest and Xinhongdi VC started on pages 454 and 455 respectively."
+}

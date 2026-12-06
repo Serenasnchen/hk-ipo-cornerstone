@@ -1,0 +1,161 @@
+{
+  "offer_price_hkd": 101.7,
+  "offer_shares_total": 23140590,
+  "hk_public_offer_subscription_multiple": 3835.36,
+  "international_offer_subscription_multiple": 13.39,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 130,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Baillie Gifford",
+      "shares_allocated": 4629480,
+      "pct_of_offer_shares": 20.01,
+      "pct_of_total_issued_shares_after": 3.7,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 3086310,
+      "pct_of_offer_shares": 13.34,
+      "pct_of_total_issued_shares_after": 2.47,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Invus",
+      "shares_allocated": 1157370,
+      "pct_of_offer_shares": 5.0,
+      "pct_of_total_issued_shares_after": 0.93,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Jane Street",
+      "shares_allocated": 1157370,
+      "pct_of_offer_shares": 5.0,
+      "pct_of_total_issued_shares_after": 0.93,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Ghisallo",
+      "shares_allocated": 1157370,
+      "pct_of_offer_shares": 5.0,
+      "pct_of_total_issued_shares_after": 0.93,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Ruihua",
+      "shares_allocated": 1157370,
+      "pct_of_offer_shares": 5.0,
+      "pct_of_total_issued_shares_after": 0.93,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "NGS Super Fund",
+      "shares_allocated": 771570,
+      "pct_of_offer_shares": 3.33,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund",
+      "shares_allocated": 771540,
+      "pct_of_offer_shares": 3.33,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Link",
+      "shares_allocated": 462930,
+      "pct_of_offer_shares": 2.0,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 62.02,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 390,
+      "pct_of_offer_shares": 0.0017,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset management (HK) Limited",
+      "shares_allocated": 390,
+      "pct_of_offer_shares": 0.0017,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 7680,
+      "pct_of_offer_shares": 0.0332,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 7680,
+      "pct_of_offer_shares": 0.0332,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 780,
+      "pct_of_offer_shares": 0.0034,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Golden Link",
+      "shares_allocated": 462930,
+      "pct_of_offer_shares": 2.0,
+      "relationship": "Subsidiary of a customer of the Group",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "DAIDO Co., LTD.",
+      "shares_allocated": 229980,
+      "pct_of_offer_shares": 0.99,
+      "relationship": "Shareholder of a customer of the Group",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 20.01,
+  "top25_placees_pct_of_offer_shares": 90.68,
+  "notes": "Percentages in the waiver section are of total Offer Shares without over-allotment; the customer/supplier allottees on page 8 are treated as waiver allottees. Cornerstone lock-up ends February 28, 2027 per the cornerstone lock-up table; the Golden Link and DAIDO relationship labels are as stated in the document."
+}

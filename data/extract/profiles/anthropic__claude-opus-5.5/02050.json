@@ -1,0 +1,194 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Schroder Investment Management Limited, Schroder Investment Management (Singapore) Ltd and Schroder Investment Management (Hong Kong) Limited (\"Schroders\")",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$142.00 million",
+      "evidence": "each acting as a discretionary investment manager for and on behalf of a total of 28 funds and/or segregated accounts focusing on ... global emerging markets and asian equities",
+      "source_page": 374
+    },
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$90.00 million",
+      "evidence": "As the manager of Singapore's foreign reserves, GIC takes a long-term, disciplined approach to investing",
+      "source_page": 374
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Affiliate of Shanghai Greenwoods (another cornerstone investor)",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "private fund management company... one of the largest and earliest China-focused asset managers; subscribing as investment manager of Golden China Master Fund",
+      "source_page": 374
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd and Huatai Capital Investment Limited (in connection with the Greenwoods OTC Swaps)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI is a connected client of Huatai, a Joint Sponsor/Overall Coordinator; holds shares via OTC swaps for domestic private funds managed by Shanghai Greenwoods",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "HTCI Ultimate Clients are domestic private funds managed by Shanghai Greenwoods... one of the largest and earliest PRC domestic asset managers",
+      "source_page": 375
+    },
+    {
+      "name": "Green Better Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "wholly-owned subsidiary of Xiaomi Corporation... smartphones, IoT, ... smart electric vehicles",
+      "source_page": 376
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Nicholas Maounis",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Verition manages a multi-strategy, multi-manager hedge fund focused on global investment strategies",
+      "source_page": 376
+    },
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Eastern Bell Capital Fund II, LP",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Eastern Bell Capital II is a leading investor focusing on early and growth stage investments and manages US$800 million",
+      "source_page": 376
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "one of the largest investment banks incorporated in the Republic of Korea, providing brokerage, wealth management, investment banking",
+      "source_page": 377
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "business scope... public issuance of wealth management products... investment and management of entrusted assets for investors",
+      "source_page": 377
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "public issuance of wealth management products to the general public, investment and management of entrusted assets for investors",
+      "source_page": 377
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group Inc... insurance and financial service conglomerate",
+      "source_page": 378
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and the establishment or management of private equity funds",
+      "source_page": 378
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Wind Sabre Capital Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "fund established in Cayman Islands controlled by Wind Sabre Capital Limited as investment manager; may obtain financing from a prime broker",
+      "source_page": 379
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Eric Li",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "exempted limited partnership... focusing on healthcare, telecommunication, media, technology and consumer industries investment",
+      "source_page": 379
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "ultimate parent is Morgan Stanley, a global financial services firm... investment banking, sales and trading",
+      "source_page": 379
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "engages in securities investment and trading activities; wholly owned by Jane Street Group, LLC",
+      "source_page": 379
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei WU",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Investor Fund 3W Global Fund pursues to maximize absolute return and seek long-term capital growth",
+      "source_page": 380
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Schroders, GIC, MSIP, Jane Street and Mega Prime are existing minority Shareholders or close associates. Shanghai Greenwoods/HTCI subscription via OTC swaps; HTCI is a connected client of Huatai (Joint Sponsor). Jane Street classified as hedge_fund (proprietary trading firm); Martis Fund and Mega Prime types are judgment calls. Martis Fund domicile not clearly stated (Cayman partnership). Domicile of Schroders listed as Europe (UK parent)."
+}

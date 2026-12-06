@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000 (HK$117,180,000)",
+      "evidence": "investment holding company incorporated in Hong Kong... wholly-owned by Liu Haoran, an Independent Third Party",
+      "source_page": 317
+    },
+    {
+      "name": "Suzhou Harvest International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of China-Singapore Ventures, an existing Shareholder and Pre-IPO Investor; Rule 10.04 waiver granted",
+      "investment_amount_text": "US$12,200,000 (HK$95,306,400)",
+      "evidence": "wholly-owned by SIP Industrial Investment Fund... ultimate controller... wholly-owned by Suzhou Industrial Park Administrative Committee, a PRC governmental authority",
+      "source_page": 317
+    },
+    {
+      "name": "Xuzhou Economic and Technology Development Zone (HK) Investment Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Xuzhou Economic and Technology Development Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000 (HK$78,120,000)",
+      "evidence": "ultimately wholly owned by Xuzhou ETDZ Committee. It is an overseas investment platform of Xuzhou ETDZ Committee",
+      "source_page": 318
+    },
+    {
+      "name": "Gold Wings Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wu Yi",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$30,000,000 (approx. US$3,841,000)",
+      "evidence": "incorporated in BVI... wholly owned by Wu Yi, an Independent Third Party. Gold Wings is principally engaged in investments",
+      "source_page": 318
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Suzhou Harvest amount is inclusive of brokerage and levies; others exclusive. Gold Wings incorporated in BVI; individual owner's location not stated. Suzhou Harvest's ultimate owners are SIP Administrative Committee (90%) and Jiangsu Provincial Department of Finance (10%) via the limited partners."
+}

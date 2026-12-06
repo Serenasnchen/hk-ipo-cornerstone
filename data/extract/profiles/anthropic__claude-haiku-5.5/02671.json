@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Colorful Cloud Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Ma Xiuhui (via Pippala Trust, through Cheerful Moon Global Limited and Ark Trust (Hong Kong) Limited as trustee)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. Acquainted with the issuer after it expressed interest in the business and initiated contact.",
+      "investment_amount_text": "HK$15,000,000",
+      "evidence": "Colorful Cloud focuses on investing in various public funds and private funds. Wholly owned by Cheerful Moon Global Limited, owned by Ark Trust (Hong Kong) Limited as trustee of Pippala Trust settled by Ms. Ma Xiuhui, an Independent Third Party.",
+      "source_page": 363
+    },
+    {
+      "name": "Tiny Jade Holdings (HK) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Chen Yihao (陳藝昊)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. Mr. Chen met the issuer's representative at a Shanghai trade exhibition. Its pharmaceutical sector is a downstream industry of the Group's products.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Principally engaged in active pharmaceutical ingredients trading and investment business. Wholly owned by Mr. Chen Yihao, an Independent Third Party. Pharmaceutical sector is one of the downstream industries of our Group's products.",
+      "source_page": 363
+    },
+    {
+      "name": "Mr. Wu Xing Hua",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. Acquainted with the issuer through introduction by a minority shareholder of the Company.",
+      "investment_amount_text": "HK$4,500,000",
+      "evidence": "Mr. Wu Xinghua is an individual cornerstone investor and an Independent Third Party. Partner of Jianxinjuyuan (Beijing) Investment Management Co. Ltd.; former executive director of Xingda International (1899).",
+      "source_page": 364
+    },
+    {
+      "name": "Logic Selective Value Investment Funds SPC (on behalf of Multi-Strategy Investment Fund 7 SP)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. LI Yan (李岩), holder of 100% of participating shares",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. The sole beneficial owner of participating shares knew the issuer through his past dealings as senior management of a Group customer.",
+      "investment_amount_text": "HK$22,000,000",
+      "evidence": "Multi-Strategy Investment Fund 7 SP mainly invests in securities, ETFs, bonds, collective investment schemes, futures, options, return swaps and OTC options. Managed by Logic Global Assets Management Limited.",
+      "source_page": 364
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The table names the third investor as Mr. Wu Xing Hua while the text says Mr. Wu Xinghua. Amounts are the HK$ subscription amounts in the table at the maximum Offer Price of HK$9.16 and exclude fees. Tiny Jade's classification as strategic corporate is inferred from its pharmaceutical value-chain link and is not explicitly stated as strategic. Mr. Wu's domicile is inferred from his Beijing work history. Logic Selective's domicile is set to other as its registration is in the Cayman Islands."
+}

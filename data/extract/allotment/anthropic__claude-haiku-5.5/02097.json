@@ -1,0 +1,152 @@
+{
+  "offer_price_hkd": 202.5,
+  "offer_shares_total": 17059900,
+  "hk_public_offer_subscription_multiple": 5258.21,
+  "international_offer_subscription_multiple": 35.23,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 222,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "M&G Investments",
+      "shares_allocated": 2307800,
+      "pct_of_offer_shares": 13.53,
+      "pct_of_total_issued_shares_after": 0.61,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-02",
+      "source_page": 5
+    },
+    {
+      "name": "HSG Growth VI Holdco F, Ltd.",
+      "shares_allocated": 2307800,
+      "pct_of_offer_shares": 13.53,
+      "pct_of_total_issued_shares_after": 0.61,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-02",
+      "source_page": 5
+    },
+    {
+      "name": "Persistence Growth Limited",
+      "shares_allocated": 1538500,
+      "pct_of_offer_shares": 9.02,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-02",
+      "source_page": 5
+    },
+    {
+      "name": "HHLR Fund, L.P.",
+      "shares_allocated": 1153900,
+      "pct_of_offer_shares": 6.76,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-02",
+      "source_page": 5
+    },
+    {
+      "name": "Long-Z Fund I, LP",
+      "shares_allocated": 384600,
+      "pct_of_offer_shares": 2.25,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-09-02",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 45.09,
+  "waiver_allottees": [
+    {
+      "name": "Long-Z Fund I, LP",
+      "shares_allocated": 384600,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of Longzhu Meicheng, a Minority Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Taikang Asset Management (Hong Kong) Company Limited (TKAMC HK)",
+      "shares_allocated": 1000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 4800,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 600,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 50200,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Southern Asset Management Co Limited",
+      "shares_allocated": 115100,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CSOP Asset Management Limited",
+      "shares_allocated": 700,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 165900,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 1600,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.53,
+  "top25_placees_pct_of_offer_shares": 62.84,
+  "notes": "Cornerstone lock-up for all five cornerstones ends 2 September 2025 per the cornerstone lock-up table; the Controlling Shareholder lock-ups run to 2 March 2026. Waiver allottee percentages are only given as percentages of total issued H Shares or share capital, so pct_of_offer_shares is null."
+}

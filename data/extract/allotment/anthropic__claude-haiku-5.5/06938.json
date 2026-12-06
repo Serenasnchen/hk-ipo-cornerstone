@@ -1,0 +1,242 @@
+{
+  "offer_price_hkd": 57.97,
+  "offer_shares_total": 31610400,
+  "hk_public_offer_subscription_multiple": 101.06,
+  "international_offer_subscription_multiple": 16.7,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 177,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 671000,
+      "pct_of_offer_shares": 2.1,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Bright Stone Holdings Limited",
+      "shares_allocated": 536800,
+      "pct_of_offer_shares": 1.7,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 2013200,
+      "pct_of_offer_shares": 6.4,
+      "pct_of_total_issued_shares_after": 1.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited and Dacheng Fund Management Company Limited",
+      "shares_allocated": 2013200,
+      "pct_of_offer_shares": 6.4,
+      "pct_of_total_issued_shares_after": 1.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Erik Selin Fastigheter Aktiebolag",
+      "shares_allocated": 1342000,
+      "pct_of_offer_shares": 4.2,
+      "pct_of_total_issued_shares_after": 0.8,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Himension Fund",
+      "shares_allocated": 1342000,
+      "pct_of_offer_shares": 4.2,
+      "pct_of_total_issued_shares_after": 0.8,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "shares_allocated": 536800,
+      "pct_of_offer_shares": 1.7,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Mingxin Growth Ventures LS2 Limited",
+      "shares_allocated": 1342000,
+      "pct_of_offer_shares": 4.2,
+      "pct_of_total_issued_shares_after": 0.8,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Springs Capital (Hong Kong) Limited",
+      "shares_allocated": 1342000,
+      "pct_of_offer_shares": 4.2,
+      "pct_of_total_issued_shares_after": 0.8,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd.",
+      "shares_allocated": 1610400,
+      "pct_of_offer_shares": 5.1,
+      "pct_of_total_issued_shares_after": 1.0,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Tenbagger Capital Nengxin), LP., Tenbagger Capital (Shanghai, Ziran), LP. and Huatai Capital Investment Limited",
+      "shares_allocated": 671000,
+      "pct_of_offer_shares": 2.1,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 42.5,
+  "waiver_allottees": [
+    {
+      "name": "William WONG (王興國)",
+      "shares_allocated": 402600,
+      "pct_of_offer_shares": 1.27,
+      "relationship": "An existing Shareholder and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Worldstar Global Holdings Limited",
+      "shares_allocated": 67000,
+      "pct_of_offer_shares": 0.21,
+      "relationship": "An existing Shareholder and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Blue Bay Healthcare Anchor Fund SPC",
+      "shares_allocated": 336000,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "A close associate of an existing Shareholder and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Zhonghe OTC Swaps)",
+      "shares_allocated": 671000,
+      "pct_of_offer_shares": 2.12,
+      "relationship": "Each is a connected client of China International Capital Corporation Hong Kong Securities Limited and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Yongjin OTC Swaps)",
+      "shares_allocated": 40000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Minghong OTC Swaps)",
+      "shares_allocated": 13400,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Wangzheng OTC Swaps)",
+      "shares_allocated": 1200,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 274600,
+      "pct_of_offer_shares": 0.87,
+      "relationship": "A connected client of Guotai Junan Securities (Hong Kong) Limited and HAITONG INTERNATIONAL SECURITIES COMPANY LIMITED, and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ABCI Asset Management Limited",
+      "shares_allocated": 5800,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A connected client of ABCI Capital Limited and ABCI Securities Company Limited and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., Ltd.",
+      "shares_allocated": 94000,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "Each is a connected client of ICBC International Securities Limited and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Invesco Great Wall Fund Management Co., Ltd.",
+      "shares_allocated": 6600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management CO. LTD",
+      "shares_allocated": 100600,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "Each is a connected client of Guotai Junan Securities (Hong Kong) Limited and HAITONG INTERNATIONAL SECURITIES COMPANY LIMITED, and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Asset management (HK) Limited",
+      "shares_allocated": 100600,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "HAITONG INTERNATIONAL ASSET MANAGEMENT (HK) LIMITED",
+      "shares_allocated": 6600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.37,
+  "top25_placees_pct_of_offer_shares": 73.25,
+  "notes": "Cornerstone lock-up end date of 2026-07-08 taken from the page 15 table; Erik Selin Fastigheter AB shown as 'No(3)' in the existing shareholder column and recorded as false. Several waiver table rows (Yongjin, Minghong, Wangzheng, Invesco, Fullgoal HK, Haitong IAM) have no stated relationship text, so relationship is empty."
+}

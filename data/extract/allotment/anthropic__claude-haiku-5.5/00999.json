@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 8.5,
+  "offer_shares_total": 101180800,
+  "hk_public_offer_subscription_multiple": 1.44,
+  "international_offer_subscription_multiple": 1.29,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 131,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 6064800,
+      "pct_of_offer_shares": 6.0,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.32,
+  "top25_placees_pct_of_offer_shares": 88.21,
+  "notes": "No cornerstone investors are stated. Top 1 and Top 25 placee percentages are taken from the 'Allotment as % of total Offer Shares' column; the connected client Huatai Capital Investment Limited is allotted under a paragraph 5(1) consent."
+}

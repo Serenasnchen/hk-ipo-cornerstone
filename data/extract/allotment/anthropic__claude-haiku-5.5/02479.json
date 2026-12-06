@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 83.33,
+  "offer_shares_total": 4818200,
+  "hk_public_offer_subscription_multiple": 602.87,
+  "international_offer_subscription_multiple": 0.99,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 107,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Suzhou Harvest International Co., Limited",
+      "shares_allocated": 1132300,
+      "pct_of_offer_shares": 23.5,
+      "pct_of_total_issued_shares_after": 2.26,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-12-27",
+      "source_page": 5
+    },
+    {
+      "name": "Gold Wings Holdings Limited",
+      "shares_allocated": 360000,
+      "pct_of_offer_shares": 7.47,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-27",
+      "source_page": 5
+    },
+    {
+      "name": "Xuzhou Economic and Technology Development Zone (HK) Investment Co., Limited",
+      "shares_allocated": 937450,
+      "pct_of_offer_shares": 19.46,
+      "pct_of_total_issued_shares_after": 1.87,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-27",
+      "source_page": 5
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "shares_allocated": 1406200,
+      "pct_of_offer_shares": 29.19,
+      "pct_of_total_issued_shares_after": 2.81,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-27",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 79.62,
+  "waiver_allottees": [
+    {
+      "name": "Suzhou Harvest International Co., Limited",
+      "shares_allocated": 1132300,
+      "pct_of_offer_shares": 23.5,
+      "relationship": "Close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 42.96,
+  "top25_placees_pct_of_offer_shares": 81.51,
+  "notes": "Cornerstone lock-up dates of December 27, 2024 are from the separate cornerstone lock-up table on page 10; the page 5 table gives no lock-up dates. The International Offering was described as slightly undersubscribed at 0.99 times, and the cornerstone allocation was not reduced pro rata."
+}

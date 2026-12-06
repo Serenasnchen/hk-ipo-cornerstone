@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Yang Dehui",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter; introduced to the issuer by the syndicate members.",
+      "investment_amount_text": "US$19.0 million (HK$149.0 million at the stated rate)",
+      "evidence": "Fortuna Capital acts as the single family office of Yang Dehui which mainly participates in the investment in Hong Kong and US. The ultimate beneficial owner of Fortuna Capital is Yang Dehui, an Independent Third Party.",
+      "source_page": 500
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Single cornerstone investor. The fund is a Cayman Islands SPC managed by HGCI (a Hong Kong asset manager), but its sole participating shareholder is Fortuna Capital, a family office of Yang Dehui; classified as family office because the chapter identifies that family office and individual as the ultimate investor, which is a judgment call versus asset_manager_long_only. Domicile set to other (Cayman Islands fund); the chapter does not state where Yang Dehui is based. Investor description starts on PDF page 500 (printed page 491)."
+}

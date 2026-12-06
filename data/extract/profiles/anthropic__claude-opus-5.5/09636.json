@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "New China Life Insurance Company Ltd. (controlled by Central Huijin Investment Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by the Underwriters; Independent Third Party",
+      "investment_amount_text": "US$10 million",
+      "evidence": "New China is the offshore asset allocation and investment platform of NCL... a nationwide life insurance company",
+      "source_page": 362
+    },
+    {
+      "name": "Garland Glory Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Leng Youbin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through the Company's business relationship",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Garland Glory is the controlling shareholder of China Feihe... ultimately wholly owned by Mr. Leng Youbin",
+      "source_page": 362
+    },
+    {
+      "name": "Orchid Asia V Co-Investment, Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Lam Lai Ming",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; participation permitted under waiver/consent",
+      "investment_amount_text": "US$4 million",
+      "evidence": "Orchid Asia CIL is an existing Shareholder... Cayman Islands company ultimately beneficially controlled by Ms. Lam Lai Ming",
+      "source_page": 363
+    },
+    {
+      "name": "Duke King Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Family trust of Mr. Ma Jie",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through the Company's business relationship",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Duke King is ultimately wholly owned by a family trust with the beneficiaries being Mr. Ma Jie and his immediate family members",
+      "source_page": 363
+    },
+    {
+      "name": "Sichuan Hebang Investment Group Co., Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. He Zhenggang",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through the Company's business relationship; subscribing via QDII Orient Fund Management Co., Ltd",
+      "investment_amount_text": "US$10 million",
+      "evidence": "operates in a diverse range of industries, including chemistry, agriculture and energy... holds two listed companies",
+      "source_page": 363
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Orchid Asia CIL's business is not described in the chapter; classified as PE based on its name (co-investment vehicle). Hebang Group is a privately owned diversified industrial conglomerate not stated to be in the issuer's industry, so classified other_or_unclear. New China is an asset manager owned by an insurer (NCL), classified as insurance; domicile of the investor itself is Hong Kong while parent is mainland China. Garland Glory and Duke King domiciles not stated. Non-Orchid investors other than New China were introduced via the Company's business relationship, but the chapter states they are Independent Third Parties."
+}

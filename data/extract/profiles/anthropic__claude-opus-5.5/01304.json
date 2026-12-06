@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate thereof",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Wholly-owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate; provides personal security, investment and wealth management products",
+      "source_page": 265
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Qiang (84.1%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Investment advisor of funds including Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund; active asset management",
+      "source_page": 266
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth",
+      "source_page": 266
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Wind Sabre Capital Limited (investment manager)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Cayman segregated portfolio fund managed by Wind Sabre Capital Limited; may obtain financing from a prime broker",
+      "source_page": 266
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate thereof",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Top Chinese fund management company in Hong Kong; will hold Offer Shares on behalf of Independent Third Parties on a discretionary basis",
+      "source_page": 267
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and establishment or management of private equity funds",
+      "source_page": 267
+    },
+    {
+      "name": "Sanhua International Singapore Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhejiang Sanhua Intelligent Controls Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Principally engages in sales of refrigeration and air-conditioning product components and automotive components",
+      "source_page": 267
+    },
+    {
+      "name": "Fourier Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Fourier Global Master Fund is a long short equity fund",
+      "source_page": 268
+    },
+    {
+      "name": "Torus Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Qube Research & Technologies",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Segregated portfolio of QRT Master Fund SPC; QRT deploys diverse investment strategies combining data, research, technology and trading",
+      "source_page": 268
+    },
+    {
+      "name": "Intac Investment Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Adheres to value investment, medium- to long-term holding strategy; invests in Hong Kong, US and A-shares",
+      "source_page": 268
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Domicile of Sanhua set to mainland_china based on parent (Zhejiang Sanhua); the subscriber itself is Singapore-incorporated. Intac is a Cayman fund; manager domicile not stated. Torus/QRT domicile set to Hong Kong based on QRT HK manager; QRT is a global manager. Domicile of Mega Prime based on GBAHIL (Hong Kong). Sanhua's relationship with the issuer not stated; treated as independent per general statement. Intac classification (long-only vs hedge fund) is ambiguous."
+}

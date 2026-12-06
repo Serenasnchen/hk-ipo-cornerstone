@@ -1,0 +1,134 @@
+{
+  "offer_price_hkd": 75.7,
+  "offer_shares_total": 8856000,
+  "hk_public_offer_subscription_multiple": 9015.11,
+  "international_offer_subscription_multiple": 9.24,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 81,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "AMR Action Fund, L.P.",
+      "shares_allocated": 1520000,
+      "pct_of_offer_shares": 17.16,
+      "pct_of_total_issued_shares_after": 2.9,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-21",
+      "source_page": 5
+    },
+    {
+      "name": "AMR Action Fund, SCSp",
+      "shares_allocated": 527600,
+      "pct_of_offer_shares": 5.96,
+      "pct_of_total_issued_shares_after": 1.01,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-21",
+      "source_page": 5
+    },
+    {
+      "name": "Hua Yuan International Limited",
+      "shares_allocated": 620850,
+      "pct_of_offer_shares": 7.01,
+      "pct_of_total_issued_shares_after": 1.19,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-21",
+      "source_page": 5
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 310500,
+      "pct_of_offer_shares": 3.51,
+      "pct_of_total_issued_shares_after": 0.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-21",
+      "source_page": 5
+    },
+    {
+      "name": "June Star Global Limited",
+      "shares_allocated": 103500,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-21",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 34.81,
+  "waiver_allottees": [
+    {
+      "name": "AMR Action Fund, L.P.",
+      "shares_allocated": 1520000,
+      "pct_of_offer_shares": 17.16,
+      "relationship": "Existing shareholder and cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "AMR Action Fund, SCSp",
+      "shares_allocated": 527600,
+      "pct_of_offer_shares": 5.96,
+      "relationship": "Existing shareholder and cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Hua Yuan International Limited",
+      "shares_allocated": 620850,
+      "pct_of_offer_shares": 7.01,
+      "relationship": "Close associate of existing shareholder and cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Mr. Hu Zhibin",
+      "shares_allocated": 155350,
+      "pct_of_offer_shares": 1.75,
+      "relationship": "Close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 6000,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 200,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 200,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 23.12,
+  "top25_placees_pct_of_offer_shares": 90.33,
+  "notes": "Cornerstone lock-up of all five cornerstones ends 2026-11-21 (six months after listing). Waiver allottees table lists existing shareholders and connected clients; Mr. Hu Zhibin is not a cornerstone."
+}

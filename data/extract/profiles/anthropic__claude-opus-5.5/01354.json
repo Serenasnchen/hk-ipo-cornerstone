@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Xi'an Tianbo Diagnostics Co., Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Meng Wujun",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; introduced by Xi'an ETDZ MC; subscribing through QDII Chang'an International Trust Co., Ltd.",
+      "investment_amount_text": "RMB30.0 million",
+      "evidence": "comprehensive overall solutions provider for the testing and diagnosis industry, primarily engaged in the sales of in vitro diagnostic products; ~64.1% owned by Mr. Meng Wujun",
+      "source_page": 324
+    },
+    {
+      "name": "Xi'an Dingzhun Education and Technology Co., Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Ding Huaming",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through business network; subscribing through QDII Chang'an Trust",
+      "investment_amount_text": "RMB10.0 million",
+      "evidence": "focuses on educational and tutoring services for high school and college entrance examinations; ~66.0% owned by founder Mr. Ding Huaming",
+      "source_page": 325
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; introduced by Chang'an Trust",
+      "investment_amount_text": "HK$9.9 million",
+      "evidence": "investment holding company incorporated in Hong Kong... principally engaged in investment activities in capital markets... wholly owned by Mr. Liu Haoran",
+      "source_page": 325
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Lock-up periods differ: Tianbo Diagnostics and Xi'an Dingzhun 12 months; Reynold Lemkins 6 months. Tianbo Diagnostics and Xi'an Dingzhun are individual-controlled operating companies; chapter does not state strategic rationale or whether Tianbo is in the issuer's value chain, so classified other_or_unclear. Both subscribe via QDII Chang'an International Trust Co., Ltd."
+}

@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Greenwoods is a private fund management company incorporated in Hong Kong... subscription will be made by Greenwoods as investment manager of Golden China Master Fund. Chapter says investors are Independent Third Parties.",
+      "source_page": 333
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "UBS AM Singapore, as delegate of the investment manager for UBS (Lux) Equity Fund, UBS (HK) Fund Series and other funds. Wholly owned subsidiary of UBS Asset Management AG, ultimately owned by UBS Group AG.",
+      "source_page": 333
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Parent of Fullgoal HK (wholly owned subsidiary). Shareholders include Haitong Securities, Shenwan Hongyuan Securities, Bank of Montreal and Shandong Financial Asset Management. Chapter states investors are Independent Third Parties.",
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "Funds proposed to subscribe under Fullgoal Fund's management are all open-ended publicly raised securities investment funds registered with the CSRC.",
+      "source_page": 334
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Fullgoal Fund, which is also a cornerstone investor. Chapter says each cornerstone investor is independent from each other except Fullgoal HK's relationship to Fullgoal Fund.",
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "Fullgoal HK is a wholly owned subsidiary of Fullgoal Fund. Subscription made as sole management shareholder or investment manager of certain funds under its management (Type 1, 4 and 9 SFC licences).",
+      "source_page": 334
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Greenwoods' investor type is not stated (its funds' strategy is described only as fundamental, value investing); classified as other_or_unclear. Fullgoal Fund's ultimate controller is not stated; shareholders listed with stakes, none above 27.775%. Amounts are as stated in the table (US$ million). Domicile of UBS AM Singapore set to Singapore (investor), ultimate parent UBS Group AG is Swiss."
+}

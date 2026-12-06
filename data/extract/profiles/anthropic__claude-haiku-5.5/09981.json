@@ -1,0 +1,183 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "HHLRA, part of the Hillhouse Group, is an exempted company incorporated in the Cayman Islands that acts as the investment manager of investment funds (HHLRA Funds).",
+      "source_page": 219
+    },
+    {
+      "name": "Shanghai Greenwoods and Huatai Capital Investment Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$18.0 million",
+      "evidence": "HTCI and Huatai Securities Company Limited will enter into cross border delta-one OTC swaps; HTCI holds Offer Shares on a non-discretionary basis to hedge swaps with HTCI Ultimate Clients (Greenwoods).",
+      "source_page": 219
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Jump Trading Group (controlled by two revocable trusts)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Jump Trading is part of Jump Trading Group, one of the largest global financial trading groups, headquartered in Chicago; its Capital Markets Investments team invests in companies through equity raisings.",
+      "source_page": 220
+    },
+    {
+      "name": "Huizhou Huilian Investment Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Huizhou Municipality",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.7 million",
+      "evidence": "Huizhou Huilian is held 54.91% by Huicheng District State Owned Capital Investment and Operation Co. as limited partner and 43.20% by Huizhou Industrial Investment Development Master Fund; Huizhou Industrial is ultimately controlled by Huizhou SASAC.",
+      "source_page": 220
+    },
+    {
+      "name": "JCC and Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiangxi Provincial Government (via Jiangxi Copper Corporation Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "GTINV holds Offer Shares for GTHT Ultimate Client (JCC) under JCC OTC Swaps; JCC (Beijing) Investment Co. is indirectly wholly owned by Jiangxi Copper Corporation Limited, ultimately controlled by Jiangxi Provincial Government.",
+      "source_page": 221
+    },
+    {
+      "name": "Shen Zhen New World Investment (H.K) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Huang Wei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.7 million",
+      "evidence": "Shenzhen New World is a Hong Kong incorporated company, primarily engaged in property investment and management, investing mainly in technology companies, owned 66.67% by Shenzhen New World Group and 25% by Huang Wei.",
+      "source_page": 221
+    },
+    {
+      "name": "BEST CHEER DEVELOPMENT LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ko Chung Lun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.4 million",
+      "evidence": "Best Cheer is incorporated in Hong Kong in 1989, primarily engaged in stone trading and investment holdings, and indirectly wholly owned by Mr. Ko Chung Lun, an Independent Third Party.",
+      "source_page": 221
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Ms. Zhuo Ying",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.0 million",
+      "evidence": "RIME is incorporated in Hong Kong and licensed by the SFC; it is a discretionary investment manager of Sino Opulence Multi-Value Strategy Fund SPC, which will subscribe for the Offer Shares.",
+      "source_page": 222
+    },
+    {
+      "name": "SCV Alpha LP",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Chen Junjie (sole limited partner Doo Financial HK Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.5 million",
+      "evidence": "SCV Alpha is a Cayman limited partnership; its general partner is wholly owned via SBVA Corp., formerly SoftBank Ventures Asia Corp., an early-stage venture capital institution.",
+      "source_page": 222
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Chang Hongna (via Gallatlion Resources Pte. Ltd.)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Yield Royal is a Singapore company engaged in international commodity trading and global capital market investments; its entire share capital is owned by Gallatlion Resources Pte. Ltd., wholly owned by Ms. Chang Hongna.",
+      "source_page": 222
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shandong Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Guohui HK is wholly owned by Shandong Development Investment Holding Group Co., Ltd., which is owned as to approximately 97.88% by the SASAC of Shandong Province.",
+      "source_page": 222
+    },
+    {
+      "name": "Pu Xin Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Luzhou Municipal State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "GTINV holds Offer Shares for GTHT Ultimate Client (Pu Xin) under Pu Xin OTC Swaps; that client is owned 63.78% by Luzhou Laojiao Group and 36.22% by its subsidiary; LZLJ Group is 90% held by Luzhou SASAC.",
+      "source_page": 222
+    },
+    {
+      "name": "CAPCHEM (HONGKONG) CO., LIMITED",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Shenzhen Capchem Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.1 million",
+      "evidence": "Capchem Hong Kong is a wholly owned subsidiary of Shenzhen Capchem Technology Co., Ltd., a Shenzhen-listed company; principally engaged in trading and investment activities.",
+      "source_page": 223
+    },
+    {
+      "name": "Enhanced Investment Products Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Vectis Trust (discretionary trust set up by Tobias Bland)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "EIP is a Hong Kong fund management company managing offshore private investment funds across a variety of investment strategies; it is majority owned by Vectis Trust.",
+      "source_page": 223
+    },
+    {
+      "name": "Factorial Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Barun Agarwal",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "Factorial is managed by Factorial Management Limited, domiciled in Hong Kong and licensed by the SFC for asset management, as discretionary investment manager; FML is wholly owned by Mr. Barun Agarwal.",
+      "source_page": 224
+    },
+    {
+      "name": "Qianhai Starlight Capital SPC",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Chen Xuran",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "Qianhai Starlight is a private fund focused on the secondary market; Mr. Chen Xuran holds 90% and is its UBO and confirmed independent third party.",
+      "source_page": 224
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Table lists 16 investors; Jump Trading, Shenzhen New World, Capchem, Factorial and Qianhai Starlight types and domiciles are unclear from chapter text. JCC and Pu Xin rows are swap vehicles held by GTINV, classified by the ultimate state-linked client. HHLRA and Yield Royal investor types are not stated explicitly. Domicile for some entities uses ultimate parent location. Related-party status is inferred from the chapter's general independence confirmation."
+}

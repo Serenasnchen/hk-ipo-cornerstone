@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 40.0,
+  "offer_shares_total": 12480000,
+  "hk_public_offer_subscription_multiple": 4591.37,
+  "international_offer_subscription_multiple": 3.41,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 128,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Zhengjin International",
+      "shares_allocated": 1130000,
+      "pct_of_offer_shares": 9.05,
+      "pct_of_total_issued_shares_after": 1.0,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-31",
+      "source_page": 6
+    },
+    {
+      "name": "GKI",
+      "shares_allocated": 50000,
+      "pct_of_offer_shares": 0.4,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-31",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 3000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Dol-Fin Select Investment Fund SPC — Dol-Fin Select Investment Fund SP",
+      "shares_allocated": 1125000,
+      "pct_of_offer_shares": 9.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Zhengjin International",
+      "shares_allocated": 1130000,
+      "pct_of_offer_shares": 9.05,
+      "relationship": "A cornerstone investor and a close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 17.23,
+  "top25_placees_pct_of_offer_shares": 76.94,
+  "notes": "Cornerstone total row not stated, so null. Percentages of total issued share capital taken from the all-classes column (1.00% for Zhengjin, 0.04% for GKI); the H Share column shows 1.01% for Zhengjin. Cornerstone lock-up is a single date (2026-12-31) in the Pre-IPO Investors table."
+}

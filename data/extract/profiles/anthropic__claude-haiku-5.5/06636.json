@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhengjin (Hong Kong) International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jinan Shizhong Government Project Fund Service Center, a direct supervisory institution of Jinan Shizhong District Finance Bureau (a Shandong government body)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of the existing Shareholders; the Stock Exchange granted a waiver for its subscription.",
+      "investment_amount_text": "HK$45,200,000",
+      "evidence": "Zhengjin International is wholly owned by Jinan Shizhong Finance Investment Group Co., Ltd. (JSFIG), which is wholly owned by Jinan Shizhong Government Project Fund Service Center, a direct supervisory institution of Jinan Shizhong District Finance Bureau.",
+      "source_page": 216
+    },
+    {
+      "name": "George Kent International Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "George Kent (Malaysia) Berhad (listed on Bursa Malaysia, stock code 3204)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by George Kent (Malaysia) Berhad; the chapter states it is an Independent Third Party.",
+      "investment_amount_text": "HK$2,000,000",
+      "evidence": "GKI is wholly-owned by George Kent (Malaysia) Berhad (GKM), an engineering company in water infrastructure. GKI's main business is marketing GKM's water meters for export. The chapter does not state the issuer's industry.",
+      "source_page": 216
+    }
+  ],
+  "lockup_months": null,
+  "notes": "The lock-up is stated as running from the Listing Date to December 31, 2026, not as a number of months, so lockup_months is null. The chapter does not state the issuer's industry, so GKI's classification as other_or_unclear is uncertain; it could arguably be strategic_industry_corporate. GKI's domicile is recorded as Singapore (where it is incorporated); its ultimate parent GKM is Malaysian. Related-party status for GKI is taken from the general statement that all cornerstone investors other than Zhengjin are Independent Third Parties."
+}

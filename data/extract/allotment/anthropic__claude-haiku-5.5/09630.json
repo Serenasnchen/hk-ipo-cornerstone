@@ -1,0 +1,539 @@
+{
+  "offer_price_hkd": 252.73,
+  "offer_shares_total": 12838650,
+  "hk_public_offer_subscription_multiple": 1007.22,
+  "international_offer_subscription_multiple": 27.22,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 200,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hefei Jianhui Zhanxin Cornerstone Investment Company Limited",
+      "shares_allocated": 340950,
+      "pct_of_offer_shares": 2.66,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Hong Kong Xinyao Investment Limited",
+      "shares_allocated": 309950,
+      "pct_of_offer_shares": 2.41,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Nexchip Semiconductor Hong Kong Corporation Limited",
+      "shares_allocated": 247950,
+      "pct_of_offer_shares": 1.93,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 619950,
+      "pct_of_offer_shares": 4.83,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Victory Giant Technology Holdings (Hong Kong) Limited",
+      "shares_allocated": 619950,
+      "pct_of_offer_shares": 4.83,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "CPE Chestnut Investment Limited",
+      "shares_allocated": 557950,
+      "pct_of_offer_shares": 4.35,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Lion Global Investors Limited",
+      "shares_allocated": 557950,
+      "pct_of_offer_shares": 4.35,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "CICC Financial Trading Limited in connection with Greenwoods OTC Swaps",
+      "shares_allocated": 371950,
+      "pct_of_offer_shares": 2.9,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 371950,
+      "pct_of_offer_shares": 2.9,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Huadeng Victorious Way Limited",
+      "shares_allocated": 325450,
+      "pct_of_offer_shares": 2.53,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Montage Hong Kong Holdings Company Limited",
+      "shares_allocated": 309950,
+      "pct_of_offer_shares": 2.41,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "HK Yonglian Investment Development Co., Limited",
+      "shares_allocated": 309950,
+      "pct_of_offer_shares": 2.41,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Monterey Park Finance Limited",
+      "shares_allocated": 294750,
+      "pct_of_offer_shares": 2.3,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 216950,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 216950,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited and Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 216950,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "shares_allocated": 216950,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "shares_allocated": 154950,
+      "pct_of_offer_shares": 1.21,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "shares_allocated": 154950,
+      "pct_of_offer_shares": 1.21,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.98,
+  "waiver_allottees": [
+    {
+      "name": "Monterey Park Finance Limited",
+      "shares_allocated": 294750,
+      "pct_of_offer_shares": 2.3,
+      "relationship": "Cornerstone investor and existing shareholder or close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 216950,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "Cornerstone investor and existing shareholder or close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 216950,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "Cornerstone investor and existing shareholder or close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited and Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 216950,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "Cornerstone investor and existing shareholder or close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal HK",
+      "shares_allocated": 11350,
+      "pct_of_offer_shares": 0.0884,
+      "relationship": "Wholly owned subsidiary of Fullgoal Fund, an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund",
+      "shares_allocated": 19650,
+      "pct_of_offer_shares": 0.1531,
+      "relationship": "Existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera International",
+      "shares_allocated": 31000,
+      "pct_of_offer_shares": 0.2415,
+      "relationship": "Existing shareholder and cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "JF Asset Management Ltd.",
+      "shares_allocated": 31000,
+      "pct_of_offer_shares": 0.2415,
+      "relationship": "Same group as JPMorgan Asset Management (Asia Pacific) Limited, a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "J.P.Morgan Securities (Asia Pacific) Limited",
+      "shares_allocated": 300,
+      "pct_of_offer_shares": 0.0023,
+      "relationship": "Same group as JPMorgan Asset Management (Asia Pacific) Limited, a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Lion Global Investors",
+      "shares_allocated": 31000,
+      "pct_of_offer_shares": 0.2415,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Oversea-Chinese Banking Corporation Limited (TRS)",
+      "shares_allocated": 45000,
+      "pct_of_offer_shares": 0.3505,
+      "relationship": "Same group as Lion Global Investors Limited, a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Oversea-Chinese Banking Corporation Limited",
+      "shares_allocated": 502700,
+      "pct_of_offer_shares": 3.9155,
+      "relationship": "Same group as Lion Global Investors Limited, a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Universal (HK)",
+      "shares_allocated": 62000,
+      "pct_of_offer_shares": 0.4829,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Yonglian Investment",
+      "shares_allocated": 155000,
+      "pct_of_offer_shares": 1.2073,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "shares_allocated": 39200,
+      "pct_of_offer_shares": 0.3053,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 53800,
+      "pct_of_offer_shares": 0.419,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd",
+      "shares_allocated": 1850,
+      "pct_of_offer_shares": 0.0144,
+      "relationship": "Same group as GF Fund, cornerstone investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 9300,
+      "pct_of_offer_shares": 0.0724,
+      "relationship": "Same group as GF Fund",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 1250,
+      "pct_of_offer_shares": 0.0097,
+      "relationship": "Same group as GF Fund",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management Company Limited",
+      "shares_allocated": 8050,
+      "pct_of_offer_shares": 0.0627,
+      "relationship": "Same group as GF Fund",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 20450,
+      "pct_of_offer_shares": 0.1593,
+      "relationship": "Close associate of Shanghai Greenwoods Asset Management, ultimate client of Greenwoods OTC Swaps",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Greenwoods through Huatai Capital Investment Limited",
+      "shares_allocated": 10550,
+      "pct_of_offer_shares": 0.0822,
+      "relationship": "Ultimate client of Greenwoods OTC Swaps",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HHLR",
+      "shares_allocated": 31000,
+      "pct_of_offer_shares": 0.2415,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Huadeng Victorious",
+      "shares_allocated": 93000,
+      "pct_of_offer_shares": 0.7244,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Montage HK",
+      "shares_allocated": 62000,
+      "pct_of_offer_shares": 0.4829,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "BAO Qin via CITIC Securities Brokerage (Hong Kong) Limited (in connection with OTC Swaps)",
+      "shares_allocated": 118700,
+      "pct_of_offer_shares": 0.9246,
+      "relationship": "Close associate of Tongfu Microelectronics, which wholly owns Ocean Fine Industrial Limited, a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Qingdao Roadshow Investment Management Co.,Ltd-Reindeer No.89 via Huatai Capital Investment Limited (TRS)",
+      "shares_allocated": 775000,
+      "pct_of_offer_shares": 6.0365,
+      "relationship": "Close associate of Ms. Liu Chunlan, a director of Victory Giant Technology Holdings (Hong Kong) Limited",
+      "relationship_category": "director_employee_or_connected_person",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Sungrow Power HK",
+      "shares_allocated": 31000,
+      "pct_of_offer_shares": 0.2415,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Existing Shareholder Employee Participants",
+      "shares_allocated": 313600,
+      "pct_of_offer_shares": 2.44,
+      "relationship": "Eligible Employees",
+      "relationship_category": "director_employee_or_connected_person",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CICC FT (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 371950,
+      "pct_of_offer_shares": 2.9,
+      "relationship": "Connected client as cornerstone investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "CICC FT in connection with the Pinpoint OTC Swaps",
+      "shares_allocated": 550,
+      "pct_of_offer_shares": 0.0043,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CICC FT in connection with the Longrising OTC Swaps",
+      "shares_allocated": 3100,
+      "pct_of_offer_shares": 0.0241,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CICC FT in connection with the Gaoyi OTC Swaps",
+      "shares_allocated": 9200,
+      "pct_of_offer_shares": 0.0717,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Huatai Capital Investment Limited (HTCI)",
+      "shares_allocated": 864550,
+      "pct_of_offer_shares": 6.734,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd (Bosera AM)",
+      "shares_allocated": 31000,
+      "pct_of_offer_shares": 0.2415,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited (China Universal (HK))",
+      "shares_allocated": 62000,
+      "pct_of_offer_shares": 0.4829,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited (China AMC HK)",
+      "shares_allocated": 3100,
+      "pct_of_offer_shares": 0.0241,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd (Fullgoal Fund)",
+      "shares_allocated": 19650,
+      "pct_of_offer_shares": 0.1531,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited (Fullgoal AM)",
+      "shares_allocated": 11350,
+      "pct_of_offer_shares": 0.0884,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.87,
+  "top25_placees_pct_of_offer_shares": 84.69,
+  "notes": "Cornerstone lock-up end date is 2026-12-25 per page 16. The customer/supplier allottee table (page 14) is not included in waiver_allottees; the Employee Preferential Offering and connected-client rows are included as stated."
+}

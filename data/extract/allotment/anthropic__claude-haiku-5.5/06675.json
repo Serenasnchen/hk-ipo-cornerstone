@@ -1,0 +1,161 @@
+{
+  "offer_price_hkd": 18.36,
+  "offer_shares_total": 53407000,
+  "hk_public_offer_subscription_multiple": 5144.97,
+  "international_offer_subscription_multiple": 4.44,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 105,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "shares_allocated": 2156800,
+      "pct_of_offer_shares": 4.04,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    },
+    {
+      "name": "Longwei Hong Kong Company Limited",
+      "shares_allocated": 1280400,
+      "pct_of_offer_shares": 2.4,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    },
+    {
+      "name": "Oakwise Growth Fund SPC — Greater China Fund SP",
+      "shares_allocated": 4007600,
+      "pct_of_offer_shares": 7.5,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    },
+    {
+      "name": "Tembusu Limited",
+      "shares_allocated": 853600,
+      "pct_of_offer_shares": 1.6,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    },
+    {
+      "name": "Andrew Y Yan (閻焱)",
+      "shares_allocated": 853600,
+      "pct_of_offer_shares": 1.6,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    },
+    {
+      "name": "RIME Capital Limited (霧凇資本有限公司)",
+      "shares_allocated": 853600,
+      "pct_of_offer_shares": 1.6,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    },
+    {
+      "name": "Thalassa Capital Dynamics SPC (acting for and on behalf of Thalassa Horizon SP)",
+      "shares_allocated": 2685000,
+      "pct_of_offer_shares": 5.03,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    },
+    {
+      "name": "Chample International Limited",
+      "shares_allocated": 1633800,
+      "pct_of_offer_shares": 3.06,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    },
+    {
+      "name": "Libra Stable Value and Fixed Income Segregated Portfolio Company acting for and on behalf of Libra Fixed Income One SP",
+      "shares_allocated": 1089200,
+      "pct_of_offer_shares": 2.04,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-16",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 28.86,
+  "waiver_allottees": [
+    {
+      "name": "SSIF Asset Management SPC-SSI & Affluence Capital IPO Strategy Opportunity Segregated Portfolio",
+      "shares_allocated": 54400,
+      "pct_of_offer_shares": 0.1,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (CSICM)",
+      "shares_allocated": 400000,
+      "pct_of_offer_shares": 0.75,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (GTJAI)",
+      "shares_allocated": 544600,
+      "pct_of_offer_shares": 1.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co, Ltd. (E Fund HK)",
+      "shares_allocated": 3400,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited (China AM HK)",
+      "shares_allocated": 3400,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited (HTCI)",
+      "shares_allocated": 871400,
+      "pct_of_offer_shares": 1.63,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Longwei Hong Kong Company Limited",
+      "shares_allocated": 1280400,
+      "pct_of_offer_shares": 2.4,
+      "relationship": "A close associate of an existing shareholder as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 44.9,
+  "top25_placees_pct_of_offer_shares": 94.0,
+  "notes": "Percentages in cornerstone and placee tables are before any over-allotment exercise. Cornerstone lock-up is 16 December 2026 (six months); PRC 12-month lock-up for existing shareholders is separate and not applied here."
+}

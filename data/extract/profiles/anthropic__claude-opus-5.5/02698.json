@@ -1,0 +1,227 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "BA HM Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "He Yu (何愚)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Controlled by BA Capital Fund III, L.P., a private equity investment fund investing in high growth consumer brands",
+      "source_page": 416
+    },
+    {
+      "name": "BA Sprout Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "He Yu (何愚)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Controlled by Xiamen Yishu; Xiamen Heiyi invests in high growth enterprises in consumer section; ultimately controlled by He Yu",
+      "source_page": 417
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "MAS-regulated fund manager; discretionary manager for Enreal China Master Fund and Forreal China Value Fund, Great China focused long-only funds",
+      "source_page": 417
+    },
+    {
+      "name": "Arcane Nexus Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong (Boyu Group, LLC)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Subsidiary of Boyu Capital Opportunities Master Fund; Boyu provides growth and transformational capital for leading companies",
+      "source_page": 418
+    },
+    {
+      "name": "Beijing Shunao Business Information Consulting Partnership (Limited Partnership)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "GP Morgan Stanley Chanson; MSPE China, a fund manager controlled by Morgan Stanley, manages LP Long River equity investment partnership",
+      "source_page": 418
+    },
+    {
+      "name": "CDH Emerging Markets Fund II, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Wu Shangzhi (吳尚志)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Managed by CDH Investments, investing in private equity, venture & growth, private credit, public equities and real estate",
+      "source_page": 418
+    },
+    {
+      "name": "HCEP Master Fund and HCEP Long Only Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "HCEP Management Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Discretionary investment funds managed by HCEP Management Limited (HK) making China-related equity investments",
+      "source_page": 419
+    },
+    {
+      "name": "NewTrails Capital L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ou Weizhe (歐偉哲)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,500,000",
+      "evidence": "Investment fund focusing on Belt and Road Initiative and emerging markets, helping entrepreneurs expand into global markets",
+      "source_page": 419
+    },
+    {
+      "name": "NEWTRAILS FOREST L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ou Weizhe (歐偉哲)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,500,000",
+      "evidence": "BVI limited partnership dedicated to maximizing long-term capital growth through active investment in the financial markets",
+      "source_page": 419
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "Subscribes as manager of certain mutual funds under its discretionary management, via QDII",
+      "source_page": 420
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,870,000",
+      "evidence": "PRC fund management company and QDII; subscribing funds are open-ended publicly raised securities investment funds",
+      "source_page": 420
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,130,000",
+      "evidence": "SFC Type 9 licensed; subscribing funds are discretionary funds held on behalf of Independent Third Parties",
+      "source_page": 421
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of GF Securities (Hong Kong) Brokerage Limited, an Overall Coordinator/Underwriter (GF Securities holds 22.65%)",
+      "investment_amount_text": "US$7,000,000",
+      "evidence": "Leading comprehensive asset management company in PRC and QDII, managing assets on behalf of underlying clients",
+      "source_page": 421
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "E Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of GF Securities (Hong Kong) Brokerage Limited, an Overall Coordinator/Underwriter",
+      "investment_amount_text": "US$1,000,000",
+      "evidence": "SFC-licensed wholly-owned subsidiary of E Fund Management, holding shares on a discretionary basis for clients",
+      "source_page": 421
+    },
+    {
+      "name": "Charisma Mega Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Controlled by Charisma Partner Consumer Fund II, L.P., a leading private equity firm in China focusing on consumer brands",
+      "source_page": 422
+    },
+    {
+      "name": "TruMed Healthcare Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Ting Wang",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$500,000",
+      "evidence": "Cayman healthcare focused pooled investment fund managed by TruMed Investment Management Limited",
+      "source_page": 422
+    },
+    {
+      "name": "TruMed Health Innovation Fund LP",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Ting Wang",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,500,000",
+      "evidence": "Cayman limited partnership, pooled investment fund focusing on healthcare, GP controlled by Ms. Ting Wang, over 20 LPs",
+      "source_page": 422
+    },
+    {
+      "name": "Qihui Runjin (Qingdao) Private Equity Investment Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Henan Provincial Department of Finance (河南省財政廳) / China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of China International Capital Corporation Hong Kong Securities Limited, a Joint Sponsor/Overall Coordinator/Underwriter",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Managed by CICC Huirong (50% Henan Innovation Investment Group, owned by Henan Provincial Dept of Finance), manager of Henan guidance funds; largest LP Henan Zhanxin fund",
+      "source_page": 423
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of CLSA Limited, an Overall Coordinator/Underwriter",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Holds Offer Shares on behalf of independent third parties on a discretionary basis; subsidiary of ChinaAMC, one of the largest asset managers in China",
+      "source_page": 424
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Hong Kong company principally engaged in securities investment and trading activities; controlled by Jane Street Group, LLC (Delaware)",
+      "source_page": 424
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Groups (BA Capital, NewTrails, Fullgoal, E Fund, TruMed) split into individual entities as in the allocation table; HCEP Master Fund and HCEP Long Only Master Fund listed together as one line, as in the table. Classification of HCEP, TruMed and NewTrails Forest as hedge/PE/other is inferred from limited descriptions. Beijing Shunao is a Morgan Stanley-managed PE vehicle (could alternatively be seen as bank affiliate). Qihui Runjin's ultimate control is shared between CICC and Henan provincial finance department entities. Domiciles of BVI/Cayman vehicles without stated base marked unknown. Amounts are US$ figures from the table; total approx. US$139 million (HK$1,080 million)."
+}

@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Beijing Yian Capital Management Co. Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Yu Xinwei (approx. 68.42% direct owner of Beijing Yian; also approx. 80% beneficial owner of the Huatai TRS Ultimate Client)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as investment manager for an investment scheme (Huatai TRS Ultimate Client (Beijing Yian)) that holds the shares economically via OTC swaps with HTCI and HTSC. HTCI is an existing minority Shareholder or its close associate; the ultimate client is stated to be independent of HTCI, Huatai and their group.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Beijing Yian is a company engaged in private fund management in the PRC, directly owned approx. 68.42% by Mr. Yu Xinwei, an independent third party. Investment scheme managed on a discretionary basis.",
+      "source_page": 218
+    },
+    {
+      "name": "Luhua Daosheng Group Co., Ltd.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Sun Mengquan",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary and core financial and investment platform of Shandong Luhua Holding Group Co., Ltd. Holds shares economically via OTC swaps with HTCI and HTSC. HTCI is an existing minority Shareholder or its close associate; the ultimate client is stated to be independent of HTCI.",
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "Luhua Daosheng is a wholly-owned subsidiary of, and serves as a core financial and investment platform under, Shandong Luhua Holding Group. Sun Mengquan is the ultimate beneficial owner and an independent third party.",
+      "source_page": 219
+    },
+    {
+      "name": "Aurora SF (sub-fund of EasternGate Investments VCC)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Binzhou Municipal People's Government Asset Supervision and Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Holds shares for Binzhou Guotou (Aurora SF Ultimate Client), a wholly-owned subsidiary of Binzhou State-owned capital Investment Operation Group, ultimately controlled by the Binzhou municipal SASAC. Linked to OCBC Singapore via a total return swap.",
+      "investment_amount_text": "US$5.9 million",
+      "evidence": "The Aurora SF Ultimate Client is Binzhou Guotou... ultimately controlled by Binzhou Municipal People's Government Asset Supervision and Management Committee. Aurora SF is ultimately owned by OCBC Singapore.",
+      "source_page": 220
+    },
+    {
+      "name": "China Hongqiao Group Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Listed on the Main Board of the Stock Exchange (1378.HK); primarily engaged in manufacturing and sales of aluminum products. No relationship with the issuer stated beyond the general independence statement.",
+      "investment_amount_text": "US$7.5 million",
+      "evidence": "China Hongqiao Group Limited is a company incorporated in the Cayman Islands with limited liability and listed on the Main Board of the Stock Exchange (Stock Code: 1378.HK). Primarily engaged in aluminum products.",
+      "source_page": 221
+    },
+    {
+      "name": "Hyperion Venture Capital Partners Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Feng Guanhua (35%, largest shareholder; remaining equity held by five other shareholders, none above 30%)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "No relationship with the issuer stated beyond the general independence statement.",
+      "investment_amount_text": "US$2.9 million",
+      "evidence": "Hyperion Venture is primarily engaged in equity investments and global asset allocation as family private capital. Owned as to 35% by Feng Guanhua, an independent third party.",
+      "source_page": 221
+    },
+    {
+      "name": "Tianto Technology Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Xu Kecheng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Xu Kecheng, an independent third party. Primarily engaged in cloud services and related hardware supply in Southeast Asia.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Tianto Technology Limited is incorporated in Hong Kong and wholly owned by Xu Kecheng, an independent third party. Primarily engaged in provision of cloud services and supply of related hardware products in Southeast Asia.",
+      "source_page": 222
+    },
+    {
+      "name": "Safewell Equipment Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Zuo Lichen (55%) and Zhang Hongya (45%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Safewell Group Holdings Ltd, ultimately owned 55% by Zuo Lichen and 45% by Zhang Hongya, both independent third parties. Primarily engaged in sales of safety boxes and financial investment.",
+      "investment_amount_text": "US$2.5 million",
+      "evidence": "Safewell Equipment Limited is incorporated in Hong Kong and wholly owned by Safewell Group Holdings Ltd, ultimately owned 55% by Zuo Lichen and 45% by Zhang Hongya, both independent third parties.",
+      "source_page": 222
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Beijing Yian, Luhua Daosheng, Safewell and Tianto is unclear from the chapter; classifications are best reading. Beijing Yian and Luhua Daosheng hold shares via HTCI under OTC swaps; name listed is the economic client, with HTCI (existing minority Shareholder or close associate) as the record holder. The issuer's industry is not stated in this excerpt, so China Hongqiao's strategic classification is inferred from its aluminum business. China Hongqiao's domicile is not stated beyond Cayman incorporation and HK listing, so 'other' is used. Aurora SF's domicile is set by its ultimate client (mainland China) though the fund is Singapore-based. Amounts are the USD subscription figures at the high-end price table."
+}

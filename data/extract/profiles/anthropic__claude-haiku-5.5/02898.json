@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Nanjing Jingkai Weilai Technology Industrial Investment Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Nanjing Economic and Technological Development Zone Management Committee (indirectly via Xingang Capital); limited partner Nanjing Xingang Industrial Investment and Development Limited Company, wholly owned by Nanjing State-owned Assets Investment Management Holdings (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Jingkai Weilai is an Independent Third Party with no preferential rights; the Company became acquainted through its business network.",
+      "investment_amount_text": "US$5.4 million (approximately HK$42.2 million)",
+      "evidence": "Jingkai Weilai is an investment fund managed by Xingang Capital, indirectly wholly owned by the Finance Bureau of Nanjing Economic and Technological Development Zone Management Committee; its LP Xingang Industrial Investment is a subsidiary of Nanjing SASAC-controlled SOE group.",
+      "source_page": 484
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter gives an investor type basis of a government-controlled fund manager and SOE limited partner; classified as local government/SOE platform. The fund's fund manager Xingang Capital is described as indirectly owned by a development zone finance bureau. Only one cornerstone investor described in this chapter."
+}

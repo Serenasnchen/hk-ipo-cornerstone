@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 21.85,
+  "offer_shares_total": 21281800,
+  "hk_public_offer_subscription_multiple": 1.41,
+  "international_offer_subscription_multiple": 1.07,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 112,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Great Bay Investment SP",
+      "shares_allocated": 7158600,
+      "pct_of_offer_shares": 33.64,
+      "pct_of_total_issued_shares_after": 2.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-12-11",
+      "source_page": 11
+    },
+    {
+      "name": "Wuxi Xinhongdi Venture Capital Partnership (Limited Partnership)",
+      "shares_allocated": 787400,
+      "pct_of_offer_shares": 3.7,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-12-11",
+      "source_page": 11
+    },
+    {
+      "name": "So-Young Hong Kong Limited",
+      "shares_allocated": 357800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-12-11",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.02,
+  "waiver_allottees": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Great Bay Investment SP",
+      "shares_allocated": 7158600,
+      "pct_of_offer_shares": 33.64,
+      "relationship": "Connected client of Deutsche Bank AG Hong Kong Branch via DWS relationship, consent under paragraph 5(1) of Placing Guidelines",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 2
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 33.64,
+  "top25_placees_pct_of_offer_shares": 93.74,
+  "notes": "Offer shares total is HK public offer 2128400 plus international 19153400, before over-allotment of up to 3192200 shares. Cornerstone lock-up of six months from listing is stated as December 11, 2023 for all three cornerstones. Harvest's allotment appears in the waiver section because it is a connected client."
+}

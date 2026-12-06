@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 9.9,
+  "offer_shares_total": 71687000,
+  "hk_public_offer_subscription_multiple": 13.95,
+  "international_offer_subscription_multiple": 1.05,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 50,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Digital Horizon",
+      "shares_allocated": 8700000,
+      "pct_of_offer_shares": 12.14,
+      "pct_of_total_issued_shares_after": 2.01,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 6
+    },
+    {
+      "name": "Compro Lighting",
+      "shares_allocated": 1200000,
+      "pct_of_offer_shares": 1.67,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 13.81,
+  "waiver_allottees": [
+    {
+      "name": "Digital Horizon",
+      "shares_allocated": 8700000,
+      "pct_of_offer_shares": 12.14,
+      "relationship": "A cornerstone investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Starlight Investment Fund SPC — Starlight Investment Fund SP6",
+      "shares_allocated": 10875000,
+      "pct_of_offer_shares": 15.17,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 34.9,
+  "top25_placees_pct_of_offer_shares": 90.0,
+  "notes": "Starlight Fund is a connected client of distributor Starlight Securities, allocated under paragraph 1C(1) consent, so the category is a closest-fit choice. Placee concentration percentages are the 'Allotment as % of total Offer Shares' column."
+}

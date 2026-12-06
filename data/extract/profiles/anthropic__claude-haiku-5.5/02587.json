@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hengqin Guangdong Macao Deep Cooperation Zone Industrial Investment Fund (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Hengqin Guangdong Macao Deep Cooperation Zone (橫琴粵澳深度合作區財政局)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; the Company became acquainted with it through its business network. Its general partner CICC Capital is a wholly-owned subsidiary of CICC, which is connected to CICC HK, a distributor of the Global Offering.",
+      "investment_amount_text": "RMB95 million (approximately HK$102.90 million)",
+      "evidence": "Held as to 99.9999% by Finance Bureau of Hengqin Guangdong Macao Deep Cooperation Zone as limited partner; managed by and held 0.0001% by CICC Capital as general partner.",
+      "source_page": 426
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type inferred from the government finance bureau as limited partner, which fits the local government investment vehicle category. The chapter does not describe the investor's business beyond equity investment, investment management and asset management. The fund is a connected client of CICC HK, a distributor, which is noted in the relationship note."
+}

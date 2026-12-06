@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Heron Neutron Medical Corp.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted with Heron Neutron Medical through mutual acquaintances in the healthcare service sector; chapter states the Cornerstone Investors are independent third parties.",
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Heron Neutron Medical Corp. is incorporated in Taiwan and listed on the Taiwan Stock Exchange (stock code 7799); mainly engaged in comprehensive solutions for accelerator-based boron neutron capture therapy. None of its shareholders owned more than 30%.",
+      "source_page": 356
+    },
+    {
+      "name": "Cowealth Medical China Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Cowealth Medical Holding Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted with Cowealth (China) through the Capital Markets Intermediaries; chapter states independent third party.",
+      "investment_amount_text": "US$7.92 million",
+      "evidence": "Cowealth (China) is a PRC joint stock company listed on Shanghai Stock Exchange (603122), engaged in in-vitro diagnostic product centralized procurement and medical product distribution; 55% owned by Cowealth Holding Co., Limited (HK).",
+      "source_page": 357
+    },
+    {
+      "name": "Suzhou Zhanxingtou Industrial Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Municipal Bureau of Finance",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted with Suzhou Zhanxingtou through the Capital Markets Intermediaries; chapter states independent third party.",
+      "investment_amount_text": "US$1.98 million",
+      "evidence": "Suzhou Zhanxingtou is a PRC limited partnership mainly focused on equity investment; general partner Suzhou Zhuopu is ultimately controlled by Suzhou Municipal Bureau of Finance via Suzhou AM and Suzhou Asset Investment Management.",
+      "source_page": 358
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are in US$ as stated; the chapter gives per-investor amounts only in the offer price tables. Investor type for Cowealth is based on operating business; ultimate parent given as Cowealth Medical Holding, which is listed on Taipei Exchange. Heron Neutron Medical related_to_issuer is set to false per the chapter's independence statement."
+}

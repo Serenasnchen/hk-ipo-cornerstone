@@ -1,0 +1,172 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "BioNTech SE",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Collaboration partner of the Company",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Global next-generation immunotherapy company headquartered in Germany; has relationships with pharmaceutical collaborators, including our Company.",
+      "source_page": 521
+    },
+    {
+      "name": "LAV Star Opportunities Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Dr. SHI Yi",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing shareholders LAV Fund VI, L.P. and LAV Fund VI Opportunities, L.P. (LAV USD); takes instructions from and is financed by LAV USD",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Wholly-owned by LAV Fund VI Opportunities, L.P.; LAV USD Group has AUM of ~US$3.5 billion invested in over one hundred biomedical and healthcare portfolios",
+      "source_page": 521
+    },
+    {
+      "name": "Lake Bleu Prime Healthcare Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Lake Bleu Capital (Hong Kong) Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.2 million",
+      "evidence": "Managed by Lake Bleu Capital (Hong Kong) Limited; a long-bias fund that primarily invests in publicly traded equities",
+      "source_page": 522
+    },
+    {
+      "name": "Lake Bleu Innovation Healthcare Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Lake Bleu Capital (Hong Kong) Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.8 million",
+      "evidence": "Managed by Lake Bleu Capital (Hong Kong) Limited; a long-bias fund that primarily invests in publicly traded equities",
+      "source_page": 522
+    },
+    {
+      "name": "TruMed Healthcare Master Fund, ABS Direct Equity Fund LLC Asia Series 11 and TruMed Health Innovation Fund LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Ting Wang",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Healthcare focused pooled investment funds whose general partner/investment advisor is TruMed Investment Management Limited, ultimately owned by Ms. Ting Wang",
+      "source_page": 522
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.2 million",
+      "evidence": "Wholly owned subsidiary of Fullgoal Fund; holds SFC Type 1, 4 and 9 (Asset Management) licenses",
+      "source_page": 523
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.8 million",
+      "evidence": "Fund management company established in China in 1999; QDII approved; manages ~RMB610 billion non-monetary mutual funds",
+      "source_page": 523
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.4 million",
+      "evidence": "Leading comprehensive asset management company in the PRC with over RMB3.5 trillion AUM; QDII; manages assets on behalf of underlying clients",
+      "source_page": 523
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "E Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$0.6 million",
+      "evidence": "Wholly-owned subsidiary of E Fund Management; SFC Type 1, 4 and 9 licensed; over HK$124.6 billion AUM",
+      "source_page": 524
+    },
+    {
+      "name": "China Universal Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "Principally engaged in fund and asset management covering mutual funds, segregated accounts and pension funds; ~RMB893.3 billion AUM; QDII",
+      "source_page": 524
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "XIAO Jian",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Managed by Harbourview Investment Pte. Ltd. (MAS licensed), which pursues a long-short investment strategy",
+      "source_page": 526
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "MY.Alpha Management HK Advisors Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Managed by MY.Alpha, a hedge fund manager headquartered in Hong Kong",
+      "source_page": 526
+    },
+    {
+      "name": "Emerging Markets Healthcare Partners LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Samuel D. Isaly",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.5 million",
+      "evidence": "A Delaware, U.S., incorporated hedge fund managed by Exome Asset Management LLC",
+      "source_page": 527
+    },
+    {
+      "name": "Worldwide Healthcare Partners LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Samuel D. Isaly",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.5 million",
+      "evidence": "A Delaware, U.S., incorporated hedge fund managed by Exome Asset Management LLC",
+      "source_page": 527
+    },
+    {
+      "name": "Suzhou Suchuang Biomedical Health Venture Capital Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Suzhou Municipality",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Considered a close associate of existing shareholder China Singapore Suzhou Industrial Park Ventures (CSVC), both under Suzhou Municipal People's Government",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "GP Suzhou National Development Asset Management; ultimately controlled by the Finance Bureau of Suzhou Municipality; invests in biotech and healthcare",
+      "source_page": 527
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "TruMed comprises three funds treated as one cornerstone investor with a combined US$10.0 million commitment. Lake Bleu funds are described as 'long-bias' and TruMed as 'healthcare focused pooled investment fund'; hedge_fund classification is a judgment. Total cornerstone placing US$65.0 million (~HK$505.4 million). LAV Star's domicile not stated (vehicles are Cayman entities)."
+}

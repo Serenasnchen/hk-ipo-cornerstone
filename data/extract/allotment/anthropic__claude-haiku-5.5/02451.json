@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 7.37,
+  "offer_shares_total": 106667000,
+  "hk_public_offer_subscription_multiple": 7.66,
+  "international_offer_subscription_multiple": 1.13,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 134,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Jinhua Jinkai State Owned Capital Investments Co., Ltd.",
+      "shares_allocated": 18367000,
+      "pct_of_offer_shares": 17.22,
+      "pct_of_total_issued_shares_after": 4.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-04-11",
+      "source_page": 10
+    },
+    {
+      "name": "Chongqing Dazuhuaiyuan Construction Investment Co., Ltd",
+      "shares_allocated": 11565500,
+      "pct_of_offer_shares": 10.84,
+      "pct_of_total_issued_shares_after": 2.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-04-11",
+      "source_page": 10
+    },
+    {
+      "name": "Hainan Dongfang Runze Private Equity Fund Management Co., Ltd.",
+      "shares_allocated": 11533000,
+      "pct_of_offer_shares": 10.81,
+      "pct_of_total_issued_shares_after": 2.7,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-04-11",
+      "source_page": 10
+    },
+    {
+      "name": "Jinhua Industrial Fund Co., Ltd.",
+      "shares_allocated": 11448500,
+      "pct_of_offer_shares": 10.73,
+      "pct_of_total_issued_shares_after": 2.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-04-11",
+      "source_page": 11
+    },
+    {
+      "name": "Phylion Battery Co., Ltd.",
+      "shares_allocated": 7282500,
+      "pct_of_offer_shares": 6.83,
+      "pct_of_total_issued_shares_after": 1.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-04-11",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 56.43,
+  "waiver_allottees": [
+    {
+      "name": "Galaxy Jinhui Securities Asset Management Co., Ltd.",
+      "shares_allocated": 11533000,
+      "pct_of_offer_shares": 10.81,
+      "relationship": "Connected client of China Galaxy International Securities (Hong Kong) Co., Limited (connected distributor); holds on discretionary basis for Hainan Dongfang",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.95,
+  "top25_placees_pct_of_offer_shares": 89.95,
+  "notes": "Cornerstone lock-up is six months from listing (last day April 11, 2024) for all five investors; the cornerstone total row is stated as 60,196,500 shares. Placee concentration percentages use the stated total offer share basis (27.95% and 89.95%)."
+}

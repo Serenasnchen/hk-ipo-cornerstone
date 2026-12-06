@@ -1,0 +1,359 @@
+{
+  "offer_price_hkd": 69.88,
+  "offer_shares_total": 72944300,
+  "hk_public_offer_subscription_multiple": 94.25,
+  "international_offer_subscription_multiple": 10.57,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 143,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "CPE Redwood Investment Limited",
+      "shares_allocated": 5611100,
+      "pct_of_offer_shares": 7.69,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "VERTEXVEST HOLDING PTE. LTD.",
+      "shares_allocated": 5611100,
+      "pct_of_offer_shares": 7.69,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "HONG KONG MASON ELECTRONICS CO., LIMITED",
+      "shares_allocated": 5611100,
+      "pct_of_offer_shares": 7.69,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "Cambridge Industries Group Telecommunication Limited",
+      "shares_allocated": 3366600,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 2805500,
+      "pct_of_offer_shares": 3.85,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Ltd. (E Fund)",
+      "shares_allocated": 2805400,
+      "pct_of_offer_shares": 3.85,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 2244400,
+      "pct_of_offer_shares": 3.08,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "shares_allocated": 1683300,
+      "pct_of_offer_shares": 2.31,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 1122200,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "Tianhong Asset Management Co., Ltd.",
+      "shares_allocated": 1122200,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Ninety One Asia Pte. Limited",
+      "shares_allocated": 1122200,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 561100,
+      "pct_of_offer_shares": 0.77,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "shares_allocated": 561100,
+      "pct_of_offer_shares": 0.77,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Kingboard Investments Limited",
+      "shares_allocated": 561100,
+      "pct_of_offer_shares": 0.77,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 47.69,
+  "waiver_allottees": [
+    {
+      "name": "E Fund (E Fund Management and E Fund HK)",
+      "shares_allocated": 2805400,
+      "pct_of_offer_shares": 3.85,
+      "relationship": "A Cornerstone Investor and a close associate of an existing minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CIG",
+      "shares_allocated": 561100,
+      "pct_of_offer_shares": 0.77,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CloudAlpha Capital",
+      "shares_allocated": 505000,
+      "pct_of_offer_shares": 0.69,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 333300,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "A Cornerstone Investor and a close associate of an existing minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 171700,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "A Cornerstone Investor and a close associate of an existing minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera International",
+      "shares_allocated": 404000,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Seven Grand",
+      "shares_allocated": 303000,
+      "pct_of_offer_shares": 0.42,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 202000,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Tianhong – CEB-THFUND GLOBAL NEW EN V EQ SEC I",
+      "shares_allocated": 20200,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "A close associate of Tianhong Fund, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Tianhong – CMB-THAM-GLO ADV MANUFACTURING FD",
+      "shares_allocated": 181800,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "A close associate of Tianhong Fund, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Ninety One Asia",
+      "shares_allocated": 202000,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "JPMAMAPL",
+      "shares_allocated": 1122200,
+      "pct_of_offer_shares": 1.54,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Baring",
+      "shares_allocated": 280500,
+      "pct_of_offer_shares": 0.38,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "KHL",
+      "shares_allocated": 134600,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (CSI)",
+      "shares_allocated": 347700,
+      "pct_of_offer_shares": 0.48,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited (CITIC AM HK)",
+      "shares_allocated": 11200,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited (CITIC AM)",
+      "shares_allocated": 11200,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 333300,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 171700,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Value Partners Limited (VPL)",
+      "shares_allocated": 63100,
+      "pct_of_offer_shares": 0.09,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Value Partners Hong Kong Limited (VPHK)",
+      "shares_allocated": 105200,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd. (GF Securities AM)",
+      "shares_allocated": 381400,
+      "pct_of_offer_shares": 0.52,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "GF International Investment Management Limited (GF International)",
+      "shares_allocated": 168300,
+      "pct_of_offer_shares": 0.23,
+      "relationship": "as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China International Capital Corporation Limited (CICC)",
+      "shares_allocated": 33700,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 7.69,
+  "top25_placees_pct_of_offer_shares": 74.95,
+  "notes": "The E Fund cornerstone row is treated as one investor with combined 2,805,400 shares; its sub-rows are E Fund Management 1,851,600 and E Fund HK 953,800. All cornerstone lock-ups end March 28, 2027 (six months after listing), and only cornerstone shares are locked up."
+}

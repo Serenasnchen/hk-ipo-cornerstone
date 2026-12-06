@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sany HK Group Limited (三一香港集團有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Liang Wengen (梁穩根先生)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Sany HK's group company China Wealth is the grantor of a distribution agreement with the Group (June 2024). The Group bought machinery from China Wealth and its associate (about HK$32.4 million in FY2023/24). The chapter states Sany HK is not a connected person.",
+      "investment_amount_text": "HK$15,000,000",
+      "evidence": "Sany HK is an investment holding company... wholly-owned subsidiary of Sany Heavy Equipment Investments... ultimate beneficial owner Mr. Liang Wengen. Holding company of listed Sany International (stock code 631), mining and construction equipment.",
+      "source_page": 394
+    },
+    {
+      "name": "Accel Group Holdings Limited (高陞集團控股有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary Chit Tat Electrical was an overlapping customer of the Group in FY2021/22 and FY2022/23. The Group's executive Director and CFO, Ms. Tse Ka Wing, is an independent non-executive director of Accel Group.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Accel Group is a company listed on the Main Board of the Stock Exchange (stock code: 1283). Principally engaged in provision of electrical and mechanical engineering services, incl. mechanical ventilation and air-conditioning systems.",
+      "source_page": 396
+    },
+    {
+      "name": "The Triplex Holdings Limited (三鋒控股管理有限公司)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Tso Fai (曹暉先生)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Triplex is an Independent Third Party. Mr. Tso is an executive director and vice chairman of Fuyao Glass Industry Group and the son of its founder Mr. Cho Tak Wong. No relationship to the Group is stated.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Triplex is an investment holding company incorporated in Hong Kong on 21 November 2014 and is wholly-owned by Mr. Tso Fai. Owns subsidiaries in automotive glass distribution, education consultancy, parts and software development.",
+      "source_page": 398
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Lock-up periods differ by investor: Sany HK 9 months, Accel Group and Triplex 12 months, so lockup_months is null. Sany HK's domicile is set to Hong Kong (incorporated there) with a Chinese ultimate owner. Triplex's ultimate owner is an individual, and his base is not stated beyond the Fujian and Chinese posts in the chapter."
+}

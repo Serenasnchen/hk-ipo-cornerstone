@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 81.8,
+  "offer_shares_total": 13600000,
+  "hk_public_offer_subscription_multiple": 2007.6,
+  "international_offer_subscription_multiple": 7.0,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 91,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Foresight Global Superior Choice SPC (Foresight Funds)",
+      "shares_allocated": 2395400,
+      "pct_of_offer_shares": 17.61,
+      "pct_of_total_issued_shares_after": 3.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "Key Broad Future Limited",
+      "shares_allocated": 2395400,
+      "pct_of_offer_shares": 17.61,
+      "pct_of_total_issued_shares_after": 3.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "LBC HK Opportunity Fund Limited",
+      "shares_allocated": 479000,
+      "pct_of_offer_shares": 3.52,
+      "pct_of_total_issued_shares_after": 0.65,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "shares_allocated": 383200,
+      "pct_of_offer_shares": 2.82,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "shares_allocated": 287400,
+      "pct_of_offer_shares": 2.11,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd.",
+      "shares_allocated": 287400,
+      "pct_of_offer_shares": 2.11,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 45.79,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 213000,
+      "pct_of_offer_shares": 1.57,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Shanxi Securities International Asset Management Limited",
+      "shares_allocated": 244400,
+      "pct_of_offer_shares": 1.8,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Wealth Shine Asia Pacific Limited",
+      "shares_allocated": 96800,
+      "pct_of_offer_shares": 0.71,
+      "relationship": "A close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 17.61,
+  "top25_placees_pct_of_offer_shares": 95.6,
+  "notes": "Cornerstone lock-up end date taken from the lock-up table (December 22, 2026); the free float section refers to a six-month lock-up. Percentages are as shown assuming the Over-allotment Option is not exercised."
+}

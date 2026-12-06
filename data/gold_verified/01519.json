@@ -1,0 +1,305 @@
+{
+  "offer_price_hkd": 12.0,
+  "offer_shares_total": 326550400,
+  "hk_public_offer_subscription_multiple": 1.36,
+  "international_offer_subscription_multiple": 1.91,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 114,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Aspex Master Fund",
+      "shares_allocated": 6527000,
+      "pct_of_offer_shares": 2.0,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "Jallion Global Limited",
+      "shares_allocated": 7179800,
+      "pct_of_offer_shares": 2.2,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "Joyous Tempinis Limited",
+      "shares_allocated": 10614000,
+      "pct_of_offer_shares": 3.25,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "D1 SPV Jupiter (Hong Kong) Limited",
+      "shares_allocated": 7027400,
+      "pct_of_offer_shares": 2.15,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "D1 SPV Master Holdco I (Hong Kong) Limited",
+      "shares_allocated": 19252400,
+      "pct_of_offer_shares": 5.9,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "Hidden Hill SPV VIII",
+      "shares_allocated": 3263400,
+      "pct_of_offer_shares": 1.0,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "SC GGF III Holdco, Ltd.",
+      "shares_allocated": 3263400,
+      "pct_of_offer_shares": 1.0,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "CELESTIAL OCEAN INVESTMENTS LIMITED",
+      "shares_allocated": 19581400,
+      "pct_of_offer_shares": 6.0,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "Dahlia Investments Pte. Ltd.",
+      "shares_allocated": 6527000,
+      "pct_of_offer_shares": 2.0,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 11
+    },
+    {
+      "name": "Parallel Cluster Investment Limited",
+      "shares_allocated": 7832600,
+      "pct_of_offer_shares": 2.4,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 12
+    },
+    {
+      "name": "Eternal Earn Holding Limited",
+      "shares_allocated": 9790600,
+      "pct_of_offer_shares": 3.0,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 12
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 22845000,
+      "pct_of_offer_shares": 7.0,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 12
+    },
+    {
+      "name": "JNRY III HOLDINGS LIMITED",
+      "shares_allocated": 6527000,
+      "pct_of_offer_shares": 2.0,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-04-26",
+      "source_page": 12
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.88,
+  "waiver_allottees": [
+    {
+      "name": "Aspex Master Fund",
+      "shares_allocated": 6527000,
+      "pct_of_offer_shares": 2.0,
+      "relationship": "Cornerstone investor that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Jallion Global Limited",
+      "shares_allocated": 7179800,
+      "pct_of_offer_shares": 2.2,
+      "relationship": "Cornerstone investor (Boyu) that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Joyous Tempinis Limited",
+      "shares_allocated": 10614000,
+      "pct_of_offer_shares": 3.25,
+      "relationship": "Cornerstone investor (Boyu) that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "D1 SPV Jupiter (Hong Kong) Limited",
+      "shares_allocated": 7027400,
+      "pct_of_offer_shares": 2.15,
+      "relationship": "Cornerstone investor (D1) that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "D1 SPV Master Holdco I (Hong Kong) Limited",
+      "shares_allocated": 19252400,
+      "pct_of_offer_shares": 5.9,
+      "relationship": "Cornerstone investor (D1) that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Hidden Hill SPV VIII",
+      "shares_allocated": 3263400,
+      "pct_of_offer_shares": 1.0,
+      "relationship": "Cornerstone investor that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "SC GGF III Holdco, Ltd.",
+      "shares_allocated": 3263400,
+      "pct_of_offer_shares": 1.0,
+      "relationship": "Cornerstone investor that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "CELESTIAL OCEAN INVESTMENTS LIMITED",
+      "shares_allocated": 19581400,
+      "pct_of_offer_shares": 6.0,
+      "relationship": "Cornerstone investor that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Dahlia Investments Pte. Ltd.",
+      "shares_allocated": 6527000,
+      "pct_of_offer_shares": 2.0,
+      "relationship": "Cornerstone investor and existing Shareholder or close associate; connected client of DBS Asia (Joint Bookrunner and Joint Lead Manager) via Temasek's ~29% stake in DBS Group (para 5(1) consent)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 15
+    },
+    {
+      "name": "Parallel Cluster Investment Limited",
+      "shares_allocated": 7832600,
+      "pct_of_offer_shares": 2.4,
+      "relationship": "Cornerstone investor (Tencent) that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Eternal Earn Holding Limited",
+      "shares_allocated": 9790600,
+      "pct_of_offer_shares": 3.0,
+      "relationship": "Cornerstone investor (Tencent) that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 22845000,
+      "pct_of_offer_shares": 7.0,
+      "relationship": "Cornerstone investor (Tencent) that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "JNRY III HOLDINGS LIMITED",
+      "shares_allocated": 6527000,
+      "pct_of_offer_shares": 2.0,
+      "relationship": "Cornerstone investor that is an existing Shareholder or close associate (Rule 10.04 waiver and para 5(2) consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Focustar Capital Investment Fund L.P",
+      "shares_allocated": 6439400,
+      "pct_of_offer_shares": 1.97,
+      "relationship": "Existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Hidden Hill Investment 123",
+      "shares_allocated": 2284400,
+      "pct_of_offer_shares": 0.7,
+      "relationship": "Existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Sai Growth Fund I, LLLP",
+      "shares_allocated": 4569000,
+      "pct_of_offer_shares": 1.4,
+      "relationship": "Existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Ultra Height Fund L.P.",
+      "shares_allocated": 1728000,
+      "pct_of_offer_shares": 0.53,
+      "relationship": "Existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "GCM Grosvenor JT SPV, LLC",
+      "shares_allocated": 10769800,
+      "pct_of_offer_shares": 3.3,
+      "relationship": "Existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Galaxy Jinhui Securities Asset Management Co., Ltd.",
+      "shares_allocated": 6527000,
+      "pct_of_offer_shares": 2.0,
+      "relationship": "Connected client of China Galaxy International Securities (Hong Kong) Co., Limited (both wholly owned by China Galaxy Securities); holds on discretionary basis for Huitongda Network Co., Ltd.",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 17.99,
+  "top25_placees_pct_of_offer_shares": 101.36,
+  "notes": "Cornerstone table groups entities under Boyu, D1 and Tencent with sub-totals; each entity is listed separately. All cornerstones are stated to be existing Shareholders/close associates allotted under the Rule 10.04 waiver and para 5(2) consent, so all 13 are included as waiver allottees (only Dahlia and the 5 other existing-shareholder placees appear in explicit allocation tables); ATM Designated Entities (4,865,600 shares, not close associates) are excluded."
+}

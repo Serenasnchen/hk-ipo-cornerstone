@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 27.1,
+  "offer_shares_total": 88250000,
+  "hk_public_offer_subscription_multiple": 73.44,
+  "international_offer_subscription_multiple": 9.85,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 154,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Morgan Stanley Investment Management Inc. (on behalf of its underlying discretionary clients and funds)",
+      "shares_allocated": 8599000,
+      "pct_of_offer_shares": 9.7,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 24.36,
+  "top25_placees_pct_of_offer_shares": 86.01,
+  "notes": "No cornerstone investor section appears in the announcement. Placee concentration percentages are the total Offer Shares columns assuming no exercise of the Over-allotment Option."
+}

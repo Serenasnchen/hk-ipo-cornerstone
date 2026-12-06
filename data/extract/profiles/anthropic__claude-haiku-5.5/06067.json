@@ -1,0 +1,150 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company (Relevant Investor); no shareholder holds 30% or more of Fullgoal Fund per chapter.",
+      "investment_amount_text": "US$7.70 million",
+      "evidence": "Fullgoal Fund is a QDII fund manager; funds proposed to subscribe are open-ended publicly raised securities investment funds managed on a discretionary basis.",
+      "source_page": 224
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (holds 54.53% of GF Fund Management)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company (Relevant Investor); GF International Investment Management Limited is a wholly-owned subsidiary of GF Fund Management.",
+      "investment_amount_text": "US$6.50 million",
+      "evidence": "GF Fund Management and GF Fund HK subscribe as discretionary investment managers of certain funds under their management; each fund is said to be an Independent Third Party.",
+      "source_page": 225
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc. (no shareholder holds 30% or more)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company (Relevant Investor).",
+      "investment_amount_text": "US$6.50 million",
+      "evidence": "Taikang Life, a company incorporated in China, is a wholly-owned subsidiary of Taikang Insurance Group Inc.; provides personal security and investment and wealth management products.",
+      "source_page": 225
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for Harvest Synergy SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter; managed on a discretionary basis by Harvest Global Capital Investments Limited (HK).",
+      "investment_amount_text": "HK$44.65 million",
+      "evidence": "Harvest Synergy SP is a fund launched in May 2026; the SPC is a Cayman Islands segregated portfolio company and an Independent Third Party. Investment strategy not stated.",
+      "source_page": 226
+    },
+    {
+      "name": "Springs Capital (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Zhao Jun (ultimate beneficial owner)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter; acts as investment manager for four Springs Funds.",
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "Springs Capital (Hong Kong) is primarily engaged in asset management and acts as investment manager with discretionary investment power for four funds (Springs Funds).",
+      "source_page": 226
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with OTC Swaps) for Gaoteng Enterprise Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited (legal holder CICC FT); economic ultimate client Gaoteng Enterprise Management Co., Ltd. (controlled by Gortune Investment Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICC Hong Kong Securities; ultimate client is an Independent Third Party of CICC FT. Holds shares on a non-discretionary basis to hedge OTC swaps.",
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "CICC FT, a wholly-owned subsidiary of China International Capital Corporation Limited, will hold Offer Shares non-discretionary to hedge OTC Swaps with the CICC FT Ultimate Client Gaoteng Enterprise Management.",
+      "source_page": 226
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd. (Shenzhen-listed lithium-ion battery maker; no shareholder holds 30% or more)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly owned by Sunwoda Electronic, an operating lithium-ion battery company; chapter does not state the issuer's industry or any business link to the issuer.",
+      "investment_amount_text": "RMB20.00 million",
+      "evidence": "Sunwoda Treasury is wholly owned by Sunwoda Electronic Co., Ltd., which is primarily engaged in research, manufacturing and sales of lithium-ion batteries.",
+      "source_page": 227
+    },
+    {
+      "name": "JINKOSOLAR INVESTMENT LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "JinkoSolar Holding Co., Ltd. (NYSE-listed)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Directly wholly owned by JinkoSolar Holding; both stated to be Independent Third Parties. Chapter does not state the issuer's industry link.",
+      "investment_amount_text": "HK$40.00 million",
+      "evidence": "JINKOSOLAR INVESTMENT, incorporated in Hong Kong, is principally engaged in equity investment and is directly wholly owned by JinkoSolar Holding Co., Ltd., a PV module manufacturer.",
+      "source_page": 227
+    },
+    {
+      "name": "Mondeomax Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhuang Hezhong",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter's blanket statement; principal business is equity investment and financing in emerging technology sector.",
+      "investment_amount_text": "HK$100.00 million",
+      "evidence": "Mondeomax Limited, a BVI company, principal business is equity investment and financing in the emerging technology sector, targeting enterprises with core technologies and growth prospects.",
+      "source_page": 227
+    },
+    {
+      "name": "Bona Star Consultant Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Zhang Jingfang",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter's blanket statement; wholly owned by an individual.",
+      "investment_amount_text": "HK$75.00 million",
+      "evidence": "Bona Star Consultant Limited, a Cayman Islands company, is wholly owned by Ms. Zhang Jingfang; principally engaged in property investment, project management and consultancy.",
+      "source_page": 228
+    },
+    {
+      "name": "SINSANWA Holdings (H.K.) Co., Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Xu Yuenan (owns 51%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter's blanket statement; operating food trading company, not primarily an investment vehicle.",
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "SINSANWA is a Hong Kong private company principally engaged in food trading with operations in Shenzhen and Hong Kong; Mr. Xu Yuenan owns 51% and has investment experience.",
+      "source_page": 228
+    },
+    {
+      "name": "SHEEN NATION HOLDINGS LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Qiao Weibing",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter's blanket statement; wholly owned by an individual.",
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "SHEEN NATION, a BVI company principally engaged in global investment, is wholly owned by Mr. Qiao Weibing, who has over 20 years of investment management experience.",
+      "source_page": 228
+    },
+    {
+      "name": "Chen Feng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Individual investor and Independent Third Party per chapter; CEO of Suzhou Silicon Era Intelligent Technology Co., Ltd.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Mr. Chen Feng is an individual investor and an Independent Third Party with over a decade of experience investing in secondary markets.",
+      "source_page": 228
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "GF Fund is listed once in the table but comprises two entities (GF Fund Management and GF International Investment Management Limited); both are combined in one entry. Investment amounts are as shown in the table; some are inclusive or exclusive of fees per table notes. Investor domicile for individuals and BVI/Cayman vehicles is inferred from the company's place of incorporation or the individual's stated location where not otherwise specified. Issuer industry is not stated in the chapter, so strategic classifications for Sunwoda and JinkoSolar investment arms rest on their operating businesses. Related-party status for non-relevant investors follows the chapter's blanket Independent Third Party statement on page 223."
+}

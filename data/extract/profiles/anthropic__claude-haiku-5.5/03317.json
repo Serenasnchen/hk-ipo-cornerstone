@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "SinoMedia Holding Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group, its connected persons and close associates; no industry link for SinoMedia is stated.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Company incorporated in Hong Kong, listed on Main Board (stock code 0623); early pioneer in China's city image and tourism brand creative communication field.",
+      "source_page": 337
+    },
+    {
+      "name": "Alphahill Funds (Alphahill Future Fund, Manifold Master Fund, York House Investment Limited)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group; investment manager Alphahill Capital Limited is an HK SFC-licensed asset manager. Fund strategy not stated.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Alphahill Capital Limited acts for or on behalf of Alphahill Funds as investment manager; Type 4 and Type 9 SFC licenses. Funds are Cayman Islands and BVI vehicles.",
+      "source_page": 337
+    },
+    {
+      "name": "New Golden Future Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yu Feng",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group; wholly owned by Yunfeng Investments Limited, majority owned and controlled by Mr. Yu Feng, an Independent Third Party.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "BVI limited liability company wholly owned by Yunfeng Investments Limited, which is majority-owned and controlled by Mr. Yu Feng, an Independent Third Party.",
+      "source_page": 337
+    },
+    {
+      "name": "Wealth Strategy Holdings Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Kung Hung Ka",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group; indirectly wholly owned by Mr. Kung Hung Ka, an Independent Third Party.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Investment holding company incorporated and headquartered in Hong Kong; invests directly or indirectly in life sciences, medicine, education, Internet and TMT; owner is an angel investor.",
+      "source_page": 337
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Infini Capital Global",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group; managed by Infini Capital Management Limited, wholly owned by Infini Capital Global, a Cayman holding company.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Infini Global Master Fund is a multi-strategy discretionary investment fund managed by Infini Capital Management Limited; dual headquarters in Hong Kong and Abu Dhabi.",
+      "source_page": 338
+    },
+    {
+      "name": "Vered Holdings (Hong Kong) Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Vered Holdings Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group; wholly-owned subsidiary of Vered Holdings Co., Ltd., which is registered in Ningbo and headquartered in Beijing.",
+      "investment_amount_text": "HK$20.00 million",
+      "evidence": "Investment platform for Vered Holdings' overseas projects; principal activity includes venture capital investment, M&A investment and secondary market investment.",
+      "source_page": 338
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC - Bosideng Industry Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group; investment manager Cithara is ultimately wholly owned by Zhang Jun; Song Yan holds more than 30% beneficial interest in the fund.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Cayman Islands segregated portfolio company; objective is risk adjusted absolute return with focus on long-term capital preservation.",
+      "source_page": 338
+    },
+    {
+      "name": "Factorial Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Barun Agarwal",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group; managed by Factorial Management Limited, wholly owned by Mr. Barun Agarwal, an Independent Third Party.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Managed by Factorial Management Limited on a discretionary basis; FML is HK-domiciled and SFC-licensed for asset management (Type 9). Fund strategy not stated.",
+      "source_page": 338
+    },
+    {
+      "name": "Joy Mobile Network Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Chen Qiuying",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Group; indirectly wholly owned by Ms. Chen Qiuying, an Independent Third Party.",
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "Private company incorporated in Singapore in 2022; game R&D and operations company focusing on the Asian game market.",
+      "source_page": 338
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investors are listed in the order of their detailed descriptions (pages 337-338). The allocation tables list them in a different order (SinoMedia, Alphahill, WSH, Infini, Vered HK, New Golden, Cithara, FMF, Joy Mobile). The chapter does not state the issuer's industry, so industry-link classifications for SinoMedia and Joy Mobile are uncertain. Alphahill and FMF strategies are not stated, so they are classified as other_or_unclear. Related_to_issuer is false for all, based on the general independence statement. Cithara's domicile uses its HK investment manager; the fund itself is Cayman-incorporated."
+}

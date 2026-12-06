@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Qizhi SP)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the Beijing Municipal People's Government (Beijing SASAC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing Shareholder of the Company",
+      "investment_amount_text": "US$179.0 million",
+      "evidence": "GP JSC Management Consulting (Beijing) is controlled by Beijing Financial Holdings Group, wholly owned by Beijing SASAC; LP Beijing Jingneng owned via Beijing Energy Group",
+      "source_page": 302
+    },
+    {
+      "name": "JinYi Capital Multi-Strategy Fund SPC Ltd. (acting for and on behalf of Structured Credit SP Fund)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Fan Xiang",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing Shareholder of the Company",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Cayman segregated portfolio company (multi-strategy fund) managed by JinYi (Tianjin) Asset Management, ultimately controlled by Fan Xiang; funding from Tsinghua University Education Foundation",
+      "source_page": 303
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Affiliate of Shanghai Gaoyi (another cornerstone investor)",
+      "investment_amount_text": "US$29.0 million",
+      "evidence": "Acts as investment advisor or investment manager on a discretionary basis of investment funds; holds Capital Markets Services License for fund management with MAS",
+      "source_page": 303
+    },
+    {
+      "name": "Shanghai Gaoyi and CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client; economic interest passed to funds managed by Shanghai Gaoyi",
+      "investment_amount_text": "US$9.0 million",
+      "evidence": "CICC FT holds shares to hedge OTC swaps for investment funds managed by Shanghai Gaoyi, a private investment fund manager focused on secondary market",
+      "source_page": 303
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$44.9 million",
+      "evidence": "The Funds pursue to achieve absolute return and long-term capital appreciation by investing primarily in listed securities",
+      "source_page": 304
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 305
+    },
+    {
+      "name": "GF Fund (GF Management Co., Ltd. and GF International Investment Management Limited)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$42.0 million",
+      "evidence": "Large fund management company; subscribing as discretionary investment manager of public funds, QDII and discretionary accounts",
+      "source_page": 305
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei WU",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$18.0 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth",
+      "source_page": 306
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "ZHUO Ying",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$75.0 million",
+      "evidence": "Discretionary investment manager of RIME Selected Shares LPF and certain funds and separated managed accounts",
+      "source_page": 306
+    },
+    {
+      "name": "Optimas Capital Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Cai Yun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Investment management company acting for Optimas GCM Fund SPC, a Cayman SPC whose activities include investment and trading",
+      "source_page": 306
+    },
+    {
+      "name": "Luster LightTech International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Luster LightTech Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Luster is a customer of the Group; close associate of an existing Shareholder",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Subsidiary of Luster, listed machine vision and fiber optics company; Luster is one of our customers",
+      "source_page": 306
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "JinYi Capital funded by Tsinghua University Education Foundation; classified as hedge_fund given multi-strategy SPC structure. WT, 3W, Optimas classified as hedge funds based on absolute-return/trading descriptions; RIME could be either asset manager or hedge fund. Gaoyi relationship: Perseverance is an affiliate of Shanghai Gaoyi."
+}

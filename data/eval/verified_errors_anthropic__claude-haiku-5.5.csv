@@ -1,0 +1,23 @@
+code,field,gold,pred
+00600,waiver_allottee_found (recall),Guotai Junan Investments (Hong Kong) Limited,
+00600,waiver_allottee_not_invented (precision),,GTJA Investment
+01191,cornerstone.pct_of_offer_shares,JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP): None,16.33
+01519,waiver_allottee_found (recall),Aspex Master Fund,
+01519,waiver_allottee_found (recall),Jallion Global Limited,
+01519,waiver_allottee_found (recall),Joyous Tempinis Limited,
+01519,waiver_allottee_found (recall),D1 SPV Jupiter (Hong Kong) Limited,
+01519,waiver_allottee_found (recall),D1 SPV Master Holdco I (Hong Kong) Limited,
+01519,waiver_allottee_found (recall),Hidden Hill SPV VIII,
+01519,waiver_allottee_found (recall),"SC GGF III Holdco, Ltd.",
+01519,waiver_allottee_found (recall),CELESTIAL OCEAN INVESTMENTS LIMITED,
+01519,waiver_allottee_found (recall),Parallel Cluster Investment Limited,
+01519,waiver_allottee_found (recall),Eternal Earn Holding Limited,
+01519,waiver_allottee_found (recall),Huang River Investment Limited,
+01519,waiver_allottee_found (recall),JNRY III HOLDINGS LIMITED,
+02271,cornerstone.existing_shareholder,Heyuan Trading (Hong Kong) Limited: False,
+02271,cornerstone.existing_shareholder,Wu Mingwu: False,
+02373,cornerstone.existing_shareholder,TruMed: False,
+02373,cornerstone.existing_shareholder,Botanee: False,
+02373,cornerstone.existing_shareholder,Juzi Holding: False,
+02373,cornerstone.existing_shareholder,Harvest: False,
+06883,waiver_allottee_found (recall),INTERPARFUMS,

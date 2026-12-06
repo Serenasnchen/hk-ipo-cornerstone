@@ -1,0 +1,278 @@
+{
+  "offer_price_hkd": 87.92,
+  "offer_shares_total": 26132000,
+  "hk_public_offer_subscription_multiple": 157.82,
+  "international_offer_subscription_multiple": 10.5,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 74,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "ZIJINNING Limited Partnership",
+      "shares_allocated": 1782450,
+      "pct_of_offer_shares": 6.82,
+      "pct_of_total_issued_shares_after": 1.21,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 5
+    },
+    {
+      "name": "Aurora SF (in connection with the Arrangement)",
+      "shares_allocated": 1336800,
+      "pct_of_offer_shares": 5.12,
+      "pct_of_total_issued_shares_after": 0.9,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 5
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "shares_allocated": 2673650,
+      "pct_of_offer_shares": 10.23,
+      "pct_of_total_issued_shares_after": 1.81,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 5
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 2228050,
+      "pct_of_offer_shares": 8.53,
+      "pct_of_total_issued_shares_after": 1.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 5
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "shares_allocated": 1336800,
+      "pct_of_offer_shares": 5.12,
+      "pct_of_total_issued_shares_after": 0.9,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 5
+    },
+    {
+      "name": "Indus Select Master Fund, Ltd. and Vitruvius SICAV-Asian Equity",
+      "shares_allocated": 891200,
+      "pct_of_offer_shares": 3.41,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 5
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "shares_allocated": 891200,
+      "pct_of_offer_shares": 3.41,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 5
+    },
+    {
+      "name": "Regal Partners Holdings Pty Limited and Regal Tactical Opportunities (Offshore) Master Fund",
+      "shares_allocated": 712950,
+      "pct_of_offer_shares": 2.73,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 5
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "shares_allocated": 445600,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "CDH Golden River L.P.",
+      "shares_allocated": 445600,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "shares_allocated": 267350,
+      "pct_of_offer_shares": 1.02,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.79,
+  "waiver_allottees": [
+    {
+      "name": "ZIJINNING Limited Partnership",
+      "shares_allocated": 1782450,
+      "pct_of_offer_shares": 6.82,
+      "relationship": "Cornerstone investor, placee and close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "shares_allocated": 2673650,
+      "pct_of_offer_shares": 10.23,
+      "relationship": "Cornerstone investor, placee and close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "ZIJINNING Limited Partnership",
+      "shares_allocated": 445600,
+      "pct_of_offer_shares": 1.71,
+      "relationship": "Same entity as the Cornerstone Investor and a close associate of a substantial shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (in connection with Chentao Xinnuo Swaps)",
+      "shares_allocated": 789850,
+      "pct_of_offer_shares": 3.02,
+      "relationship": "Placee and connected client; ultimate client Chentao Xinnuo is a close associate of a substantial shareholder",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Aurora SF (in connection with the Arrangement)",
+      "shares_allocated": 712950,
+      "pct_of_offer_shares": 2.73,
+      "relationship": "Same entity as the Cornerstone Investor; ultimate client Shanghai Jingshi is a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (in connection with Shanghai Jingshi Swaps)",
+      "shares_allocated": 712950,
+      "pct_of_offer_shares": 2.73,
+      "relationship": "Placee and connected client; ultimate client Shanghai Jingshi is a close associate of an existing Shareholder",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "shares_allocated": 26750,
+      "pct_of_offer_shares": 0.1,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 935750,
+      "pct_of_offer_shares": 3.58,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "shares_allocated": 623850,
+      "pct_of_offer_shares": 2.39,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Indus Select Master Fund, Ltd. and Vitruvius SICAV-Asian Equity",
+      "shares_allocated": 891200,
+      "pct_of_offer_shares": 3.41,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "shares_allocated": 623850,
+      "pct_of_offer_shares": 2.39,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Regal Funds Management Asia Pte Ltd",
+      "shares_allocated": 267350,
+      "pct_of_offer_shares": 1.02,
+      "relationship": "Close associate of REGAL, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "shares_allocated": 891150,
+      "pct_of_offer_shares": 3.41,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "shares_allocated": 133650,
+      "pct_of_offer_shares": 0.51,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CHINA SPECIAL OPPORTUNITY FUND SPC acting for and in respect of CSOF-PILOT SP",
+      "shares_allocated": 178200,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "Placee and existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Chaos Investment Co., Ltd.",
+      "shares_allocated": 534700,
+      "pct_of_offer_shares": 2.05,
+      "relationship": "Placee and close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 1765500,
+      "pct_of_offer_shares": 6.76,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 4750,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.11,
+  "top25_placees_pct_of_offer_shares": 96.53,
+  "notes": "Claw-back shown as N/A, treated as not triggered. Cornerstone lock-up dates are January 7, 2027 per page 22 table; pct_of_offer_shares and placee percentages are the no-over-allotment figures. Top 1 and Top 25 placee figures are from the placee concentration table."
+}

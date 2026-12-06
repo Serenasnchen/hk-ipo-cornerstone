@@ -1,0 +1,125 @@
+{
+  "offer_price_hkd": 27.06,
+  "offer_shares_total": 28030200,
+  "hk_public_offer_subscription_multiple": 5065.06,
+  "international_offer_subscription_multiple": 8.39,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Etown SP)",
+      "shares_allocated": 1426200,
+      "pct_of_offer_shares": 5.09,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-12",
+      "source_page": 5
+    },
+    {
+      "name": "JINGSHENG HENGXING TECHNOLOGY PTE. LTD.",
+      "shares_allocated": 1152400,
+      "pct_of_offer_shares": 4.11,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 5
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 864400,
+      "pct_of_offer_shares": 3.08,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 5
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 864400,
+      "pct_of_offer_shares": 3.08,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 15.37,
+  "waiver_allottees": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Etown SP)",
+      "shares_allocated": 1426200,
+      "pct_of_offer_shares": 5.09,
+      "relationship": "Close associate of existing shareholder, cornerstone with consent under paragraph 1C(2)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "CMBI (Singapore) Pte. Limited",
+      "shares_allocated": 3600,
+      "pct_of_offer_shares": 0.013,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 3400,
+      "pct_of_offer_shares": 0.012,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Funde Ivy OFC-Funde Pioneers Equity Sub-Fund",
+      "shares_allocated": 20200,
+      "pct_of_offer_shares": 0.072,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Haitong Global Investment SPC IV - Haitong Opportunity Fund II S.P.",
+      "shares_allocated": 200,
+      "pct_of_offer_shares": 0.001,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 200,
+      "pct_of_offer_shares": 0.001,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset management (HK) Limited",
+      "shares_allocated": 200,
+      "pct_of_offer_shares": 0.001,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 200,
+      "pct_of_offer_shares": 0.001,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.18,
+  "top25_placees_pct_of_offer_shares": 86.69,
+  "notes": "Claw-back shown as N/A; final HK public offer shares equal initial 2,803,200, so reallocation set to false. Each cornerstone has a single lock-up end date, listed individually; Etown's consent under paragraph 1C(2) is treated as a waiver allotment."
+}

@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 0.92,
+  "offer_shares_total": 150000000,
+  "hk_public_offer_subscription_multiple": 44.2,
+  "international_offer_subscription_multiple": 1.5,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 177,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 6.2,
+  "top25_placees_pct_of_offer_shares": 59.6,
+  "notes": "No cornerstone section appears in the document; the lock-up table covers the Company, Controlling Shareholders and other insiders only. The placing multiple is stated as approximately 1.5 times ('slightly oversubscribed') and the Public Offer was reallocated to 45,000,000 shares after over-subscription between 15 and 50 times. The top 1 placee figure reflects 3 placees tied at the same allocation."
+}

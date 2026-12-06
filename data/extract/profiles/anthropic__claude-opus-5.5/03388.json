@@ -1,0 +1,172 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate; Taikang Life invests on a proprietary basis",
+      "source_page": 272
+    },
+    {
+      "name": "CITIC Industrial International Investment Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "CITIC Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Investment holding company wholly owned by CITIC Industrial, a capital management platform focused on logistics, infrastructure, eldercare and equity investment; proprietary investment",
+      "source_page": 272
+    },
+    {
+      "name": "CPE Greater China Enterprises Growth Fund",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "China Pinnacle Equity Management Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Cayman exempted company managed by China Pinnacle, an SFC-licensed fund manager serving professional investors",
+      "source_page": 273
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8 million",
+      "evidence": "Cayman exempted limited partnership focusing on healthcare, TMT and consumer industries investment; GP controlled by Mr. Eric Li",
+      "source_page": 273
+    },
+    {
+      "name": "Hong Kong BoYue International Investment Fund Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Shenzhen Municipality",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Investment manager ultimately controlled by Shenzhen SASAC; wholly owned by Shenzhen BoYue Fund, an international investment and loan fund",
+      "source_page": 273
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited (via Mega Prime Development Limited, Poly Platinum Enterprises Limited and GIGA Industries Limited)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and establishment or management of private equity funds for Greater Bay Area development",
+      "source_page": 274
+    },
+    {
+      "name": "Apex Insight Investment L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Zhu Ying",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "BVI limited partnership managed by GP Crestline (80% Ms. Zhu Ying); LPs have backgrounds in consumer electronics industry",
+      "source_page": 275
+    },
+    {
+      "name": "Oasis Investments II Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Seth Fischer",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4 million",
+      "evidence": "Fund managed by Oasis Management; invests globally across capital structures with focus on Asia for institutional investor base",
+      "source_page": 275
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jump Trading Group",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4 million",
+      "evidence": "Singapore regional investment arm of Jump Trading Group, one of the largest global financial trading groups; proprietary investment",
+      "source_page": 275
+    },
+    {
+      "name": "Polymer Asia Fund LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Cayman investment fund managed by Polymer Capital Management (HK), SFC-licensed and registered commodity pool operator / NFA swap firm",
+      "source_page": 276
+    },
+    {
+      "name": "Dingxin (Securities) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mr. Tong Wa Cheung",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "SFC-licensed securities firm providing securities trading, underwriting, asset management; invests on proprietary basis",
+      "source_page": 276
+    },
+    {
+      "name": "Colloway Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Wang Xuning",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Investment vehicle under the CJ Wang Family Office, a family office of Mr. Wang Xuning",
+      "source_page": 276
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Chris Fahy",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Delaware investment management firm focusing on opportunistic and event-driven strategies via private funds and managed accounts",
+      "source_page": 277
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Millennium Group",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Managed by Millennium Capital; Millennium is a global, diversified alternative investment management firm",
+      "source_page": 277
+    },
+    {
+      "name": "Optimas Capital Limited (on behalf of Optimas ACM Fund LP)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Cai Yun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Sub-manager for ACM Fund, a Cayman exempt LP whose principal business includes investment and trading",
+      "source_page": 277
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Table total HKD 563,594,400 differs from HK$688.84 million stated in text. GBAHIL investment made via three subsidiaries/fund vehicles (Mega Prime, Poly Platinum, GIGA). BoYue Fund: manager controlled by Shenzhen SASAC but parent Shenzhen BoYue Fund owned 43.69% by Infore Group (Mr. He Jianfeng). CITIC Industrial International classified other_or_unclear as chapter does not state state ownership. Optimas Capital also manages ICSA's investment under a separately managed account; ACM Fund manager OCM owned by Mr. Wong Hong Man, Thomas."
+}

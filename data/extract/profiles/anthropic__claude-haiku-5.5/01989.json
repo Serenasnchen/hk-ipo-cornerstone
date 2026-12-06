@@ -1,0 +1,139 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CPE Greater China Enterprises Growth Fund and CPE Growth Fund #1",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; funds are Cayman Islands companies managed by China Pinnacle Equity Management Limited (Hong Kong). No single UBO holds 30% or more of the funds.",
+      "investment_amount_text": "US$15.90 million",
+      "evidence": "CPE Funds are Cayman Islands companies managed by China Pinnacle Equity Management Limited (CPE), a Hong Kong company licensed for Type 4 and Type 9 activities; it is a fund management and advisory firm.",
+      "source_page": 262
+    },
+    {
+      "name": "Yuanfeng Asset Management and GTINV (in connection with the Yuanfeng OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "GTINV holds Offer Shares to hedge OTC swaps with Yuanfeng Value Fund (managed by Beijing Yuanfeng Asset Management L.L.P.); chapter states the ultimate client is an independent third party.",
+      "investment_amount_text": "US$14.10 million",
+      "evidence": "GTINV, a Hong Kong company indirectly wholly owned by Guotai Haitong Securities Co., Ltd., will hold the Offer Shares on a non-discretionary basis to hedge the Yuanfeng OTC Swaps.",
+      "source_page": 262
+    },
+    {
+      "name": "Shanghai Greenwoods and CITIC Securities International Capital Management Limited (in connection with CITICS Back-to-back TRS and CITICS Client TRS)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Securities Co., Ltd. (CITICS)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "CSICM is an Existing Minority Shareholder (holding less than 5% voting rights) or close associate of one; the subscription is held on behalf of an ultimate client managed by Shanghai Greenwoods.",
+      "investment_amount_text": "US$0.82 million",
+      "evidence": "CSICM is a wholly-owned subsidiary of CITICS, listed on the Shanghai and Hong Kong stock exchanges. CSICM will hold the Offer Shares on a non-discretionary basis to hedge the CITICS Back-to-back TRS.",
+      "source_page": 263
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited (HK Greenwoods)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; affiliate of Shanghai Greenwoods. Acts as investment manager of Golden China Master Fund and Greenwoods Value Income Fund. Mr. Jiang Jinzhi is Chairman and an ultimate beneficial owner.",
+      "investment_amount_text": "US$29.18 million",
+      "evidence": "HK Greenwoods is a private fund management company incorporated in Hong Kong, established in 2005, specializing in investing into companies in the Greater China region. Strategy type is not stated.",
+      "source_page": 264
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd. (UBS AM Singapore)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder (holding less than 5% voting rights) or close associate of one; acts as delegate of investment manager for UBS China equity funds on a discretionary basis.",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "UBS AM Singapore, incorporated in Singapore in December 1993, subscribes as delegate of the investment manager on a discretionary basis for UBS (Lux) and UBS (HK) China equity funds and segregated accounts.",
+      "source_page": 264
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited (listed on the Stock Exchange, stock code 806)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter. Subscribes through investment funds under discretionary management; amounts split US$25.10 million (Value Partners Hong Kong) and US$4.90 million (Value Partners Limited).",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Value Partners is one of Asia's largest independent asset management firms, headquartered in Hong Kong; both subsidiaries are wholly-owned subsidiaries of Value Partners Group Limited (stock code 806).",
+      "source_page": 265
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; acts as discretionary investment manager for ESI Managed Funds (an open-end mutual fund and a segregated mandate).",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Eastspring, established in 1994 and headquartered in Singapore, is ultimately 100% held by Prudential plc. Acts as discretionary investment manager for the ESI Managed Funds.",
+      "source_page": 265
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited (GBAHIL)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Subscription made through Mega Prime Development Limited and Poly Platinum Enterprises Limited, managed by GBADFML (wholly owned by GBAHIL). GBAHIL is jointly owned by ten shareholders, each holding less than 13%.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "GBAHIL is a Hong Kong company whose business encompasses investment, investment holding and the establishment or management of private equity funds in the Greater Bay Area.",
+      "source_page": 266
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P. (MY Asian)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Masahiko Yamaguchi (indirectly owns the manager MY.Alpha)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; Cayman Islands discretionary fund managed by MY.Alpha Management HK Advisors Limited (Hong Kong). More than 100 investors, none holding over 10%.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "MY Asian is a discretionary investment fund established in the Cayman Islands and managed by MY.Alpha, a hedge fund manager with SFC Type 4 and Type 9 licences.",
+      "source_page": 266
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited (Barings)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company (MassMutual)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as investment manager for Barings International Umbrella Fund - Barings Hong Kong China Fund, an SFC authorized fund. Independent third party per chapter.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Barings LLC is a subsidiary of Massachusetts Mutual Life Insurance Company (MassMutual). Barings acts as investment manager for the Barings Hong Kong China Fund, an SFC authorized fund.",
+      "source_page": 267
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd. (Dajia Life)",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited (wholly owned by the Ministry of Finance of the PRC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder (holding less than 5% voting rights) or close associate of one.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Dajia Life Insurance Co., Ltd. is a professional life insurance company, a subsidiary of Dajia Insurance Group, ultimately controlled by China Insurance Security Fund Company Limited.",
+      "source_page": 267
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd. (ICBC Wealth)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of ICBC; independent third party per chapter.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "ICBC Wealth Management Co., Ltd. was established in May 2019 in Beijing and is a wholly-owned subsidiary of Industrial and Commercial Bank of China Limited.",
+      "source_page": 267
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription amounts are stated in US$ in the chapter table; HK$ figures were not used. Value Partners combines two subscribing entities (US$25.10m and US$4.90m). Domicile for CPE, MY Asian and Eastspring reflects manager/headquarters location as the chapter gives the fund vehicle domicile separately; Eastspring's ultimate parent Prudential plc is UK-based. HK Greenwoods investment type is not stated in the chapter. Lock-up is six months from the Listing Date."
+}

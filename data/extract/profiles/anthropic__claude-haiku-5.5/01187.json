@@ -1,0 +1,139 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Lens Technology (HK) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ms. Chau Kwan Fei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Holds approximately 53.07% of listed Lens Technology Co., Ltd.; stated to be an independent third party",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Lens Technology (HK) is a company incorporated under the laws of Hong Kong and primarily focuses on trade. Holds approx. 53.07% of Lens Technology Co., Ltd. Independent third party.",
+      "source_page": 191
+    },
+    {
+      "name": "Changsha Yufeng Technology Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Yuhua District Government of Changsha City and Yuhua Economic Development Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Existing minority shareholder of the Company holding less than 5%; stated to be an Independent Third Party",
+      "investment_amount_text": "US$6.99 million",
+      "evidence": "Changsha Yufeng is owned 60% by Changsha Yuhua fund partnership, a guidance fund whose partners are indirectly owned by Yuhua District Government and Yuhua Committee.",
+      "source_page": 191
+    },
+    {
+      "name": "Vision Capital Management Co., Ltd. and China Galaxy International Investment Company Limited (CGII)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder of the Company holding less than 5%; CGII holds shares for Vision Capital (ultimate client, PRC private equity manager) via OTC swaps with China Galaxy Securities",
+      "investment_amount_text": "US$6.51 million",
+      "evidence": "CGII will hold the Offer Shares on a non-discretionary basis to hedge the Vision Capital OTC Swaps while economic risks and returns are borne by Vision Capital, a PRC private equity fund manager.",
+      "source_page": 191
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "XIAO Jian",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an independent third party; Cayman Islands fund managed by Singapore-licensed Harbourview Investment Pte. Ltd.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Panjing Fund pursues a long-short investment strategy managed by Harbourview Investment Pte. Ltd. XIAO Jian, an Independent Third Party, holds 100% of Panjing Fund.",
+      "source_page": 192
+    },
+    {
+      "name": "FR M CONSULTING CO., LTD",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Guofeng",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an independent third party",
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "FR M CONSULTING is a British Virgin Islands company principally engaged in investments in the securities market. Mr. Zhang Guofeng, an Independent Third Party, is its ultimate beneficial owner.",
+      "source_page": 192
+    },
+    {
+      "name": "HongKong HQD Industry Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Hou Shoushan",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an independent third party; principally engaged in import and export trading of electronic products",
+      "investment_amount_text": "US$2.50 million",
+      "evidence": "HQD Industry is a Hong Kong company principally engaged in import and export trading of electronic products. Mr. Hou Shoushan, an Independent Third Party, holds 100% of its equity.",
+      "source_page": 192
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Dacheng Fund Management Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an independent third party; wholly-owned subsidiary of Dacheng Fund Management Company Limited",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Da Cheng International, a wholly-owned subsidiary of Dacheng Fund, provides asset management services, is licensed for Type 9 activities and is an NSSF investment manager.",
+      "source_page": 192
+    },
+    {
+      "name": "Sinohealth Technology Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Wu Yushu",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an independent third party; Cayman Islands company listed on the Stock Exchange (2361.HK)",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Sinohealth Technology is a Cayman Islands company listed on the Stock Exchange (2361.HK). Ultimate shareholder is Mr. Wu Yushu. It is an AI technology service company in the health industry.",
+      "source_page": 193
+    },
+    {
+      "name": "ODI TRUST LIMITED",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes as proprietary investment; no shareholder holds more than 30%; stated to be independent",
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "ODI TRUST is registered in Hong Kong, regulated by the Trustee Ordinance, subscribes the Offer Shares as a proprietary investment and is a global integrated financial group with financial licenses.",
+      "source_page": 193
+    },
+    {
+      "name": "Mr. Huang Xuelin",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chairman of Shenglan Technology Co., Ltd. (Shenzhen, 300843), holding about 45.28%; stated to be independent",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Mr. Huang is the chairman of Shenglan Technology, a Shenzhen Stock Exchange company, and held approximately 45.28% of its issued share capital as of the Latest Practicable Date.",
+      "source_page": 193
+    },
+    {
+      "name": "Mr. Dai Jun'an",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Individual investor; stated to be an Independent Third Party",
+      "investment_amount_text": "US$2.50 million",
+      "evidence": "Mr. Dai is an individual investor and an Independent Third Party. He has been a director and general manager of Lucky Crest Limited, a wholly-owned subsidiary of VIVO Group.",
+      "source_page": 193
+    },
+    {
+      "name": "Ms. Lu Qinchao",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Individual investor; stated to be an Independent Third Party; founder of Redhill Capital",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Ms. Lu is an individual investor and an Independent Third Party with over 20 years of experience in fund investment. She is Founder and Executive Partner of Redhill Capital.",
+      "source_page": 193
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Vision Capital and CGII are presented together as one cornerstone entry and combined here; CGII's parent and domicile are not stated in the chapter. Da Cheng International's subscription capacity (own or client) is not stated. Investor domicile for individuals and Sinohealth is not stated. Issuer's industry is not described, so strategic classifications are inferred from the investors' own businesses. Amounts are from the table in US$ million."
+}

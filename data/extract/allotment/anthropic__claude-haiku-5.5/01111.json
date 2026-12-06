@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 1.04,
+  "offer_shares_total": 125000000,
+  "hk_public_offer_subscription_multiple": 12.62,
+  "international_offer_subscription_multiple": 1.09,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 155,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 4.81,
+  "top25_placees_pct_of_offer_shares": 58.16,
+  "notes": "No cornerstone section appears in the document, so has_cornerstone_investors is set to false. The placee concentration percentages are taken from the 'Subscription as % of total Offer Shares' column."
+}

@@ -1,0 +1,61 @@
+{
+  "offer_price_hkd": 14.75,
+  "offer_shares_total": 41198000,
+  "hk_public_offer_subscription_multiple": 6697.8,
+  "international_offer_subscription_multiple": 12.74,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 70,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Huang Hongbin (黃宏彬)",
+      "shares_allocated": 813500,
+      "pct_of_offer_shares": 1.97,
+      "relationship": "close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 2
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 5000,
+      "pct_of_offer_shares": 0.0121,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 2
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 5000,
+      "pct_of_offer_shares": 0.0121,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 2
+    },
+    {
+      "name": "CMBI (Singapore) Pte. Limited",
+      "shares_allocated": 10500,
+      "pct_of_offer_shares": 0.0255,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 10500,
+      "pct_of_offer_shares": 0.0255,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 29.44,
+  "top25_placees_pct_of_offer_shares": 87.79,
+  "notes": "The document contains no cornerstone investor section, so cornerstones is empty. Placee concentration figures are taken from the table assuming no over-allotment exercise; the Pool A/B ballot tables were not used."
+}

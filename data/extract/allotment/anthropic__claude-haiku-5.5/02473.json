@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 1.1,
+  "offer_shares_total": 103125000,
+  "hk_public_offer_subscription_multiple": 14.71,
+  "international_offer_subscription_multiple": 1.007,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 110,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 13.0,
+  "top25_placees_pct_of_offer_shares": 79.3,
+  "notes": "No cornerstone section appears in the document; the lock-up table covers only the Company and Mr. Huang, the single largest Shareholder. No waiver allottees are stated."
+}

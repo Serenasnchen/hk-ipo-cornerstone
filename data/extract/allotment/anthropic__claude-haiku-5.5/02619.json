@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 2.86,
+  "offer_shares_total": 68220000,
+  "hk_public_offer_subscription_multiple": 852.38,
+  "international_offer_subscription_multiple": 1.08,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 292,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hubei Shunjie Investment (Hong Kong) Co., Limited",
+      "shares_allocated": 15008000,
+      "pct_of_offer_shares": 22.0,
+      "pct_of_total_issued_shares_after": 5.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2030-06-24",
+      "source_page": 5
+    },
+    {
+      "name": "Hong Kong Xinghuang Holdings Limited",
+      "shares_allocated": 11256000,
+      "pct_of_offer_shares": 16.5,
+      "pct_of_total_issued_shares_after": 4.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2028-06-24",
+      "source_page": 5
+    },
+    {
+      "name": "Hong Kong Yunxing Technology Trade Management Co., Limited",
+      "shares_allocated": 3752000,
+      "pct_of_offer_shares": 5.5,
+      "pct_of_total_issued_shares_after": 1.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2028-06-24",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 44.0,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 38.5,
+  "top25_placees_pct_of_offer_shares": 48.94,
+  "notes": "Cornerstone lock-up end dates are from the page 6 lock-up table; each cornerstone has a single stated date. No waiver or consent allottees are listed in the document."
+}

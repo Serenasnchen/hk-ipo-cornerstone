@@ -1,0 +1,359 @@
+{
+  "offer_price_hkd": 20.09,
+  "offer_shares_total": 139988800,
+  "hk_public_offer_subscription_multiple": 569.58,
+  "international_offer_subscription_multiple": 8.19,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 116,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 9703000,
+      "pct_of_offer_shares": 6.93,
+      "pct_of_total_issued_shares_after": 0.69,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Greenwoods and Huatai Capital Investment Limited (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 6986000,
+      "pct_of_offer_shares": 4.99,
+      "pct_of_total_issued_shares_after": 0.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 5
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 1164200,
+      "pct_of_offer_shares": 0.83,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 5
+    },
+    {
+      "name": "Huizhou Huilian Investment Partnership (Limited Partnership)",
+      "shares_allocated": 9960800,
+      "pct_of_offer_shares": 7.12,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 5
+    },
+    {
+      "name": "JCC and Guotai Junan Investments (Hong Kong) Limited (in connection with JCC OTC Swaps)",
+      "shares_allocated": 1164200,
+      "pct_of_offer_shares": 0.83,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 5
+    },
+    {
+      "name": "Shen Zhen New World Investment (H.K) Limited",
+      "shares_allocated": 2986400,
+      "pct_of_offer_shares": 2.13,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 5
+    },
+    {
+      "name": "BEST CHEER DEVELOPMENT LIMITED",
+      "shares_allocated": 1692200,
+      "pct_of_offer_shares": 1.21,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "RIME Capital Limited",
+      "shares_allocated": 398200,
+      "pct_of_offer_shares": 0.28,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "SCV Alpha LP",
+      "shares_allocated": 1344800,
+      "pct_of_offer_shares": 0.96,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "shares_allocated": 1164200,
+      "pct_of_offer_shares": 0.83,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "shares_allocated": 1943600,
+      "pct_of_offer_shares": 1.39,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "Pu Xin Guotai Junan Investments (Hong Kong) Limited (in connection with Pu Xin OTC Swaps)",
+      "shares_allocated": 1941200,
+      "pct_of_offer_shares": 1.39,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "CAPCHEM (HONGKONG) CO., LIMITED",
+      "shares_allocated": 2737600,
+      "pct_of_offer_shares": 1.96,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "Enhanced Investment Products Limited",
+      "shares_allocated": 1940600,
+      "pct_of_offer_shares": 1.39,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "Factorial Master Fund",
+      "shares_allocated": 776200,
+      "pct_of_offer_shares": 0.55,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    },
+    {
+      "name": "Qianhai Starlight Capital SPC",
+      "shares_allocated": 2328600,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-12",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 34.45,
+  "waiver_allottees": [
+    {
+      "name": "Shen Zhen New World",
+      "shares_allocated": 5376400,
+      "pct_of_offer_shares": 3.84,
+      "relationship": "Nil",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HHLRA",
+      "shares_allocated": 9703000,
+      "pct_of_offer_shares": 6.93,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd. and Huatai Capital Investment Limited (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 3103000,
+      "pct_of_offer_shares": 2.22,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 776200,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Jump Trading",
+      "shares_allocated": 1164200,
+      "pct_of_offer_shares": 0.83,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huizhou Huilian",
+      "shares_allocated": 1106600,
+      "pct_of_offer_shares": 0.79,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "JCC and Guotai Junan Investments (Hong Kong) Limited (in connection with JCC OTC Swaps)",
+      "shares_allocated": 930000,
+      "pct_of_offer_shares": 0.66,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shen Zhen New World",
+      "shares_allocated": 2390000,
+      "pct_of_offer_shares": 1.71,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "BEST CHEER",
+      "shares_allocated": 1366000,
+      "pct_of_offer_shares": 0.98,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "RIME",
+      "shares_allocated": 310800,
+      "pct_of_offer_shares": 0.22,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Doo Financial HK Limited.",
+      "shares_allocated": 1344800,
+      "pct_of_offer_shares": 0.96,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guohui HK",
+      "shares_allocated": 776200,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Pu Xin Guotai Junan Investments (Hong Kong) Limited (in connection with Pu Xin GTHT OTC Swaps)",
+      "shares_allocated": 1240000,
+      "pct_of_offer_shares": 0.89,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "EIP",
+      "shares_allocated": 1550000,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Qianhai Starlight",
+      "shares_allocated": 1550000,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Factorial",
+      "shares_allocated": 620000,
+      "pct_of_offer_shares": 0.44,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 192200,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 197800,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investment (Hong Kong) Limited",
+      "shares_allocated": 4074600,
+      "pct_of_offer_shares": 2.91,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 390000,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CHINA ASSET MANAGEMENT (HONG KONG) LIMITED",
+      "shares_allocated": 13000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 11600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.86,
+  "top25_placees_pct_of_offer_shares": 78.74,
+  "notes": "Clawback is marked N/A and final HK shares equal initial allocation, so reallocation is recorded as false. Guohui HK and EIP lock-up table share counts differ from the cornerstone table; the cornerstone table figures are used."
+}

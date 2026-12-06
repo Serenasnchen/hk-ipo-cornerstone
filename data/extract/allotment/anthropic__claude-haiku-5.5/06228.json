@@ -1,0 +1,224 @@
+{
+  "offer_price_hkd": 26.6,
+  "offer_shares_total": 89668600,
+  "hk_public_offer_subscription_multiple": 4.42,
+  "international_offer_subscription_multiple": 7.67,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 98,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Ping An of China Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 8838200,
+      "pct_of_offer_shares": 9.86,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Wanguo Gold Group Limited",
+      "shares_allocated": 5892100,
+      "pct_of_offer_shares": 6.57,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Glencore International AG",
+      "shares_allocated": 5892100,
+      "pct_of_offer_shares": 6.57,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Mercuria Holdings (Singapore) Pte. Ltd.",
+      "shares_allocated": 5892100,
+      "pct_of_offer_shares": 6.57,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Trafigura Pte. Ltd.",
+      "shares_allocated": 5892100,
+      "pct_of_offer_shares": 6.57,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Intera Mining Investment Limited",
+      "shares_allocated": 2946000,
+      "pct_of_offer_shares": 3.29,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "shares_allocated": 2946000,
+      "pct_of_offer_shares": 3.29,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "CNGR Hong Kong Material Science & Technology Co., Limited",
+      "shares_allocated": 2062200,
+      "pct_of_offer_shares": 2.3,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Eurus Holdings SPC",
+      "shares_allocated": 1473000,
+      "pct_of_offer_shares": 1.64,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Wind Sabre Fund SPC",
+      "shares_allocated": 1473000,
+      "pct_of_offer_shares": 1.64,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "shares_allocated": 1473000,
+      "pct_of_offer_shares": 1.64,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.94,
+  "waiver_allottees": [
+    {
+      "name": "CNGR",
+      "shares_allocated": 2062200,
+      "pct_of_offer_shares": 2.3,
+      "relationship": "A Cornerstone Investor and a close associate of an Existing Minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CNGR",
+      "shares_allocated": 885000,
+      "pct_of_offer_shares": 0.99,
+      "relationship": "A Cornerstone Investor and a close associate of an Existing Minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 5900000,
+      "pct_of_offer_shares": 6.58,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Wind Sabre",
+      "shares_allocated": 1473000,
+      "pct_of_offer_shares": 1.64,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Orix",
+      "shares_allocated": 590000,
+      "pct_of_offer_shares": 0.66,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "DAMSIMF",
+      "shares_allocated": 1473000,
+      "pct_of_offer_shares": 1.64,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 1170000,
+      "pct_of_offer_shares": 1.3,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 35000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 112000,
+      "pct_of_offer_shares": 0.12,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd.",
+      "shares_allocated": 1561300,
+      "pct_of_offer_shares": 1.74,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 295000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "AEGON-Industrial Fund Management Co., Ltd.",
+      "shares_allocated": 29400,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 9.87,
+  "top25_placees_pct_of_offer_shares": 90.54,
+  "notes": "Clawback and reallocation are shown as N/A, so reallocation is recorded as false. The CITIC Securities International allocation is printed as 1,170,00 on page 7 and recorded as 1170000 from the page 18 figure of 1,170,000."
+}

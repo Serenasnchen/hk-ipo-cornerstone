@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Pingmei Shenma (Hong Kong) International Investment Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Henan Provincial People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$29,696,400",
+      "evidence": "Wholly owned by China Pingmei Shenma Holding Group, a state-owned enterprise controlled by Henan SASAC; engaged in coal mining, coke, nylon chemical, new energy",
+      "source_page": 393
+    },
+    {
+      "name": "Hong Kong Chuangli Yingtai Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shanghai Chuangli Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$24,747,000",
+      "evidence": "Wholly-owned by Anhui Chuangli, primarily engaged in providing coal mining equipment such as shearers and roadheaders; ultimately controlled by Shanghai Chuangli Group (603012)",
+      "source_page": 393
+    },
+    {
+      "name": "Hong Kong Jinyuan Industry and Trade Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Gao Qixing (54.68%) and Sun Jinrong (45.32%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,887,950",
+      "evidence": "Engaged in sales of coal-series kaolin; parent Huaibei Jinyuan produces machinery, mining and rail system components used in the mining industry",
+      "source_page": 393
+    },
+    {
+      "name": "Degao Mining Technology Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Gao Jie (95%) and Guo Xilin (5%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,887,950",
+      "evidence": "Parent Anhui Degao Mining Technology engaged in R&D, manufacturing and sales of mining transportation and safety systems and mining-related equipment",
+      "source_page": 394
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts based on low-end Offer Price HK$7.30; aggregate HK$76.2 million. Pingmei HK is an operating local SOE group in coal mining (could also be viewed as strategic industry corporate). Company states it became acquainted with investors via business network or introduction by business partners, but all investors are stated to be independent."
+}

@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Blink Field Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Yuan",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Blink Field Limited is a company established in the BVI with limited liability and wholly-owned by Mr. Zhang Yuan... Mr. Zhang Yuan has substantial investment experience",
+      "source_page": 510
+    },
+    {
+      "name": "NETDRAGON WEBSOFT INC.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "NetDragon Websoft Holdings Limited",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "Wholly-owned subsidiary of NetDragon Websoft Holdings Limited (HKEX: 777), principally engaged in online and mobile games development, education business, mobile solution...",
+      "source_page": 510
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Blink Field's investment amount was adjusted downwards to approximately US$11.2 million (HK$87.4 million) due to Rule 8.08(3) public-float limits. Blink Field is BVI-incorporated; Mr. Zhang Yuan's controlled companies are PRC property developers, but his domicile is not stated. NetDragon is BVI-incorporated with a HK-listed parent; the parent's headquarters is not stated, so domicile is left as unknown. NetDragon's strategic fit with the issuer's industry is not stated in the chapter, so it is classified as other_or_unclear. Lock-up is 12 months."
+}

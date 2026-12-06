@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "New China Capital Management",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "New China Life Insurance Company Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party and not a connected person. Ownership chain: wholly owned by New China Capital International Management Limited, controlled by New China Asset Management (Hong Kong) Limited (60% New China Asset Management Company Limited, 40% New China Life Insurance Company Ltd.); New China Life owns 99.4% of New China Asset Management Company Limited.",
+      "investment_amount_text": "HK$365 million",
+      "evidence": "Acting as investment manager and agent on behalf of its discretionary accounts, has agreed to subscribe for H Shares. Licensed for Type 4 and Type 9 regulated activities; focuses on equity and fixed income securities and underlying funds.",
+      "source_page": 307
+    },
+    {
+      "name": "Beijing Zhongguancun",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Haidian District, Beijing",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. Held 99% by Beijing Haidian State-owned Assets Investment Group Co., Ltd. (wholly-owned subsidiary of Beijing Haidian State-owned Capital Operation Co., Ltd.) and 1% by its general partner. Subscribes through QDII manager Shanghai Haitong Securities Asset Management Company Limited.",
+      "investment_amount_text": "RMB290 million",
+      "evidence": "Limited partnership established in the PRC with AUM of about RMB5 billion, held as to 99% by Beijing Haidian State-owned Assets Investment Group Co., Ltd.; each SOE holding entity is supervised by the Haidian District SASAC.",
+      "source_page": 307
+    },
+    {
+      "name": "Montage Holdings",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Montage Technology Co., Ltd. (Shanghai Stock Exchange: 688008.SH)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. Wholly-owned subsidiary of Montage Technology Co., Ltd., a semiconductor group listed in Shanghai, providing integrated-circuit solutions for cloud computing and data centers.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Montage Technology Holdings Company Limited is a wholly-owned subsidiary of Montage Technology Co., Ltd., a sizeable group in the semiconductor industry providing integrated-circuit solutions for cloud computing and data center markets.",
+      "source_page": 308
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Ultimate parent for New China Capital Management is inferred from the stated ownership chain (99.4% of New China Asset Management Company Limited held by New China Life). Domicile for the Cayman-incorporated Montage Holdings and the Hong Kong-incorporated New China Capital Management is set to the ultimate parent's location. The chapter does not state the issuer's industry, so the strategic classification of Montage rests on its semiconductor business. Beijing Zhongguancun's share count may fall if the HK$:RMB rate is not agreed. Lock-up is six months from listing."
+}

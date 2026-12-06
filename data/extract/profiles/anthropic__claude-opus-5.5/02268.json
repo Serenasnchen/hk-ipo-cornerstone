@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Invesco Advisers, Inc.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Invesco Ltd.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$782.2 million",
+      "evidence": "IAI, acting as discretionary investment adviser for IAI Managed Funds, which are open-end mutual funds, collective trust fund and other pooled investment vehicles",
+      "source_page": 301
+    },
+    {
+      "name": "General Atlantic Singapore SPV 64 Pte. Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "General Atlantic",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$391.1 million",
+      "evidence": "GASF is a private equity fund based in Singapore that makes and holds investments in growth companies in Asia; part of the General Atlantic private equity group",
+      "source_page": 301
+    },
+    {
+      "name": "Al-Rayyan Holding LLC",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Qatar Investment Authority",
+      "domicile": "middle_east",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "HK$352.0 million",
+      "evidence": "subsidiary of Qatar Investment Authority, the sovereign wealth fund of the State of Qatar",
+      "source_page": 301
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$312.9 million",
+      "evidence": "investment advisor for and on behalf of UBS Funds (UBS (Lux) Equity Fund etc.); UBS Asset Management is a global large-scale and diversified asset manager",
+      "source_page": 302
+    },
+    {
+      "name": "HongShan Funds",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Neil Nanpeng Shen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter carves HSG Growth VII Holdco and HCHP Master Fund out of the independence statement (related to each other / possibly existing shareholder or close associate); also described as independent third parties",
+      "investment_amount_text": "HK$234.7 million",
+      "evidence": "HongShan GVII Fund is an investment fund whose primary purpose is to make equity investments in private companies",
+      "source_page": 302
+    },
+    {
+      "name": "Novo Holdings A/S",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Novo Nordisk Foundation",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$195.5 million",
+      "evidence": "holding and investment company managing assets of the Novo Nordisk Foundation; controlling shareholder of Novo Nordisk A/S; invests in life science companies",
+      "source_page": 303
+    },
+    {
+      "name": "Lake Bleu Funds",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Lake Bleu Capital (Hong Kong) Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Lake Bleu Prime and Lake Bleu Innovation carved out of the independence statement (related to each other); also stated as independent third parties",
+      "investment_amount_text": "HK$78.2 million",
+      "evidence": "long-bias public equity fund focusing in Asia/Greater China healthcare, managed by Lake Bleu Capital (Hong Kong) Limited",
+      "source_page": 303
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter states that, other than existing Shareholders or their close associates who are Cornerstone Investors, investors were introduced by Underwriters, but does not name which are existing shareholders. The independence carve-out for HongShan and Lake Bleu funds appears to concern only their relationship to each other; related_to_issuer for them is ambiguous. Novo Holdings classification is ambiguous (foundation investment arm, life sciences; could be PE/other). HongShan domicile uncertain (Cayman entities; HCHP manager in Hong Kong). Domicile for Lake Bleu based on HK manager."
+}

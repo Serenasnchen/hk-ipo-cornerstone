@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 1.7,
+  "offer_shares_total": 75000000,
+  "hk_public_offer_subscription_multiple": 8.74,
+  "international_offer_subscription_multiple": 1.29,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 144,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Jinan Huaiyin Urban Construction Investment Group Co., Ltd.",
+      "shares_allocated": 26478000,
+      "pct_of_offer_shares": 35.3,
+      "pct_of_total_issued_shares_after": 8.8,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-07-16",
+      "source_page": 13
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 35.3,
+  "top25_placees_pct_of_offer_shares": 85.0,
+  "notes": "No cornerstone total row is stated; the single cornerstone's 35.3% of offer shares is from the text. The cornerstone lock-up runs six months from listing and the table gives 16 July 2023 as the last day. The top 1 placee is the cornerstone investor."
+}

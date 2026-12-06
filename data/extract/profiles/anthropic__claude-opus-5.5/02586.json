@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "DFI Development Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "DFI Retail Group Holdings Limited (member of the Jardine Matheson group)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Indirect wholly-owned subsidiary of DFI Retail Group, a customer of the Company and 30.5% minority shareholder of subsidiary Retail Technology Asia; core connected person upon Listing (Rule 9.09(b) waiver granted)",
+      "investment_amount_text": "US$39.06 million (approximately HK$304.07 million)",
+      "evidence": "DFI Retail Group, our customer... is a leading pan-Asian retailer operating a number of well-known brands across food, convenience, health and beauty... in 13 Asian markets",
+      "source_page": 427
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter contains a boilerplate statement that the investor is independent of the Group, contradicting the disclosed customer and subsidiary-shareholder relationship; related_to_issuer set to true based on the specific disclosure. Domicile is not explicitly stated. DFI Retail Group Holdings has a primary listing in London and secondary listings in Bermuda and Singapore, and it operates pan-Asia. Hong Kong was inferred from the Jardine group affiliation."
+}

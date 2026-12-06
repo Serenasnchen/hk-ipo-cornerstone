@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CHINA CINDA (HK) ASSET MANAGEMENT CO., LIMITED",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "China Cinda Asset Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$300 million",
+      "evidence": "Wholly owned by China Cinda (HK) Holdings, a wholly-owned subsidiary of China Cinda Asset Management Co., Ltd., listed on the Stock Exchange (01359.HK).",
+      "source_page": 410
+    },
+    {
+      "name": "LUYIN TRADING PTE. LTD.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Bureau of Zhaoyuan City",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$100 million",
+      "evidence": "Wholly-owned subsidiary of Shandong Zhaojin Group, a state-owned enterprise ultimately owned 90% by the SASAB of Zhaoyuan City; engaged in gold, silver, platinum trading.",
+      "source_page": 410
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.6 million",
+      "evidence": "Large fund management company; subscription made in its capacity as discretionary investment manager of certain funds and/or segregated accounts.",
+      "source_page": 410
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.4 million",
+      "evidence": "SFC Type 1/4/9 licensed, wholly-owned subsidiary of GF Fund Management; subscribes as discretionary investment manager of funds/accounts.",
+      "source_page": 411
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$23.48 million",
+      "evidence": "Subscribes as manager of one open-ended publicly raised securities investment fund and one asset management scheme.",
+      "source_page": 411
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$26.52 million",
+      "evidence": "Fund management company and QDII; relevant funds are open-ended publicly raised securities investment funds registered with the CSRC.",
+      "source_page": 411
+    },
+    {
+      "name": "Zhengxin Group Investment Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Su Ruitong",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$31.82 million",
+      "evidence": "BVI investment holding company specializing in Hong Kong equity investments; ultimate beneficial owner is Mr. Su Ruitong, an independent third party.",
+      "source_page": 412
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Cinda is a subsidiary of China Cinda Asset Management (a central-government-controlled AMC); classified as national state platform, though could be viewed as financial/asset management. GF Fund table amount shown separately for GF Fund Management (US$8.6m) and GF International (US$6.4m). Fullgoal Fund has no single controlling shareholder (Guotai Haitong, Shenwan Hongyuan, Bank of Montreal each 27.775%). Zhengxin is BVI-incorporated; domicile of Mr. Su not stated."
+}

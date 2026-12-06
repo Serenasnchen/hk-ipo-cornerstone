@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Digital Vista",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder Guangdong Province Semiconductor and Integrated Circuit Industry Investment Fund Partnership (L.P.)",
+      "investment_amount_text": null,
+      "evidence": "Digital Vista (as defined below), one of the Cornerstone Investors, is a close associate of one of our existing Shareholders, Guangdong Province Semiconductor and Integrated Circuit Industry Investment Fund Partnership (L.P.)",
+      "source_page": 242
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Excerpt contains only the introductory section (page 242). The per-investor table and detailed descriptions appear on later pages not provided, so only Digital Vista is identified. Its type, domicile and subscription amount are not stated here. Aggregate cornerstone subscription is HK$389.00 million, with 18,692,800 Offer Shares at HK$20.81. Lock-up period not stated in this excerpt."
+}

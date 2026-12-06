@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiangbei Pharmaceutical Technology Hong Kong Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Nanjing government in Jiangsu province (via Nanjing Jiangbei Committee)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing shareholders (Jiangsu Shareholders), each controlled by or associated with a governmental body in Jiangsu province; permitted under Appendix F1 consent.",
+      "investment_amount_text": "RMB70.0 million",
+      "evidence": "Wholly-own subsidiary of Nanjing Jiangbei New Area Overseas Listed Industrial Investment Fund; executive partner indirectly wholly owned by Nanjing Jiangbei Committee, ultimately controlled by Nanjing government in Jiangsu province.",
+      "source_page": 436
+    },
+    {
+      "name": "Akeso, Inc.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Described as the Company's business partner; co-development collaboration on Tinengotinib agreed March 2025. Listed on HKEX (9926.HK).",
+      "investment_amount_text": "HK$10.0 million",
+      "evidence": "Akeso, our business partner, is an exempted company incorporated in the Cayman Islands... a biopharmaceutical company committed to in-house discovery, development and commercialization of therapies.",
+      "source_page": 436
+    },
+    {
+      "name": "Sinohsc Honest Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ma Yangguang",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Jiangsu Dunhe and Suzhou Dunxing, which are existing shareholders; permitted under Appendix F1 consent.",
+      "investment_amount_text": "RMB20.0 million",
+      "evidence": "Wholly-own subsidiary of Suzhou Huasheng Nanyuan Dunxing Venture Capital Partnership (Limited Partnership); executive partner Suzhou Dunxing Investment Management ultimately controlled by Ma Yangguang.",
+      "source_page": 437
+    },
+    {
+      "name": "Pharmablock Horizon Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "PharmaBlock",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of PharmaBlock, one of the Company's existing shareholders; close associate of PharmaBlock; permitted under Appendix F1 consent.",
+      "investment_amount_text": "RMB10.0 million",
+      "evidence": "Pharmablock Horizon is a limited liability company incorporated under the laws of Hong Kong on April 16, 2025 and is a wholly-own subsidiary of PharmaBlock, one of our existing shareholders.",
+      "source_page": 437
+    },
+    {
+      "name": "Kelingan (Hong Kong) Technology Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of Hefei Keying Pharmaceutical Technology Co., Ltd., which is one of the Group's five largest suppliers during the Track Record Period.",
+      "investment_amount_text": "RMB10.0 million",
+      "evidence": "Hefei Keying is one of our five largest suppliers of our Group during the Track Record Period and has commenced the business relationship with our Group since 2021.",
+      "source_page": 437
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Akeso's domicile is not stated in the chapter beyond Cayman Islands incorporation; set to other. Pharmablock Horizon's business is not described, so investor_type is other_or_unclear. Kelingan's ultimate parent is not stated (Hefei Keying's shareholders not described as controlling). The chapter states all investors are Independent Third Parties in general terms, but several are identified as close associates or business partners of existing shareholders or the issuer, so related_to_issuer is set accordingly."
+}

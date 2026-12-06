@@ -1,0 +1,150 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one; holds less than 1% of issued share capital as of Latest Practicable Date",
+      "investment_amount_text": "US$80.00 million",
+      "evidence": "GIC is described as the manager of Singapore's foreign reserves; chapter says GIC is an existing minority Shareholder or close associate of one.",
+      "source_page": 195
+    },
+    {
+      "name": "HHLR Advisors, Ltd. (on behalf of HACF, L.P. and HHLRA Funds)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no individual LP holds 30% or more of HHLRA Funds",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "HHLRA is an exempted Cayman company acting as investment manager of HHLRA Funds; manages capital for global institutions including non-profit foundations, endowments and pensions.",
+      "source_page": 195
+    },
+    {
+      "name": "Hillhouse Investment Management, Ltd. (on behalf of HIM Funds)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no individual LP holds 30% or more of HIM Funds",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "HIM is an exempted Cayman company acting as investment manager of HIM Funds offering public equity, private equity and real assets strategies; manages capital for global institutions.",
+      "source_page": 195
+    },
+    {
+      "name": "CPE Juniper Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; subsidiary of CPE Global Opportunities Fund II, L.P.",
+      "investment_amount_text": "US$39.99 million",
+      "evidence": "CPE Juniper is a BVI company whose primary business is investment holding; subsidiary of CPE GOF II, a Cayman exempted limited partnership whose GP is CPE GOF GP Limited.",
+      "source_page": 196
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; wholly owned subsidiary of UBS Asset Management AG",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "UBS AM Singapore acts as investment manager for UBS (Lux) Equity Fund and other UBS funds; it is a wholly owned subsidiary of UBS Asset Management AG, ultimately owned by UBS Group AG.",
+      "source_page": 196
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one; holds less than 1% of issued share capital as of Latest Practicable Date",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Taikang Life is a company incorporated in China and a wholly owned subsidiary of Taikang Insurance Group Inc.; provides personal security and investment products; insurance and financial service conglomerate.",
+      "source_page": 196
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited and Eastspring Investments (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one; holds less than 1% of issued share capital as of Latest Practicable Date",
+      "investment_amount_text": "US$16.00 million (Eastspring Singapore US$10.00 million; Eastspring HK US$6.00 million)",
+      "evidence": "Eastspring acts as discretionary investment manager for six ESI Managed Funds, mainly open-end mutual funds and segregated mandates; ultimately wholly owned by Prudential plc.",
+      "source_page": 207
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Wang Qiang (84.1% indirect), with Bao Jiarong holding 15.9%",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one; holds less than 1% of issued share capital as of Latest Practicable Date",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Pinpoint is investment advisor to Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund; independent investment research and management company licensed for asset management by the SFC.",
+      "source_page": 207
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; wholly-owned subsidiary of ICBC",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "ICBC Wealth is a wholly-owned subsidiary of Industrial and Commercial Bank of China Limited; subscribes as investment manager of certain wealth management products under its discretionary management.",
+      "source_page": 208
+    },
+    {
+      "name": "Marshall Wace Asia Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one; holds less than 1% of issued share capital through OTC swaps as of Latest Practicable Date; a KKR subsidiary indirectly holds 39.9% of MWAL",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "MWAL manages MW Funds including absolute return funds; Marshall Wace is a global alternative investment management firm providing investment management services to collective investment schemes.",
+      "source_page": 208
+    },
+    {
+      "name": "Millennium Capital Management (Singapore) Pte. Ltd. (for Integrated Core Strategies (Asia) Pte. Ltd.)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one; holds less than 1% of issued share capital through OTC swaps as of Latest Practicable Date",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Millennium is a global, diversified alternative investment management firm; Millennium ICSA is incorporated in Singapore; no ultimate beneficial owner holds more than 30%.",
+      "source_page": 209
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; 100% owned by Postal Savings Bank of China (listed)",
+      "investment_amount_text": "US$12.00 million",
+      "evidence": "PSBC Wealth is held 100% by Postal Savings Bank of China Co., Ltd. and ultimately controlled by China Post Group Corporation Limited; business scope includes wealth management products.",
+      "source_page": 209
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited and Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one; holds less than 1% of issued share capital as of Latest Practicable Date. Fullgoal Fund shareholders include Guotai Haitong Securities, Shenwan Hongyuan Securities, Bank of Montreal and Shandong Financial Asset Management",
+      "investment_amount_text": "US$10.00 million (Fullgoal HK US$3.80 million; Fullgoal Fund US$6.20 million)",
+      "evidence": "Fullgoal Fund is a QDII and fund management company established in China in 1999; its funds are open-ended publicly raised securities investment funds registered with the CSRC; Fullgoal HK is a wholly owned subsidiary.",
+      "source_page": 199
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Eastspring (two entities) and Fullgoal (two entities) are each grouped as one investor entry with combined amounts; the chapter's table lists separate subscribers. HHLRA and HIM are listed separately. Investor type for HHLRA, HIM and Pinpoint is other_or_unclear because the chapter does not state a clear business category. MWAL ultimate parent is not stated as controlling; KKR subsidiary holds 39.9% indirectly. The chapter says all Cornerstone Investors other than the listed existing shareholders are Independent Third Parties."
+}

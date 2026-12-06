@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GF Management Co., Ltd. and GF International Investment Management Limited (GF Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "USD 5.0 million",
+      "evidence": "GF Fund Management... assets under management exceeded RMB2 trillion... will subscribe... as the discretionary investment manager of certain funds under their management",
+      "source_page": 272
+    },
+    {
+      "name": "HUATAI CAPITAL INVESTMENT LIMITED",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "USD 6.0 million",
+      "evidence": "wholly-owned subsidiary of Huatai Securities Co., Ltd.... a leading technology-driven securities group in China",
+      "source_page": 272
+    },
+    {
+      "name": "Beijing Financial Street Capital Operation Group Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of People's Government of Xicheng District, Beijing",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB 100.0 million",
+      "evidence": "a state-owned capital operation platform wholly owned by SASAC of People's Government of Xicheng District, Beijing",
+      "source_page": 272
+    },
+    {
+      "name": "Yishao Capital Management (HK) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Wang Ruxian",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "USD 1.5 million",
+      "evidence": "ultimately wholly controlled by Mr. Wang Ruxian... managed by senior investors... focusing on leading companies in innovation-driven sectors",
+      "source_page": 273
+    },
+    {
+      "name": "All View Focus Fund LPF",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Yang Wei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "USD 7.9 million",
+      "evidence": "limited partnership fund managed by All View Management Limited, a Hong Kong-based asset management firm... licensed for Type 4 and Type 9",
+      "source_page": 273
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Financial Street Capital invests via Hwabao Trust Co., Ltd. (QDII, owned 92.90% by China Baowu Steel Group under central SASAC). Yishao Capital's business type is not clearly stated (investment manager controlled by an individual); classified other_or_unclear. All View Fund also does pre-IPO investments and alternative assets; classified as asset manager. Table total shows USD 35.08 million vs HK$274.9 million aggregate."
+}

@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Mercedes-Benz Mobility Services GmbH",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mercedes-Benz Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$122.78 million",
+      "evidence": "wholly-owned subsidiary of Mercedes-Benz Group AG... holding and managing assets and investments in the fields of mobility and digital services",
+      "source_page": 431
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$274.66 million",
+      "evidence": "fund manager of, and subscribe on behalf of, a discretionary fund, Mirae Asset Visionary X Fund; parent is one of the largest investment banks in Korea",
+      "source_page": 431
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Tony Chin",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$251.12 million",
+      "evidence": "Infini Global Master Fund is managed by Infini Capital Management Limited... dual headquarters in Hong Kong and Abu Dhabi",
+      "source_page": 432
+    },
+    {
+      "name": "GOTION HIGH-TECH (HK) LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Gotion High-tech Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$163.82 million",
+      "evidence": "Gotion High-tech is a new energy battery enterprise... products widely used in new energy vehicles",
+      "source_page": 432
+    },
+    {
+      "name": "EVE Asia Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "EVE Energy Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$100.00 million",
+      "evidence": "EVE Energy is a leading manufacturer of lithium battery products with headquarter in Guangdong",
+      "source_page": 432
+    },
+    {
+      "name": "RoboSense HongKong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "RoboSense Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$39.24 million",
+      "evidence": "RoboSense is principally engaged in developing and producing LiDAR products for applications in ADAS",
+      "source_page": 432
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Infini Global Master Fund classified as hedge fund based on 'master fund' structure; chapter does not explicitly state strategy. Amounts for Mirae, Infini, Gotion and RoboSense are HK$ equivalents of USD/RMB commitments. Mercedes-Benz domicile assumed Germany (Frankfurt/Stuttgart listing); RoboSense incorporated in Cayman but operates in PRC."
+}

@@ -1,0 +1,134 @@
+{
+  "offer_price_hkd": 231.0,
+  "offer_shares_total": 6125000,
+  "hk_public_offer_subscription_multiple": 2.11,
+  "international_offer_subscription_multiple": 1.34,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 37,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hua Yuan International Limited",
+      "shares_allocated": 1516450,
+      "pct_of_offer_shares": 24.76,
+      "pct_of_total_issued_shares_after": 2.49,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "Sky Giant Investment Limited",
+      "shares_allocated": 1000875,
+      "pct_of_offer_shares": 16.34,
+      "pct_of_total_issued_shares_after": 1.65,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "Suzhou Chinese Consortium Holding Co., Ltd.",
+      "shares_allocated": 151625,
+      "pct_of_offer_shares": 2.48,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "ZGD Capital Investments Pte. Ltd.",
+      "shares_allocated": 67925,
+      "pct_of_offer_shares": 1.11,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "Everbright Wealth Management Co., Ltd.",
+      "shares_allocated": 61150,
+      "pct_of_offer_shares": 1.0,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-09",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 45.68,
+  "waiver_allottees": [
+    {
+      "name": "Hua Yuan International Limited",
+      "shares_allocated": 1516450,
+      "pct_of_offer_shares": 24.76,
+      "relationship": "Cornerstone investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Suzhou Chinese Consortium Holding Co., Ltd.",
+      "shares_allocated": 151625,
+      "pct_of_offer_shares": 2.48,
+      "relationship": "Cornerstone investor under control of Jiangsu government bodies affiliated with certain existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Bank of Communications International Trust Co., Ltd",
+      "shares_allocated": 857150,
+      "pct_of_offer_shares": 13.99,
+      "relationship": "Connected client as placee (same group as BOCOM International Securities)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 3400,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Connected client as placee (same group as CLSA)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "JA Investment SPC-JA Fund SP II",
+      "shares_allocated": 47125,
+      "pct_of_offer_shares": 0.77,
+      "relationship": "Connected client as placee (same group as JA Securities)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 296175,
+      "pct_of_offer_shares": 4.84,
+      "relationship": "Connected client as placee (same group as Orient Securities)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Victory Securities Company Limited",
+      "shares_allocated": 201750,
+      "pct_of_offer_shares": 3.29,
+      "relationship": "Connected client as placee (Type 9 capacity of distributor)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Zheshang International Financial Holdings Co., Limited",
+      "shares_allocated": 79275,
+      "pct_of_offer_shares": 1.29,
+      "relationship": "Connected client as placee (Type 9 capacity of distributor)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.2,
+  "top25_placees_pct_of_offer_shares": 104.2,
+  "notes": "Claw-back stated as 'N/A' with final HK offer shares equal to initial allocation, so no reallocation inferred. Top 25 placees figure (104.2%) exceeds 100% as stated, likely reflecting over-allocated shares."
+}

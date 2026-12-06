@@ -1,0 +1,287 @@
+{
+  "offer_price_hkd": 66.4,
+  "offer_shares_total": 100010600,
+  "hk_public_offer_subscription_multiple": 134.39,
+  "international_offer_subscription_multiple": 10.68,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 125,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 9434400,
+      "pct_of_offer_shares": 9.43,
+      "pct_of_total_issued_shares_after": 1.28,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 6
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 2948200,
+      "pct_of_offer_shares": 2.95,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 6
+    },
+    {
+      "name": "Hillhouse Investment Management, Ltd.",
+      "shares_allocated": 2948200,
+      "pct_of_offer_shares": 2.95,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 6
+    },
+    {
+      "name": "CPE Juniper Investment Limited",
+      "shares_allocated": 4716000,
+      "pct_of_offer_shares": 4.72,
+      "pct_of_total_issued_shares_after": 0.64,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 3537900,
+      "pct_of_offer_shares": 3.54,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 3537900,
+      "pct_of_offer_shares": 3.54,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "shares_allocated": 1179300,
+      "pct_of_offer_shares": 1.18,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "Eastspring Investments (Hong Kong) Limited",
+      "shares_allocated": 707500,
+      "pct_of_offer_shares": 0.71,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "shares_allocated": 3537900,
+      "pct_of_offer_shares": 3.54,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 2358600,
+      "pct_of_offer_shares": 2.36,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "Marshall Wace Asia Limited",
+      "shares_allocated": 2358600,
+      "pct_of_offer_shares": 2.36,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 2358600,
+      "pct_of_offer_shares": 2.36,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd. (中郵理財有限責任公司)",
+      "shares_allocated": 1415100,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 448100,
+      "pct_of_offer_shares": 0.45,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 731100,
+      "pct_of_offer_shares": 0.73,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 42.21,
+  "waiver_allottees": [
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 530600,
+      "pct_of_offer_shares": 0.53,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 58900,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Merchants Fund Management Co., Ltd.",
+      "shares_allocated": 23500,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": 0.002,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 4717200,
+      "pct_of_offer_shares": 4.72,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "shares_allocated": 1179300,
+      "pct_of_offer_shares": 1.18,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Eastspring Investments (Hong Kong) Limited",
+      "shares_allocated": 707500,
+      "pct_of_offer_shares": 0.71,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 707500,
+      "pct_of_offer_shares": 0.71,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 29400,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 88400,
+      "pct_of_offer_shares": 0.09,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 5896500,
+      "pct_of_offer_shares": 5.9,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CPE Juniper Investment Limited",
+      "shares_allocated": 4599300,
+      "pct_of_offer_shares": 4.6,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "China Galaxy International Investment Company Limited",
+      "shares_allocated": 1533000,
+      "pct_of_offer_shares": 1.53,
+      "relationship": "To subscribe and hold the Offer Shares for close associates of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 5306800,
+      "pct_of_offer_shares": 5.31,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd. (中郵理財有限責任公司)",
+      "shares_allocated": 235700,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.15,
+  "top25_placees_pct_of_offer_shares": 96.28,
+  "notes": "Intl subscription multiple is the figure before the Offer Size Adjustment Option; the cornerstone table lists 42.21% of offer shares and 5.72% of total shares, and the lock-up for all cornerstones ends 2026-12-04. Placee concentration percentages are shown assuming no exercise of the Over-allotment Option."
+}

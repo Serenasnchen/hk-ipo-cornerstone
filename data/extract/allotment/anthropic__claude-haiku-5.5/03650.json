@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 28.92,
+  "offer_shares_total": 10838600,
+  "hk_public_offer_subscription_multiple": 3.08,
+  "international_offer_subscription_multiple": 1.37,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 111,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Fenda Tech",
+      "shares_allocated": 1351300,
+      "pct_of_offer_shares": 12.47,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-01-12",
+      "source_page": 11
+    },
+    {
+      "name": "Shengde",
+      "shares_allocated": 540400,
+      "pct_of_offer_shares": 4.99,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-07-12",
+      "source_page": 11
+    },
+    {
+      "name": "Evere Sports",
+      "shares_allocated": 754800,
+      "pct_of_offer_shares": 6.96,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-07-12",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 24.42,
+  "waiver_allottees": [
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 540400,
+      "pct_of_offer_shares": 4.99,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage Limited, a Joint Bookrunner; QDII manager holding shares for cornerstone Shengde",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1337000,
+      "pct_of_offer_shares": 12.34,
+      "relationship": "Connected client of Orient Securities (Hong Kong) Limited, a sub-broker; holds shares for an independent third party",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.47,
+  "top25_placees_pct_of_offer_shares": 104.92,
+  "notes": "Cornerstone lock-up end dates are the last day of each investor's lock-up period (Fenda Tech six months, Shengde and Evere Sports twelve months), taken from the lock-up undertaking text and the lock-up table. The top-25 placee figures in the shareholding concentration table exceed 100% when read as stated, so the value is reported as printed and may reflect a document error."
+}

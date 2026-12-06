@@ -1,0 +1,293 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor), holding 1% or less",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "As the manager of Singapore's foreign reserves, it takes a long-term, disciplined approach to investing.",
+      "source_page": 249
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor)",
+      "investment_amount_text": "US$49.0 million",
+      "evidence": "in its capacity as the investment advisor or investment manager for and on behalf of the following funds: JPMorgan Funds-China A-share Opportunities...",
+      "source_page": 250
+    },
+    {
+      "name": "CPE Ginkgo Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Management International II Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$38.0 million",
+      "evidence": "Subsidiary of CPE Global Opportunities Fund II, L.P., which focuses on investments in companies with high growth potentials",
+      "source_page": 250
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Dacheng Fund Management Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Acts as investment manager or investment advisor, with discretionary investment power for Da Cheng China Balanced Fund",
+      "source_page": 250
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited (wholly owned by the Ministry of Finance of the PRC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor)",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Dajia Life is a professional life insurance company which is a subsidiary of Dajia Insurance Group",
+      "source_page": 251
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Dymon Asia Capital Ltd (controlled by Danny Yong)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "multi-manager, multi-asset class fund which seeks to generate absolute consistent uncorrelated returns with minimal volatility",
+      "source_page": 251
+    },
+    {
+      "name": "First Sentier Investors (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mitsubishi UFJ Financial Group, Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor)",
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "SFC licensed discretionary asset manager with AUM of at least HK$200 billion, subscribing on behalf of certain funds",
+      "source_page": 252
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "AUM exceeded RMB 2 trillion; subscribes as discretionary investment manager of certain funds under its management",
+      "source_page": 252
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "Wholly-owned subsidiary of GF Fund Management; SFC Type 9 licensed; subscribes as discretionary investment manager of certain funds",
+      "source_page": 252
+    },
+    {
+      "name": "Golden Continent Global Vision Open-ended Fund Company-Value Opportunity Fund N0.2",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Qi Mingyang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "SFC-authorized open-ended fund company investing in listed securities aiming at long-term capital appreciation",
+      "source_page": 252
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor)",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "discretionary investment manager for and on behalf of certain funds and mandate accounts",
+      "source_page": 253
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$39.0 million",
+      "evidence": "Investment manager of investment funds (HHLRA Funds); will hold through HACF, L.P.; manages capital for global institutions",
+      "source_page": 253
+    },
+    {
+      "name": "HHLR Advisors, Ltd. (as the investment manager of an SMA managed for CPP Investments)",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "CPP Investments",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "HHLRA intends to hold the Offer Shares through an SMA managed for CPP Investments.",
+      "source_page": 253
+    },
+    {
+      "name": "Huadeng Tech Ace Investment Ltd",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Huadeng Technology and its affiliates have a solid industrial and investment background in the semiconductor and AI industries.",
+      "source_page": 254
+    },
+    {
+      "name": "HQ TELECOM SINGAPORE PTE. LTD.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huaqin Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Huaqin is a customer of the Company",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Wholly owned by Huaqin, a globally leading full-stack ODM platform for smart products; Huaqin is a customer of the Company.",
+      "source_page": 254
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sungrow Power Supply Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Sungrow is a customer of the Company",
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Subsidiary of Sungrow, specialized in new energy equipment; Sungrow is a customer of the Company.",
+      "source_page": 254
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned subsidiary of ICBC; subscribes as discretionary investment manager of certain wealth management products",
+      "source_page": 254
+    },
+    {
+      "name": "iSoftStone Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "iSoftStone Information Technology (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Subsidiary of iSoftStone, the leading full-stack intelligent products and services provider in China",
+      "source_page": 255
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "LMR Partners LLP (Mr. Benjamin Levine)",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Managed by LMR Partners, a global multi-strategy investment firm specializing in liquid, market-neutral trading strategies",
+      "source_page": 255
+    },
+    {
+      "name": "Millennium Capital Management (Singapore) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Israel Englander",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Millennium is a global, diversified alternative investment management firm pursuing a diverse range of investment strategies",
+      "source_page": 255
+    },
+    {
+      "name": "Ninety One Asia Pte. Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor)",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Discretionary investment manager for Enreal China Master Fund and Forreal China Value Fund, Greater China focused long-only funds",
+      "source_page": 255
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tongfu Microelectronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Tongfu is a supplier of the Company",
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Subsidiary of Tongfu, an integrated circuit packaging and testing service provider; Tongfu is a supplier of the Company.",
+      "source_page": 256
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly owned by Postal Savings Bank of China; issues wealth management products and manages entrusted assets",
+      "source_page": 256
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Wholly-owned subsidiary of Taikang Insurance Group Inc., providing personal security, investment and wealth management products",
+      "source_page": 256
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.1 million",
+      "evidence": "Acts as investment manager or advisor to Value Partners funds; one of Asia's largest independent asset management firms",
+      "source_page": 256
+    },
+    {
+      "name": "Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.9 million",
+      "evidence": "Acts as investment manager or advisor to Value Partners funds; one of Asia's largest independent asset management firms",
+      "source_page": 256
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "HHLRA has two allocations (own fund HACF, L.P. and an SMA for CPP Investments); the SMA is classified by its ultimate client CPP Investments, though the chapter does not describe CPP Investments' nature or domicile. HHLRA's own classification (long-only vs hedge fund) is not clearly stated. Millennium's actual cornerstone entity is Integrated Core Strategies (Asia) Pte. Ltd., managed by Millennium Capital. DAMSIMF has an Australian sovereign wealth fund holding 30%+ but is classified as a hedge fund. Huadeng Technology and iSoftStone HK are classified as strategic with limited detail. Huaqin Singapore is incorporated in Singapore but its parent is a mainland company. Domicile for Cayman/BVI vehicles is set to 'other'."
+}

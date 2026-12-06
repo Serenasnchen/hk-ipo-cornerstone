@@ -1,0 +1,458 @@
+{
+  "offer_price_hkd": 48.56,
+  "offer_shares_total": 279992500,
+  "hk_public_offer_subscription_multiple": 5.63,
+  "international_offer_subscription_multiple": 2.59,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 106,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Exclusive Depot Limited",
+      "shares_allocated": 24239000,
+      "pct_of_offer_shares": 8.7,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Internet Fund IIIA Pte. Ltd.",
+      "shares_allocated": 8564400,
+      "pct_of_offer_shares": 3.1,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "General Atlantic Singapore EDL Pte. Ltd.",
+      "shares_allocated": 8079600,
+      "pct_of_offer_shares": 2.9,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 8079600,
+      "pct_of_offer_shares": 2.9,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 4847800,
+      "pct_of_offer_shares": 1.7,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 4847800,
+      "pct_of_offer_shares": 1.7,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 3231800,
+      "pct_of_offer_shares": 1.2,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-28",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 22.1,
+  "waiver_allottees": [
+    {
+      "name": "Exclusive Depot Limited",
+      "shares_allocated": 4935000,
+      "pct_of_offer_shares": 1.8,
+      "relationship": "A Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Boyu Capital Investment Management Co., Limited",
+      "shares_allocated": 4792900,
+      "pct_of_offer_shares": 1.7,
+      "relationship": "A close associate of Boyu Entities",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "IDG China Capital Fund III L.P.",
+      "shares_allocated": 769000,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "IDG China Capital III Investors L.P.",
+      "shares_allocated": 38000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 26072500,
+      "pct_of_offer_shares": 9.3,
+      "relationship": "A Cornerstone Investor and a close associate of Aonline Investment Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "General Atlantic Singapore EDL Pte. Ltd.",
+      "shares_allocated": 6507400,
+      "pct_of_offer_shares": 2.3,
+      "relationship": "A Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Taikang Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 1300000,
+      "pct_of_offer_shares": 0.5,
+      "relationship": "A close associate of Taikang Life, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 3230000,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Exclusive Depot Limited",
+      "shares_allocated": 24239000,
+      "pct_of_offer_shares": 8.7,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Internet Fund IIIA Pte. Ltd.",
+      "shares_allocated": 8564400,
+      "pct_of_offer_shares": 3.1,
+      "relationship": "A close associate of Internet Fund IV Pte. Ltd., an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "General Atlantic Singapore EDL Pte. Ltd.",
+      "shares_allocated": 8079600,
+      "pct_of_offer_shares": 2.9,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 8079600,
+      "pct_of_offer_shares": 2.9,
+      "relationship": "A close associate of Aonline Investment, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 4847800,
+      "pct_of_offer_shares": 1.7,
+      "relationship": "A close associate of Greenwoods Entities, existing Shareholders of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "HongShan Capital Advisors Limited",
+      "shares_allocated": 19741800,
+      "pct_of_offer_shares": 7.1,
+      "relationship": "A close associate of Hongshan Entities and HCEP, existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Ocean Prosperity Holdings Limited",
+      "shares_allocated": 3750900,
+      "pct_of_offer_shares": 1.3,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "HSG Growth VI Holdco E, Ltd.",
+      "shares_allocated": 2083800,
+      "pct_of_offer_shares": 0.7,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "HCEP Management Limited",
+      "shares_allocated": 1041900,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "A close associate of Hongshan Entities and HCEP, existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Willett Advisors LLC",
+      "shares_allocated": 833500,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "A close associate of Willett Entities, existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Paragon Holdings I LLC",
+      "shares_allocated": 20800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Runway Bermuda Holdco 1 Ltd.",
+      "shares_allocated": 4167700,
+      "pct_of_offer_shares": 1.5,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Runway Bermuda Holdco 2 Ltd.",
+      "shares_allocated": 4167700,
+      "pct_of_offer_shares": 1.5,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Enreal China Master Fund",
+      "shares_allocated": 2383100,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "A close associate of Alliance Lordon Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Forreal China Value Fund",
+      "shares_allocated": 1784600,
+      "pct_of_offer_shares": 0.6,
+      "relationship": "A close associate of Alliance Lordon Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "DST Asia IX",
+      "shares_allocated": 8769200,
+      "pct_of_offer_shares": 3.1,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Coppel Capital, S.A. de C.V.",
+      "shares_allocated": 416700,
+      "pct_of_offer_shares": 0.1,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "D1 Capital Partners L.P.",
+      "shares_allocated": 6251600,
+      "pct_of_offer_shares": 2.2,
+      "relationship": "A close associate of D1 Master Holdco I LLC, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Reliance Retail Ventures Limited",
+      "shares_allocated": 4167700,
+      "pct_of_offer_shares": 1.5,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Preventive Healthcare LLC",
+      "shares_allocated": 2083800,
+      "pct_of_offer_shares": 0.7,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "MIC Capital Management 81 RSC Ltd",
+      "shares_allocated": 6251600,
+      "pct_of_offer_shares": 2.2,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Sanabil Private Equity Investments Company",
+      "shares_allocated": 4384600,
+      "pct_of_offer_shares": 1.6,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Xavier Bruno Herve Niel",
+      "shares_allocated": 41600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A close associate of DAXN, Inc., an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Claure Group LLC",
+      "shares_allocated": 5001300,
+      "pct_of_offer_shares": 1.8,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Mohawk River Holdings, LLC",
+      "shares_allocated": 4167700,
+      "pct_of_offer_shares": 1.5,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Microsoft Corporation",
+      "shares_allocated": 1041900,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "A close associate of Microsoft Capital Group, LLC, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "True Creative Limited",
+      "shares_allocated": 3238400,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Dragoneer Investment Group, LLC",
+      "shares_allocated": 1041900,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "A close associate of Shelf DF Holdings, LP, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "SVF II APAC AGGREGATOR (DE) LLC",
+      "shares_allocated": 14587100,
+      "pct_of_offer_shares": 5.2,
+      "relationship": "A close associate of Star Sphere Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Coatue PE Asia 85 LLC",
+      "shares_allocated": 1250300,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 3231800,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "A Cornerstone Investor and a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 3230000,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "A Cornerstone Investor and a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 898000,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 1522000,
+      "pct_of_offer_shares": 0.5,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.2,
+  "top25_placees_pct_of_offer_shares": 89.4,
+  "notes": "Cornerstone lock-up for all cornerstones ends 2027-02-28 per page 15; Taikang Asset is classified as other since it is an associate of a cornerstone, not a stated existing shareholder. Placee percentages are on the no over-allotment basis; some waiver allottees also appear as cornerstones and are listed separately."
+}

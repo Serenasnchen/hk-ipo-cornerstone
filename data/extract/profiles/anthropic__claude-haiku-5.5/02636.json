@@ -1,0 +1,139 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Government of Singapore (manages Singapore's foreign reserves)",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter, page 219)",
+      "investment_amount_text": "US$17 million (HK$133.33 million)",
+      "evidence": "GIC ... is a leading global investment firm established in 1981 to secure Singapore's financial future. As the manager of Singapore's foreign reserves...",
+      "source_page": 224
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per page 219); connected client of GF Securities (Hong Kong) Brokerage Limited, an Underwriter",
+      "investment_amount_text": "US$11 million (HK$86.27 million)",
+      "evidence": "E Fund Management ... is a leading comprehensive asset management company in the PRC. E Fund Management is a QDII ... managing assets on behalf of its underlying clients on a discretionary basis.",
+      "source_page": 224
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "E Fund Management Co., Ltd. (wholly-owned parent)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of E Fund Management; existing minority Shareholder or close associate of one (per page 219); connected client of GF Securities (Hong Kong) Brokerage Limited",
+      "investment_amount_text": "US$5 million (HK$39.22 million)",
+      "evidence": "E Fund HK ... is a wholly-owned subsidiary of E Fund Management. E Fund HK is licensed for Type 1, Type 4 and Type 9 regulated activities by the SFC.",
+      "source_page": 224
+    },
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited (listed on Shenzhen Stock Exchange and HKEX); no single ultimate beneficial owner holds 30% or more of Golden Link",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB150 million (US$22.00 million) (HK$172.58 million)",
+      "evidence": "Golden Link ... wholly-owned by BYD (H.K.) Co., Limited ... BYD is a company based in Shenzhen principally engaged in new energy vehicles, electronics, rechargeable batteries and photovoltaics.",
+      "source_page": 225
+    },
+    {
+      "name": "Millennium Capital Management (Singapore) Pte. Ltd. (for Integrated Core Strategies (Asia) Pte. Ltd.)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Millennium Group; no ultimate beneficial owner holds more than 30% interests in Millennium ICSA",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million (HK$117.65 million)",
+      "evidence": "Millennium is a global, diversified alternative investment management firm and seeks to pursue a diverse range of investment strategies across industry sectors, asset classes and geographies.",
+      "source_page": 225
+    },
+    {
+      "name": "Brilliance Asset Management Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Lin Shi (individual, Independent Third Party)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million (HK$117.65 million)",
+      "evidence": "Brilliance is a discretionary investment adviser of certain commingled investment funds, and subscribes for the Offer Shares through Brilliant Partners Fund LP and China Core Fund.",
+      "source_page": 225
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide (jointly fully control CloudAlpha Capital)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million (HK$117.65 million)",
+      "evidence": "CloudAlpha Capital ... is now a global-leading hedge fund manager that focuses on investment in technologies. CloudAlpha Capital currently manages equity long or short hedge funds.",
+      "source_page": 225
+    },
+    {
+      "name": "Bank of China Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Bank of China Limited (listed on Shanghai Stock Exchange and HKEX)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of BOCI Asia Limited, an Underwriter, as both are in the same group; subscribes via Shanghai GTHT (QDII asset manager) for its wealth management products",
+      "investment_amount_text": "US$10 million (HK$78.43 million)",
+      "evidence": "BOC Wealth ... is a wholly-owned subsidiary of Bank of China Limited ... The business scope includes public and non-public issuance of wealth management products.",
+      "source_page": 225
+    },
+    {
+      "name": "Longsys Investment Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Cai Huabo and Cai Lijiang (ultimate controllers of Shenzhen Longsys Electronics Co., Ltd., its parent)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million (HK$232.94 million)",
+      "evidence": "Longsys Investment Co., Limited ... is wholly owned by Shenzhen Longsys Electronics Co., Ltd. ... LONGSYS is principally engaged in the design, development, backend manufacturing and sale of storage products.",
+      "source_page": 226
+    },
+    {
+      "name": "Digimoc Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "MediaTek Inc. (listed on Taiwan Stock Exchange)",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding approximately 6.22% of issued share capital; Stock Exchange consent granted for allocation under paragraph 18 of Chapter 4.15",
+      "investment_amount_text": "US$9 million (HK$70.59 million)",
+      "evidence": "Digimoc ... is principally engaged in investment holding. As of the Latest Practicable Date, Digimoc was wholly owned by MediaTek Inc., a fabless semiconductor company listed on the Taiwan Stock Exchange.",
+      "source_page": 226
+    },
+    {
+      "name": "HOSIN Global (HK) Electronics Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "HOSIN Electronics Co, Ltd (Wu Yisheng is ultimate beneficial owner of HOSIN with approximately 36.68% voting rights)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$40 million (US$5.10 million)",
+      "evidence": "HOSIN HK is primarily engaged in overseas procurement, sales and trading of memory chips and module products. HOSIN was ranked as 12th globally among all memory product enterprises.",
+      "source_page": 227
+    },
+    {
+      "name": "Keysida Electronics Company (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Fang Haoyu (ultimate controller, directly and indirectly controls 80% of equity interests)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million (HK$39.22 million)",
+      "evidence": "KEYSIDA is principally engaged in distribution of electronic components and the provision of related solutions, and serves as an overseas equity investment vehicle focusing on the semiconductor industry chain.",
+      "source_page": 227
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not state the issuer's industry; strategic_industry_corporate classifications for Golden Link, Longsys, Digimoc, HOSIN HK and Keysida rely on the investors' own business descriptions. Brilliance's strategy is not described beyond commingled funds, so its type is unclear. BOC Wealth's ultimate client is not stated. Millennium ultimate parent is given as the Millennium Group as described in the chapter. Cornerstone table lists Golden Link and LONGSYS amounts including brokerage, others excluding."
+}

@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Top Legend SPC (for and on behalf of Ocean One SP)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is an Independent Third Party and not a connected person of the Company or its close associate. Ocean One SP is managed by Top Legend Global Investment Limited and EOD Holdings Limited; Zhang Xiaoyun wholly owns EOD Holdings and holds 33% of Ocean One SP's participating shares via Ocean Fusion Industry Group.",
+      "investment_amount_text": "US$5.0 million (approximately HK$39.0 million), maximum gross amount inclusive of fees",
+      "evidence": "Top Legend SPC is a Cayman segregated portfolio company acting for Ocean One SP (a Cayman fund); the chapter does not state the fund's strategy (no hedge fund, PE or asset manager description given).",
+      "source_page": 497
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type is unclear because the chapter does not describe Ocean One SP's investment strategy; classified as other_or_unclear. No single ultimate controlling person is stated: Zhang Xiaoyun owns EOD Holdings and 33% of Ocean One SP, while Mr. Sit and Ms. Tsang hold the management shares of Top Legend SPC, so ultimate_parent is left null. Domicile is recorded as other because the Cayman Islands is not in the enum. The source page is taken as 497, where the Top Legend description begins."
+}

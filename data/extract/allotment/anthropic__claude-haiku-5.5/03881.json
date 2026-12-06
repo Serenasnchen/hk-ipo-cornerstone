@@ -1,0 +1,143 @@
+{
+  "offer_price_hkd": 263.0,
+  "offer_shares_total": 5407980,
+  "hk_public_offer_subscription_multiple": 22.55,
+  "international_offer_subscription_multiple": 2.1,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 42,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hunan Xiangjiang Zhicheng Industrial Investment Fund Partnership (Limited Partnership)",
+      "shares_allocated": 1618650,
+      "pct_of_offer_shares": 29.93,
+      "pct_of_total_issued_shares_after": 3.7,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-18",
+      "source_page": 5
+    },
+    {
+      "name": "Nanning Zhijia No. 1 Ruiyue Equity Investment Partnership (Limited Partnership)",
+      "shares_allocated": 292860,
+      "pct_of_offer_shares": 5.42,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-18",
+      "source_page": 5
+    },
+    {
+      "name": "ICBC UBS Asset Management Company Limited",
+      "shares_allocated": 29610,
+      "pct_of_offer_shares": 0.55,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-18",
+      "source_page": 5
+    },
+    {
+      "name": "ICBC UBS Asset Management (International) Company Limited",
+      "shares_allocated": 59230,
+      "pct_of_offer_shares": 1.1,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-18",
+      "source_page": 5
+    },
+    {
+      "name": "Qianhai Kaiyuan Qunwei QDII Single Asset Management Plan",
+      "shares_allocated": 76040,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-18",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 38.39,
+  "waiver_allottees": [
+    {
+      "name": "Hunan Xiangjiang Zhicheng Industrial Investment Fund Partnership (Limited Partnership)",
+      "shares_allocated": 1618650,
+      "pct_of_offer_shares": 29.93,
+      "relationship": "A cornerstone investor and close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "ICBC UBS Asset Management Company Limited",
+      "shares_allocated": 29610,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Cornerstone Investor and Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "ICBC UBS Asset Management (International) Company Limited",
+      "shares_allocated": 59230,
+      "pct_of_offer_shares": 1.1,
+      "relationship": "Cornerstone Investor and Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shenwan Hongyuan (International) Holdings Limited",
+      "shares_allocated": 35540,
+      "pct_of_offer_shares": 0.66,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 40000,
+      "pct_of_offer_shares": 0.74,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 325900,
+      "pct_of_offer_shares": 6.03,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Financial Products Limited",
+      "shares_allocated": 33870,
+      "pct_of_offer_shares": 0.63,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 148090,
+      "pct_of_offer_shares": 2.74,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 29610,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 29.93,
+  "top25_placees_pct_of_offer_shares": 96.06,
+  "notes": "All cornerstone lock-ups end 18 June 2026 per the cornerstone lock-up table, while the controlling and other shareholder lock-ups end 18 December 2026. The placee concentration table's Top 25 row shows 96.06% of total offer shares (no over-allotment exercise); its International Offering percentages exceed 100%, so only the total offer share figure is used."
+}

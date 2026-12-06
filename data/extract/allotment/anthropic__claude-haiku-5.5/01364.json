@@ -1,0 +1,143 @@
+{
+  "offer_price_hkd": 9.94,
+  "offer_shares_total": 182403600,
+  "hk_public_offer_subscription_multiple": 194.87,
+  "international_offer_subscription_multiple": 15.03,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 108,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 19593200,
+      "pct_of_offer_shares": 10.74,
+      "pct_of_total_issued_shares_after": 0.83,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-08-11",
+      "source_page": 6
+    },
+    {
+      "name": "GM Charm Yield (BVI) Limited",
+      "shares_allocated": 11755600,
+      "pct_of_offer_shares": 6.44,
+      "pct_of_total_issued_shares_after": 0.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-08-11",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Valley Global Limited",
+      "shares_allocated": 5877600,
+      "pct_of_offer_shares": 3.22,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-08-11",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund",
+      "shares_allocated": 5877600,
+      "pct_of_offer_shares": 3.22,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-08-11",
+      "source_page": 6
+    },
+    {
+      "name": "Long-Z Fund I, LP",
+      "shares_allocated": 6269600,
+      "pct_of_offer_shares": 3.44,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-08-11",
+      "source_page": 6
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "shares_allocated": 6269600,
+      "pct_of_offer_shares": 3.44,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-08-11",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 30.51,
+  "waiver_allottees": [
+    {
+      "name": "Long-Z Fund I, LP",
+      "shares_allocated": 6269600,
+      "pct_of_offer_shares": 3.44,
+      "relationship": "A Cornerstone Investor and a close associate of two existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 1568000,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "A connected client of UBS AG Hong Kong Branch",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 940000,
+      "pct_of_offer_shares": 0.52,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GM Charm Yield (BVI) Limited",
+      "shares_allocated": 7846000,
+      "pct_of_offer_shares": 4.3,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "LVC",
+      "shares_allocated": 1568000,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Golden Valley Global Limited",
+      "shares_allocated": 784000,
+      "pct_of_offer_shares": 0.43,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund",
+      "shares_allocated": 784000,
+      "pct_of_offer_shares": 0.43,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "shares_allocated": 1568000,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.26,
+  "top25_placees_pct_of_offer_shares": 62.28,
+  "notes": "The cornerstone table lists LVC as a parent row whose 11,755,200 shares equal the two Golden Valley entities beneath it, so those two are listed separately and LVC is not listed as its own cornerstone; the LVC waiver row has no relationship text. Cornerstone lock-up dates are all 2025-08-11 and the table total of 55,643,200 excludes LVC."
+}

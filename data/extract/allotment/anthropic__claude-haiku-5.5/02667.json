@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 5.5,
+  "offer_shares_total": 108153500,
+  "hk_public_offer_subscription_multiple": 251.74,
+  "international_offer_subscription_multiple": 2.84,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 75,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Airport Technology Capital",
+      "shares_allocated": 39818000,
+      "pct_of_offer_shares": 36.82,
+      "pct_of_total_issued_shares_after": 8.56,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-06",
+      "source_page": 7
+    },
+    {
+      "name": "Aurora SF",
+      "shares_allocated": 9010500,
+      "pct_of_offer_shares": 8.33,
+      "pct_of_total_issued_shares_after": 1.94,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-06",
+      "source_page": 7
+    },
+    {
+      "name": "CICCFT (in connection with OTC Swaps)",
+      "shares_allocated": 5000000,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 1.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-06",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.77,
+  "waiver_allottees": [
+    {
+      "name": "CICCFT (in connection with OTC Swaps)",
+      "shares_allocated": 5000000,
+      "pct_of_offer_shares": 4.62,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 36.82,
+  "top25_placees_pct_of_offer_shares": 94.3,
+  "notes": "Cornerstone lock-up dates are from page 10 (February 6, 2027) and apply to all three cornerstones. Top 1 and Top 25 figures use the no-Over-allotment-Option column; the Top 25 figure is the allotment as % of total Offer Shares."
+}

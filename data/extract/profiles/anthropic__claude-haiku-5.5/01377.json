@@ -1,0 +1,194 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "VICTORY GIANT TECHNOLOGY HOLDINGS (HONG KONG) LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Chen Tao (陳濤) (held 70% via Huizhou Hongda Investment Development Co., Ltd.; Mr. He Lianqi holds 30%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Victory Giant Technology, its parent-linked PCB manufacturer, is a customer of the Company during the Track Record Period; Victory Giant HK is a substantial shareholder of Victory Giant Technology.",
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "Victory Giant HK is a substantial shareholder of Victory Giant Technology, a leading PCB manufacturer in the PRC... During the Track Record Period, Victory Giant Technology is a customer of the Company.",
+      "source_page": 246
+    },
+    {
+      "name": "HHLR ADVISORS, LTD.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "HHLRA is an exempted company incorporated in the Cayman Islands that acts as the investment manager of investment funds... manages capital for global institutions, including non-profit foundations, endowments, and pensions.",
+      "source_page": 246
+    },
+    {
+      "name": "ASPEX MASTER FUND",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "Aspex Master Fund is a company incorporated and registered as a mutual fund in the Cayman Islands, managed by Aspex Management (HK) Limited, licensed for Type 9 regulated activities.",
+      "source_page": 247
+    },
+    {
+      "name": "KINGBOARD INVESTMENTS LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Kingboard Holdings Limited (listed, stock code 148)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly-owned subsidiary of Kingboard Holdings Limited, an industrial conglomerate in the CCL/PCB value chain; relationship to the issuer not stated.",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Kingboard Investments Limited is a wholly-owned subsidiary of Kingboard Holdings Limited... vertically integrated business model along the CCL/PCB value chain.",
+      "source_page": 247
+    },
+    {
+      "name": "CPE INVESTMENT XV LIMITED",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Global Opportunities Fund II, L.P. (ultimate ownership by natural persons, none holding 30% or more)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "CPE Investment XV Limited is a BVI investment holding company, a subsidiary of CPE Global Opportunities Fund II, L.P.; CPE GOF II investor base comprises corporate and entrepreneurial investors.",
+      "source_page": 247
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "CloudAlpha Capital is a global-leading hedge fund manager... manages equity long or short hedge funds... fully controlled by Yang Jin, Wang Yen Kang and Yan Peide, all Independent Third Parties.",
+      "source_page": 247
+    },
+    {
+      "name": "E FUND MANAGEMENT CO., LTD.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter); also a connected client of GF Securities, a 22.65% shareholder of E Fund Management.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "E Fund Management Co., Ltd. is a leading comprehensive asset management company in the PRC; a QDII approved by the relevant PRC authority, acting as discretionary fund manager.",
+      "source_page": 258
+    },
+    {
+      "name": "E FUND MANAGEMENT (HONG KONG) CO., LTD.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "E Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter); wholly-owned subsidiary of E Fund Management.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "E Fund HK is a wholly-owned subsidiary of E Fund Management, acting as discretionary fund manager managing assets for underlying clients comprising three funds.",
+      "source_page": 258
+    },
+    {
+      "name": "VERITION MULTI-STRATEGY MASTER FUND LTD.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Nicholas Maounis and related entities (no natural person owns more than 30% of the fund)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Verition Multi-Strategy Master Fund Ltd. is managed by Verition Fund Management LLC... manages a multi-strategy, multi-manager hedge fund.",
+      "source_page": 259
+    },
+    {
+      "name": "TAIKANG LIFE INSURANCE CO., LTD",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc. (no shareholder holding 30% or more)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder (holding less than 5% of voting rights) or close associate of one.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Taikang Life Insurance Co., Ltd, a company incorporated in China, is a wholly owned subsidiary of Taikang Insurance Group Inc.; provides personal security and investment products.",
+      "source_page": 259
+    },
+    {
+      "name": "ATHOS CAPITAL LIMITED",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Matthew Love Moskey and Mr. Friedrich Bela Schulte-Hillen",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Athos Capital Limited serves as the discretionary investment manager of Athos Asia Event Driven Master Fund, New Holland Tactical Alpha Fund LP and BlueHarbour; pursues a variety of investment strategies.",
+      "source_page": 249
+    },
+    {
+      "name": "HEL VED MASTER FUND",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Yunmin Chai",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Hel Ved aims to preserve capital and seek risk adjusted absolute returns, investing primarily in Asia driven technology, media, communications and consumer discretionary companies.",
+      "source_page": 250
+    },
+    {
+      "name": "MILLENNIUM",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Israel Englander (no other ultimate beneficial owner holds 30% or more)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Millennium ICSA is incorporated in Singapore; Millennium is a global, diversified alternative investment management firm pursuing diverse investment strategies.",
+      "source_page": 250
+    },
+    {
+      "name": "IFUND SPC — Vision IX SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Kwong Yun Kai Peter (for investment manager Canadas Assets Management Limited); Mr. Zhu Xuejun holds 30% or more interest in IFUND",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "IFUND SPC — Vision IX SP is a segregated portfolio company registered under Cayman Islands laws, primarily engaged in investment holding; investment manager Canadas Assets Management Limited.",
+      "source_page": 250
+    },
+    {
+      "name": "BARING ASSET MANAGEMENT (ASIA) LIMITED",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company (MassMutual)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "Barings participates as discretionary investment manager for a fund (Barings Hong Kong China Fund, SFC authorized) and an investment account whose 100% interest is held by a pension fund.",
+      "source_page": 250
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "Martis Fund, L.P. is an exempted limited partnership registered under Cayman Islands law, focusing on healthcare, telecommunication, media, technology and consumer industries investment.",
+      "source_page": 251
+    },
+    {
+      "name": "DYNAMIC HOLDING CO., LTD.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$63,000,000",
+      "evidence": "Dynamic Holding Co., Ltd., an Independent Third Party, is listed on the Taiwan Stock Exchange; primarily engages in manufacturing and trading of electronic components and circuit boards.",
+      "source_page": 251
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Allocation table lists 16 entries; Kingboard, CPE, CloudAlpha, Hel Ved, Millennium, Martis Fund and others classified by business description; investor type for Kingboard and Dynamic Holding is strategic-leaning inferred from business in the value chain. E Fund Management and E Fund HK are listed separately; E Fund Management is the QDII-approved manager and E Fund HK a subsidiary. Ultimate parent for E Fund HK given as its parent; related_to_issuer for E Fund entities reflects chapter's existing minority shareholder/close associate language. Chapter does not state Kingboard's or Dynamic Holding's relationship to the issuer. Taikang Life investor_type classified as insurance. Investment amounts as stated in the allocation table; DYNAMIC HOLDING amount is inclusive of fees per note."
+}

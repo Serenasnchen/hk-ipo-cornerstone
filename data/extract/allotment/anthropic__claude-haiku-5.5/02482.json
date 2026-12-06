@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 2.9,
+  "offer_shares_total": 43211000,
+  "hk_public_offer_subscription_multiple": 23.09,
+  "international_offer_subscription_multiple": 1.43,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 117,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hefei Gaoxin Development & Investment Group Co., Ltd.",
+      "shares_allocated": 19710000,
+      "pct_of_offer_shares": 45.61,
+      "pct_of_total_issued_shares_after": 1.41,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2023-09-08",
+      "source_page": 12
+    },
+    {
+      "name": "XINGTAI HOLDING COMPANY (HONG KONG) LIMITED",
+      "shares_allocated": 3793000,
+      "pct_of_offer_shares": 8.78,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-09-08",
+      "source_page": 12
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 54.39,
+  "waiver_allottees": [
+    {
+      "name": "Hefei Gaoxin Development & Investment Group Co., Ltd.",
+      "shares_allocated": 19710000,
+      "pct_of_offer_shares": 45.61,
+      "relationship": "Controlling shareholder of and close associate of Hefei New-Econ Co., an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 45.61,
+  "top25_placees_pct_of_offer_shares": 69.71,
+  "notes": "Offer shares total 43,211,000 excludes the unexercised over-allotment option. Lock-up for cornerstones is shown as 2023-09-08 (earliest and only date stated); Xingtai is stated to be independent and is not a waiver allottee."
+}

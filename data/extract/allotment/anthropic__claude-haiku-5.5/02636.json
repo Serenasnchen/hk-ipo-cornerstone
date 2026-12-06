@@ -1,0 +1,269 @@
+{
+  "offer_price_hkd": 35.3,
+  "offer_shares_total": 86648300,
+  "hk_public_offer_subscription_multiple": 4.46,
+  "international_offer_subscription_multiple": 2.55,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 51,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GIC",
+      "shares_allocated": 3777000,
+      "pct_of_offer_shares": 4.36,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 2443900,
+      "pct_of_offer_shares": 2.82,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 1110900,
+      "pct_of_offer_shares": 1.28,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Link",
+      "shares_allocated": 4888800,
+      "pct_of_offer_shares": 5.64,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "Millennium",
+      "shares_allocated": 3332700,
+      "pct_of_offer_shares": 3.85,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "Brilliance",
+      "shares_allocated": 3332700,
+      "pct_of_offer_shares": 3.85,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "CloudAlpha Capital",
+      "shares_allocated": 3332700,
+      "pct_of_offer_shares": 3.85,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "BOC Wealth",
+      "shares_allocated": 2221800,
+      "pct_of_offer_shares": 2.56,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "LONGSYS",
+      "shares_allocated": 6598800,
+      "pct_of_offer_shares": 7.62,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "Digimoc",
+      "shares_allocated": 1999600,
+      "pct_of_offer_shares": 2.31,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "HOSIN HK",
+      "shares_allocated": 1133100,
+      "pct_of_offer_shares": 1.31,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    },
+    {
+      "name": "KEYSIDA",
+      "shares_allocated": 1110900,
+      "pct_of_offer_shares": 1.28,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-14",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 40.72,
+  "waiver_allottees": [
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 2732500,
+      "pct_of_offer_shares": 3.15,
+      "relationship": "An existing Shareholder and/or its close associates",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 1266100,
+      "pct_of_offer_shares": 1.46,
+      "relationship": "An existing Shareholder and/or its close associates",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 288600,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "A Cornerstone Investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 155200,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "A Cornerstone Investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GIC",
+      "shares_allocated": 2883300,
+      "pct_of_offer_shares": 3.33,
+      "relationship": "A Cornerstone Investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "KEYSIDA",
+      "shares_allocated": 974200,
+      "pct_of_offer_shares": 1.12,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HOSIN HK",
+      "shares_allocated": 991100,
+      "pct_of_offer_shares": 1.14,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Millennium Capital Management (Hong Kong) Limited",
+      "shares_allocated": 2221800,
+      "pct_of_offer_shares": 2.56,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Golden Link",
+      "shares_allocated": 4888800,
+      "pct_of_offer_shares": 5.64,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CloudAlpha Capital",
+      "shares_allocated": 913000,
+      "pct_of_offer_shares": 1.05,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Digimoc",
+      "shares_allocated": 1999600,
+      "pct_of_offer_shares": 2.31,
+      "relationship": "A Cornerstone Investor and a close associate of an Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 2732500,
+      "pct_of_offer_shares": 3.15,
+      "relationship": "Connected client as a Cornerstone Investor and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 1266100,
+      "pct_of_offer_shares": 1.46,
+      "relationship": "Connected client as a Cornerstone Investor and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 1333000,
+      "pct_of_offer_shares": 1.54,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 111000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "BOC Wealth (through Shanghai GTHT as the asset manager)",
+      "shares_allocated": 2221800,
+      "pct_of_offer_shares": 2.56,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.96,
+  "top25_placees_pct_of_offer_shares": 100.51,
+  "notes": "Claw-back is stated as N/A and the public tranche was unchanged at 8,664,900, so reallocation is recorded as false. E Fund Management, E Fund HK, GIC and BOC Wealth appear in both the waiver and connected-client tables, so some rows repeat; all cornerstone lock-ups end 2027-04-14."
+}

@@ -1,0 +1,107 @@
+{
+  "offer_price_hkd": 9.7,
+  "offer_shares_total": 32000000,
+  "hk_public_offer_subscription_multiple": 83.63,
+  "international_offer_subscription_multiple": 1.27,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 158,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "PT. Anugerah Citra Walet Indonesia",
+      "shares_allocated": 4010000,
+      "pct_of_offer_shares": 12.53,
+      "pct_of_total_issued_shares_after": 0.86,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-11",
+      "source_page": 6
+    },
+    {
+      "name": "PT Esta Indonesia",
+      "shares_allocated": 2411200,
+      "pct_of_offer_shares": 7.54,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-11",
+      "source_page": 6
+    },
+    {
+      "name": "PT Niaga Cakrawala Sukses",
+      "shares_allocated": 2411200,
+      "pct_of_offer_shares": 7.54,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-11",
+      "source_page": 6
+    },
+    {
+      "name": "WU Chen / 吳琛",
+      "shares_allocated": 1607200,
+      "pct_of_offer_shares": 5.02,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-11",
+      "source_page": 6
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited",
+      "shares_allocated": 1607200,
+      "pct_of_offer_shares": 5.02,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-11",
+      "source_page": 6
+    },
+    {
+      "name": "WONG Sing Kwong Cyrus / 黃成光",
+      "shares_allocated": 803600,
+      "pct_of_offer_shares": 2.51,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-11",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 40.16,
+  "waiver_allottees": [
+    {
+      "name": "China Southern Asset Management Co., Ltd. / 南方基金管理股份有限公司",
+      "shares_allocated": 520000,
+      "pct_of_offer_shares": 1.63,
+      "relationship": "Connected client, and Non-SFC authorised fund",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "PT. Anugerah Citra Walet Indonesia",
+      "shares_allocated": 4010000,
+      "pct_of_offer_shares": 12.53,
+      "relationship": "Supplier of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "PT Esta Indonesia",
+      "shares_allocated": 2411200,
+      "pct_of_offer_shares": 7.54,
+      "relationship": "Supplier of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "PT Niaga Cakrawala Sukses",
+      "shares_allocated": 2411200,
+      "pct_of_offer_shares": 7.54,
+      "relationship": "Supplier of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.53,
+  "top25_placees_pct_of_offer_shares": 71.85,
+  "notes": "Cornerstone lock-up dates are 2024-12-11 for most investors and 2024-06-11 for WU Chen and Value Partners; the earliest is used. The supplier placees are listed in the customer/supplier section and are included as waiver allottees; the document does not explicitly state waivers for them."
+}

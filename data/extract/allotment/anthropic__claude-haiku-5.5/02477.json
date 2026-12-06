@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 1.0,
+  "offer_shares_total": 125000000,
+  "hk_public_offer_subscription_multiple": 28.64,
+  "international_offer_subscription_multiple": 0.97,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 176,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "COAST FLAGSHIP INVESTMENT SPC - LIN YU NO.5 MEDICAL INNOVATION INVESTMENT SP",
+      "shares_allocated": 10600000,
+      "pct_of_offer_shares": 8.48,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.88,
+  "top25_placees_pct_of_offer_shares": 75.6,
+  "notes": "No cornerstone investor section appears in the document; the lock-up table covers controlling shareholders, not cornerstones. Reallocation of 12,500,000 shares from Placing to Public Offer occurred, though claw-back is stated as No; top1/top25 use the total Offer Shares column."
+}

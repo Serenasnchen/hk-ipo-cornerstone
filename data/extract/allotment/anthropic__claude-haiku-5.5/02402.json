@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 60.0,
+  "offer_shares_total": 17628000,
+  "hk_public_offer_subscription_multiple": 0.29,
+  "international_offer_subscription_multiple": 1.84,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 114,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Astonish Investment",
+      "shares_allocated": 3866650,
+      "pct_of_offer_shares": 21.93,
+      "pct_of_total_issued_shares_after": 3.29,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-07-11",
+      "source_page": 13
+    },
+    {
+      "name": "Harvest",
+      "shares_allocated": 2593750,
+      "pct_of_offer_shares": 14.71,
+      "pct_of_total_issued_shares_after": 2.21,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-07-11",
+      "source_page": 13
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 36.65,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 21.93,
+  "top25_placees_pct_of_offer_shares": 110.1,
+  "notes": "Reallocation moved unsubscribed HK public offer shares to the International Offering, so no clawback to HK is recorded. Top 25 placee percentage exceeds 100% because the placee table counts over-allocated shares; existing minority shareholder allocations are not disclosed."
+}

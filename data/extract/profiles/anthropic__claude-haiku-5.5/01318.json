@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CPE Investment XV Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states no ultimate beneficial owner of any limited or general partner holds 30% or more; the chapter also states all Cornerstone Investors are independent of the Group.",
+      "investment_amount_text": "US$35 million",
+      "evidence": "CPE Investment is a BVI business company wholly owned by CPE Global Opportunities Fund II, L.P.; its general partner is CPE GOF GP Limited, owned via CPE Management International Limited.",
+      "source_page": 319
+    },
+    {
+      "name": "Loyal Valley Capital (LVC)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lijun Lin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states LVC is independent of the Group and not an existing Shareholder or close associate.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "LVC is a private equity firm that mainly focuses on new consumer, healthcare and advanced manufacturing. LVC is ultimately controlled by Lijun Lin.",
+      "source_page": 319
+    },
+    {
+      "name": "Seraphim Advantage Inc.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Dr. Jun Wang",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent of the Group and not an existing Shareholder or close associate.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Seraphim Advantage Inc. is a wholly-owned subsidiary of Advantage China Consumer Fund (ACCF Capital), owned 90% by JW New Energy Limited, wholly owned by Dr. Jun Wang, an experienced PE investor.",
+      "source_page": 319
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent of the Group and not an existing Shareholder or close associate.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "IvyRock is a Hong Kong discretionary investment manager of commingled funds and institutional separate managed accounts, pursuing long-term capital appreciation by investing in listed securities.",
+      "source_page": 320
+    },
+    {
+      "name": "Brilliant Partners Fund LP and China Core Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "General partner of Brilliant Partners Fund LP is ultimately controlled by an individual described as an Independent Third Party; chapter states investor is independent of the Group.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Brilliant Partners Fund LP is a pooled investment fund with many external investors, a Cayman limited partnership established in 2013. China Core Fund is a Cayman pooled investment fund established in 2017.",
+      "source_page": 320
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by GBA Homeland Limited, which is wholly owned by Greater Bay Area Homeland Investments Limited (GBAHIL), jointly owned by several institutions each holding under 15%. Chapter states investor is independent of the Group.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "GBAHIL's business encompasses investment holding and the establishment or management of private equity funds, focusing on technological innovation and the Greater Bay Area.",
+      "source_page": 320
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Classifications for Mega Prime (private equity, based on GBAHIL's described business) and Brilliant Partners/China Core Fund (unclear, no stated strategy type) are judgement-based. Domiciles for LVC and Seraphim are not stated in the chapter. The related_to_issuer value of false for each investor reflects the chapter's blanket independence statement. Brilliant Partners and China Core Fund are listed together in one row and are recorded as one entry. Amounts are USD amounts from the table at the low-end offer price of HK$26.30. The table at the mid-point and high-end prices gives different share numbers but the same USD subscription amounts."
+}

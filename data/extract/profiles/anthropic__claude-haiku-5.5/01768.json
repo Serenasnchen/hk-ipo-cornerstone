@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors and their beneficial owners are Independent Third Parties; no business relationship with the issuer is described.",
+      "investment_amount_text": "US$45.0 million",
+      "evidence": "Huang River Investment Limited is wholly owned by Tencent Holdings Limited, a company listed on the Stock Exchange. Tencent is principally engaged in ... in the PRC.",
+      "source_page": 339
+    },
+    {
+      "name": "Taibai Investments Pte. Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Temasek Holdings (Private) Limited",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no business relationship with the issuer is described.",
+      "investment_amount_text": "US$45.0 million",
+      "evidence": "Taibai Investments Pte. Ltd. is an indirect wholly owned subsidiary of Temasek Holdings (Private) Limited. Temasek is a global investment company headquartered in Singapore.",
+      "source_page": 339
+    },
+    {
+      "name": "Investment management subsidiaries of BlackRock, Inc. (BlackRock Funds)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "BlackRock, Inc.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no business relationship with the issuer is described.",
+      "investment_amount_text": "US$35.0 million",
+      "evidence": "Investment management subsidiaries of BlackRock, Inc. have discretionary investment management power over multiple funds, including several absolute return and alpha master funds; BlackRock is listed on the NYSE.",
+      "source_page": 339
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited (for Fidelity funds)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fidelity International",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no business relationship with the issuer is described.",
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "FIL Investment acts as fiduciary and agent for Fidelity funds advised or sub-advised by FIL Investment Management (Hong Kong) Limited and its related group known as Fidelity International.",
+      "source_page": 340
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no business relationship with the issuer is described.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Incorporated in Hong Kong in 2010; holds Type 1, 4 and 9 SFC licenses; held 55% by Bosera Asset Management Co., Ltd. and 45% by China Merchants Fund Management Co., Limited.",
+      "source_page": 340
+    },
+    {
+      "name": "E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Ltd. (collectively E Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no business relationship with the issuer is described.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "E Fund Management Co., Ltd. is a leading comprehensive asset management company in the PRC and a QDII; E Fund HK is a wholly-owned subsidiary of E Fund Management.",
+      "source_page": 340
+    },
+    {
+      "name": "Springs Capital (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Zhao Jun (founder and ultimate beneficial owner)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no business relationship with the issuer is described.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Springs Capital (Hong Kong) Limited is primarily engaged in asset management; acts as investment manager with discretionary investment power for two funds (Springs Funds).",
+      "source_page": 341
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no business relationship with the issuer is described.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Taikang Life Insurance Co., Ltd, a company incorporated in PRC, is a wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate.",
+      "source_page": 341
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor names are as written in the chapter; several are not full legal names (e.g., BlackRock and FIL Investment are described by subsidiary groups and fund lists). Tencent's domicile is inferred from the chapter's statement that it is principally engaged in the PRC; the chapter does not state its place of incorporation. Temasek is not described as state-owned in the chapter; it is classified as sovereign based on its description as a Singapore investment company, which is an inference. BlackRock's vehicles include both long-only and absolute-return/alpha funds, so asset_manager_long_only is a best fit. Subscription amounts are the USD amounts stated in the placing table (computed at the low-end price), and the chapter gives the total as US$195.0 million. Tencent's classification as a strategic industry corporate is inferred from its corporate status; the chapter does not state a business relationship with the issuer."
+}

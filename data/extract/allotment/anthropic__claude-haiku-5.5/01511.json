@@ -1,0 +1,89 @@
+{
+  "offer_price_hkd": 60.3,
+  "offer_shares_total": 14461200,
+  "hk_public_offer_subscription_multiple": 6777.29,
+  "international_offer_subscription_multiple": 5.66,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 87,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Xiongan Autonomous Driving Limited",
+      "shares_allocated": 3710000,
+      "pct_of_offer_shares": 25.65,
+      "pct_of_total_issued_shares_after": 2.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "CYGG Holding Limited",
+      "shares_allocated": 129700,
+      "pct_of_offer_shares": 0.9,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Starwin International A LPF",
+      "shares_allocated": 492500,
+      "pct_of_offer_shares": 3.41,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.96,
+  "waiver_allottees": [
+    {
+      "name": "Starwin International",
+      "shares_allocated": 492500,
+      "pct_of_offer_shares": 3.41,
+      "relationship": "Connected client and a cornerstone investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "New Harvest Wealth Securities Company Limited",
+      "shares_allocated": 829150,
+      "pct_of_offer_shares": 5.73,
+      "relationship": "Connected client and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 31350,
+      "pct_of_offer_shares": 0.22,
+      "relationship": "Connected client and a close associate of existing Shareholders as a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 1700,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client and a close associate of existing Shareholders as a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 1700,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client and a close associate of existing Shareholders as a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 25.65,
+  "top25_placees_pct_of_offer_shares": 76.55,
+  "notes": "Cornerstone pct_of_total_issued_shares_after uses the column for total issued Shares (all classes) after the Global Offering. Offer size adjustment option not exercised; the reallocation moved 2,169,150 shares to the Hong Kong public offering."
+}

@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "OAKTREE CAPITAL MANAGEMENT, L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Brookfield Corporation (indirect economic interest above 30%)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party with no existing shareholder or close associate relationship.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Oaktree is a global investment management firm managing strategies in credit, private equity, real assets and listed equities; it is the investment manager of Oaktree Emerging Markets Equity Fund, L.P.",
+      "source_page": 213
+    },
+    {
+      "name": "Alphahill Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Alphahill Capital is an Independent Third Party.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Alphahill Capital, on a discretionary basis, acting for and on behalf of Alphahill Future Fund, Alphahill Capital China Focus Fund, Manifold Master Fund and York House Investment I Limited... principal business is asset management.",
+      "source_page": 213
+    },
+    {
+      "name": "HARVEST GLOBAL INVESTMENTS LIMITED",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd (HFM); HFM owned 40% by China Credit Trust, 30% by Lixin Investment and 30% by DWS Investments Singapore",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes as discretionary investment manager for funds and mandate accounts; chapter states each such fund is an independent third party.",
+      "investment_amount_text": "US$8 million",
+      "evidence": "HGI is licensed by the SFC for asset management... HGI will subscribe for the Offer Shares as cornerstone investor in its capacity as the discretionary investment manager for and on behalf of certain funds and mandate accounts.",
+      "source_page": 213
+    },
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Wu Shangzhi (ultimately holds 20.2%; no holder of 30% or more)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states no shareholder holds 30% or more and that it is an Independent Third Party; BVI company managed by CDH Investments.",
+      "investment_amount_text": "US$7 million",
+      "evidence": "CDH Investments invests across the alternative asset classes in private equity, venture and growth, private credit, public equities and real estate. CDH Global is an investment vehicle focusing on next-generation technology.",
+      "source_page": 214
+    },
+    {
+      "name": "E Fund Management Co., Ltd / E FUND MANAGEMENT (HONG KONG) CO., LIMITED",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states E Fund Management shareholders (Guangdong Finance Trust, GF Securities, Infore Group, He Jianfeng) are independent third parties; Guangdong Finance Trust is ultimately owned by Guangdong provincial government.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "E Fund Management is a QDII approved by the relevant PRC authority... a fund manager managing assets on behalf of its underlying clients on a discretionary basis.",
+      "source_page": 214
+    },
+    {
+      "name": "Eurus Holdings SPC (acting for OAAM Diversified Opportunities IV S.P.)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "ORIX Corporation (controlling shareholder of Carnelian Hime Holding Limited)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter does not state a relationship with the issuer; ORIX-related entities manage the fund.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Eurus Holdings SPC, acting for and on behalf of OAAM Diversified Opportunities IV S.P., ... a segregated portfolio company registered as a mutual fund with the Cayman Islands Monetary Authority.",
+      "source_page": 215
+    },
+    {
+      "name": "LBC HK Opportunity Fund Limited (Lake Bleu)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Bin LI (李彬), ultimate beneficial owner of manager Lake Bleu Capital (Hong Kong) Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Bin LI is an Independent Third Party and no holder has 30% or more interest.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "LBC HK Opportunity Fund Limited... is a long-bias fund that primarily invests in publicly traded equities across various sectors, including healthcare, as well as other industries in Hong Kong market.",
+      "source_page": 215
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company (Dream'ee JuneBeast Fund sub-fund)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Lan Kun (蘭坤), who wholly owns the investment manager Dream'ee (Hong Kong) Capital Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Mr. Lan Kun is an Independent Third Party.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Dream'ee HK Fund... is a private open-ended fund company incorporated in Hong Kong in August 2025... primarily engaged in cornerstone investment.",
+      "source_page": 215
+    },
+    {
+      "name": "Factorial Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Barun Agarwal (wholly owns Factorial Management Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Barun Agarwal is an Independent Third Party.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Factorial Master Fund is managed by Factorial Management Limited in its capacity as the investment manager on a discretionary basis. FML is licensed by the SFC for asset management (Type 9).",
+      "source_page": 216
+    },
+    {
+      "name": "Oasis Investments II Master Fund Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Seth Fischer (controls Oasis Management Company Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Seth Fischer is an Independent Third Party and no investor holds 30% or more beneficial interest.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Oasis Investments II Master Fund Limited is an exempted company established in the Cayman Islands and a fund managed by Oasis Management Company Limited on a discretionary basis.",
+      "source_page": 216
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts are the US$ totals in the low-end (HK$77.00) table; the chapter also gives mid-point and high-end allocations. Investor types for Oaktree, Eurus, Dream'ee, FMF and Oasis are other_or_unclear because the chapter does not state a fund style. The Harvest ultimate parent is not a single controller. The independence statement applies to all investors collectively."
+}

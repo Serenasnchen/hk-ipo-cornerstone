@@ -1,0 +1,216 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hefei Jianhui Zhanxin Cornerstone Investment Company Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Hefei Municipal People's Government (Hefei SASAC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.72 million (mid-point; US$10.45m-US$11.00m across price range)",
+      "evidence": "Wholly owned by Jianhui Fund, whose GP Hefei Jiantou Capital Management is actually controlled by Hefei SASAC",
+      "source_page": 221
+    },
+    {
+      "name": "Hong Kong Xinyao Investment Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Hefei SASAC",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$9.75 million (mid-point; US$9.50m-US$10.00m across price range)",
+      "evidence": "Wholly-owned subsidiary of Hefei Innovation VC, which is controlled by Hefei SASAC and engaged in venture capital investment in hard technology",
+      "source_page": 221
+    },
+    {
+      "name": "Nexchip Semiconductor Hong Kong Corporation Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Hefei SASAC",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Group does not have direct business relationship with Nexchip",
+      "investment_amount_text": "US$7.80 million (mid-point; US$7.60m-US$8.00m across price range)",
+      "evidence": "Subsidiary of Nexchip, a leading 12-inch wafer foundry service provider; controlling shareholder Hefei Construction Investment under Hefei SASAC",
+      "source_page": 221
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$19.50 million (mid-point; US$19.00m-US$20.00m across price range)",
+      "evidence": "Discretionary investment advisor or investment manager for JPMorgan China A share funds; AUM over USD173 billion",
+      "source_page": 222
+    },
+    {
+      "name": "Victory Giant Technology Holdings (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Chen Tao",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Victory Giant Technology is a customer; Company supplies it with PCB direct imaging equipment",
+      "investment_amount_text": "US$19.50 million (mid-point; US$19.00m-US$20.00m across price range)",
+      "evidence": "Substantial shareholder of Victory Giant Technology, a leading PCB manufacturer in the PRC and a customer of the Company",
+      "source_page": 222
+    },
+    {
+      "name": "CPE Chestnut Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$17.55 million (mid-point; US$17.10m-US$18.00m across price range)",
+      "evidence": "Subsidiary of CPE Global Opportunities Fund II, L.P., focusing on investments in companies with high growth potential across China",
+      "source_page": 222
+    },
+    {
+      "name": "Lion Global Investors Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Oversea-Chinese Banking Corporation Limited",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$17.55 million (mid-point; US$17.10m-US$18.00m across price range)",
+      "evidence": "One of the leading asset management companies in Singapore; invests as investment manager for LionGlobal funds and Great Eastern mandates",
+      "source_page": 223
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of CICCHKS; holds shares via OTC swaps for Greenwoods private funds",
+      "investment_amount_text": "US$11.70 million (mid-point; US$11.40m-US$12.00m across price range)",
+      "evidence": "CICC FT will hold Offer Shares on non-discretionary basis to hedge OTC swaps for private funds managed by Shanghai Greenwoods",
+      "source_page": 223
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$11.70 million (mid-point; US$11.40m-US$12.00m across price range)",
+      "evidence": "Cayman investment manager of HHLRA Funds; manages capital for global institutions including foundations, endowments and pensions",
+      "source_page": 225
+    },
+    {
+      "name": "Huadeng Victorious Way Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.24 million (mid-point; US$9.97m-US$10.50m across price range)",
+      "evidence": "BVI company; it and affiliates have a profound background in the semiconductor industry and investment",
+      "source_page": 225
+    },
+    {
+      "name": "Montage Hong Kong Holdings Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Montage Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Montage Technology is a business partner of the Company's customers; no direct business relationship",
+      "investment_amount_text": "US$9.75 million (mid-point; US$9.50m-US$10.00m across price range)",
+      "evidence": "Overseas investment arm of Montage Technology, a globally leading fabless IC design company",
+      "source_page": 225
+    },
+    {
+      "name": "HK Yonglian Investment Development Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Everrising Holdings Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$9.75 million (mid-point; US$9.50m-US$10.00m across price range)",
+      "evidence": "Owned by Everrising Holdings, a diversified enterprise group with industrial manufacturing as core business",
+      "source_page": 225
+    },
+    {
+      "name": "Monterey Park Finance Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhen Ding Technology Holding Limited",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate; Zhen Ding is a customer buying PCB direct imaging and lithography equipment",
+      "investment_amount_text": "US$9.27 million (mid-point; US$9.03m-US$9.51m across price range)",
+      "evidence": "Wholly-owned investment platform of Zhen Ding, a Taiwan-listed PCB manufacturer and customer of the Company",
+      "source_page": 226
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder",
+      "investment_amount_text": "US$6.82 million (mid-point; US$6.65m-US$7.00m across price range)",
+      "evidence": "Participates as discretionary investment advisor or investment manager for certain funds; owned by Bosera AM and China Merchants Fund",
+      "source_page": 226
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder",
+      "investment_amount_text": "US$6.82 million (mid-point; US$6.65m-US$7.00m across price range)",
+      "evidence": "Manages investment funds and discretionary accounts; subscribes as investment manager for CUAM Flexible Strategy Fund SP",
+      "source_page": 226
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited and Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder",
+      "investment_amount_text": "US$6.82 million (mid-point; US$6.65m-US$7.00m across price range)",
+      "evidence": "Fund management companies subscribing on discretionary basis for managed funds, incl. CSRC-registered open-ended public funds",
+      "source_page": 227
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.82 million (mid-point; US$6.65m-US$7.00m across price range)",
+      "evidence": "Subscribe as discretionary investment managers of certain funds; GF Fund Management AUM exceeded RMB2 trillion",
+      "source_page": 227
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tongfu Microelectronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Tongfu is a customer; Company supplies direct-writing lithography equipment",
+      "investment_amount_text": "US$4.87 million (mid-point; US$4.75m-US$5.00m across price range)",
+      "evidence": "Wholly owned subsidiary of Tongfu, an IC packaging and testing provider and customer of the Company",
+      "source_page": 228
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sungrow Power Supply Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Downstream customer within the industry chain but no direct business relationship with the Group",
+      "investment_amount_text": "US$4.87 million (mid-point; US$4.75m-US$5.00m across price range)",
+      "evidence": "Subsidiary of Sungrow Power, renewable energy equipment maker; downstream customers within the Company's industry chain",
+      "source_page": 228
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts vary with offer price (USD 196.63m low to 206.98m high in total); mid-point figures given. Monterey Park, Bosera International, China Universal (HK), Fullgoal HK and Fullgoal Fund are existing Shareholders or their close associates. HHLR classified as hedge fund though chapter only describes it as an investment manager of Cayman funds. Yonglian classified as strategic corporate though its link to the issuer's value chain is not stated. CICC FT economic interest passes to Greenwoods private funds via TRS. JPMAMAPL domicile set to parent (US); investor itself is HK-incorporated."
+}

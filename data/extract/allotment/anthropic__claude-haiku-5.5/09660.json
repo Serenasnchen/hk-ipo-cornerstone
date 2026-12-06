@@ -1,0 +1,152 @@
+{
+  "offer_price_hkd": 3.99,
+  "offer_shares_total": 1355106600,
+  "hk_public_offer_subscription_multiple": 33.83,
+  "international_offer_subscription_multiple": 13.81,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 163,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Alisoft China Holding Limited",
+      "shares_allocated": 97326000,
+      "pct_of_offer_shares": 7.18,
+      "pct_of_total_issued_shares_after": 0.75,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-23",
+      "source_page": 5
+    },
+    {
+      "name": "Baidu (Hong Kong) Limited",
+      "shares_allocated": 97326000,
+      "pct_of_offer_shares": 7.18,
+      "pct_of_total_issued_shares_after": 0.75,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-23",
+      "source_page": 5
+    },
+    {
+      "name": "PARTICIPATIONS 1",
+      "shares_allocated": 19266600,
+      "pct_of_offer_shares": 1.42,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-23",
+      "source_page": 5
+    },
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Ning Bo Yong Ning Gao Xin SP)",
+      "shares_allocated": 213805200,
+      "pct_of_offer_shares": 15.78,
+      "pct_of_total_issued_shares_after": 1.64,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-04-23",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.56,
+  "waiver_allottees": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Ning Bo Yong Ning Gao Xin SP)",
+      "shares_allocated": 213805200,
+      "pct_of_offer_shares": 15.78,
+      "relationship": "A Cornerstone Investor and an existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "HCEP Management Limited",
+      "shares_allocated": 8210400,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A close associate of HSG Venture V Holdco I, Ltd. and HSG Growth VI Holdco E, Ltd., existing Shareholders.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Baillie Gifford Overseas Limited",
+      "shares_allocated": 507000000,
+      "pct_of_offer_shares": 37.41,
+      "relationship": "A close associate of Scottish Mortgage Investment Trust plc, an existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 4926600,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "A close associate of CloudAlpha Master Fund, an existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Huangpu River Capital SPC",
+      "shares_allocated": 1642200,
+      "pct_of_offer_shares": 0.12,
+      "relationship": "An existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (“CSI Capital”)",
+      "shares_allocated": 2494800,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "A close associate of Pluto Connection Limited, an Existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "shares_allocated": 1642200,
+      "pct_of_offer_shares": 0.12,
+      "relationship": "A close associate of Hel Ved Turbo Investment V, an existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Blackstone Aqua Master Sub-Fund, a sub-fund of Blackstone Global Master Fund ICAV",
+      "shares_allocated": 8210400,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "An existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Glory Assets Allocation II, L.P.",
+      "shares_allocated": 492600,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "An existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (“CSI Capital”)",
+      "shares_allocated": 2494800,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "A connected client of CLSA Limited (“CLSA”). CSI Capital is a member of the same group of companies as CLSA.",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited (“HSBC AM”)",
+      "shares_allocated": 19521000,
+      "pct_of_offer_shares": 1.44,
+      "relationship": "A connected client of The Hongkong and Shanghai Banking Corporation Limited (“HSBC”). HSBC AM is a fellow subsidiary of HSBC.",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 37.41,
+  "top25_placees_pct_of_offer_shares": 78.35,
+  "notes": "Cornerstone lock-up dates are from the page 10 table (April 23, 2025, six months from listing); the page 5 cornerstone table gives no lock-up date. Placee concentration percentages are taken from the '% of total Offer Shares' column assuming no Over-allotment Option exercise."
+}

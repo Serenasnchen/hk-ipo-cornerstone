@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jianxin Medical",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Taizhou Medical New and High-tech Industrial Development Zone (indirect, via Taizhou Huayin and Taizhou Medical High-tech; chapter does not name a controlling person)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Taizhou Jianxin, an existing Shareholder; under common control with Rongjianda (existing Shareholder) and Taizhou Huacheng; close associate of each; core connected person",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Jianxin Medical is wholly owned by Taizhou Jianxin, an existing Shareholder. Taizhou Jianxin is a PE fund focusing on great health industry, managed by Taizhou Huaxin, owned partly by a development zone finance bureau-owned entity",
+      "source_page": 457
+    },
+    {
+      "name": "Huadong Investment",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huadong Medicine (Shenzhen Stock Exchange, stock code 000963)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Under common control with Zhongmei Huadong, a substantial Shareholder of the Company (sole shareholder is Huadong Medicine); close associate of Zhongmei Huadong; core connected person",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Huadong Investment ... focusing on equity investment in life sciences and healthcare sectors. It is a wholly-owned subsidiary of Huadong Medicine, a leading PRC pharmaceutical company listed on Shenzhen Stock Exchange",
+      "source_page": 458
+    },
+    {
+      "name": "Beevest Capital",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "KUANG, CHIEN-HONG (鄺建鴻)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party with no business relationship with the Group; acquainted through a biotech forum in January 2022",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Beevest Capital Limited is an investment holding company incorporated in the British Virgin Islands, wholly owned by Mr. KUANG, Chien-Hong. Each of Beevest Capital and Mr. KUANG is an Independent Third Party",
+      "source_page": 458
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Jianxin Medical classified as local government/SOE platform based on ownership chain (Taizhou Jianxin is described as a PE fund; private equity could also fit). Ultimate controlling person of Jianxin Medical is not explicitly stated. Beevest Capital domicile is the BVI (incorporation); the residence of Mr. Kuang is not stated. Lock-up stated as six months from Listing Date."
+}

@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Shenzhen Fenda Technology Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing supplier of the Company through previous business cooperation; chapter also describes it as an Independent Third Party.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Fenda Tech started with research and development and manufacturing of loudspeakers... We became acquainted with each of Fenda Tech, Shengde Group and Evere Sports through previous business cooperations as they are our existing suppliers.",
+      "source_page": 280
+    },
+    {
+      "name": "Fuqing Shengde Calorie Investment Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Weng Chen (翁琛)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of Fujian Shengde Investment Group Co., Ltd.; group is an existing supplier of the Company. Ultimate beneficial owner described as an Independent Third Party.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Shengde Group is an integrated industry supply chain company focusing on yoga sports equipment... Shengde Group is ultimately beneficially owned by Weng Chen. ... existing suppliers.",
+      "source_page": 281
+    },
+    {
+      "name": "Xiamen Evere Sports Goods Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Lin Han Sung (林汉松)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing supplier of the Company through previous business cooperation; sole shareholder is Mr. Lin Han Sung, described as an Independent Third Party.",
+      "investment_amount_text": "RMB20.00 million",
+      "evidence": "Xiamen Evere Sports ... is principally engaged in the OEM and ODM as well as sale of sports equipments... The founder and the sole shareholder of Evere Sports is Mr. Lin Han Sung. ... existing suppliers.",
+      "source_page": 281
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Lock-up is 12 months for Shengde and Evere Sports but 6 months for Fenda Tech (exception stated on page 274); lockup_months reflects the general 12-month period. Investors are described as Independent Third Parties yet are existing suppliers, so related_to_issuer is marked true per the supplier criterion. Subscription amounts are shown in mixed currencies (US$ and RMB) and total about HK$76.54 million."
+}

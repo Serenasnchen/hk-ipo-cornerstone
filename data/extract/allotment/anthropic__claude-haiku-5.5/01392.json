@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 7.2,
+  "offer_shares_total": 85162500,
+  "hk_public_offer_subscription_multiple": 7181.21,
+  "international_offer_subscription_multiple": 4.81,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 137,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 11.85,
+  "top25_placees_pct_of_offer_shares": 62.96,
+  "notes": "No cornerstone investor section appears in the document. Lock-up tables cover controlling and other existing shareholders, not cornerstones; controlling shareholders' first six-month lock-up ends 21 December 2026 and the second on 21 June 2027. Clawback shown as N/A with 0 shares reallocated, so set to false."
+}

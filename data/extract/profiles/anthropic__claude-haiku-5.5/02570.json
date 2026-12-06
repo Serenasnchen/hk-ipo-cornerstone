@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiujiang Economic Development Zone Dingchuang Equity Investment Center (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiujiang State-owned Assets Supervision and Administration Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; company became acquainted through its business network; no board representation and not a substantial shareholder after listing.",
+      "investment_amount_text": "RMB300 million (approximately HK$324.8 million)",
+      "evidence": "Jiujiang Dingchuang is a PRC private equity fund managed by Dinghui Hongying, indirectly held 55% by Jiujiang State-owned Investment Holding Group, wholly owned by Jiujiang SASAC; two limited partners are local guidance funds.",
+      "source_page": 416
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type is inferred from the chapter's ownership description: the fund is principally engaged in private equity investment but is controlled by Jiujiang state-owned entities, so it is classified as a local government/SOE platform per the instructions (classify by ultimate state ownership). Share counts and percentages at the low, mid and high end are as stated in the chapter; only one cornerstone investor appears in this chapter."
+}

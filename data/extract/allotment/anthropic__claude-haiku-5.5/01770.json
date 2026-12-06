@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 78.64,
+  "offer_shares_total": 5118600,
+  "hk_public_offer_subscription_multiple": 1067.54,
+  "international_offer_subscription_multiple": 3.69,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 52,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Qu Shengjun",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 4.968,
+      "relationship": "Close associate of existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Asset Management",
+      "shares_allocated": 1300,
+      "pct_of_offer_shares": 0.025,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "JA Investment SPC",
+      "shares_allocated": 381450,
+      "pct_of_offer_shares": 7.452,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "SSIF AM Portfolio",
+      "shares_allocated": 1300,
+      "pct_of_offer_shares": 0.025,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 23.6,
+  "top25_placees_pct_of_offer_shares": 88.5,
+  "notes": "The announcement contains no cornerstone investor section; the lock-up tables cover controlling and existing shareholders only. Reallocation is N/A and the HK final allocation equals the initial 511,900 shares, so clawback is treated as not triggered."
+}

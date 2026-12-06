@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Liugong Machinery Hongkong Co., Limited (柳工機械香港有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Guangxi Liugong Machinery Co., Ltd. (Shenzhen Stock Exchange stock code 000528)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly-owned subsidiary of Guangxi Liugong Machinery Co., Ltd., a construction machinery company; the chapter states the investor is an Independent Third Party of the issuer, but does not describe any business link to the issuer.",
+      "investment_amount_text": "RMB100.00 million (approximately HK$109.00 million); RMB100,000 thousand in the allocation tables",
+      "evidence": "Liugong Machinery is a company incorporated in Hong Kong ... mainly engaged in exportation and sales of Liugong brand's engineering, earthwork, pavement, agricultural equipment and industrial vehicles. It is a wholly-owned subsidiary of Guangxi Liugong Machinery Co., Ltd.",
+      "source_page": 311
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter describes the investor as an Independent Third Party, yet it is an operating subsidiary of a construction machinery group, which is in the same general industrial-machinery space as the issuer's industry; related_to_issuer is left null because the chapter does not state the issuer's industry or any value-chain link. Investor type is classified as strategic_industry_corporate based on the operating business described. The investor's business relationship with the issuer is not stated in the excerpt. Investment amount is quoted as stated in the chapter."
+}

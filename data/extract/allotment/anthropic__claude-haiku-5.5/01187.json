@@ -1,0 +1,278 @@
+{
+  "offer_price_hkd": 39.33,
+  "offer_shares_total": 27000000,
+  "hk_public_offer_subscription_multiple": 399.08,
+  "international_offer_subscription_multiple": 3.4,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 129,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Lens Technology (HK) Co. Limited",
+      "shares_allocated": 1990900,
+      "pct_of_offer_shares": 7.37,
+      "pct_of_total_issued_shares_after": 0.84,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "Changsha Yufeng Technology Co., Ltd.",
+      "shares_allocated": 1390700,
+      "pct_of_offer_shares": 5.15,
+      "pct_of_total_issued_shares_after": 0.59,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "Vision Capital Management Co., Ltd.",
+      "shares_allocated": 1296000,
+      "pct_of_offer_shares": 4.8,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "shares_allocated": 995400,
+      "pct_of_offer_shares": 3.69,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "FR M CONSULTING CO., LTD",
+      "shares_allocated": 597200,
+      "pct_of_offer_shares": 2.21,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "HongKong HQD Industry Limited",
+      "shares_allocated": 497700,
+      "pct_of_offer_shares": 1.84,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "shares_allocated": 398100,
+      "pct_of_offer_shares": 1.47,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "Sinohealth Technology Holdings Limited",
+      "shares_allocated": 398100,
+      "pct_of_offer_shares": 1.47,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "ODI TRUST LIMITED",
+      "shares_allocated": 199000,
+      "pct_of_offer_shares": 0.74,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "Huang Xuelin",
+      "shares_allocated": 995400,
+      "pct_of_offer_shares": 3.69,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "Dai Jun'an",
+      "shares_allocated": 497700,
+      "pct_of_offer_shares": 1.84,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    },
+    {
+      "name": "Lu Qinchao",
+      "shares_allocated": 398100,
+      "pct_of_offer_shares": 1.47,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-05",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 35.76,
+  "waiver_allottees": [
+    {
+      "name": "Vision Capital Management Co., Ltd.",
+      "shares_allocated": 1296000,
+      "pct_of_offer_shares": 4.8,
+      "relationship": "An Existing Minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Lens Technology (HK) Co. Limited",
+      "shares_allocated": 1951000,
+      "pct_of_offer_shares": 7.23,
+      "relationship": "A Cornerstone Investor disclosed in the Prospectus",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "FR M CONSULTING CO., LTD",
+      "shares_allocated": 199000,
+      "pct_of_offer_shares": 0.74,
+      "relationship": "A Cornerstone Investor disclosed in the Prospectus",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HongKong HQD Industry Limited",
+      "shares_allocated": 497700,
+      "pct_of_offer_shares": 1.84,
+      "relationship": "A Cornerstone Investor disclosed in the Prospectus",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "shares_allocated": 318500,
+      "pct_of_offer_shares": 1.18,
+      "relationship": "A Cornerstone Investor disclosed in the Prospectus",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "ODI TRUST LIMITED",
+      "shares_allocated": 152500,
+      "pct_of_offer_shares": 0.56,
+      "relationship": "A Cornerstone Investor disclosed in the Prospectus",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huang Xuelin",
+      "shares_allocated": 975000,
+      "pct_of_offer_shares": 3.61,
+      "relationship": "A Cornerstone Investor disclosed in the Prospectus",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Dai Jun'an",
+      "shares_allocated": 488000,
+      "pct_of_offer_shares": 1.81,
+      "relationship": "A Cornerstone Investor disclosed in the Prospectus",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Lu Qinchao",
+      "shares_allocated": 97500,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "A Cornerstone Investor disclosed in the Prospectus",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 119000,
+      "pct_of_offer_shares": 0.44,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 995400,
+      "pct_of_offer_shares": 3.69,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 199000,
+      "pct_of_offer_shares": 0.74,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 187500,
+      "pct_of_offer_shares": 0.69,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 210500,
+      "pct_of_offer_shares": 0.78,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Shanxi Securities International Asset Management Limited",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Valuable Investment Limited",
+      "shares_allocated": 59500,
+      "pct_of_offer_shares": 0.22,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.6,
+  "top25_placees_pct_of_offer_shares": 74.12,
+  "notes": "All cornerstone lock-ups end on 2026-11-05 per page 10. The waiver/consent table (pages 7-8) lists cornerstones' additional placee allocations, which differ from their cornerstone allocations; the 35.76% cornerstone total refers to the cornerstone table only."
+}

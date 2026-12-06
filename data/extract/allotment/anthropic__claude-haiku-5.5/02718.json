@@ -1,0 +1,161 @@
+{
+  "offer_price_hkd": 141.0,
+  "offer_shares_total": 7219000,
+  "hk_public_offer_subscription_multiple": 4452.86,
+  "international_offer_subscription_multiple": 13.93,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 117,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 386160,
+      "pct_of_offer_shares": 5.3,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-30",
+      "source_page": 6
+    },
+    {
+      "name": "Ms. Minfang Guo (郭敏芳)",
+      "shares_allocated": 1103320,
+      "pct_of_offer_shares": 15.3,
+      "pct_of_total_issued_shares_after": 0.8,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-30",
+      "source_page": 6
+    },
+    {
+      "name": "Treasure-stone Investment Group Limited",
+      "shares_allocated": 551640,
+      "pct_of_offer_shares": 7.6,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-30",
+      "source_page": 6
+    },
+    {
+      "name": "Ms. Lina Bao (包莉娜)",
+      "shares_allocated": 551640,
+      "pct_of_offer_shares": 7.6,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-30",
+      "source_page": 6
+    },
+    {
+      "name": "Hundreds Capital",
+      "shares_allocated": 275800,
+      "pct_of_offer_shares": 3.8,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-30",
+      "source_page": 6
+    },
+    {
+      "name": "GFH Financial Group B.S.C.",
+      "shares_allocated": 275800,
+      "pct_of_offer_shares": 3.8,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-30",
+      "source_page": 6
+    },
+    {
+      "name": "QuantumPharm Limited",
+      "shares_allocated": 110320,
+      "pct_of_offer_shares": 1.5,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-30",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 45.1,
+  "waiver_allottees": [
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 386160,
+      "pct_of_offer_shares": 5.3,
+      "relationship": "A close associate of an existing shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Hundreds Capital",
+      "shares_allocated": 275800,
+      "pct_of_offer_shares": 3.8,
+      "relationship": "A Participating Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Ms. Minfang Guo (郭敏芳)",
+      "shares_allocated": 1103280,
+      "pct_of_offer_shares": 15.3,
+      "relationship": "Cornerstone Investor.",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Treasure-stone Investment Group Limited",
+      "shares_allocated": 165480,
+      "pct_of_offer_shares": 2.3,
+      "relationship": "Cornerstone Investor.",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 41360,
+      "pct_of_offer_shares": 0.6,
+      "relationship": "Close Associate of Existing Minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Oakwise Value Fund SPC – Greater China High Yield SP",
+      "shares_allocated": 19280,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "Close Associate of Existing Minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 161000,
+      "pct_of_offer_shares": 2.23,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China AMC HK",
+      "shares_allocated": 1360,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 5480,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 30.55,
+  "top25_placees_pct_of_offer_shares": 101.48,
+  "notes": "Top 25 figure (101.48%) is as stated in the placee concentration table and exceeds 100%; Ms. Minfang Guo's placee allocation (1,103,280) differs slightly from her cornerstone allocation (1,103,320). All cornerstone shares share the same lock-up end date of July 30, 2026."
+}

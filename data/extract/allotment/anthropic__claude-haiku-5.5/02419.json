@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 36.95,
+  "offer_shares_total": 26912000,
+  "hk_public_offer_subscription_multiple": 1.88,
+  "international_offer_subscription_multiple": 1.13,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 124,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Xiushan County Xinzhiyuan Market Management Co., Ltd.",
+      "shares_allocated": 4223500,
+      "pct_of_offer_shares": 15.69,
+      "pct_of_total_issued_shares_after": 1.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-05",
+      "source_page": 3
+    },
+    {
+      "name": "Guiyang Agricultural Investment Development Co., Ltd.",
+      "shares_allocated": 4220500,
+      "pct_of_offer_shares": 15.68,
+      "pct_of_total_issued_shares_after": 1.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-05",
+      "source_page": 3
+    },
+    {
+      "name": "Quxian Huixing Industrial Investment Co., Ltd.",
+      "shares_allocated": 2109900,
+      "pct_of_offer_shares": 7.84,
+      "pct_of_total_issued_shares_after": 0.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-05",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.22,
+  "waiver_allottees": [
+    {
+      "name": "Galaxy Jinhui Security Asset Management Corporation Limited",
+      "shares_allocated": 1043200,
+      "pct_of_offer_shares": 3.88,
+      "relationship": "Connected client of China Galaxy International Securities (Hong Kong) Co., Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.69,
+  "top25_placees_pct_of_offer_shares": 89.96,
+  "notes": "Cornerstone lock-up dates of 5 June 2024 are from the cornerstone lock-up table on page 7. Galaxy Jinhui's allotment is held for an independent third party under a Stock Exchange consent; its percentage of total issued share capital (0.27%) is taken from the Others section."
+}

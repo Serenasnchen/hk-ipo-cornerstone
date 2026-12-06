@@ -1,0 +1,172 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Transsion International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Zhu Zhao Jiang (ultimate controller of Shenzhen Transsion Holdings Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "An affiliate of Transsion International Limited is an existing customer of the Group.",
+      "investment_amount_text": "USD25,000,000",
+      "evidence": "Wholly owned by Shenzhen Tecno Technology, owned by Shenzhen Transsion (listed STAR Market), which is primarily engaged in design, R&D, production and sale of smartphones. Affiliate is an existing customer.",
+      "source_page": 304
+    },
+    {
+      "name": "YuFeng",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Xu Hongliang (ultimate beneficial owner; no other holder of 30% or more)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party.",
+      "investment_amount_text": "USD10,000,000",
+      "evidence": "YuFeng Financial Group Limited, a comprehensive financial services platform established in Hong Kong in 2017, focuses on asset management in global primary and secondary markets.",
+      "source_page": 304
+    },
+    {
+      "name": "YuFeng Project 1 Limited Partnership Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Lam Fu Ming (67%) and YuFeng (33%) via YuFeng GP1 Limited; managed by YuFeng Capital Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; subscribes through YuFeng.",
+      "investment_amount_text": "USD10,000,000",
+      "evidence": "YuFeng LPF is an investment fund established in Hong Kong and managed by YuFeng Capital Limited on a discretionary basis.",
+      "source_page": 304
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing minority Shareholder (CAMC, a 2025 A Share placee); connected client of CLSA Limited, an Overall Coordinator. Subscribes as discretionary manager of managed accounts (one with 53.5% held by Zhenjiang SASAC, one with natural person Mr. Chen Shi).",
+      "investment_amount_text": "HKD150,000,000",
+      "evidence": "CITIC AM HK is a wholly-owned subsidiary of CITIC Securities International, itself wholly owned by CITIC Securities Company Limited, listed in Shanghai and Hong Kong. International asset management platform of CITIC Securities.",
+      "source_page": 304
+    },
+    {
+      "name": "Admiralty Harbour Growth Opportunities SPC SP1",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "TCL Technology Group Corporation (holds 78%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "The parent company of the investment manager of AHGO SPC is an existing customer of the Group; TCL Technology Group Corporation is an existing customer.",
+      "investment_amount_text": "USD12,750,000",
+      "evidence": "AHGO SPC is a segregated portfolio principally engaged in investment holding, managed on a discretionary basis by Admiralty Harbour Capital Limited, a subsidiary of TCL Technology Group Corporation.",
+      "source_page": 305
+    },
+    {
+      "name": "Lenovo Group Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing customer of the Group.",
+      "investment_amount_text": "USD10,000,000",
+      "evidence": "Lenovo is a US$83 billion revenue global technology powerhouse, listed on the Hong Kong Stock Exchange (992.HK), with devices, infrastructure and software and services businesses. Lenovo is an existing customer.",
+      "source_page": 305
+    },
+    {
+      "name": "Lens Technology (HK) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ms. Chau Kwan Fei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party.",
+      "investment_amount_text": "USD10,000,000",
+      "evidence": "Primarily focuses on trade; holds approximately 53.13% of Lens Technology Co., Ltd. (6613.HK and 300433.SZ). Wholly owned by Ms. Chau Kwan Fei.",
+      "source_page": 306
+    },
+    {
+      "name": "Ingenic Semiconductor (HongKong) Group Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ingenic Semiconductor Co., Ltd. (listed on ChiNext 300223.SZ and HKEX 3223.HK)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Ingenic; no relationship with issuer stated.",
+      "investment_amount_text": "USD10,000,000",
+      "evidence": "Wholly-owned subsidiary of Ingenic, a globally leading provider of memory, computing and analog chips.",
+      "source_page": 306
+    },
+    {
+      "name": "Ju Yuen (Hong Kong) International Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Lin Zuwu (59%) and Mr. Lin Henglong (31%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party holding company.",
+      "investment_amount_text": "USD10,000,000",
+      "evidence": "Principally engaged in trading of household electrical appliances and serves as an overseas investment platform. Owned by Mr. Lin Zuwu (59%) and Mr. Lin Henglong (31%), each an Independent Third Party.",
+      "source_page": 306
+    },
+    {
+      "name": "Colorful Technology Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Wan Shan",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "An affiliate of Colorful Technology is an existing customer of the Group.",
+      "investment_amount_text": "HKD75,000,000",
+      "evidence": "Principally engages in trading and distribution of computer peripherals and PC hardware components; wholly owned by Mr. Wan Shan. An affiliate is an existing customer.",
+      "source_page": 306
+    },
+    {
+      "name": "HOSIN Global (HK) Electronics Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "HOSIN Global Electronics Co, Ltd (ultimate beneficial owner Mr. Wu Yisheng holds approx. 36.68% voting rights)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of HOSIN; no relationship with issuer stated.",
+      "investment_amount_text": "HKD56,000,000",
+      "evidence": "Wholly-owned subsidiary of HOSIN Global Electronics; primarily engaged in overseas procurement, sales and trading of memory chips and module products.",
+      "source_page": 306
+    },
+    {
+      "name": "Huadeng Tech Bright Investment Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; no single shareholder holds 30% or more.",
+      "investment_amount_text": "USD5,000,000",
+      "evidence": "Incorporated in the British Virgin Islands; Huadeng Technology and its affiliates have a profound background in the semiconductor industry and investment.",
+      "source_page": 307
+    },
+    {
+      "name": "Wind Sabre Fund SPC",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Tsang On Yip Patrick (wholly owns Wind Sabre Capital Limited and Well Smart Developments Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; may obtain external prime broker financing.",
+      "investment_amount_text": "USD5,000,000",
+      "evidence": "Acts for Wind Sabre Opportunities Fund SP, holding securities on a discretionary basis for clients; managed by Wind Sabre Capital Limited, licensed for Type 9 asset management in Hong Kong.",
+      "source_page": 307
+    },
+    {
+      "name": "CQTech Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; owned 35% by GZ Smart Sensor and 33.33% by Wuhan Donghu L.P.",
+      "investment_amount_text": "USD5,000,000",
+      "evidence": "Hong Kong company focused on integrated circuit sector, specializing in growth-stage and M&A-driven investments as well as industrial operations.",
+      "source_page": 307
+    },
+    {
+      "name": "SDMC Technology (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen SDMC Technology Co., Ltd. (stock code 00901.HK; largest shareholder Mr. Li Bo)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "The parent company of SDMC HK is an existing customer of the Group.",
+      "investment_amount_text": "HKD20,000,000",
+      "evidence": "Wholly-owned subsidiary of Shenzhen SDMC Technology Co., Ltd., a global leading AI Home overall solution provider. The parent company is an existing customer of the Group.",
+      "source_page": 308
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "YuFeng and YuFeng Project 1 Limited Partnership Fund are listed as separate rows in the table with separate USD10,000,000 amounts, so they are recorded separately. CITIC AM HK invests as discretionary manager of managed accounts; one account is 53.5% held by Zhenjiang SASAC, the other is held by natural person Mr. Chen Shi, so the investor type is not reclassified. Investor types for Huadeng, Wind Sabre, AHGO SPC and Lenovo domicile/type are unclear from the chapter. Related-party status for Transsion, AHGO, Colorful, SDMC and Lenovo reflects that an affiliate or parent of the investor is an existing customer. Lenovo's place of incorporation is not stated."
+}

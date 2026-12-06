@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 5.6,
+  "offer_shares_total": 78947500,
+  "hk_public_offer_subscription_multiple": 12.2,
+  "international_offer_subscription_multiple": 2.8,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 174,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HK Baijiada",
+      "shares_allocated": 8928500,
+      "pct_of_offer_shares": 11.31,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-07-15",
+      "source_page": 9
+    },
+    {
+      "name": "Nantong Douson",
+      "shares_allocated": 8928500,
+      "pct_of_offer_shares": 11.31,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-07-15",
+      "source_page": 9
+    },
+    {
+      "name": "Mr. Yip",
+      "shares_allocated": 8928500,
+      "pct_of_offer_shares": 11.31,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-07-15",
+      "source_page": 9
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 33.93,
+  "waiver_allottees": [
+    {
+      "name": "GF Fund Management CO LTD – GuangFa Great China Investment Discretionary Account No.2",
+      "shares_allocated": 73500,
+      "pct_of_offer_shares": 0.09,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage Limited, a distributor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "GF Fund Management CO LTD – GF Global Technology Selective Fund",
+      "shares_allocated": 2181000,
+      "pct_of_offer_shares": 2.76,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage Limited, a distributor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "GF Fund Management CO LTD – GuangFa Great China Investment Discretionary Account No.1",
+      "shares_allocated": 128500,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage Limited, a distributor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "GF Fund Management CO LTD – GuangFa Great China Investment Discretionary Account No.5",
+      "shares_allocated": 84000,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage Limited, a distributor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "GF Fund Management CO LTD – GuangFa Global Selective Equities",
+      "shares_allocated": 1733000,
+      "pct_of_offer_shares": 2.2,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage Limited, a distributor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Mr. Su Meisong",
+      "shares_allocated": 2250000,
+      "pct_of_offer_shares": 2.85,
+      "relationship": "Existing minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.31,
+  "top25_placees_pct_of_offer_shares": 98.78,
+  "notes": "Cornerstone lock-up dates are from the lock-up table (single date July 15, 2023). The top 1/25 placee figures are the 'total Offer Shares, no over-allotment' column of the International Offering concentration table; the top 25 figure is as printed and appears high."
+}

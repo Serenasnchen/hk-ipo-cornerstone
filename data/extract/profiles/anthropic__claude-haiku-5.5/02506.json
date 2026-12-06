@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Star Group Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "China Merchants China Direct Investments Limited (HKEX: 00133)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Tianzheng Investment, an existing shareholder of the Company (acquainted through the Pre-IPO Investments).",
+      "investment_amount_text": "US$3.60 million",
+      "evidence": "Star Group is principally engaged in equity investment. It is wholly owned by CMCDI, which is principally engaged in equity investments in the PRC. Star Group is a close associate of Tianzheng Investment.",
+      "source_page": 394
+    },
+    {
+      "name": "Honour Goal Investments Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Mao Zhenhua",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter.",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Zhongchengxin Investment is engaged in industry investments and asset management, participated in more than 20 equity investment projects, and is ultimately controlled by Mr. Mao Zhenhua, an Independent Third Party.",
+      "source_page": 394
+    },
+    {
+      "name": "Guangdong-Macao In-Depth Cooperation Zone in Hengqin Industrial Investment Fund (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of the Guangdong-Macao In-Depth Cooperation Zone in Hengqin",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter's general statement; subscribes through a QDII asset manager (GF Securities Asset Management (Guangdong)).",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Held as to 99.9999% by the Finance Bureau of the Guangdong-Macao In-Depth Cooperation Zone in Hengqin as limited partner; managed by CICC Capital as general partner.",
+      "source_page": 395
+    },
+    {
+      "name": "Xunyi Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the State Council of the People's Government of Hefei City",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter's general statement.",
+      "investment_amount_text": "US$7.97 million",
+      "evidence": "Xunyi Limited is wholly owned by Hefei Xunyi VC, whose GP Hefei Industrial Investment is ultimately wholly owned by the Hefei SASAC; Hefei Industrial Investment manages RMB40.00 billion AUM.",
+      "source_page": 395
+    },
+    {
+      "name": "Costone China Growth Capital I L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. ZHANG Wei",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter's general statement; ownership is complex and involves several Independent Third Party holders.",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Costone China Growth is a private equity fund principally engaged in equity investments in listed companies in the technology and healthcare sectors; its ultimate controller is Mr. ZHANG Wei.",
+      "source_page": 396
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Star Group's classification as private equity is based on its 'equity investment' description; its parent CMCDI's state ownership is not stated. Honour Goal's investor type is inferred from its investment and asset management business. Per-investor amounts are given in USD only; no HK$ figure is stated per investor. Costone's ultimate parent is given as Mr. Zhang Wei per the chapter's control statements, though its ownership is split among several holders."
+}

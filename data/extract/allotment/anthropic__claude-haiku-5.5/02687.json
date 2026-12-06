@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 67.5,
+  "offer_shares_total": 6666700,
+  "hk_public_offer_subscription_multiple": 4813.4,
+  "international_offer_subscription_multiple": 2.33,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 77,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 22.22,
+  "top25_placees_pct_of_offer_shares": 89.29,
+  "notes": "No cornerstone section appears in the document. Claw-back is shown as N/A and the final Hong Kong offer equals the initial 666,700 shares, so it is read as not triggered. Placee concentration percentages are of total Offer Shares, assuming no over-allotment exercise."
+}

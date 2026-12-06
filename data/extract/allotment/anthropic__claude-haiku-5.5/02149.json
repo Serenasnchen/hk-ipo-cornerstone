@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 27.47,
+  "offer_shares_total": 15000000,
+  "hk_public_offer_subscription_multiple": 1.34,
+  "international_offer_subscription_multiple": 1.36,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 110,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Jing Yufei",
+      "shares_allocated": 557000,
+      "pct_of_offer_shares": 3.71,
+      "relationship": "Close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CICC FINANCIAL TRADING LIMITED",
+      "shares_allocated": 2260000,
+      "pct_of_offer_shares": 15.07,
+      "relationship": "Connected client of the Sponsor and Overall Coordinator, and non-SFC authorised fund",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.07,
+  "top25_placees_pct_of_offer_shares": 89.94,
+  "notes": "No cornerstone investor section appears in the announcement, so has_cornerstone_investors is set to false. The over-allotment option was not exercised and no offer size adjustment was made."
+}

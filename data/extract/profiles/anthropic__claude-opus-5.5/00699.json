@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jun Sheng SP",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Beijing Financial Holdings Group Limited (State-owned Assets Supervision and Administration Commission of Beijing Municipal People's Government)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$42.1 million",
+      "evidence": "General partner of Jing Quan Jun Sheng ultimately controlled by Beijing Financial Holdings, indirectly wholly owned by Beijing SASAC; largest LP 30% owned by Hainan Free Trade Port Fund",
+      "source_page": 372
+    },
+    {
+      "name": "Ningbo Xinzhi Industrial Investment Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Ningbo Gaoxin Technology Industry Development District Management Committee (Ningbo Yongjiang Science and Technology Innovation Zone Management Committee)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Established in Ningbo National Hi-Tech Zone, ultimately controlled and wholly owned by Ningbo Gaoxin Technology Industry Development District Management Committee",
+      "source_page": 372
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jump Trading Group",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Part of Jump Trading Group, one of the largest global financial trading groups, headquartered in Chicago",
+      "source_page": 372
+    },
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Wholly owned by Eastern Bell Capital Fund II; GP Eastern Bell Capital II is a leading investor focusing on early and growth stage investments",
+      "source_page": 373
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Shares held via GF Securities AM (QDII), a connected client of Overall Coordinator GF Securities HK; not a relationship with the issuer",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Business scope is issuance of wealth management products and investment and management of entrusted assets for investors",
+      "source_page": 373
+    },
+    {
+      "name": "Vandi Investments Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Construction Bank Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Investment holding company indirectly wholly-owned by CCB International (Holdings) Limited, subsidiary of China Construction Bank Corporation",
+      "source_page": 374
+    },
+    {
+      "name": "Fidelidade – Companhia de Seguros, S.A.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Fosun International Limited",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Leading insurance group in Portugal with dominant position in life and non-life insurance; subsidiary of Fosun; proprietary investment",
+      "source_page": 374
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "JSC has mixed state ownership: GP controlled by Beijing SASAC via Beijing Financial Holdings; largest LP partly owned by Hainan Provincial Department of Finance. Jump Trading entity is Singapore-incorporated but group headquartered in Chicago. Eastern Bell Capital II has an individual (Yan Li) holding over 30% but no ultimate controller stated. Fidelidade is Portuguese, parent Fosun is HK-listed."
+}

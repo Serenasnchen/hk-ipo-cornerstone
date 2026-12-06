@@ -1,0 +1,172 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "BioNTech SE",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Collaboration partner with the Company (see Business section).",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "BioNTech SE is an international company headquartered in Germany... BioNTech has established a broad set of relationships with multiple global and specialized pharmaceutical collaborators, including our Company.",
+      "source_page": 521
+    },
+    {
+      "name": "LAV Star Opportunities Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Dr. SHI Yi",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by LAV Fund VI Opportunities, L.P., a close associate of existing shareholder LAV USD; takes instructions from LAV USD.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "LAV Star Opportunities Limited is wholly-owned by LAV Fund VI Opportunities, L.P. ... LAV USD Group ... invested in over one hundred portfolios covering the biomedical and healthcare industry.",
+      "source_page": 521
+    },
+    {
+      "name": "Lake Bleu Prime Healthcare Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Lake Bleu Capital (Hong Kong) Limited; described as Independent Third Party.",
+      "investment_amount_text": "US$3.2 million",
+      "evidence": "Lake Bleu Prime is a long-bias fund that primarily invests in publicly traded equities across various sectors, including healthcare... managed by Lake Bleu Capital (Hong Kong) Limited.",
+      "source_page": 522
+    },
+    {
+      "name": "Lake Bleu Innovation Healthcare Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Lake Bleu Capital (Hong Kong) Limited; described as Independent Third Party.",
+      "investment_amount_text": "US$1.8 million",
+      "evidence": "Lake Bleu Innovation is a long-bias fund that primarily invests in publicly traded equities across various sectors, including healthcare... managed by Lake Bleu Capital (Hong Kong) Limited.",
+      "source_page": 522
+    },
+    {
+      "name": "TruMed Healthcare Master Fund, ABS Direct Equity Fund LLC Asia Series 11 and TruMed Health Innovation Fund LP (together TruMed)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Ting Wang",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Ting Wang is ultimate beneficial owner of the general partner/manager; described as Independent Third Party.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "TruMed Healthcare Master Fund ... is a healthcare focused pooled investment fund whose general partner is TruMed Investment Management Limited. Ms. Ting Wang is the ultimate beneficial owner.",
+      "source_page": 512
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Shareholders include Guotai Junan Securities, Shenwan Hongyuan Securities, Bank of Montreal and Shandong Financial Asset Management; no single controller stated.",
+      "investment_amount_text": "US$4.8 million",
+      "evidence": "Fullgoal Fund is a fund management company established in China in April 1999... Fullgoal Fund is a QDII approved by the relevant PRC authority.",
+      "source_page": 513
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Fullgoal Fund Management Co., Ltd.; holds Type 1, 4 and 9 SFC licences.",
+      "investment_amount_text": "US$5.2 million",
+      "evidence": "Fullgoal HK is a wholly owned subsidiary of Fullgoal Fund Management Co., Ltd. Fullgoal HK has Type 1 (Dealing in Securities), Type 4 and Type 9 licenses issued by the SFC.",
+      "source_page": 513
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Shareholders include Guangdong Finance Trust, GF Securities and Infore Holding; GF Securities is in the same group and is a connected client of GF Securities. Investing on discretionary basis for clients.",
+      "investment_amount_text": "US$7.4 million",
+      "evidence": "E Fund Management Co., Ltd. is a leading comprehensive asset management company in the PRC... E Fund Management is a QDII approved by the relevant PRC authority.",
+      "source_page": 513
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "E Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of E Fund Management Co., Ltd.",
+      "investment_amount_text": "US$0.6 million",
+      "evidence": "E Fund HK is a wholly-owned subsidiary of E Fund Management. E Fund HK is licensed for Type 1, Type 4 and Type 9 regulated activities by the SFC.",
+      "source_page": 514
+    },
+    {
+      "name": "China Universal Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Owned by Orient Securities (35.412%), Shanghai Jingjujin (24.656%), Shanghai United (19.966%) and CES Finance (19.966%); Shanghai United ultimately controlled by Shanghai Municipal Publicity Department; CES controlled by SASAC.",
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "CUAM is principally engaged in the business of fund and asset management... CUAM is a QDII approved by the relevant PRC authority.",
+      "source_page": 514
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "XIAO Jian",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Harbourview Investment Pte. Ltd. (Singapore); XIAO Jian is ultimate beneficial owner and an Independent Third Party.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Harbourview Investment pursues a long-short investment strategy in managing the assets of Panjing Fund... XIAO Jian, an Independent Third Party, is the ultimate beneficial owner.",
+      "source_page": 516
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by MY.Alpha Management HK Advisors Limited, a hedge fund manager in Hong Kong; over 100 underlying investors, none above 10%.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "MY Asian is a fund established in the Cayman Islands, which is managed by MY.Alpha Management HK Advisors Limited, a hedge fund manager having a Type 4 license and a Type 9 license with the SFC.",
+      "source_page": 516
+    },
+    {
+      "name": "Emerging Markets Healthcare Partners LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Samuel D. Isaly",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager Exome Asset Management LLC; Samuel D. Isaly is ultimate beneficial owner.",
+      "investment_amount_text": "US$2.5 million",
+      "evidence": "Emerging Markets Healthcare Partners LLC is a Delaware, U.S., incorporated hedge fund... Samuel D. Isaly is the ultimate beneficial owner of Exome Asset GP LLC and Exome Asset Management LLC.",
+      "source_page": 517
+    },
+    {
+      "name": "Worldwide Healthcare Partners LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Samuel D. Isaly",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager Exome Asset Management LLC; Samuel D. Isaly is ultimate beneficial owner.",
+      "investment_amount_text": "US$1.5 million",
+      "evidence": "Worldwide Healthcare Partners LLC is a Delaware, U.S., incorporated hedge fund. Exome Asset Management LLC is the investment manager of WWHCP.",
+      "source_page": 517
+    },
+    {
+      "name": "Suzhou Suchuang Biomedical Health Venture Capital Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Suzhou Municipality",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Treated as close associate of CSVC, an existing shareholder; ultimately controlled by Finance Bureau of Suzhou Municipality via Suzhou National Development Venture.",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "Suzhou Suchuang is held as to 0.2% by its general partner, Suzhou National Development... Suzhou National Development Venture is ultimately controlled by the Finance Bureau of Suzhou Municipality.",
+      "source_page": 517
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Table lists 15 cornerstone investors; TruMed combined as one entry per chapter. Some domiciles and types (TruMed, Panjing Fund, MY Asian, Lake Bleu funds) are inferred from manager location or strategy where fund domicile is not explicitly stated. LAV Star ultimate parent Dr. SHI Yi domicile not stated. Investment amounts are the US$ figures at the low-end table; HK$ amounts not separately listed per investor."
+}

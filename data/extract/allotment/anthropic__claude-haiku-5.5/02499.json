@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 14.28,
+  "offer_shares_total": 12136000,
+  "hk_public_offer_subscription_multiple": 7.8,
+  "international_offer_subscription_multiple": 1.37,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 122,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "LIUGONG MACHINERY HONGKONG CO., LIMITED",
+      "shares_allocated": 7633200,
+      "pct_of_offer_shares": 62.9,
+      "pct_of_total_issued_shares_after": 2.19,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-10",
+      "source_page": 10
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 62.9,
+  "top25_placees_pct_of_offer_shares": 89.82,
+  "notes": "No cornerstone total row is stated; the cornerstone lock-up is six months from listing per page 13 and shown as May 10, 2024 on page 15. The document does not mention any Stock Exchange waiver or consent allottees, so that list is empty."
+}

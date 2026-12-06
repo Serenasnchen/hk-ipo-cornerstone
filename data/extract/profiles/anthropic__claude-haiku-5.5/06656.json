@@ -1,0 +1,238 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Aranda Investments Pte. Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Temasek Holdings (Private) Limited",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Indirect wholly owned subsidiary of Temasek. Chapter states each cornerstone investor is an Independent Third Party.",
+      "investment_amount_text": "US$33 million",
+      "evidence": "Aranda Investments Pte. Ltd. is an indirect wholly owned subsidiary of Temasek Holdings (Private) Limited, a global investment company headquartered in Singapore.",
+      "source_page": 217
+    },
+    {
+      "name": "Shanghai Lujiazui (Group) Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Shanghai Pudong New Area State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Economic interest held via OTC swaps with Guotai Junan Investments (Hong Kong) Limited (GTINV); GTINV holds legal title. Chapter states the Ultimate Client is an independent third party.",
+      "investment_amount_text": "US$28.89 million",
+      "evidence": "The Ultimate Client was founded in Shanghai in 1990... it is a large state-owned enterprise... wholly owned by Shanghai Pudong New Area State-owned Assets Supervision and Administration Commission.",
+      "source_page": 217
+    },
+    {
+      "name": "Goldman Sachs Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "The Goldman Sachs Group, Inc.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as discretionary investment manager for managed accounts and funds; no single ultimate beneficial owner holds 30% or more.",
+      "investment_amount_text": "US$21 million",
+      "evidence": "GSAM, in its capacity as a discretionary investment manager, has agreed to acquire and hold the Shares for and on behalf of its managed account clients and funds.",
+      "source_page": 218
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Part of the Hillhouse Group; investment manager of Cayman limited partnership funds. Chapter does not state the group's headquarters location.",
+      "investment_amount_text": "US$14 million",
+      "evidence": "HHLRA... acts as the investment manager of investment funds... HHLRA manages capital for global institutions... HHLRA is entering the cornerstone investment agreement... on behalf of the HHLRA Funds.",
+      "source_page": 218
+    },
+    {
+      "name": "Hillhouse Investment Management, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Part of the Hillhouse Group; investment manager of Cayman limited partnership funds spanning private equity including buyout, venture capital and growth strategies.",
+      "investment_amount_text": "US$7 million",
+      "evidence": "HIM... offers a range of investment strategies that span public equity, private equity (including buyout, venture capital and growth strategies) and real assets.",
+      "source_page": 218
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Investment advisor for UBS China equity funds and Eskom Pension and Provident Fund. No single ultimate beneficial owner holds 30% or more.",
+      "investment_amount_text": "US$21 million",
+      "evidence": "UBS AM Singapore... has entered into the cornerstone investment agreement... on behalf of the following fund(s)... UBS (Lux) Equity Fund and others, including Eskom Pension and Provident Fund.",
+      "source_page": 218
+    },
+    {
+      "name": "AXA Investment Managers UK Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "BNP Paribas SA",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of BNPP Asset Management Holding; BNP Paribas Securities (Asia) Limited acts as delegated investment manager for BNP Paribas clean energy and environmental funds.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "AXA IM... has entered into a cornerstone agreement... on behalf of (i) BNP Paribas Clean Energy Solutions Fund and (ii) BNP Paribas Europe Environmental Solutions Fund.",
+      "source_page": 219
+    },
+    {
+      "name": "CPE Energy Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Global Opportunities Fund II, L.P.",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Subsidiary of CPE GOF II, a Cayman limited partnership; ultimate owners are natural persons and limited partners, none holding 30% or more.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "CPE Energy Investment Limited... is a subsidiary of CPE Global Opportunities Fund II, L.P., an exempted limited partnership formed under the laws of the Cayman Islands.",
+      "source_page": 219
+    },
+    {
+      "name": "Lazurite Hime L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "ORIX Corporation",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Cayman private fund; general partner Akoya Hime Investment Limited controlled by ORIX Corporation; managed by ORIX Asia Asset Management Limited.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Its controlling shareholder is ORIX Corporation... ORIX Asia Asset Management Limited ('OAAM') acts as the investment manager on a discretionary basis of Lazurite Hime, L.P.",
+      "source_page": 219
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Subsidiary of Barings LLC, which is a subsidiary of MassMutual. Invests for Barings Hong Kong China Fund, an SFC authorized fund.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Barings in its capacity as the investment manager for and on behalf of certain fund(s)... The fund... is Barings International Umbrella Fund - Barings Hong Kong China Fund, a SFC authorized fund.",
+      "source_page": 220
+    },
+    {
+      "name": "Charoen Pokphand Robot Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Owned 50% each by Ms. Cheng Cheung Ling and Mr. Tse Eric S Y, who are substantial shareholder and executive director of Sino Biopharmaceutical Limited (1177). Chapter does not link this to the issuer.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Charoen Pokphand Robot Limited is an investment holding company incorporated in Hong Kong... ultimately owned as to 50% by Ms. Cheng Cheung Ling and 50% by Mr. Tse Eric S Y.",
+      "source_page": 220
+    },
+    {
+      "name": "CPIC Investment Management (H.K.) Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of CPIC Group; acts as discretionary manager for CPIC Life Hong Kong and CPIC SV Equity Opportunities Fund SP.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "CPIC IMHK is a wholly-owned subsidiary of China Pacific Insurance (Group) Co., Ltd... The subscription... will be made by CPIC IMHK... for both CPIC Life Hong Kong and the SP.",
+      "source_page": 220
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Fullgoal Fund Management Co., Ltd. Shown as a separate row in the allocation table.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Established in 2012 in Hong Kong, Fullgoal Asset Management (HK) Limited ('Fullgoal HK') is a wholly owned subsidiary of Fullgoal Fund Management Co., Ltd.",
+      "source_page": 221
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Shareholders include Guotai Haitong Securities, Shenwan Hongyuan Securities, Bank of Montreal and Shandong Financial Asset Management. Funds are open-ended publicly raised CSRC-registered funds.",
+      "investment_amount_text": "US$7 million",
+      "evidence": "Fullgoal Fund is a fund management company established in China in April 1999... The relevant funds... are open-ended publicly raised securities investment funds registered with the CSRC.",
+      "source_page": 221
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Private fund manager investing as investment manager of Greenwoods Value Income Fund; Mr. Jiang Jinzhi is chairman and ultimate beneficial owner.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Mr. Jiang Jinzhi is the Chairman and an ultimate beneficial owner of HK Greenwoods... the subscription... will be made... as the investment manager of Greenwoods Value Income Fund.",
+      "source_page": 221
+    },
+    {
+      "name": "Huadeng Technology Space Ventures Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "BVI company; affiliates have background in semiconductor industry and investment. No shareholder holds 30% or more.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Huadeng Technology and its affiliates have a profound background in the semiconductor industry and investment. There is no shareholder holding 30% or more of the shareholding interests.",
+      "source_page": 221
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of ICBC; subscribes as investment manager of wealth management products under discretionary management.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "ICBC Wealth Management Co., Ltd. ... is a wholly-owned subsidiary of Industrial and Commercial Bank of China Limited... will be made by ICBC Wealth... as the investment manager of certain wealth management products.",
+      "source_page": 221
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Investment advisor or manager on a discretionary basis for up to six funds or managed accounts, described as Independent Third Parties.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Perseverance Asset Management acts as the investment advisor or investment manager on a discretionary basis of no more than six investment funds and/or separated managed accounts.",
+      "source_page": 222
+    },
+    {
+      "name": "Scene Cloud Global Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Lam Lai Ming",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "BVI investment holding company managed by Orchid Asia V Group Management, Limited, a private equity group focused on PRC and Asia. Mr. Li Gabriel is a director of Trip.com Group Limited (unrelated to issuer per chapter).",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Scene Cloud... is managed by Orchid Asia V Group Management, Limited... Orchid Asia is a private equity group with an investment focus on the PRC and Asia.",
+      "source_page": 222
+    },
+    {
+      "name": "Tropical Terrain Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Controlled subsidiary of Boyu Capital Opportunities Master Fund, managed by Boyu Capital Management (Singapore) Pte. Ltd.; Boyu Group LLC ultimately controlled by Mr. Xiaomeng Tong.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Tropical Terrain Limited is... a controlled subsidiary of Boyu Capital Opportunities Master Fund... Boyu is 100% indirectly owned by Boyu Group, LLC, which is ultimately controlled by Mr. Xiaomeng Tong.",
+      "source_page": 222
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei WU",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Licensed for Type 9 activity; procures 3W Global Fund and 3W Rivus Fund to subscribe. Funds aim to maximize absolute return.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "3W Global Fund and 3W Rivus Fund pursue to maximize absolute return and seek long-term capital growth... 3W Fund is wholly owned by Mr. Weiwei WU, an Independent Third Party.",
+      "source_page": 223
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor order follows the chapter narrative; Fullgoal HK and Fullgoal Fund are separate rows in the allocation table. Shanghai Lujiazui invests economically via OTC swaps with GTINV, which holds legal title. Related_to_issuer set false based on the chapter's blanket statement that all cornerstone investors are independent third parties. Several investor types (Lazurite Hime, Greenwoods, Huadeng, Perseverance) are unclear from the text. Some domiciles unknown or inferred from incorporation location."
+}

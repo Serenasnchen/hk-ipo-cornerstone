@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hubei Shunjie Investment (Hong Kong) Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Qichun County People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through the Group's business network",
+      "investment_amount_text": "RMB40,000,000",
+      "evidence": "Wholly-owned subsidiary of Hubei Shunjie Tourism, indirectly wholly-owned by State-owned Assets Operation Centre of Qichun County, directly under Qichun County People's Government",
+      "source_page": 322
+    },
+    {
+      "name": "Hong Kong Xinghuang Holdings Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Huanggang Municipal People's Government State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through the Group's business network",
+      "investment_amount_text": "RMB30,000,000",
+      "evidence": "Wholly-owned subsidiary of State-owned Assets Management Co., Ltd. of Huanggang City, wholly-owned by Huanggang Municipal SASAC",
+      "source_page": 323
+    },
+    {
+      "name": "Hong Kong Yunxing Technology Trade Management Co., Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acquainted through the Group's business network",
+      "investment_amount_text": "RMB10,000,000",
+      "evidence": "Principally engaged in management consulting, investment and trading; wholly-owned by Hubei Xingfulong Technology, owned by Gongwang Wine (67%) and Hualing Wogou (33%)",
+      "source_page": 323
+    }
+  ],
+  "lockup_months": 36,
+  "notes": "Lock-up periods differ by investor: Shunjie Investment 5 years (60 months), Xinghuang Holdings and Yunxing Technology 3 years (36 months); 36 reported as the predominant value. Subscription amounts stated in RMB. Yunxing Technology has a dispersed ownership chain (ultimately individuals incl. Xu Tiantian, Wu Dongliang, etc.) with no single stated ultimate controller. Restriction section misspells Yunxing as 'Yuxing'."
+}

@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 3.61,
+  "offer_shares_total": 38640000,
+  "hk_public_offer_subscription_multiple": 5677.83,
+  "international_offer_subscription_multiple": 6.95,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 133,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Geely Group Limited",
+      "shares_allocated": 10374000,
+      "pct_of_offer_shares": 26.85,
+      "relationship": "Company controlled by Mr. LI Shufu; customer of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Mr. GUI Shengyue",
+      "shares_allocated": 1247000,
+      "pct_of_offer_shares": 3.23,
+      "relationship": "A director and the chief executive officer of a customer of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 26.85,
+  "top25_placees_pct_of_offer_shares": 49.38,
+  "notes": "The document has no cornerstone investor section; the two named allottees are listed under customer/client placees, and the document does not explicitly state a waiver, so they are included in waiver_allottees on that basis. The over-subscription multiples and placee concentration figures are taken as stated."
+}

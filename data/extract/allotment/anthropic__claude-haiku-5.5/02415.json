@@ -1,0 +1,80 @@
+{
+  "offer_price_hkd": 9.1,
+  "offer_shares_total": 66789000,
+  "hk_public_offer_subscription_multiple": 9.85,
+  "international_offer_subscription_multiple": 1.47,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 116,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest High Yield SP",
+      "shares_allocated": 12076750,
+      "pct_of_offer_shares": 18.08,
+      "pct_of_total_issued_shares_after": 1.99,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-10-26",
+      "source_page": 13
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 10351500,
+      "pct_of_offer_shares": 15.5,
+      "pct_of_total_issued_shares_after": 1.7,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-10-26",
+      "source_page": 13
+    },
+    {
+      "name": "Anji Guorong Construction Co., Ltd.",
+      "shares_allocated": 5175750,
+      "pct_of_offer_shares": 7.75,
+      "pct_of_total_issued_shares_after": 0.85,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-10-26",
+      "source_page": 13
+    },
+    {
+      "name": "Anji Jiaotou Industrial Development Co., Ltd.",
+      "shares_allocated": 2587750,
+      "pct_of_offer_shares": 3.87,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-10-26",
+      "source_page": 13
+    },
+    {
+      "name": "Anji Guorong Venture Capital Co., Ltd.",
+      "shares_allocated": 2587750,
+      "pct_of_offer_shares": 3.87,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-10-26",
+      "source_page": 13
+    },
+    {
+      "name": "Anji Qicai Lingfeng Rural Tourism Investment Co., Ltd.",
+      "shares_allocated": 1725250,
+      "pct_of_offer_shares": 2.58,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-10-26",
+      "source_page": 13
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 51.65,
+  "waiver_allottees": [
+    {
+      "name": "Haitong International Asset Management (HK) Limited",
+      "shares_allocated": 75000,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Connected client of Haitong International Securities Company Limited (Joint Bookrunner); wholly owned subsidiary of Haitong",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 18
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.08,
+  "top25_placees_pct_of_offer_shares": 89.5,
+  "notes": "Cornerstone total row shows 51.65% of offer shares, while the summary states 51.66%; the table total is used. Cornerstone lock-up end dates are all October 26, 2023 (six months after listing), and the Anji investors are an Anji subtotal of 14 units (12,076,500 shares) within the total."
+}

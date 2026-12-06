@@ -1,0 +1,89 @@
+{
+  "offer_price_hkd": 4.18,
+  "offer_shares_total": 250940000,
+  "hk_public_offer_subscription_multiple": 12.09,
+  "international_offer_subscription_multiple": 2.22,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Indigo Rainbow Limited",
+      "shares_allocated": 27887000,
+      "pct_of_offer_shares": 11.11,
+      "pct_of_total_issued_shares_after": 1.69,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    },
+    {
+      "name": "Hung Chi-Li / 洪綺勵",
+      "shares_allocated": 24168000,
+      "pct_of_offer_shares": 9.63,
+      "pct_of_total_issued_shares_after": 1.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    },
+    {
+      "name": "Worldwide Logistics Holding HK Limited / 環世物流控股香港有限公司",
+      "shares_allocated": 23921000,
+      "pct_of_offer_shares": 9.53,
+      "pct_of_total_issued_shares_after": 1.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    },
+    {
+      "name": "Metro Shine Group Limited",
+      "shares_allocated": 16732000,
+      "pct_of_offer_shares": 6.67,
+      "pct_of_total_issued_shares_after": 1.01,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    },
+    {
+      "name": "Wang Yi-Fen / 王意分",
+      "shares_allocated": 14873000,
+      "pct_of_offer_shares": 5.93,
+      "pct_of_total_issued_shares_after": 0.9,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    },
+    {
+      "name": "Crane Movement Investment Limited",
+      "shares_allocated": 11154000,
+      "pct_of_offer_shares": 4.44,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 47.32,
+  "waiver_allottees": [
+    {
+      "name": "Crane Movement Investment Limited",
+      "shares_allocated": 11154000,
+      "pct_of_offer_shares": 4.44,
+      "relationship": "Existing shareholder of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Chow I-Chang / 周宜強",
+      "shares_allocated": 2793000,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "Existing shareholder of the Company (through CICHK Investment Limited)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.11,
+  "top25_placees_pct_of_offer_shares": 91.95,
+  "notes": "Cornerstone lock-up end date April 30, 2025 is taken from the lock-up tables on pages 9-10. Customer/supplier allottees on pages 6-7 are under a separate section, not the waiver/consent section, so they are excluded from waiver_allottees."
+}

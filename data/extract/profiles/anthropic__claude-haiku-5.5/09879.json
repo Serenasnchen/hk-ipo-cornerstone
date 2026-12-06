@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Shenyang Xinchang Grain Trade Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shiyue Daotian Group Co., Ltd (HKEX stock code 9676)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Shiyue Daotian, a listed pantry staple food company. Chapter states cornerstone investors are Independent Third Parties.",
+      "investment_amount_text": "US$20.9 million (HK$163.6 million)",
+      "evidence": "Shenyang Xinchang is a wholly-owned subsidiary of Shiyue Daotian Group Co., Ltd... one of the leading pantry staple food companies in China. Primarily engaged in sourcing, processing and sales of pre-packaged rice, grain, bean and dried food products.",
+      "source_page": 471
+    },
+    {
+      "name": "Pioneer Top Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Liu Xing Xu",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Controlling shareholder (about 34.74%) of China XLX Fertiliser Ltd (HKEX 1866), which was one of the issuer's customers during the Track Record Period. Pioneer Top itself is described as an Independent Third Party.",
+      "investment_amount_text": "HK$20.0 million",
+      "evidence": "Pioneer Top is ultimately controlled by Liu Xing Xu, registered in the British Virgin Islands... mainly investing in fertilisers and chemicals. Pioneer Top is a controlling shareholder of China XLX... China XLX was one of our customers.",
+      "source_page": 471
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Prosperity II SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Kan Jun",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Fund whose management shares are held by Harvest Global Investments Ltd (wholly owned by Harvest Fund Management Co., Ltd) and Harvest Global Capital Investments Ltd. UBO is Kan Jun, an Independent Third Party.",
+      "investment_amount_text": "US$20.0 million (HK$156.6 million)",
+      "evidence": "Harvest is a fund launched in November 2023... Cayman Islands segregated portfolio company. HFM is one of the first ten public fund management companies approved to be established within China. UBO Kan Jun is an Independent Third Party.",
+      "source_page": 472
+    },
+    {
+      "name": "Mega Dynamic Group Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. MAK Siu Hang Viola",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Indirectly wholly owned by VMS Holdings Limited, ultimately owned by Ms. MAK Siu Hang Viola. Chapter states cornerstone investors are Independent Third Parties.",
+      "investment_amount_text": "US$10.0 million (HK$78.3 million)",
+      "evidence": "Mega Dynamic is a company indirectly wholly owned by VMS Holdings Limited... VMS Group core business includes private equity, venture capital, real estate, private debt and hedge fund strategies.",
+      "source_page": 472
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Lock-up is 12 months for Shenyang Xinchang and Pioneer Top, and 6 months for Harvest and Mega Dynamic; lockup_months reflects the 6-month period only. Pioneer Top related_to_issuer is set true because of its controlled affiliate China XLX; the chapter describes Pioneer Top itself as an Independent Third Party. Harvest's and Mega Dynamic's domicile and Harvest's strategy are not clearly stated, so classifications are approximate."
+}

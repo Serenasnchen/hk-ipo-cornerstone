@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 2.6,
+  "offer_shares_total": 142857000,
+  "hk_public_offer_subscription_multiple": 15.96,
+  "international_offer_subscription_multiple": 1.29,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 219,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "XIANG SHANG GAMES CO., LTD.",
+      "shares_allocated": 26923000,
+      "pct_of_offer_shares": 18.8,
+      "pct_of_total_issued_shares_after": 3.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-09-25",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 18.8,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 18.85,
+  "top25_placees_pct_of_offer_shares": 75.14,
+  "notes": "Offer shares total is the sum of the HK public offering (42,858,000), international offering (96,681,600) and reserved shares (3,317,400), which equals the initial 142,857,000 before over-allocation. The cornerstone lock-up date is the first six-month expiry shown in the table; the document states no waiver allottees and the controlling shareholder second-period lock-up runs to 25 March 2025."
+}

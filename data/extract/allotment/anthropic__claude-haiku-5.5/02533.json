@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 28.0,
+  "offer_shares_total": 37000000,
+  "hk_public_offer_subscription_multiple": 2.52,
+  "international_offer_subscription_multiple": 1.05,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 112,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Gardex Development Limited",
+      "shares_allocated": 1899200,
+      "pct_of_offer_shares": 5.13,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-02-07",
+      "source_page": 4
+    },
+    {
+      "name": "Joyson Electronic USA LLC",
+      "shares_allocated": 831900,
+      "pct_of_offer_shares": 2.25,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-02-07",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 7.38,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 74.61,
+  "top25_placees_pct_of_offer_shares": 94.98,
+  "notes": "The top 1 placee (Hainan New Century, 27,606,400 shares) is shown in the placee concentration table; the document does not state a waiver or consent for any allottee. Cornerstone lock-up end dates are from the lock-up table on page 7."
+}

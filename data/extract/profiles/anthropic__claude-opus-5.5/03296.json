@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor)",
+      "investment_amount_text": "US$68.00 million",
+      "evidence": "Investment advisor or investment manager for and on behalf of JPMorgan funds; SFC licensed; ultimately wholly owned by JPMorgan Chase & Co.",
+      "source_page": 271
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor)",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Investment manager for and on behalf of UBS (Lux) Equity Fund and other funds; wholly owned by UBS Asset Management AG",
+      "source_page": 271
+    },
+    {
+      "name": "Shanghai Gaoyi Asset Management Partnership (Limited Partnership) and CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Shanghai Gaoyi is an existing minority Shareholder or close associate (Relevant Investor); CICC FT holds shares via OTC swaps for Gaoyi-managed funds",
+      "investment_amount_text": "US$12.20 million",
+      "evidence": "Shanghai Gaoyi is engaged in asset management and investment management with a primary focus on investments in secondary market; holds Private Investment Fund Manager qualification",
+      "source_page": 272
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor); affiliate of Shanghai Gaoyi",
+      "investment_amount_text": "US$7.80 million",
+      "evidence": "Acts as investment advisor or investment manager on a discretionary basis of investment funds; holds CMS License for fund management with MAS",
+      "source_page": 273
+    },
+    {
+      "name": "Cloud Map Holdings Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Lam Lai Ming (Orchid Asia V Group, Limited)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Managed by Orchid Asia, a private equity group with an investment focus on the PRC and Asia",
+      "source_page": 273
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (Relevant Investor)",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 273
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei Wu",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "3W Global Fund and 3W Rivus Fund pursue to maximise absolute return and seek long-term capital growth",
+      "source_page": 274
+    },
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "New China Life Insurance Company Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Investment manager on behalf of New China Life Traditional Insurance Account; ultimate beneficial owner New China Life Insurance Company Ltd.",
+      "source_page": 274
+    },
+    {
+      "name": "Everbright Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Everbright Bank Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wholly-owned subsidiary of China Everbright Bank; offers wealth management products and manages entrusted assets; invests via QDII through GF Asset Management",
+      "source_page": 274
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "SFC Type 9 licensed; discretionary investment manager of commingled funds and institutional separate managed accounts",
+      "source_page": 274
+    },
+    {
+      "name": "Aurora SF (in connection with the Arrangement)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Hefei Municipal People's Government (actual controller of Nexchip)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Ultimate client Nexchip; the Company holds ~6% of Nexchip's A shares (stated not inter-conditional); Nexchip described as Independent Third Party",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Aurora SF Ultimate Client is Nexchip Semiconductor Corporation, a leading pure-play 12-inch foundry",
+      "source_page": 275
+    },
+    {
+      "name": "Kingboard Investments Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Kingboard Holdings Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Subsidiary of KHL, an industrial conglomerate manufacturing laminates, printed circuit boards, chemicals; world's largest copper clad laminate manufacturer",
+      "source_page": 276
+    },
+    {
+      "name": "WILL Semiconductor Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "OmniVision Integrated Circuits Group, Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "OmniVision was a supplier of the Group; the Company subscribed for OmniVision H shares as cornerstone investor",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Engaged in semiconductor design and sales; subsidiary of OmniVision, third-largest digital image sensor provider globally",
+      "source_page": 276
+    },
+    {
+      "name": "Green Better Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Xiaomi Corporation was a customer of the Group during the Track Record Period",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wholly-owned subsidiary of Xiaomi Corporation, engaged in smartphones, IoT and smart EVs; Xiaomi was a customer of our Group",
+      "source_page": 276
+    },
+    {
+      "name": "Hongxing International Technology Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Victory Giant Technology (HuiZhou) Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Victory Giant was a supplier of the Group; the Company subscribed for Victory Giant H shares as cornerstone investor",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wholly owned by Victory Giant; Victory Giant was a supplier of our Group during the Track Record Period",
+      "source_page": 277
+    },
+    {
+      "name": "Ingenic Semiconductor (HongKong) Group Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ingenic Semiconductor Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wholly-owned subsidiary of Ingenic, a leading provider of memory chips, computing chips and analog chips",
+      "source_page": 277
+    },
+    {
+      "name": "Awinic Technology Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shanghai Awinic Technology Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Awinic was a supplier of the Group during the Track Record Period",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Subsidiary of Awinic, a leading mixed-signal IC designer; Awinic was a supplier of our Group",
+      "source_page": 277
+    },
+    {
+      "name": "JinYi Capital Multi-Strategy Fund SPC Ltd. (acting for and on behalf of Structured Credit SP Fund)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Fan Xiang",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Cayman multi-strategy segregated portfolio company managed by JinYi (Tianjin) Asset Management; funding from Tsinghua University Education Foundation",
+      "source_page": 277
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Shanghai Gaoyi is a PRC private fund manager (secondary market) classified as asset manager; could be viewed as hedge fund. Everbright Wealth is a bank wealth-management subsidiary, classified as asset manager rather than bank affiliate. Aurora SF classified by ultimate client Nexchip (foundry, Hefei SASAC-controlled); Company holds ~6% of Nexchip, though Nexchip is called an Independent Third Party. JinYi Capital is incorporated in Cayman; its fund is financed by Tsinghua University Education Foundation. Domicile for HK subsidiaries of foreign/PRC parents set by the investor's incorporation place; Green Better incorporated in BVI. Related status for non-Relevant Investors without stated business ties inferred from general Independent Third Party statement."
+}

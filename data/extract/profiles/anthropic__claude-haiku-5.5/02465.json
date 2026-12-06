@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest Oriental",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; introduced through an Overall Coordinator in the Global Offering.",
+      "investment_amount_text": "HK$90,000,000 at HK$4.50 low-end; HK$115,000,000 at HK$5.75 mid-point; HK$140,000,000 at HK$7.00 high-end (20,000,000 Offer Shares)",
+      "evidence": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP is a fund; fund manager HGCI is licensed for asset management and advisory (types 1, 4, 9).",
+      "source_page": 476
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Cornerstone investor is 'Harvest Oriental', a sub-fund (Harvest Oriental SP) of Harvest International Premium Value (Secondary Market) Fund SPC, a Cayman SPC. Classification as asset_manager_long_only is inferred from the fund manager HGCI's asset management business; the chapter does not state the fund's investment mandate explicitly. Ultimate parent entry reflects HFM as the owner of HGI, which holds 91% of the SPC's management shares; the chapter does not name a single ultimate controlling party. Lock-up is six months from the Listing Date."
+}

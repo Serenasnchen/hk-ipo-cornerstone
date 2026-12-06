@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Xiongan Autonomous Driving Limited (雄安自動駕駛有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Hebei Xiongan New Area Administrative Committee (河北雄安新區管理委員會)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all entities in the ownership chain are Independent Third Parties; introduced by the Underwriters.",
+      "investment_amount_text": "HK$223,713,000",
+      "evidence": "Wholly owned by Hebei Xiongan Xiongyu, ultimately controlled by Xiongan Administrative Committee, a PRC Governmental Body; limited partners include funds controlled by Hebei SASAC and Hebei Logistics.",
+      "source_page": 242
+    },
+    {
+      "name": "CYGG Holding Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Quantum Bloom Group Ltd",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party investment holding vehicle; wholly owned by 58.com, itself wholly owned by Quantum Bloom Group Ltd; introduced by the Underwriters.",
+      "investment_amount_text": "HK$7,820,910",
+      "evidence": "Principally engaged in investment holding; investment portfolio includes financing, technology and other sectors; 58 Group has invested in over 100 innovative companies.",
+      "source_page": 243
+    },
+    {
+      "name": "Starwin International A LPF",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Ms. Shen Yanjie (沈燕婕)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Non-discretionary investment manager Hong Tai Securities is an Underwriter and Joint Global Coordinator, making Starwin a connected client of Hong Tai Securities; chapter states it is an Independent Third Party of the Company.",
+      "investment_amount_text": "HK$29,697,750",
+      "evidence": "Hong Kong limited partnership fund; non-discretionary investment manager Hong Tai Securities Limited, a licensed securities firm; both general partner and manager ultimately controlled by Ms. Shen Yanjie.",
+      "source_page": 243
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "CYGG's investor type is unclear: the chapter describes it as an investment holding company with a 58 Group portfolio but does not state its strategic or financial purpose; private_equity_or_vc chosen as best fit. CYGG's domicile is not stated in the chapter. Starwin's investment is made on a non-discretionary basis by a broker-managed vehicle; classified as broker_or_bank_affiliate per the schema rule for broker-managed vehicles. Xiongan's domicile set to mainland China based on its ultimate PRC government control although the entity is Hong Kong incorporated."
+}

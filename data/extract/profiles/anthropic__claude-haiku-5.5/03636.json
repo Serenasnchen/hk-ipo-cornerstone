@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Glencore AG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Glencore PLC",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Customer of the Company; entered into copper cathodes sales transactions and an offtake agreement in November 2025 (transactions under 3% of total revenue for ten months ended October 31, 2025).",
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "Glencore International AG is a wholly-owned subsidiary of Glencore PLC, one of the world's largest global diversified natural resource companies. Glencore AG became our customer in 2025.",
+      "source_page": 364
+    },
+    {
+      "name": "Stoneylake Global Alpha Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Stoneylake Global Alpha Fund is an exempted company incorporated in the Cayman Islands; principal objective is to maximize long-term capital growth through active investment in the financial markets.",
+      "source_page": 364
+    },
+    {
+      "name": "North Rock SPC - NR 1 SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "NR 1 SP is a hedge fund and segregated portfolio of North Rock SPC, a Cayman Islands exempted company, managed by North Rock Capital Management, LLC, an Independent Third Party.",
+      "source_page": 364
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of China Asset Management Co., Ltd., owned 62.2% by CITIC Securities; a connected client of CLSA Limited (an Overall Coordinator and Underwriter) and of Futu Securities International (Hong Kong) Limited.",
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "ChinaAMC (HK) will hold the Offer Shares as discretionary fund manager on behalf of underlying clients, each an Independent Third Party. ChinaAMC (HK) is a wholly-owned subsidiary of ChinaAMC.",
+      "source_page": 365
+    },
+    {
+      "name": "New Asia Ferrell Asset Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Yang Qing (ultimately owned via New Asia Ferrell Investment Limited, 33.51%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "New Asia Ferrell is a licensed asset management institution (Type 4 and Type 9) that will hold Offer Shares as discretionary management account manager on behalf of underlying individual clients.",
+      "source_page": 366
+    },
+    {
+      "name": "Bridge Zone Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Bi Xuewen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000 (including brokerage and levies; the summary table shows US$2,970,047)",
+      "evidence": "Bridge Zone Group Limited is a Hong Kong company wholly owned by Bi Xuewen, an Independent Third Party, focusing on cross-border investment and financing, asset management and consulting.",
+      "source_page": 366
+    },
+    {
+      "name": "Zhengxin Group Investment Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Su Ruitong",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Zhengxin Group Investment Limited, a BVI investment holding company, is wholly owned by Mr. Su Ruitong, an Independent Third Party, and specializes in Hong Kong equity investments and trading.",
+      "source_page": 366
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly owned by Sunwoda Electronic Co., Ltd., a Shenzhen-listed lithium-ion battery maker; the chapter does not state any relationship with the Company.",
+      "investment_amount_text": "HK$10,000,000 (excluding brokerage and levies)",
+      "evidence": "Sunwoda Treasury is wholly owned by Sunwoda Electronic, primarily engaged in lithium-ion battery R&D, manufacturing and sales; it is engaged in investment and financing services and supply chain finance.",
+      "source_page": 367
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Stoneylake Global and North Rock are classified as hedge funds on the basis of the chapter's descriptions (North Rock is explicitly called a hedge fund; Stoneylake is described only as an actively managed investment fund). Sunwoda Treasury's classification is unclear because the chapter does not link Sunwoda's business to the issuer's industry. Bridge Zone Group's amount differs between the table (US$2,970,047) and footnote (US$3,000,000 including brokerage). Glencore AG also has an additional restriction on disposing more than one third of its Offer Shares for 30 months after the lock-up period."
+}

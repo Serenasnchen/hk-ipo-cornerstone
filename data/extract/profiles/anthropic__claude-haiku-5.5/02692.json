@@ -1,0 +1,238 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Part of the Hillhouse Group; acts as investment manager of HACF, L.P. and other HHLRA Funds; independent third party",
+      "investment_amount_text": "USD 15.0 million",
+      "evidence": "HHLRA, part of the Hillhouse Group, is an exempted company incorporated in the Cayman Islands that acts as the investment manager of investment funds (HHLRA Funds)",
+      "source_page": 278
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Mirae Asset Securities Co., Ltd., ultimately controlled by Mirae Asset Capital Co., Ltd.; subscribes on behalf of Mirae Asset Visionary X Fund; independent third party",
+      "investment_amount_text": "USD 5.0 million",
+      "evidence": "Mirae Asset Securities is one of the largest investment banks in the Republic of Korea... ultimately controlled by Mirae Asset Capital Co., Ltd., a financial investment company in the Republic of Korea",
+      "source_page": 278
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Discretionary investment advisor or manager of up to six funds (Perseverance Funds); independent third party",
+      "investment_amount_text": "USD 6.0 million",
+      "evidence": "Perseverance Asset Management acts as the investment advisor or investment manager on a discretionary basis of no more than six investment funds and/or separated managed accounts",
+      "source_page": 278
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Dacheng Fund Management Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Dacheng Fund Management; acts for Da Cheng China Balanced Fund; independent third party",
+      "investment_amount_text": "USD 3.5 million",
+      "evidence": "Da Cheng International... a wholly-owned subsidiary of Dacheng Fund Management Company Limited... public funds, private funds and portfolios of discretionary accounts",
+      "source_page": 279
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of GF Fund Management, which is 54.53% owned by GF Securities; subscribes as discretionary manager of GF Luminous Fund SP, GF Venus Fund SP and Golden Stone Fund SP; independent third party",
+      "investment_amount_text": "USD 3.0 million",
+      "evidence": "GF Fund HK is a wholly owned subsidiary of GF Fund Management... The controlling shareholder of GF Fund Management is GF Securities Co., Ltd.",
+      "source_page": 279
+    },
+    {
+      "name": "Oakwise Growth Fund SPC - Global Select Opportunities Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Dr. Wang Fengyu",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Oakwise Capital Management Ltd.; ultimate beneficiary Dr. Wang Fengyu; independent third party",
+      "investment_amount_text": "USD 5.0 million",
+      "evidence": "Oakwise Growth Fund, a segregated portfolio incorporated in the Cayman Islands, is managed by Oakwise Capital Management Ltd. The ultimate beneficiary... is Dr. Wang Fengyu",
+      "source_page": 280
+    },
+    {
+      "name": "JUMP TRADING PACIFIC PTE. LTD.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Controlled by two unnamed revocable trusts",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Part of Jump Trading Group (Chicago); subscribes on a proprietary investment basis; independent third party",
+      "investment_amount_text": "USD 3.0 million",
+      "evidence": "Jump Trading is part of Jump Trading Group... Jump Trading will subscribe for our Offer Shares on a proprietary investment basis",
+      "source_page": 280
+    },
+    {
+      "name": "VVC Technology Fund Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Singapore sovereign fund (unnamed)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Vertex China TM Ltd., which is backed by a sovereign fund from Singapore; independent third party",
+      "investment_amount_text": "USD 2.0 million",
+      "evidence": "VVC Technology... was wholly-owned by Vertex China TM Ltd... Vertex China TM Ltd. is backed by a sovereign fund from Singapore",
+      "source_page": 280
+    },
+    {
+      "name": "Factorial Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Barun Agarwal",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Factorial Management Limited (Hong Kong, SFC Type 9); independent third party",
+      "investment_amount_text": "USD 2.0 million",
+      "evidence": "Factorial Master Fund is managed by Factorial Management Limited in its capacity as the investment manager on a discretionary basis. FML is wholly owned by Mr. Barun Agarwal",
+      "source_page": 280
+    },
+    {
+      "name": "Suzhou Taihu Golden Valley Construction Development Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou National Hi-Tech Industrial Development Zone Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately controlled by Suzhou National Hi-Tech Industrial Development Zone Administrative Committee; subscribes through QDII; independent third party",
+      "investment_amount_text": "USD 5.0 million",
+      "evidence": "Taihu Golden Valley... is ultimately controlled by Suzhou National Hi-Tech Industrial Development Zone Administrative Committee",
+      "source_page": 280
+    },
+    {
+      "name": "TOPSTAR WORLDWIDE GROUP LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Guangdong Topstar Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Guangdong Topstar Technology Co., Ltd. (300607.SZ); independent third party",
+      "investment_amount_text": "RMB 30.0 million",
+      "evidence": "Topstar Technology primarily centered on industrial robots and automation application systems... Topstar Worldwide is a wholly-owned subsidiary of Guangdong Topstar Technology Co., Ltd.",
+      "source_page": 281
+    },
+    {
+      "name": "Virtues Capital and China Securities (International) Investment Company Limited (in connection with the OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Holds shares for CSC Ultimate Client (private securities fund managed by Zhuhai Virtues, affiliate of Virtues Capital) via OTC total return swaps; CSC is listed; independent third party",
+      "investment_amount_text": "USD 4.0 million",
+      "evidence": "China Securities (International) Investment Company Limited will hold the Offer Shares on a non-discretionary basis to hedge the OTC Swaps while economic risks and returns are passed to the CSC Ultimate Client",
+      "source_page": 281
+    },
+    {
+      "name": "China Galaxy International Investment Company Limited (in connection with the Hengbang OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Holds shares for CGII Ultimate Clients (Hengbang private funds managed by Shenzhen Hengbang) via OTC swaps with China Galaxy Securities Co., Ltd.; independent third party",
+      "investment_amount_text": "RMB 20.0 million",
+      "evidence": "CGII will hold the Offer Shares on a non-discretionary basis to hedge the Hengbang OTC Swaps while the economic risks and returns... are ultimately borne by Hengbang",
+      "source_page": 282
+    },
+    {
+      "name": "W Investment Company Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Lin Guangliang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Lin Guangliang; focuses on industrial automation; independent third party",
+      "investment_amount_text": "USD 3.6 million",
+      "evidence": "W Investment Company Limited... incorporated under the laws of Hong Kong in December 2024, and wholly owned by Mr. Lin Guangliang",
+      "source_page": 282
+    },
+    {
+      "name": "BeingBoom Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Liu Xinyuan",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Liu Xinyuan; described as a family office; independent third party",
+      "investment_amount_text": "USD 3.0 million",
+      "evidence": "BeingBoom Capital is a family office with a focus on investments across traditional financial products... wholly owned by Mr. Liu Xinyuan",
+      "source_page": 282
+    },
+    {
+      "name": "Mr. He Maoling",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Individual investor with experience in new materials industry; independent third party",
+      "investment_amount_text": "USD 3.0 million",
+      "evidence": "Mr. He Maoling has over 30 years of experience in the new materials industry... Mr. He is an Independent Third Party",
+      "source_page": 283
+    },
+    {
+      "name": "Mr. Luo Jie",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Individual investor; independent third party",
+      "investment_amount_text": "USD 3.0 million",
+      "evidence": "Mr. Luo Jie is an individual investor and an Independent Third Party",
+      "source_page": 283
+    },
+    {
+      "name": "Bridge Zone Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Bi Xuewen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Bi Xuewen; cross-border investment and asset management; independent third party",
+      "investment_amount_text": "USD 2.5 million",
+      "evidence": "Bridge Zone Group Limited is a company incorporated in Hong Kong in July 2024... wholly owned by Mr. Bi Xuewen",
+      "source_page": 283
+    },
+    {
+      "name": "CMBC INTERNATIONAL INVESTMENT (HK) LIMITED",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Minsheng Bank Corp., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly owned via CMBC International Holdings Limited by China Minsheng Bank Corp., Ltd. (listed in Shanghai and Hong Kong); relationship to issuer not stated beyond independence confirmations",
+      "investment_amount_text": "USD 2.5 million",
+      "evidence": "CMBC International is directly wholly owned by CMBC International Holdings Limited, which is in turn wholly-owned by China Minsheng Bank Corp., Ltd.",
+      "source_page": 283
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Zhuo Ying",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "SFC-licensed discretionary manager of Sino Opulence Multi-Value Strategy Fund SPC; ultimately owned by Ms. Zhuo Ying (64%); independent third party",
+      "investment_amount_text": "HKD 20.0 million",
+      "evidence": "RIME Capital Limited is incorporated in Hong Kong... ultimately owned by Ms. Zhuo Ying, who owns 64% shares of RIME. RIME is a discretionary investment manager of Sino Opulence Multi-Value Strategy Fund SPC",
+      "source_page": 283
+    },
+    {
+      "name": "Main Source Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xue Shouguang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Xue Shouguang; primarily focuses on financial investments; independent third party",
+      "investment_amount_text": "HKD 20.0 million",
+      "evidence": "Main Source Capital Limited is a company incorporated under the laws of Hong Kong in December 2022 and primarily focuses on financial investments. Main Source Capital is wholly owned by Mr. Xue Shouguang",
+      "source_page": 284
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor descriptions are based on the chapter text; several classifications (HHLRA, Perseverance, Oakwise, Factorial Master Fund, RIME, Jump Trading) are ambiguous because the chapter does not state whether the vehicle is long-only, hedge, PE or proprietary. Virtues Capital and Hengbang entries are broker-affiliate OTC swap vehicles whose ultimate clients are private funds; the chapter does not give the domicile of CSCI Investment or CGII, nor their ultimate parents. VVC Technology is classed as sovereign because the chapter says Vertex China TM is backed by a Singapore sovereign fund, without naming it. Issuer industry is not stated in this chapter, so strategic classification of Topstar relies on its industrial robotics business. Subscription amounts are as stated in the table; Topstar and the Hong Kong entities are listed in the table in the currency shown."
+}

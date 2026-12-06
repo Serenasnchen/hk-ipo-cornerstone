@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Boyu Entities (Exclusive Depot Limited)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder of the Company (Boyu Entities held approx. 1.47% pre-listing). Ultimate controller not stated; XYXY Holdings (wholly owned by Mr. Xiaomeng Tong) owns over 30% of Boyu Group.",
+      "investment_amount_text": "US$150.0 million",
+      "evidence": "Boyu USD Fund V is a private equity fund that provides growth and transformational capital for leading businesses and entrepreneurs in areas that include technology, healthcare, consumer and business services.",
+      "source_page": 257
+    },
+    {
+      "name": "Tiger Global Internet Fund IIIA Pte. Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Tiger Global Singapore Pte. Ltd.",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Internet Fund IV Pte. Ltd., an existing shareholder (approx. 3.08% pre-listing). Tiger Global Singapore is controlled by Charles P. Coleman III.",
+      "investment_amount_text": "US$53.0 million",
+      "evidence": "Tiger Global is a research-driven investment firm pursuing a long-term approach to partnering with high-quality, innovative companies across different stages of their life cycle.",
+      "source_page": 258
+    },
+    {
+      "name": "General Atlantic Singapore EDL Pte. Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder of the Company (approx. 0.63% pre-listing).",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "General Atlantic Singapore Fund Pte. Ltd. is a private equity fund based in Singapore that makes and holds investments in growth companies in Asia; part of the General Atlantic private equity group.",
+      "source_page": 258
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Aonline Investment Limited, an existing shareholder (approx. 0.36% pre-listing). Wholly owned by Tencent Holdings Limited, listed on the Stock Exchange (00700).",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "Huang River is wholly owned by Tencent Holdings Limited... Tencent is principally engaged in communication, social, digital content, games, marketing services, fintech and business services in the PRC.",
+      "source_page": 259
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi (蔣錦志)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Subscribes as discretionary investment manager of Golden China Master Fund. Greenwoods Entities are existing shareholders (approx. 4.21% pre-listing).",
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "HK Greenwoods is a private fund management company licensed by the SFC (Type 9); one of the largest and earliest China-focused asset managers focusing on fundamental research and value investments.",
+      "source_page": 259
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party and not a connected person of the Company; no shareholder holds 30% or more of Taikang Insurance Group Inc.",
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Taikang Life Insurance Co., Ltd is a company incorporated in China and a wholly owned subsidiary of Taikang Insurance Group Inc.; provides personal security, investment and wealth management products.",
+      "source_page": 259
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as investment manager for UBS (Lux) and UBS (HK) funds; a connected client of UBS AG, an Overall Coordinator and Underwriter, but not described as an issuer shareholder or business partner.",
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "UBS AM Singapore... in its capacity as the investment manager for and on behalf of UBS (Lux) Equity Fund Greater China (USD), UBS (Lux) Equity Fund China Opportunity (USD) and other funds.",
+      "source_page": 260
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Page numbers are PDF page markers. Tencent classified as strategic corporate though the chapter does not state the issuer's industry; domicile set to mainland_china based on PRC operations. Greenwoods fund type (long-only vs hedge) not stated; classified as asset manager. Boyu ultimate controller not stated beyond Mr. Tong's >30% stake in Boyu Group. Chapter states all cornerstone investors (except as noted) are independent third parties; related_to_issuer reflects the existing-shareholder/associate relationships described for each investor."
+}

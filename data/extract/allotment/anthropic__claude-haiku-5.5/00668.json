@@ -1,0 +1,260 @@
+{
+  "offer_price_hkd": 99.32,
+  "offer_shares_total": 46632800,
+  "hk_public_offer_subscription_multiple": 27.57,
+  "international_offer_subscription_multiple": 10.24,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 137,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Schroder Investment Management (Singapore) Ltd and Schroder Investment Management (Hong Kong) Limited",
+      "shares_allocated": 5522200,
+      "pct_of_offer_shares": 11.84,
+      "pct_of_total_issued_shares_after": 0.95,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 5
+    },
+    {
+      "name": "Aspex Master Fund",
+      "shares_allocated": 3944400,
+      "pct_of_offer_shares": 8.46,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 5
+    },
+    {
+      "name": "Principal Asset Management Company (Asia) Limited",
+      "shares_allocated": 3155500,
+      "pct_of_offer_shares": 6.77,
+      "pct_of_total_issued_shares_after": 0.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 1186800,
+      "pct_of_offer_shares": 2.54,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited and Shanghai Greenwoods Asset Management Co., Ltd.",
+      "shares_allocated": 785400,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "HACF, L.P.",
+      "shares_allocated": 1577700,
+      "pct_of_offer_shares": 3.38,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 1577700,
+      "pct_of_offer_shares": 3.38,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "Franklin Templeton Sealand Fund Management Co., Ltd.",
+      "shares_allocated": 1183300,
+      "pct_of_offer_shares": 2.54,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "shares_allocated": 1183300,
+      "pct_of_offer_shares": 2.54,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 1183300,
+      "pct_of_offer_shares": 2.54,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 1183300,
+      "pct_of_offer_shares": 2.54,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited",
+      "shares_allocated": 788800,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-01",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.9,
+  "waiver_allottees": [
+    {
+      "name": "Schroders",
+      "shares_allocated": 8835200,
+      "pct_of_offer_shares": 18.95,
+      "relationship": "An existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Schroders",
+      "shares_allocated": 3313000,
+      "pct_of_offer_shares": 7.1,
+      "relationship": "An existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Aspex",
+      "shares_allocated": 2090000,
+      "pct_of_offer_shares": 4.48,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "PAMAL",
+      "shares_allocated": 304000,
+      "pct_of_offer_shares": 0.65,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HK Greenwoods",
+      "shares_allocated": 497000,
+      "pct_of_offer_shares": 1.07,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd.",
+      "shares_allocated": 449000,
+      "pct_of_offer_shares": 0.96,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "FT Sealand",
+      "shares_allocated": 181000,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "A close associate of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Franklin Templeton Investments (Asia) Limited",
+      "shares_allocated": 788000,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "A close associate of an existing Shareholder and a close associate of a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Jane Street Financial Limited",
+      "shares_allocated": 118000,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 236600,
+      "pct_of_offer_shares": 0.51,
+      "relationship": "An existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "WT Asset Management",
+      "shares_allocated": 181000,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Value Partners",
+      "shares_allocated": 118000,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "An existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Shenzhen Capital Value Partners Greater Bay Area Opportunity Limited Partnership Fund",
+      "shares_allocated": 1000,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "A close associate of an existing Shareholder and a close associate of a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 552000,
+      "pct_of_offer_shares": 1.18,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "JP Morgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 1183000,
+      "pct_of_offer_shares": 2.54,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.95,
+  "top25_placees_pct_of_offer_shares": 97.24,
+  "notes": "Claw-back is shown as N/A and the final HK allocation equals the initial 10% allocation, so no reallocation is recorded. Cornerstone lock-ups all end January 1, 2027, and waiver allottee rows are placee allocations (some overlap with cornerstone allocations)."
+}

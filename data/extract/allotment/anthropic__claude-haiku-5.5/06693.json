@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 13.72,
+  "offer_shares_total": 205652000,
+  "hk_public_offer_subscription_multiple": 9.53,
+  "international_offer_subscription_multiple": 3.67,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 152,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Gold Mountains (H.K.) International Mining Company Limited",
+      "shares_allocated": 22673400,
+      "pct_of_offer_shares": 11.03,
+      "pct_of_total_issued_shares_after": 1.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-09",
+      "source_page": 6
+    },
+    {
+      "name": "Sparky International Company Limited",
+      "shares_allocated": 31617400,
+      "pct_of_offer_shares": 15.37,
+      "pct_of_total_issued_shares_after": 1.69,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-09",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 26.4,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 22942400,
+      "pct_of_offer_shares": 11.16,
+      "relationship": "A connected client of CLSA Limited; member of same group as CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.37,
+  "top25_placees_pct_of_offer_shares": 81.87,
+  "notes": "Cornerstone lock-up expiry is September 9, 2025 for both investors per the lock-up table. Placee concentration percentages of offer shares are taken from the no-exercise-of-over-allotment column; the Top 1 placee is Sparky."
+}

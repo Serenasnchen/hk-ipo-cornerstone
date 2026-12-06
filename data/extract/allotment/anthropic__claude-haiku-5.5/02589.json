@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 113.12,
+  "offer_shares_total": 2411340,
+  "hk_public_offer_subscription_multiple": 3616.83,
+  "international_offer_subscription_multiple": 2.57,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 122,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Infore Holding (Hong Kong) Limited",
+      "shares_allocated": 437580,
+      "pct_of_offer_shares": 18.15,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-07",
+      "source_page": 5
+    },
+    {
+      "name": "Sino Top Trading Limited",
+      "shares_allocated": 188550,
+      "pct_of_offer_shares": 7.82,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-07",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 25.97,
+  "waiver_allottees": [
+    {
+      "name": "Teatime International Holdings Limited",
+      "shares_allocated": 459450,
+      "pct_of_offer_shares": 19.05,
+      "relationship": "A close associate of Hanshuai Investment, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "China Asset Management (HK) Limited",
+      "shares_allocated": 600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.05,
+  "top25_placees_pct_of_offer_shares": 64.87,
+  "notes": "Cornerstone lock-up of 7 November 2025 is from the cornerstone lock-up table; the 0.02% offer-share figure for China AM HK comes from the connected-client table, and Teatime's 19.05% is taken from the placee concentration table (its 459,450 shares equal the Top 1 placee allotment)."
+}

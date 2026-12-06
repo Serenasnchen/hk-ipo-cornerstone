@@ -1,0 +1,172 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Charoen Pokphand Foods Public Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$200 million",
+      "evidence": "CPF and its subsidiaries... operate a fully integrated agro-industrial and food businesses; investment made in view of possible business opportunities",
+      "source_page": 341
+    },
+    {
+      "name": "Wii Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Wilmar International Limited",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Wilmar affiliate Yihai Kerry Arawana has been a raw materials and key ingredient supplier of the Group since 2016",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Wii Pte Ltd is a wholly-owned subsidiary and Financial Treasury Centre of Wilmar International, Asia's leading agribusiness group",
+      "source_page": 341
+    },
+    {
+      "name": "HPRY Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Kuok Khoon Hong",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Owned by Wilmar's chairman/CEO; Wilmar affiliate Yihai Kerry Arawana is a supplier of the Group",
+      "investment_amount_text": "US$20 million",
+      "evidence": "HPRY is an investment vehicle wholly-owned by Mr. Kuok Khoon Hong, chairman and CEO of Wilmar",
+      "source_page": 341
+    },
+    {
+      "name": "Sinochem Hong Kong (Group) Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sinochem Holdings Co., Ltd. (supervised by SASAC of the State Council)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing business relationship with the Company; investment to strengthen relationship and synergies with Sinochem Group",
+      "investment_amount_text": "US$65 million",
+      "evidence": "Sinochem Holdings' wholly-owned overseas investment platform; investment will further strengthen the business relationship and provide synergies",
+      "source_page": 342
+    },
+    {
+      "name": "Hong Kong Henan Agri International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Henan Provincial People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Henan Agricultural Group has a business relationship with the Group",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Wholly owned via Henan Agricultural Investment Group, controlled by Henan Provincial SASAC",
+      "source_page": 342
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Royal Bank of Canada",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Discretionary funds sub-advised by RBC Global Asset Management (Asia) Limited, member of RBC GAM, asset management division of Royal Bank of Canada",
+      "source_page": 342
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate), less than 1%",
+      "investment_amount_text": "US$80 million",
+      "evidence": "Acting as fiduciary and agent for Fidelity funds advised or sub-advised on a discretionary basis by Fidelity International",
+      "source_page": 343
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate), less than 1%; affiliate of Shanghai Gaoyi",
+      "investment_amount_text": "US$32.6 million",
+      "evidence": "Acts as investment advisor or manager on a discretionary basis of investment funds; holds MAS fund management licence",
+      "source_page": 343
+    },
+    {
+      "name": "Shanghai Gaoyi Asset Management Partnership (Limited Partnership) and Huatai Capital Investment Limited (in connection with Gaoyi OTC Swaps)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate), less than 1%",
+      "investment_amount_text": "US$27.4 million",
+      "evidence": "Ultimate Clients are funds managed by Shanghai Gaoyi, engaged in asset management with focus on secondary market; HTCI holds shares via TRS",
+      "source_page": 344
+    },
+    {
+      "name": "Ping An Life Insurance Company of China, Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Ping An Insurance (Group) Company of China, Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate), less than 1%",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Ping An Life Insurance is one of China's leading life insurance companies; Ping An Asset HK invests on its behalf",
+      "source_page": 345
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited (wholly owned by the Ministry of Finance of the PRC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate), less than 1%",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Dajia Life is a professional life insurance company and a subsidiary of Dajia Insurance Group",
+      "source_page": 345
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate), less than 1%",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Investment manager for and on behalf of UBS equity funds and segregated accounts",
+      "source_page": 346
+    },
+    {
+      "name": "Midea Development Holding (BVI) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Lu Deyan",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate), less than 1%",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Private BVI company ultimately controlled by Ms. Lu Deyan; business is investment holding",
+      "source_page": 346
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing interest in the Company held through OTC swaps, less than 1%",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Millennium is a global, diversified alternative investment management firm pursuing diverse strategies",
+      "source_page": 346
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Private company in Hong Kong engaged in securities investment and trading activities",
+      "source_page": 347
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Wilmar's US$70 million is split between Wii Pte. Ltd. (US$50m) and HPRY (US$20m), listed separately. Shanghai Gaoyi and Perseverance are private fund managers; classified as asset_manager_long_only but could be considered hedge funds. Jane Street is a proprietary trading firm, classified as hedge_fund. Domicile uses ultimate parent where stated (e.g. Sinochem HK and Henan Agri are HK-incorporated vehicles of mainland parents). All investors described as independent third parties generally, but related_to_issuer set true for existing shareholders and those with stated business relationships."
+}

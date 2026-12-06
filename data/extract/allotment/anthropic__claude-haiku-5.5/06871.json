@@ -1,0 +1,61 @@
+{
+  "offer_price_hkd": 30.5,
+  "offer_shares_total": 24600000,
+  "hk_public_offer_subscription_multiple": 14855.4,
+  "international_offer_subscription_multiple": 9.77,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 133,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": 0.0081,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Grand China Global Master OFC-Grand China Investment Fund",
+      "shares_allocated": 131100,
+      "pct_of_offer_shares": 0.5329,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1200,
+      "pct_of_offer_shares": 0.0049,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Mr. Lv Dalong (呂大龍)",
+      "shares_allocated": 1284000,
+      "pct_of_offer_shares": 5.2195,
+      "relationship": "An existing Shareholder and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Chuxin Investment Management Limited",
+      "shares_allocated": 4800,
+      "pct_of_offer_shares": 0.0195,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.79,
+  "top25_placees_pct_of_offer_shares": 74.64,
+  "notes": "No cornerstone investor section appears in the announcement. Placee concentration percentages are taken from the 'Allotment as % of total Offer Shares' column, with 3,147,500 shares as top 1 and 18,361,400 as top 25."
+}

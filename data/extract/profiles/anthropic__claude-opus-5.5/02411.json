@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HK Baijiada",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HKD50.0 million",
+      "evidence": "Listed in Cornerstone Placing table with total investment amount HKD50.0 million; the provided text has no description of its business.",
+      "source_page": 421
+    },
+    {
+      "name": "Douson",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HKD50.0 million",
+      "evidence": "Listed in Cornerstone Placing table with total investment amount HKD50.0 million; the provided text has no description of its business.",
+      "source_page": 421
+    },
+    {
+      "name": "Mr. Yip",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yip",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HKD50.0 million",
+      "evidence": "Cornerstone Investor named as 'Mr. Yip', an individual, subscribing HKD50.0 million.",
+      "source_page": 421
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Pages 418-420, which likely hold the individual investor descriptions and the lock-up terms, are missing from the text. Only the abbreviated names from the placing tables are available, so full legal names, investor types, domiciles and ultimate parents for HK Baijiada and Douson cannot be determined. The 'HK' prefix of HK Baijiada may suggest Hong Kong, but this is not stated. Page 417 says each Cornerstone Investor is an independent third party and not a connected person. The lock-up period is not stated in the provided text. The aggregate cornerstone amount is approximately HK$150.0 million."
+}

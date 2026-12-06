@@ -1,0 +1,134 @@
+{
+  "offer_price_hkd": 98.5,
+  "offer_shares_total": 8421850,
+  "hk_public_offer_subscription_multiple": 7823.13,
+  "international_offer_subscription_multiple": 10.41,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 71,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "JSC International Investment Fund SPC for and on behalf of JSC International Investment Fund SPC-Shenghai SP",
+      "shares_allocated": 1968550,
+      "pct_of_offer_shares": 23.37,
+      "pct_of_total_issued_shares_after": 3.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-04",
+      "source_page": 5
+    },
+    {
+      "name": "OAP IV (HK) Limited",
+      "shares_allocated": 397650,
+      "pct_of_offer_shares": 4.72,
+      "pct_of_total_issued_shares_after": 0.73,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-04",
+      "source_page": 5
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited for and on behalf of the Managed Account of Mega Prime Development Limited",
+      "shares_allocated": 318100,
+      "pct_of_offer_shares": 3.78,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-04",
+      "source_page": 5
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited for and on behalf of the Managed Account of Poly Platinum Enterprises Limited",
+      "shares_allocated": 238600,
+      "pct_of_offer_shares": 2.83,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-04",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 750,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Galaxy International Investment Co., Limited",
+      "shares_allocated": 397600,
+      "pct_of_offer_shares": 4.72,
+      "relationship": "A connected client of China Galaxy International Securities (Hong Kong) Co., Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 500,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client of Orient Securities (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 1200,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 4000,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "A connected client of Orient Securities",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Hong Kong Haicheng Capital Limited",
+      "shares_allocated": 440300,
+      "pct_of_offer_shares": 5.23,
+      "relationship": "A connected client of Orient Securities",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Galaxy International Investment Co., Limited",
+      "shares_allocated": 397600,
+      "pct_of_offer_shares": 4.72,
+      "relationship": "A close associate of the Existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Hong Kong Haicheng Capital Limited",
+      "shares_allocated": 440300,
+      "pct_of_offer_shares": 5.23,
+      "relationship": "A close associate of the Existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "OAP IV (HK) Limited",
+      "shares_allocated": 397650,
+      "pct_of_offer_shares": 4.72,
+      "relationship": "A cornerstone investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 23.37,
+  "top25_placees_pct_of_offer_shares": 89.66,
+  "notes": "Cornerstone lock-up dates are from the page 11 table (six months from Listing Date); no cornerstone total row is stated. The waiver list includes connected clients under paragraph 1C(1) as well as close associates, and China Galaxy International Investment and Hong Kong Haicheng Capital appear under both categories."
+}

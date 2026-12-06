@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "China Structural Reform Fund II Corporation Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "SASAC (State-owned Assets Supervision and Administration Commission)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; introduced through the Sole Overall Coordinator. Subscribes through QDII programs.",
+      "investment_amount_text": "HK$156.2 million",
+      "evidence": "China Structural Reform Fund II... is indirectly and ultimately controlled by the SASAC... engaged in equity investment, investment management and asset management and other businesses with private equity funds.",
+      "source_page": 375
+    },
+    {
+      "name": "Taicang High Tech Science and Innovation Development Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Management Committee of the Taicang High Tech Industrial Development Zone of Jiangsu Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an independent third party; approached the Company through CAIGA, one of the Controlling Shareholders, after learning of the Proposed Listing from public sources.",
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Taicang High Tech... is indirectly wholly-owned and ultimately controlled by the Management Committee of the Taicang High Tech Industrial Development Zone of Jiangsu Province, an administrative organ.",
+      "source_page": 375
+    },
+    {
+      "name": "Changshu Southeast Industrial Investment Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Changshu Municipal Finance Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an independent third party; approached the Company through CAIGA, one of the Controlling Shareholders. Subscribes via China Industrial Securities Asset Management QDII single-asset plan.",
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Changshu Southeast... is indirectly wholly-owned and ultimately controlled by the Changshu Municipal Finance Bureau. Engaged in equity and venture capital investment.",
+      "source_page": 375
+    },
+    {
+      "name": "Wuxi Jianfa Xintou Aerospace Investment Partnership Enterprise (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government of the Xinwu District of Wuxi Municipal",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an independent third party; became acquainted with the Company after learning of the Proposed Listing from public sources. Its public float is aggregated with Wuxi Jintou.",
+      "investment_amount_text": "US$24.0 million",
+      "evidence": "Wuxi Jianfa Xintou, through Wuxi Xintong, is ultimately controlled by the People's Government of the Xinwu District of Wuxi Municipal. A 75% LP is controlled by the SASAC of Wuxi.",
+      "source_page": 376
+    },
+    {
+      "name": "Wuxi Jintou Lianying Industrial Investment Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "SASAC of Wuxi (Wuxi Municipal People's Government State-owned Assets Supervision and Administration Commission)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an independent third party; approached the Company after learning of the Proposed Listing from public sources. Its public float is aggregated with Wuxi Jianfa Xintou.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Wuxi Jintou is ultimately controlled by the SASAC of Wuxi. Focuses on equity and venture capital investments in various technology sectors.",
+      "source_page": 376
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are as stated in the cornerstone table. Share numbers are per the table at the low-end price; the chapter says Changshu Southeast subscribes via a QDII asset manager. Taicang High Tech and Changshu Southeast were introduced by CAIGA, a Controlling Shareholder, though the chapter describes all investors as independent third parties. Wuxi Jianfa Xintou and Wuxi Jintou have aggregated public float."
+}

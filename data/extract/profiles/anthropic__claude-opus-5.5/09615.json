@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Baillie Gifford Overseas Limited and Baillie Gifford & Co",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$60.0 million",
+      "evidence": "Both discretionary investment managers established in the United Kingdom and authorised by the UK FCA, participating on behalf of Baillie Gifford funds and investment trusts.",
+      "source_page": 248
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40.0 million",
+      "evidence": "Wholly-owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate; provides personal security, investment and wealth management products.",
+      "source_page": 248
+    },
+    {
+      "name": "Invus Public Equities, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Raymond Debbane (managing member of Siren, L.L.C.); sole limited partner Artal Treasury Limited",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Invus seeks majority control positions on the private side and takes long-only public positions; primary source of capital has been from a European family group.",
+      "source_page": 248
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Private company formed in Hong Kong that engages in securities investment and trading activities; ultimate controlling shareholder is Jane Street Group, LLC (Delaware).",
+      "source_page": 249
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Michael Germino (controls Ghisallo Master GP and MGP)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Wholly owned by Ghisallo Master Fund LP, a Cayman pooled investment fund; discretionary investment manager is Ghisallo Capital Management (HK) Limited, SFC Type 9.",
+      "source_page": 249
+    },
+    {
+      "name": "Ruihua (International) Investment Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Jianbin",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "BVI company engaged in equity investment across global markets, ultimately wholly owned and solely controlled by Mr. Zhang Jianbin.",
+      "source_page": 249
+    },
+    {
+      "name": "NGS Super Pty Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Trustee of NGS Super, an Australian superannuation fund for education and community-based professionals providing retirement benefits.",
+      "source_page": 249
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "A leading comprehensive asset management company in the PRC and a QDII; fund manager managing assets on behalf of its underlying clients.",
+      "source_page": 249
+    },
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned via BYD (H.K.) Co., Limited by BYD, which is one of the issuer's customers.",
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "Wholly owned by BYD (H.K.) Co., Limited, subsidiary of BYD, engaged in new energy vehicles, batteries etc.; BYD is one of our customers.",
+      "source_page": 250
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter states all cornerstone investors are Independent Third Parties and not existing shareholders, but also says BYD (parent of Golden Link) is one of the issuer's customers. Golden Link is therefore marked as related. Invus classification is ambiguous: it is PE-style, has long-only public positions and is primarily capitalised by a European family group (sole LP Artal Treasury Limited). Jane Street's investing entity is Hong Kong-incorporated, but its parent is in Delaware. Ruihua is BVI-registered and the individual owner's location is not stated. E Fund's investment includes E Fund Management (Hong Kong) Co., Ltd. and may be made via QDII. Taikang Life may also subscribe via QDII."
+}

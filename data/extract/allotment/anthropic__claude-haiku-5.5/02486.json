@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 10.6,
+  "offer_shares_total": 25000000,
+  "hk_public_offer_subscription_multiple": 2.2,
+  "international_offer_subscription_multiple": 1.2,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 143,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "HuaAn Fund Management Co., Ltd.",
+      "shares_allocated": 3170800,
+      "pct_of_offer_shares": 12.7,
+      "relationship": "Connected client of lead broker/distributor; same group as Guotai Junan Securities (Hong Kong) Limited (Connected Syndicate Member)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.8,
+  "top25_placees_pct_of_offer_shares": 97.2,
+  "notes": "No cornerstone investor section appears in the announcement. The only consent-based allottee is HuaAn (3,170,800 shares), which is smaller than the top 1 placee's 3,702,600 shares, so the top 1 placee is presumably a different investor. Percentages assume no exercise of the Over-allotment Option."
+}

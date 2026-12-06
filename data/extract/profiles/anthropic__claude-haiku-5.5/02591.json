@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "June Star Global Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "LI Guozhen",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by LI Guozhen, described as an independent third party; the chapter does not state where LI Guozhen is based.",
+      "investment_amount_text": "US$5.0 million (or approximately HK$39.2 million)",
+      "evidence": "June Star ... is primarily engaged in medium- to long-term investments across financial, pharmaceutical and related sectors. ... wholly-owned by LI Guozhen, an independent third party",
+      "source_page": 445
+    },
+    {
+      "name": "Ginkgo Capital Global Fund SPC-XtalPi AI Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party. Participating shares are owned 58.00% by XtalPi Holdings (listed, 2228), 34.50% by SY Holdings Group (listed, 6069) and 7.50% by another independent third party.",
+      "investment_amount_text": "US$2.0 million (or approximately HK$15.7 million)",
+      "evidence": "Segregated portfolio of Ginkgo Capital Global Fund SPC, a Cayman Islands company, an independent third party. Investment manager provides services for ultra-high-net-worth clients.",
+      "source_page": 445
+    },
+    {
+      "name": "Marketingforce Management Ltd",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter's general confirmation. Listed on the Stock Exchange (2556), a marketing and sales SaaS provider in China.",
+      "investment_amount_text": "US$1.0 million (or approximately HK$7.8 million)",
+      "evidence": "Marketingforce Management Ltd ... incorporated under the laws of Cayman Islands ... is a company listed on the Stock Exchange (stock code: 2556). It is a leading marketing and sales SaaS solution provider in China",
+      "source_page": 445
+    },
+    {
+      "name": "DENG Haifeng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Individual investor and independent third party; partner and chief investment officer of China Vision Capital (Hong Kong) Limited.",
+      "investment_amount_text": "US$1.0 million (or approximately HK$7.8 million)",
+      "evidence": "DENG Haifeng (鄧海峰) is an individual investor and an independent third party. Mr. DENG is a partner and chief investment officer of China Vision Capital (Hong Kong) Limited",
+      "source_page": 445
+    },
+    {
+      "name": "LI Huifeng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Individual investor and independent third party; managing director of Vision Charm International Limited.",
+      "investment_amount_text": "US$1.0 million (or approximately HK$7.8 million)",
+      "evidence": "LI Huifeng (黎慧鳳) is an individual investor and an independent third party. Ms. LI is the managing director of Vision Charm International Limited (香港景創國際有限公司).",
+      "source_page": 446
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Total subscription is stated as HK$78.5 million in the opening paragraph but HK$74.6 million in the table footnote. Ginkgo Fund and Marketingforce classifications are judgement calls because the chapter gives no explicit investment strategy or strategic rationale for them. Domicile of June Star's and the individuals' ultimate parents is not stated."
+}

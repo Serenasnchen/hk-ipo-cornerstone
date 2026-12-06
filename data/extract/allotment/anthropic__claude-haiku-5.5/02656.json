@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 11.89,
+  "offer_shares_total": 33645500,
+  "hk_public_offer_subscription_multiple": 751.77,
+  "international_offer_subscription_multiple": 1.92,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 128,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Shenwan Hongyuan Singapore Private Limited",
+      "shares_allocated": 200000,
+      "pct_of_offer_shares": 0.59,
+      "relationship": "Connected client of SWHY Securities",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 20.81,
+  "top25_placees_pct_of_offer_shares": 89.89,
+  "notes": "No cornerstone section appears in the document. Claw-back is shown as N/A, so reallocation is recorded as false. The lock-up section for the Controlling Shareholder cites March 16, 2025 in footnote 3 but March 16, 2026 in the table, and this is not resolved in the text."
+}

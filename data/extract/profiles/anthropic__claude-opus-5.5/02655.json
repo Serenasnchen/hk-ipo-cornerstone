@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huikai Hong Kong Economic Development Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Management Office of Wuxi Huishan Economic Development Zone",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$54,250,000",
+      "evidence": "ultimately controlled by the State-owned Assets Management Office of Wuxi Huishan Economic Development Zone... principally engaged in financial service activities, including investment holding",
+      "source_page": 338
+    },
+    {
+      "name": "Dream’ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Zhang Jingruo",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "private open-ended fund company... primarily engaged in cornerstone investment... Ms. Zhang Jingruo holds 100% in the sub-fund under Dream’ee HK Fund will participate",
+      "source_page": 338
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Ms. Zhuo Ying",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "SFC licensed Type 1/4/9; procures Sino Opulence Multi-Value Strategy Fund SPC to subscribe; provides investment management services for institutional clients and UHNW individuals",
+      "source_page": 338
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Dream’ee HK Fund is a single-investor sub-fund held 100% by an individual (Ms. Zhang Jingruo), managed by Dream’ee (Hong Kong) Capital Limited owned by Mr. Lan Kun; classified as individual vehicle. RIME Capital subscribes via Sino Opulence SPC (a multi-strategy fund), could alternatively be considered a hedge fund. Subscription amounts in HK$ per table; aggregate HK$74.25 million at Offer Price HK$20.1."
+}

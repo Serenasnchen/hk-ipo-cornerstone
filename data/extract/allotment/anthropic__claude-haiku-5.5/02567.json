@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 2.75,
+  "offer_shares_total": 159750000,
+  "hk_public_offer_subscription_multiple": 19.87,
+  "international_offer_subscription_multiple": 1.02,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 108,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Woseon Limited Partnership",
+      "shares_allocated": 63900000,
+      "pct_of_offer_shares": 40.0,
+      "pct_of_total_issued_shares_after": 3.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-15",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 40.0,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 40.0,
+  "top25_placees_pct_of_offer_shares": 69.95,
+  "notes": "The document does not list any allottees under a Stock Exchange waiver or consent, so waiver_allottees is empty. Woseon's lock-up end date is taken from the lock-up table on page 11. The top-25 shareholder note of 7,790,000 Hong Kong public offering shares is not a waiver allotment."
+}

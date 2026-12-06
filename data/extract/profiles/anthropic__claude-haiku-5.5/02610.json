@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Glencore International AG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Glencore plc",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "One of the top five customers of the Group during the Track Record Period (alumina sales); entered into a 7.5-year offtake agreement in January 2025.",
+      "investment_amount_text": "HK$388.39 million",
+      "evidence": "Glencore AG was one of the top five customers of our Group during the Track Record Period, and entered into multiple transactions with us in relation to the sale of alumina.",
+      "source_page": 318
+    },
+    {
+      "name": "Hongkong Topway Trading Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiamen Xiangyu Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Indirect subsidiary of Xiamen Xiangyu, a top five customer of the Group during the Track Record Period; offshore subsidiary has an eight-year alumina offtake agreement.",
+      "investment_amount_text": "HK$388.57 million",
+      "evidence": "Hongkong Topway is an indirect subsidiary of Xiamen Xiangyu Co., Ltd. ... was one of the top five customers of our Group during the Track Record Period.",
+      "source_page": 319
+    },
+    {
+      "name": "Reijong International Industrial Equipment (HK) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Xue Kuanliang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Mr. Xue Kuanliang, an Independent Third Party, is the ultimate beneficial owner; no business relationship with the issuer is stated.",
+      "investment_amount_text": "HK$80.00 million",
+      "evidence": "Reijong is mainly engaged in trading of industrial equipment. Mr. Xue Kuanliang, an Independent Third Party, is the ultimate beneficial owner of Reijong.",
+      "source_page": 319
+    },
+    {
+      "name": "PT Indika Energy Tbk.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Subscribes through its 99.99%-owned subsidiary PT Perkasa Investama Mineral (bauxite mining); a subsidiary of Indika Energy was a bauxite supplier to the Group; new offtake agreement under discussion.",
+      "investment_amount_text": "HK$77.67 million",
+      "evidence": "PIM is a bauxite mining investment company, which focuses on bauxite value chain... A subsidiary of Indika Energy was a bauxite supplier to our Group during the Track Record Period.",
+      "source_page": 319
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Glencore plc's headquarters/domicile is not stated in the chapter (listed in London and Johannesburg), so domicile is unknown. Reijong's operating business is described only as trading of industrial equipment, so its type is unclear. Investment amounts are shown at the HK$26.60 illustrative exchange basis and are the same across offer price scenarios. Indika Energy's ultimate controller is not stated."
+}

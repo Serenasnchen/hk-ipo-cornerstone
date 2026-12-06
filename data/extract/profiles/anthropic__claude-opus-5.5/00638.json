@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hong Kong Qindao Gantong Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB500 million",
+      "evidence": "Wholly owned by Pingxiang Qindao Ganxiang Jiaying Fund; largest LP (49.02%) is Pingxiang Industrial Guidance Fund, whose GPs are owned by Pingxiang and Jiangxi SASAC",
+      "source_page": 361
+    },
+    {
+      "name": "Pacific Asset Management Co., Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance Company",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "CPIC Investors are existing minority Shareholders or their close associates",
+      "investment_amount_text": "US$16 million",
+      "evidence": "Major external investment entity of China Pacific Insurance Company; manages internal funds and insurance funds; subscription on proprietary basis",
+      "source_page": 361
+    },
+    {
+      "name": "CPIC Investment Management (H.K.) Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance Company",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "CPIC Investors are existing minority Shareholders or their close associates",
+      "investment_amount_text": "US$4 million",
+      "evidence": "Discretionary investment manager for a QDII portfolio whose ultimate beneficial owner is China Pacific Property (property insurance), part of CPIC group",
+      "source_page": 362
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "GF Fund are existing minority Shareholders or their close associates",
+      "investment_amount_text": "US$12.8 million",
+      "evidence": "Large fund management company; subscribing as discretionary investment manager of certain mutual and private funds and/or segregated accounts",
+      "source_page": 362
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "GF Fund are existing minority Shareholders or their close associates",
+      "investment_amount_text": "US$7.2 million",
+      "evidence": "Wholly-owned subsidiary of GF Fund Management; subscribing as discretionary investment manager of certain private funds and/or segregated accounts",
+      "source_page": 363
+    },
+    {
+      "name": "RUIHUA (INTERNATIONAL) INVESTMENT LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Jianbin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$13 million",
+      "evidence": "Engaged in equity investment; ultimately controlled by Mr. Zhang Jianbin, an Independent Third Party; proprietary investment basis",
+      "source_page": 363
+    },
+    {
+      "name": "Genimous Investment (Hong Kong) Co., Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Genimous Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Wholly owned by Genimous Technology (SZSE: 000676), engaged in internet media, digital marketing; proprietary investment",
+      "source_page": 363
+    },
+    {
+      "name": "Mr. Zhang Xiaolei",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Xiaolei",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "An individual cornerstone investor and an Independent Third Party; director of AJ Asset Management Limited",
+      "source_page": 363
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB60 million",
+      "evidence": "Indirectly wholly owned by Guotai Haitong Securities; holds shares to hedge OTC swaps for Dream'ee private funds",
+      "source_page": 364
+    },
+    {
+      "name": "Dream’ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Lan Kun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$40 million",
+      "evidence": "Private open-ended umbrella fund primarily engaged in cornerstone investment; manager wholly owned by Lan Kun",
+      "source_page": 365
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Qindao Gantong's GP is controlled by Mr. Wang Zhini (private) while largest LP is a local government guidance fund; classified as local government platform. Genimous Investment is the investment arm of a listed internet media company, not in issuer's stated value chain; classified as other. GTINV economic interest passes to Dream'ee private securities funds managed by Dream'ee Shenzhen (controlled by Lan Kun). Dream'ee HK Fund classified as hedge fund given private securities fund nature; could be asset manager. Domiciles of Ruihua and Mr. Zhang Xiaolei not stated (Ruihua is BVI-incorporated with HK parent)."
+}

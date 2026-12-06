@@ -1,0 +1,260 @@
+{
+  "offer_price_hkd": 45.8,
+  "offer_shares_total": 107658400,
+  "hk_public_offer_subscription_multiple": 79.54,
+  "international_offer_subscription_multiple": 10.47,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 127,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "shares_allocated": 5106200,
+      "pct_of_offer_shares": 4.74,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 6
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "shares_allocated": 3404100,
+      "pct_of_offer_shares": 3.16,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 6
+    },
+    {
+      "name": "Aspex Master Fund",
+      "shares_allocated": 17020700,
+      "pct_of_offer_shares": 15.81,
+      "pct_of_total_issued_shares_after": 1.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 6
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "shares_allocated": 5106200,
+      "pct_of_offer_shares": 4.74,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 6
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 3404100,
+      "pct_of_offer_shares": 3.16,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 6
+    },
+    {
+      "name": "Ovata Capital Management Limited",
+      "shares_allocated": 3404100,
+      "pct_of_offer_shares": 3.16,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 6
+    },
+    {
+      "name": "Qube Master Fund Ltd",
+      "shares_allocated": 3404100,
+      "pct_of_offer_shares": 3.16,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 6
+    },
+    {
+      "name": "Wuxi Jinchou and GTHT (in connection with Wuxi Jinchou OTC Swaps)",
+      "shares_allocated": 2553100,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 6
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 1702000,
+      "pct_of_offer_shares": 1.58,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 7
+    },
+    {
+      "name": "Rome Garden Holding Limited",
+      "shares_allocated": 1702000,
+      "pct_of_offer_shares": 1.58,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-10",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.48,
+  "waiver_allottees": [
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "shares_allocated": 1727900,
+      "pct_of_offer_shares": 1.6,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Aspex Master Fund",
+      "shares_allocated": 8510000,
+      "pct_of_offer_shares": 7.9,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "shares_allocated": 1079300,
+      "pct_of_offer_shares": 1.0,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "MY Total Return Offshore SP3",
+      "shares_allocated": 112500,
+      "pct_of_offer_shares": 0.1,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 1159700,
+      "pct_of_offer_shares": 1.08,
+      "relationship": "An Existing Minority Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Ovata Capital Management Limited",
+      "shares_allocated": 600000,
+      "pct_of_offer_shares": 0.56,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Qube Master Fund Ltd",
+      "shares_allocated": 930000,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 900000,
+      "pct_of_offer_shares": 0.84,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Rome Garden Holding Limited",
+      "shares_allocated": 680600,
+      "pct_of_offer_shares": 0.63,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 850000,
+      "pct_of_offer_shares": 0.79,
+      "relationship": "",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 1300000,
+      "pct_of_offer_shares": 1.21,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 34000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset management (HK) Limited",
+      "shares_allocated": 34000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 8500,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Bosera Asset Management (International) Co. Limited",
+      "shares_allocated": 68000,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 930000,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Nomura Asset Management Taiwan Ltd.",
+      "shares_allocated": 300000,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 23.71,
+  "top25_placees_pct_of_offer_shares": 90.01,
+  "notes": "Reallocation is inferred as false because the HK public offering final size equals the initial size and claw-back is marked N/A. The waiver row for existing minority shareholders shows nil allocation and is omitted from waiver_allottees; GTINV is listed under waiver/consent but is not described as a cornerstone in that row."
+}

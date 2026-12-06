@@ -1,0 +1,150 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company",
+      "investment_amount_text": "US$7.70 million",
+      "evidence": "fund management company established in China in April 1999... funds under management are open-ended publicly raised securities investment funds registered with the CSRC",
+      "source_page": 224
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholders of the Company",
+      "investment_amount_text": "US$6.50 million",
+      "evidence": "subscribe as discretionary investment managers of certain funds; AUM exceeded RMB2 trillion; controlling shareholder GF Securities holds 54.53%",
+      "source_page": 225
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company",
+      "investment_amount_text": "US$6.50 million",
+      "evidence": "wholly-owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 225
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for Harvest Synergy SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$44.65 million",
+      "evidence": "fund launched May 2026; managed on discretionary basis by HGCI, principally engaged in asset management and investment advisory",
+      "source_page": 226
+    },
+    {
+      "name": "Springs Capital (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Zhao Jun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "primarily engaged in asset management; investment manager with discretionary power for four funds and accounts",
+      "source_page": 226
+    },
+    {
+      "name": "Gaoteng Enterprise Management and CICC Financial Trading Limited (in connection with OTC Swaps)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Gortune Investment Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "CICC FT holds shares via OTC swaps for ultimate client Gaoteng Enterprise Management, engaged in investment holding, business management, investment in self-owned assets",
+      "source_page": 226
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB20.00 million",
+      "evidence": "wholly owned by Sunwoda Electronic, a global leading enterprise in lithium-ion battery R&D, manufacturing and sales",
+      "source_page": 227
+    },
+    {
+      "name": "JINKOSOLAR INVESTMENT LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "JinkoSolar Holding Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$40.00 million",
+      "evidence": "wholly owned by JinkoSolar, a leading PV module manufacturer with investments in photovoltaic and energy storage industries",
+      "source_page": 227
+    },
+    {
+      "name": "Mondeomax Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhuang Hezhong",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$100.00 million",
+      "evidence": "BVI company engaged in equity investment, wholly owned by Mr. Zhuang Hezhong",
+      "source_page": 227
+    },
+    {
+      "name": "Bona Star Consultant Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Zhang Jingfang",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$75.00 million",
+      "evidence": "Cayman company in property investment and consultancy, operating in Singapore and Malaysia, wholly owned by Ms. Zhang Jingfang",
+      "source_page": 228
+    },
+    {
+      "name": "SINSANWA HOLDINGS (H.K.) CO., LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xu Yuenan",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "food trading company; Mr. Xu Yuenan owns 51% and has extensive investment experience",
+      "source_page": 228
+    },
+    {
+      "name": "SHEEN NATION HOLDINGS LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Qiao Weibing",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "BVI company engaged in investment on a global basis, wholly owned by Mr. Qiao Weibing",
+      "source_page": 228
+    },
+    {
+      "name": "Chen Feng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Chen Feng",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Mr. Chen Feng is an individual investor and an Independent Third Party",
+      "source_page": 228
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Gaoteng Enterprise Management's controlling shareholder Gortune Investment has no 30%+ shareholder; classified other_or_unclear (investment holding company via CICC OTC swap). Domicile for Mondeomax and SHEEN NATION (BVI vehicles) not stated beyond incorporation; Bona Star incorporated in Cayman but operating in Singapore and Malaysia. Chen Feng domicile inferred from his role at a Suzhou company."
+}

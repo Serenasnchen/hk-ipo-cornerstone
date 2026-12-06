@@ -1,0 +1,107 @@
+{
+  "offer_price_hkd": 29.8,
+  "offer_shares_total": 78423400,
+  "hk_public_offer_subscription_multiple": 919.18,
+  "international_offer_subscription_multiple": 30.34,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 167,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "CPE Investment XV Limited",
+      "shares_allocated": 9140600,
+      "pct_of_offer_shares": 11.66,
+      "pct_of_total_issued_shares_after": 1.91,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-09",
+      "source_page": 5
+    },
+    {
+      "name": "Loyal Valley Capital",
+      "shares_allocated": 5223200,
+      "pct_of_offer_shares": 6.66,
+      "pct_of_total_issued_shares_after": 1.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-09",
+      "source_page": 5
+    },
+    {
+      "name": "Seraphim Advantage Inc.",
+      "shares_allocated": 3917400,
+      "pct_of_offer_shares": 5.0,
+      "pct_of_total_issued_shares_after": 0.82,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-09",
+      "source_page": 5
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "shares_allocated": 2611600,
+      "pct_of_offer_shares": 3.33,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-09",
+      "source_page": 5
+    },
+    {
+      "name": "Brilliant Partners Fund LP and China Core Fund",
+      "shares_allocated": 2611600,
+      "pct_of_offer_shares": 3.33,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-09",
+      "source_page": 5
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 2611600,
+      "pct_of_offer_shares": 3.33,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-09",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 33.3,
+  "waiver_allottees": [
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 286000,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 68400,
+      "pct_of_offer_shares": 0.09,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 65000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 940000,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.66,
+  "top25_placees_pct_of_offer_shares": 48.84,
+  "notes": "Cornerstone lock-up dates are June 9, 2025 per the cornerstone lock-up table; controlling, pre-IPO and other existing shareholders are locked up until December 9, 2025. Percentages of offer shares are taken with partial Offer Size Adjustment Option exercised and before any Over-allotment Option exercise."
+}

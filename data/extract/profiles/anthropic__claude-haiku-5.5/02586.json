@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "DFI Development Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "DFI Retail Group Holdings Limited",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Indirect wholly-owned subsidiary of DFI Retail Group, which is the issuer's customer and a minority shareholder (30.5%) of Retail Technology Asia, an insignificant subsidiary of the issuer. Will be a core connected person of the issuer upon listing.",
+      "investment_amount_text": "US$39.06 million (approximately HK$304.07 million)",
+      "evidence": "DFI Retail Group is a leading pan-Asian retailer operating in 13 Asian markets; DFI Retail Group, our customer and a minority shareholder of Retail Technology Asia holding 30.5% equity interest thereof.",
+      "source_page": 427
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter describes DFI Retail Group as a member of the Jardine Matheson group but does not explicitly state the ultimate controlling entity, so ultimate_parent uses DFI Retail Group Holdings Limited as the nearest stated parent. The chapter does not state the investor's place of domicile. The investor is classified as a strategic corporate because DFI Retail Group is an operating retailer and customer of the issuer. The lock-up is six months from the Listing Date. The Cornerstone Investor's introduction begins on page 426 and its detailed description on page 427."
+}

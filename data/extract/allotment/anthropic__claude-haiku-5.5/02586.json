@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 30.21,
+  "offer_shares_total": 25774000,
+  "hk_public_offer_subscription_multiple": 1.94,
+  "international_offer_subscription_multiple": 1.36,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 119,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "DFI Development Holdings Limited",
+      "shares_allocated": 10065000,
+      "pct_of_offer_shares": 39.05,
+      "pct_of_total_issued_shares_after": 1.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-06-05",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.05,
+  "waiver_allottees": [
+    {
+      "name": "DFI Development Holdings Limited",
+      "shares_allocated": 10065000,
+      "pct_of_offer_shares": 39.05,
+      "relationship": "Close associate of a substantial shareholder of a subsidiary of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "BEIJING HEYIN INVESTMENT CENTER (LIMITED PARTNERSHIP) (Beijing Heyin)",
+      "shares_allocated": 4122000,
+      "pct_of_offer_shares": 15.99,
+      "relationship": "Existing convertible bond investor of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "CAPRET (SG) PTE. LTD.",
+      "shares_allocated": 2548200,
+      "pct_of_offer_shares": 9.89,
+      "relationship": "Customer of the Company",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 39.05,
+  "top25_placees_pct_of_offer_shares": 89.96,
+  "notes": "Top 1 and Top 25 placee percentages use the basis of total Offer Shares (assuming no Over-allotment exercise). Lock-up for DFI Development is a single date of 5 June 2025; Beijing Heyin and CAPRET have no lock-up stated in the document."
+}

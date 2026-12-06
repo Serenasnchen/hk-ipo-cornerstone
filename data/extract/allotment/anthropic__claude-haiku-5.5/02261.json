@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 10.42,
+  "offer_shares_total": 57594500,
+  "hk_public_offer_subscription_multiple": 2513.54,
+  "international_offer_subscription_multiple": 2.12,
+  "reallocation_or_clawback_triggered": null,
+  "number_of_international_placees": 133,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "DeepStudy Limited",
+      "shares_allocated": 4798400,
+      "pct_of_offer_shares": 8.33,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 9000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 33.33,
+  "top25_placees_pct_of_offer_shares": 89.98,
+  "notes": "No cornerstone section is present in the document. The document does not explicitly state whether reallocation occurred; final Hong Kong and international share numbers equal the initial numbers, but no clawback statement is made. Orient AM's relationship category is inferred from its connected-client status with Orient Securities."
+}

@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 50.0,
+  "offer_shares_total": 9000000,
+  "hk_public_offer_subscription_multiple": 2680.04,
+  "international_offer_subscription_multiple": 13.58,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 113,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 105600,
+      "pct_of_offer_shares": 1.17,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    },
+    {
+      "name": "ABCI Asset Management Limited",
+      "shares_allocated": 60800,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.98,
+  "top25_placees_pct_of_offer_shares": 81.13,
+  "notes": "No cornerstone investor section appears in the announcement; the only waiver-related allottees are two connected clients under paragraph 1C of the Placing Guidelines. Lock-up end date for controlling, pre-IPO and existing shareholders is October 27, 2026 but these are not cornerstone investors."
+}

@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "BlackRock Funds (BlackRock Health Sciences Term Trust, BlackRock Global Funds, and other BlackRock-managed funds and accounts)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "BlackRock, Inc.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the cornerstone investors are independent third parties with no existing shareholding relationship. Several underlying BlackRock funds are absolute-return or market-neutral vehicles.",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "Investment management subsidiaries of BlackRock, Inc. have discretionary investment management authority over BlackRock Health Sciences Term Trust, BlackRock Global Funds, and other funds; NYSE listed (BLK).",
+      "source_page": 242
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as delegate of investment manager for UBS funds and Eskom Pension and Provident Fund; chapter states independence.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "UBS AM Singapore, in its capacity as delegate of the investment manager on a discretionary basis for UBS (Lux) Equity Fund and other funds including Eskom Pension and Provident Fund.",
+      "source_page": 242
+    },
+    {
+      "name": "China Venture Capital Innovation Investment Fund Co., Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "State Council of the PRC (indirectly, via China Reform Holdings Corporation Ltd. and Guoxin (Shenzhen) Investment Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Held 50% by China State-owned Capital Venture Capital Fund; all four shareholders are state-owned companies. Chapter states independence from issuer.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Held by China State-owned Capital Venture Capital Fund Co., Ltd. as to 50% and three other shareholders, all state-owned companies; China Reform Holdings is a wholly-owned subsidiary of State Council of the PRC.",
+      "source_page": 242
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited and Mirae Asset Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd. (controls 33.13% of Mirae Asset Securities)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Securities firm; Mirae Asset Securities HK subscribes for Mirae Asset Visionary X Fund and Mirae Asset Securities acts on a proprietary basis.",
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Mirae Asset Securities is one of the largest investment banks in the Republic of Korea, providing brokerage, wealth management, investment banking, sales & trading, and principal investments.",
+      "source_page": 243
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager of Cayman limited partnership funds (HHLRA Funds) investing for institutions; chapter states no individual limited partner holds 30% or more.",
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "HHLRA is an exempted company incorporated in the Cayman Islands that acts as the investment manager of investment funds (HHLRA Funds), which are limited partnerships.",
+      "source_page": 243
+    },
+    {
+      "name": "Deerfield Management Company, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Deerfield UGP, LLC (controlled by James E. Flynn)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Healthcare-focused investment manager for Deerfield Healthcare Innovations Funds; chapter states independence. A sovereign wealth fund holds over 30% of Deerfield Healthcare Innovations Fund III-A.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Deerfield is a dedicated healthcare-focused investment manager since 1994, investing across therapeutics, medical technologies and healthcare services through Deerfield Healthcare Innovations Funds.",
+      "source_page": 243
+    },
+    {
+      "name": "RTW Funds (RTW Master Fund, Ltd., RTW Innovation Master Fund, Ltd., RTW Biotech Opportunities Ltd.)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Rod Wong (sole member of RTW Investments GP, LLC)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by RTW Investments, LP, a New York healthcare and biotech investment firm; chapter states Rod Wong is an Independent Third Party.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "RTW Funds are collective investment vehicles managed by RTW Investments, LP, a healthcare and biotech investment management firm based in New York; described as a full life cycle investment firm.",
+      "source_page": 244
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Singapore fund manager acting as discretionary manager of Enreal China Master Fund and Forreal China Value Fund; UBO is an unnamed global institutional investor.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Arc Avenue is a fund management company incorporated in Singapore, specializing in asset management with a focus on equity investment funds, subscribing as discretionary investment manager of Enreal China Master Fund.",
+      "source_page": 244
+    },
+    {
+      "name": "Huadeng Technology Piovt Ventures Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "BVI company with industrial and investment background in semiconductor and AI; no shareholder holds 30% or more.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Huadeng Technology is a company incorporated in the British Virgin Islands with a solid industrial and investment background in the semiconductor and AI industries.",
+      "source_page": 244
+    },
+    {
+      "name": "Isometry Global Master Fund, L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Unnamed large sovereign wealth fund (30%+ beneficial owner of Isometry Global); Suhaib Jamjoom is 30%+ owner of Isometry Capital",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Private investment fund managed by Isometry Capital, LLC, a US-regulated investment manager; chapter states independence.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Isometry Global Master Fund, L.P. is a private investment fund managed on a discretionary basis by Isometry Capital, LLC, a global investment management firm incorporated in the United States.",
+      "source_page": 245
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (holds 54.53% of GF Fund Management)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Discretionary investment managers of certain funds, each stated to be an Independent Third Party; GF Fund HK is wholly owned by GF Fund Management.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "GF Fund Management and GF Fund HK will subscribe for the Offer Shares as cornerstone investors in their capacity as discretionary investment managers of certain funds under their management.",
+      "source_page": 245
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., Ltd. and ICBC UBS Asset Management (International) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China (80%) and UBS (20%) as JV shareholders of ICBCUBS",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes via QDII funds (ICBCUBS New Economy Fund and ICBCUBS Hongkong Mid/Small-Cap Equity Fund); ICBCUBSI is wholly owned by ICBCUBS.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "ICBCUBS will, through qualified domestic institutional investors, subscribe for and hold Offer Shares; its funds are allocated from ICBCUBS New Economy Fund (QDII) and ICBCUBS Hongkong Mid/Small-Cap Equity Fund (QDII).",
+      "source_page": 245
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited (owns 62.2% of China Asset Management Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Holds shares on behalf of discretionary funds; CLSA Limited (an Overall Coordinator) is a fellow CITIC Securities subsidiary, so China AMC (HK) is a connected client under Appendix F1.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "China AMC (HK) is a wholly-owned subsidiary of China Asset Management Co., Ltd. and will hold the Offer Shares on behalf of funds managed by it on a discretionary basis.",
+      "source_page": 246
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "QDII fund management company; shareholders include Guotai Haitong Securities, Shenwan Hongyuan Securities, Bank of Montreal and Shandong Financial Asset Management; subscribes via open-ended public securities funds.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Fullgoal Fund is a QDII approved by the relevant PRC authority; the relevant funds proposed to subscribe are open-ended publicly raised securities investment funds registered with the CSRC.",
+      "source_page": 247
+    },
+    {
+      "name": "Lake Bleu Prime Healthcare Master Fund Limited, Lake Bleu Innovation Healthcare Master Fund Limited and LBC HK Opportunity Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Bin LI (ultimate beneficial owner of Lake Bleu Capital (Hong Kong) Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Long-bias public equity funds managed by Lake Bleu Capital (Hong Kong) Limited on a discretionary basis; chapter states Bin LI is an Independent Third Party.",
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Lake Bleu Prime is a long-bias public equity fund that concentrates on the Asia/Greater market; each Lake Bleu fund is managed by Lake Bleu Capital (Hong Kong) Limited on a discretionary basis.",
+      "source_page": 247
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Wang Fei (ultimate beneficial owner of Sage Partners Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Cayman exempted company managed by Sage Partners Limited, a Hong Kong SFC Type 9 licensed manager; no investor holds 30% or more.",
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Sage Partners Master Fund is an exempted company incorporated in the Cayman Islands, managed by Sage Partners Limited, a Hong Kong incorporated SFC Type 9 licensed investment management company established in 2019.",
+      "source_page": 247
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of ICBC; subscribes as investment manager of wealth management products under discretionary management.",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "ICBC Wealth Management is a wholly-owned subsidiary of Industrial and Commercial Bank of China Limited; subscription will be made in its capacity as investment manager of certain wealth management products.",
+      "source_page": 248
+    },
+    {
+      "name": "Lazurite Hime L.P. (managed by ORIX Asia Asset Management Limited)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "ORIX Corporation (controlling shareholder of Akoya Hime Investment Limited, general partner)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Cayman private fund registered with CIMA; ORIX Asia AM is the discretionary investment manager; ORIX Group also has life insurance and banking businesses.",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "Lazurite Hime L.P. is a Cayman Islands Exempted Limited Partnership registered as a private fund; ORIX Asia AM acts as investment manager on a discretionary basis of Lazurite Hime.",
+      "source_page": 248
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for several entities are inferred from described business: Lazurite Hime (not stated), Isometry Global, RTW Funds, Sage Partners, and Huadeng Technology are unclear and set to other_or_unclear. Mirae, GF Fund, ICBCUBS Entities and Lake Bleu each combine multiple entities into one row. BlackRock funds include some absolute-return and market-neutral vehicles. Amounts are exclusive of fees and are illustrative in US$ per the chapter table."
+}

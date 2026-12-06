@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 13.0,
+  "offer_shares_total": 25779000,
+  "hk_public_offer_subscription_multiple": 156.33,
+  "international_offer_subscription_multiple": 2.58,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 150,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "China Southern Asset Management Co., Ltd",
+      "shares_allocated": 1790000,
+      "pct_of_offer_shares": 6.94,
+      "relationship": "Same group as Huatai Financial Holdings (Hong Kong) Limited, a syndicate member of the Global Offering",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.0,
+  "top25_placees_pct_of_offer_shares": 64.9,
+  "notes": "No cornerstone section appears in the announcement. Placee concentration percentages are taken from the 'assuming no exercise of the Over-allotment Option' columns of total offer shares. The Southern Asset Management consent is under paragraph 5(1) of the Placing Guidelines."
+}

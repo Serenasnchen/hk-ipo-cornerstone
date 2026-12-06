@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Guiyang Agricultural Investment Development Co., Ltd. (貴陽市農業農墾投資發展集團有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Guiyang Municipal People's Government State-owned Assets Supervision and Administration Management Committee (90%); Guizhou Financial Holding Group (10%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Directors confirm it is an Independent Third Party. The Company became acquainted with it during its operations in Guiyang, Guizhou Province.",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Limited company owned as to 90% by Guiyang Municipal People's Government State-owned Assets Supervision and Administration Management Committee and 10% by Guizhou Financial Holding Group Co., Ltd.; principally engaged in investing in agricultural industry.",
+      "source_page": 488
+    },
+    {
+      "name": "Xiushan County Xinzhiyuan Market Management Co., Ltd. (秀山縣欣之園市場管理股份有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Xiushan Tujia and Miao Autonomous County State-owned Assets Supervision and Administration Office (via Chongqing Xiuye Investment Group, 77.821% of Xiushan Huayu); Agricultural Development Bank of China holds 22.179% of Xiushan Huayu, ultimately owned by the State Council",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Directors confirm it is an Independent Third Party. The Company became acquainted with it during its operations in Xiushan County, Chongqing.",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Stated-owned enterprise owned as to 99% by Xiushan Huayu Logistics Investment Co., Ltd.; principally engaged in property management.",
+      "source_page": 488
+    },
+    {
+      "name": "Quxian Huixing Industrial Investment Co., Ltd. (渠縣匯興產投實業有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Qu County Finance Bureau (Qu County State-Owned Assets Supervision and Administration Office)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Directors confirm it is an Independent Third Party. The Company became acquainted with it during its operations in Qu County, Sichuan Province.",
+      "investment_amount_text": "RMB73,600,000",
+      "evidence": "Quxian Huixing, established on 6 September 2019, is a stated-owned enterprise, wholly owned by Qu County Finance Bureau (Qu County State-Owned Assets Supervision and Administration Office).",
+      "source_page": 489
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts for Guiyang Agricultural and Xiushan Xinzhiyuan exclude brokerage and levies; Quxian Huixing's includes them. The chapter describes Xiushan Xinzhiyuan as a stated-owned enterprise (typo for state-owned); the investment type is based on its government/SOE ownership. Ultimate parent for Guiyang Agricultural is the majority owner, SASAC committee. Investor-level amounts are as stated in the US$ and RMB tables."
+}

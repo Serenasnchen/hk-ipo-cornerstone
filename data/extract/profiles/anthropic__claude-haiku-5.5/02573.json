@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Liu Haoran (劉浩然)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each of Reynold Lemkins and Mr. Liu Haoran is an Independent Third Party; no business dealings with the Company other than the Cornerstone Investment Agreement.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Reynold Lemkins is an investment holding company incorporated in Hong Kong in 2020... indirectly wholly owned by Mr. Liu Haoran (劉浩然). Principally invests in Hong Kong capital markets.",
+      "source_page": 390
+    },
+    {
+      "name": "He Win Hong Kong Holdings Co., Limited (合贏香江控股有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Ji'an State-owned Assets Supervision and Administration Commission (吉安市國有資產監督管理委員會)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Xiuneng Investment, an existing shareholder of the Company (approx. 2.3% pre-Global Offering); Stock Exchange waiver obtained for placing to He Win.",
+      "investment_amount_text": "HK$50,000,000",
+      "evidence": "He Win is wholly owned by Ji'an City Xiuneng Heying Venture Capital Partnership... 80% held by Ji'an Industrial... Ji'an Innovation Investment Group directly owned 51% by Ji'an State-owned Assets Supervision and Administration Commission.",
+      "source_page": 390
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Reynold Lemkins' classification as family_office_or_individual is based on its being indirectly wholly owned by an individual, with no stated investment-vehicle purpose beyond HK capital market investment. He Win's ultimate parent is taken as the Ji'an SASAC (51% holder of the intermediate parent); the other 49% is held by Jinggangshan Economic and Technological Development Zone Management Committee. The chapter's wording on the Lock-up Period says six months from the Listing Date. Investor descriptions appear on PDF page 390 (He Win continues onto page 391)."
+}

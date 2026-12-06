@@ -1,0 +1,395 @@
+{
+  "offer_price_hkd": 20.39,
+  "offer_shares_total": 89240000,
+  "hk_public_offer_subscription_multiple": 2662.79,
+  "international_offer_subscription_multiple": 39.05,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 162,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "RTW Master Fund, Ltd.",
+      "shares_allocated": 3054200,
+      "pct_of_offer_shares": 3.42,
+      "pct_of_total_issued_shares_after": 0.86,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "RTW Innovation Master Fund, Ltd.",
+      "shares_allocated": 2444400,
+      "pct_of_offer_shares": 2.74,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "RTW Biotech Opportunities Operating Ltd.",
+      "shares_allocated": 236600,
+      "pct_of_offer_shares": 0.27,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "TruMed Health Innovation Fund LP",
+      "shares_allocated": 4397000,
+      "pct_of_offer_shares": 4.93,
+      "pct_of_total_issued_shares_after": 1.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "TruMed Healthcare Master Fund",
+      "shares_allocated": 382200,
+      "pct_of_offer_shares": 0.43,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "OrbiMed Genesis Master Fund, L.P.",
+      "shares_allocated": 1903000,
+      "pct_of_offer_shares": 2.13,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "OrbiMed Partners Master Fund Limited",
+      "shares_allocated": 1759600,
+      "pct_of_offer_shares": 1.97,
+      "pct_of_total_issued_shares_after": 0.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "The Biotech Growth Trust PLC",
+      "shares_allocated": 1116600,
+      "pct_of_offer_shares": 1.25,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 3823400,
+      "pct_of_offer_shares": 4.28,
+      "pct_of_total_issued_shares_after": 1.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "Vivo Opportunity Fund Holdings, L.P.",
+      "shares_allocated": 3472800,
+      "pct_of_offer_shares": 3.89,
+      "pct_of_total_issued_shares_after": 0.97,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "Vivo Opportunity Caymen Fund, L.P.",
+      "shares_allocated": 350600,
+      "pct_of_offer_shares": 0.39,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 3058800,
+      "pct_of_offer_shares": 3.43,
+      "pct_of_total_issued_shares_after": 0.86,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "China Universal Asset Management Company Limited (匯添富基金管理股份有限公司)",
+      "shares_allocated": 764600,
+      "pct_of_offer_shares": 0.86,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd. (富國基金管理有限公司)",
+      "shares_allocated": 3058800,
+      "pct_of_offer_shares": 3.43,
+      "pct_of_total_issued_shares_after": 0.86,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 764600,
+      "pct_of_offer_shares": 0.86,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (in connection with Tibet Longrising OTC Swaps)",
+      "shares_allocated": 3823400,
+      "pct_of_offer_shares": 4.28,
+      "pct_of_total_issued_shares_after": 1.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 8
+    },
+    {
+      "name": "LBC HK Opportunity Fund",
+      "shares_allocated": 1533200,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 8
+    },
+    {
+      "name": "Lake Bleu Prime Healthcare Fund",
+      "shares_allocated": 1464400,
+      "pct_of_offer_shares": 1.64,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 8
+    },
+    {
+      "name": "Lake Bleu Innovation Fund",
+      "shares_allocated": 825800,
+      "pct_of_offer_shares": 0.93,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-03-18",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 42.84,
+  "waiver_allottees": [
+    {
+      "name": "LBC HK Opportunity Fund",
+      "shares_allocated": 1533200,
+      "pct_of_offer_shares": 1.72,
+      "relationship": "A close associate of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Lake Bleu Prime Healthcare Fund",
+      "shares_allocated": 1464400,
+      "pct_of_offer_shares": 1.64,
+      "relationship": "A close associate of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Lake Bleu Innovation Fund",
+      "shares_allocated": 825800,
+      "pct_of_offer_shares": 0.93,
+      "relationship": "A close associate of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 1145000,
+      "pct_of_offer_shares": 1.28,
+      "relationship": "A close associate of an existing Shareholder, a connected client of GF Securities (Hong Kong) Brokerage and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 8800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A close associate of an existing Shareholder, a connected client of GF Securities (Hong Kong) Brokerage and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 1425000,
+      "pct_of_offer_shares": 1.6,
+      "relationship": "A close associate of an existing Shareholder, a connected client of GF Securities (Hong Kong) Brokerage and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 104000,
+      "pct_of_offer_shares": 0.12,
+      "relationship": "A close associate of an existing Shareholder, a connected client of GF Securities (Hong Kong) Brokerage and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Five Investment Limited",
+      "shares_allocated": 1720200,
+      "pct_of_offer_shares": 1.93,
+      "relationship": "A close associate of an existing Shareholder and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Apricot BioScience Holdings, L.P.",
+      "shares_allocated": 1911000,
+      "pct_of_offer_shares": 2.14,
+      "relationship": "A close associate of an existing Shareholder and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (in connection with Tibet Longrising OTC Swaps)",
+      "shares_allocated": 3823400,
+      "pct_of_offer_shares": 4.28,
+      "relationship": "A connected client of CLSA Limited and a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 1145000,
+      "pct_of_offer_shares": 1.28,
+      "relationship": "A close associate of an existing Shareholder, a connected client of GF Securities (Hong Kong) Brokerage and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 8800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A close associate of an existing Shareholder, a connected client of GF Securities (Hong Kong) Brokerage and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "E Fund Hong Kong",
+      "shares_allocated": 104000,
+      "pct_of_offer_shares": 0.12,
+      "relationship": "A close associate of an existing Shareholder, a connected client of GF Securities (Hong Kong) Brokerage and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 1425000,
+      "pct_of_offer_shares": 1.6,
+      "relationship": "A close associate of an existing Shareholder, a connected client of GF Securities (Hong Kong) Brokerage and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CSICM (in connection with Beijing Heyiyingtong OTC Swaps)",
+      "shares_allocated": 3800,
+      "pct_of_offer_shares": 0.004,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CSICM (in connection with HY Capital OTC Swaps)",
+      "shares_allocated": 229400,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CSICM (in connection with Shanghai Panjing OTC Swaps)",
+      "shares_allocated": 573400,
+      "pct_of_offer_shares": 0.64,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "CSICM (in connection with Shanghai Juming OTC Swaps)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.0004,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "CSICM (in connection with Shenzhen Hongchou OTC Swaps)",
+      "shares_allocated": 305600,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "CSICM (in connection with Shanghai Pinpoint OTC Swaps)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.0004,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "CSICM (in connection with Shenzhen Baoheng OTC Swaps)",
+      "shares_allocated": 200,
+      "pct_of_offer_shares": 0.0002,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited (CITIC Asset Management)",
+      "shares_allocated": 8800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited (China AMC HK)",
+      "shares_allocated": 19000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A connected client of CLSA and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.43,
+  "top25_placees_pct_of_offer_shares": 81.73,
+  "notes": "Cornerstone lock-up dates taken from the cornerstone lock-up table (March 18, 2026). Reallocation/claw-back is marked N/A in the document; the GF International, Value Partners, E Fund entries appear under both consent categories in the source and are listed as stated."
+}

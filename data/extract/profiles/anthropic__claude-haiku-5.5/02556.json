@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "VH Nanchang Donghu Asset Capital LPF (維港南昌東湖產業有限合夥基金)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government of Nanchang Municipality of the PRC (via Nanchang Industry Investment Group Co., Ltd. and Finance Bureau of Donghu District, Nanchang)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; no relationship with the issuer stated.",
+      "investment_amount_text": "US$2.50 million",
+      "evidence": "Limited partners Nanchang Industry Investment (80%) and Nanchang Dongkong (20%); Nanchang Industry Investment ultimately controlled by the People's Government of Nanchang Municipality; Nanchang Dongkong ultimately controlled by Finance Bureau of Donghu District.",
+      "source_page": 403
+    },
+    {
+      "name": "Barjai Trading Company Limited (剛信貿易有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government of Jiangxi Province of the PRC (via Hua Gan Holdings and Jiangxi Financial Holding Group Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; no relationship with the issuer stated.",
+      "investment_amount_text": "HK$19.85 million (equivalent to US$2.54 million)",
+      "evidence": "Barjai is wholly owned by Hua Gan Holdings, wholly controlled by Jiangxi Financial Holding Group Co., Ltd., and ultimately wholly-owned by the People's Government of Jiangxi Province of the PRC.",
+      "source_page": 403
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Both investors are described as Independent Third Parties in the general statement on page 402. Both are incorporated in Hong Kong but their ultimate parents are PRC governmental bodies; domicile is coded as mainland_china based on the ultimate parent. The chapter's aggregate amount is US$5.04 million, and the table shows VH Nanchang Donghu at US$2.50 million and Barjai at HK$19.85 million (about US$2.54 million). VH Nanchang Donghu's business is described as financial investment in Hong Kong, and its classification as a local government vehicle rests on its PRC municipal and district government ownership chain."
+}

@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one, per the chapter's statement that GIC, UBS AM Singapore and Cordial Solar are existing minority Shareholders or their close associates.",
+      "investment_amount_text": "US$268 million",
+      "evidence": "GIC is a leading global investment firm established in 1981 to secure Singapore's financial future. As the manager of Singapore's foreign reserves, GIC takes a long-term, disciplined approach to investing.",
+      "source_page": 420
+    },
+    {
+      "name": "Invesco Advisers, Inc.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Invesco Ltd.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as discretionary investment adviser for Invesco Developing Markets Fund, an open-end registered fund with Independent Third Party shareholders; no existing-shareholder relationship stated.",
+      "investment_amount_text": "US$75 million",
+      "evidence": "Invesco Advisers, acting as discretionary investment adviser for and on behalf of Invesco Developing Markets Fund, has agreed to participate in the Global Offering as a cornerstone investor.",
+      "source_page": 420
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one, per the chapter's statement on GIC, UBS AM Singapore and Cordial Solar.",
+      "investment_amount_text": "US$60 million",
+      "evidence": "UBS AM Singapore has entered into a cornerstone investment agreement as delegate of the investment manager for UBS (Lux) and other funds, a wholly owned subsidiary of UBS Asset Management AG.",
+      "source_page": 421
+    },
+    {
+      "name": "Cordial Solar Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong (through Boyu Group, LLC)",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one, per the chapter's statement on GIC, UBS AM Singapore and Cordial Solar.",
+      "investment_amount_text": "US$40 million",
+      "evidence": "Cordial Solar is a controlled subsidiary of Boyu Capital Opportunities Master Fund, managed by Boyu Capital Management (Singapore). Boyu provides growth and transformational capital for leading businesses.",
+      "source_page": 421
+    },
+    {
+      "name": "HHLR CF, L.P. (Hillhouse)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Not listed among existing minority Shareholders; chapter states the Cornerstone Investors are independent of the Group.",
+      "investment_amount_text": "US$40 million",
+      "evidence": "Hillhouse is a limited partnership formed under the laws of the Cayman Islands, managed by HHLR Advisors, Ltd., part of the Hillhouse Group. HHLRA collaborates with industry-defining enterprises.",
+      "source_page": 422
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd. (Millennium ICSA)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Not listed among existing minority Shareholders; chapter states the Cornerstone Investors are independent of the Group.",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Millennium is a global, diversified alternative investment management firm and seeks to pursue a diverse range of investment strategies across industry sectors, asset classes and geographies.",
+      "source_page": 422
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Not listed among existing minority Shareholders; chapter states the Cornerstone Investors are independent of the Group.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Oaktree is the investment manager of Oaktree Emerging Markets Equity Fund, L.P. Oaktree is a Delaware limited partnership and is registered as an investment adviser with the SEC; it is a global alternative investment management firm.",
+      "source_page": 422
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for Hillhouse, Oaktree and Cordial Solar are judgments from business descriptions, not explicit labels. Hillhouse and Cordial Solar ultimate-parent domicile is not stated; Cordial Solar domicile is set to singapore based on the Boyu manager. Oaktree classified as other_or_unclear because the chapter describes it as an alternative manager running an emerging markets equity fund. GIC ultimate parent not explicitly named; Hillhouse ultimate parent not stated. Millennium ICSA has no ultimate beneficial owner above 30%."
+}

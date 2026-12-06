@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Cliff Investment Pte. Ltd., an existing Shareholder holding 4.48%",
+      "investment_amount_text": "US$22,000,000",
+      "evidence": "GIC is a leading global investment firm established in 1981 to manage Singapore's foreign reserves.",
+      "source_page": 248
+    },
+    {
+      "name": "Loomis, Sayles & Company, L.P. and Loomis Sayles Trust Company, LLC (Loomis Sayles)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "BPCE",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12,500,000",
+      "evidence": "Acting as investment manager and agent on behalf of Natixis International Funds (Lux) I — Loomis Sayles Global Emerging Markets Equity Fund; subsidiary of Natixis Investment Managers",
+      "source_page": 248
+    },
+    {
+      "name": "RTW Master Fund, Ltd., RTW Innovation Master Fund, Ltd. and RTW Biotech Opportunities Ltd. (RTW Funds)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Rod Wong",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "Collective investment vehicles managed by RTW Investments, LP, a healthcare and biotech investment management firm based in New York",
+      "source_page": 249
+    },
+    {
+      "name": "SymBiosis II, LLC",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Thomas Layton Walton",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding 0.40%",
+      "investment_amount_text": "US$7,500,000",
+      "evidence": "Investment fund; manager's principal business is to invest in public and private biotechnology companies",
+      "source_page": 249
+    },
+    {
+      "name": "Huang River Investment Limited and Perfect Ten Holding Limited (Tencent)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Huang River is a close associate of existing Shareholders Perfect Ten Holding Limited and Guangxi Tencent (aggregate 11.73%); Perfect Ten is an existing Shareholder (0.79%); Tencent will be a substantial Shareholder",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Huang River wholly owned by Tencent Holdings Limited, engaged in communication, social, digital content, games, fintech and business services; Perfect Ten owned by TPP Fund II",
+      "source_page": 249
+    },
+    {
+      "name": "Cormorant Global Healthcare Master Fund, LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Bihua Chen",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Privately offered investment fund organized in the Cayman Islands; GP Cormorant Global Healthcare GP, LLC wholly owned by Ms. Bihua Chen",
+      "source_page": 250
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Danny Yong",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Multi-manager, multi-asset class fund which seeks to generate absolute consistent uncorrelated returns",
+      "source_page": 250
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited (GF Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "AUM exceeded RMB2 trillion; subscribing as discretionary investment managers of certain funds under their management",
+      "source_page": 250
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "Manages investment funds and discretionary accounts; subscribing as investment manager on a discretionary basis",
+      "source_page": 251
+    },
+    {
+      "name": "E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Ltd. (E Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "Leading comprehensive asset management company in the PRC; QDII; subscribing as discretionary investment managers of funds",
+      "source_page": 251
+    },
+    {
+      "name": "Golden Valley Global Limited, Golden Valley Value Select Master Fund and Loyal Valley Capital Advantage Fund III LP (LVC)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Lin Lijun",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Loyal Valley Fund III is an existing Shareholder (4.36%); Golden Valley entities are close associates of LVC-established existing Shareholders holding 6.40% in aggregate",
+      "investment_amount_text": "US$3,500,000",
+      "evidence": "Loyal Valley Capital is a private equity firm focusing on tech & consumer, healthcare and advanced manufacturing",
+      "source_page": 252
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Multi-entity groups (Loomis Sayles, RTW, Tencent, GF Fund, E Fund, LVC) recorded as single entries with subtotal amounts. Tencent classified as strategic corporate though chapter does not state an industry link. SymBiosis II invests in public and private biotech; classification between PE/VC and hedge fund is ambiguous. E Fund table share numbers appear swapped between E Fund Management and E Fund HK. LVC domicile not stated. DAMSIMF has an Australian sovereign wealth fund holding over 30%."
+}

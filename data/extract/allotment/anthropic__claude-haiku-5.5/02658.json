@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 58.0,
+  "offer_shares_total": 30070500,
+  "hk_public_offer_subscription_multiple": 60.63,
+  "international_offer_subscription_multiple": 2.47,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 57,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Guangdong Primitive Forest Fund Management Co., Ltd",
+      "shares_allocated": 2272800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 2272800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    },
+    {
+      "name": "Glory Ocean Innovation Limited",
+      "shares_allocated": 512050,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Mr. Mao Xiangyu",
+      "shares_allocated": 341350,
+      "pct_of_offer_shares": null,
+      "relationship": "Close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Guangdong Primitive Forest Fund Management Co., Ltd",
+      "shares_allocated": 1392500,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor and its affiliated fund",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 15000,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 52000,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 67000,
+      "pct_of_offer_shares": 0.22,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 567650,
+      "pct_of_offer_shares": 1.89,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 31.26,
+  "top25_placees_pct_of_offer_shares": 87.33,
+  "notes": "Cornerstone pct of offer shares and the cornerstone total are not stated in the cornerstone table (its 4.72 total is a percentage of total issued H shares), so they are null. Waiver allottee offer-share percentages for the connected clients are taken from the connected-client table on page 21; Mr. Mao Xiangyu and Guangdong Primitive Forest allocations have no stated offer-share percentage. Cornerstone lock-up is June 4, 2026 per page 13."
+}

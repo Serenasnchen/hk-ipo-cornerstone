@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiangsu Hengshun Vinegar Industry Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Zhenjiang People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Controlled by Hengshun Group, which also controls fellow cornerstone investor Profit Joy; stated as Independent Third Party",
+      "investment_amount_text": "USD6.5 million",
+      "evidence": "listed on the Shanghai Stock Exchange (600305.SH) and is mainly engaged in the production and sales of vinegar and other condiments",
+      "source_page": 284
+    },
+    {
+      "name": "Profit Joy (Hong Kong) Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Zhenjiang People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Hengshun Group, which also controls fellow cornerstone investor Hengshun Vinegar",
+      "investment_amount_text": "USD3.5 million",
+      "evidence": "investment holding company incorporated in Hong Kong, wholly owned by Hengshun Group, a state-owned conglomerate ultimately controlled by Zhenjiang SASAC",
+      "source_page": 284
+    },
+    {
+      "name": "Jinding Capital Management (Shenzhen) Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Qin Yinglin and Ms. Qian Ying (via Muyuan Industry Group Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "A subsidiary of Jinding Capital is a supplier of fruit juice to the issuer",
+      "investment_amount_text": "USD10.0 million",
+      "evidence": "wholly-owned subsidiary of Muyuan Group, which operates an integrated pork industry chain; a subsidiary of Jinding Capital is one of our suppliers",
+      "source_page": 284
+    },
+    {
+      "name": "COFCO Capital Special Opportunity Fund 2 SP (via Great Ceres Fund SPC)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "COFCO Capital Holdings Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Certain affiliates of COFCO Capital Holdings are suppliers of tomato paste, beverage and other products to the issuer",
+      "investment_amount_text": "USD8.3 million",
+      "evidence": "segregated portfolio of Great Ceres, managed on an investment discretionary basis by COFCO Asset Management (International) Company Limited",
+      "source_page": 284
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Hengshun Vinegar and Profit Joy are both controlled by Hengshun Group (Zhenjiang SASAC); Hengshun Vinegar classified as an industry corporate (condiments) though its ultimate parent is a local SOE. Hengshun Vinegar and Jinding Capital invest via PRC QDIIs. COFCO Capital Fund is a special opportunity fund whose non-voting shares are held by COFCO Capital HK (58.8%), Oakwise Value Fund SPC (28.8%) and Sunny Empire Investment Limited (12.4%); classification as asset manager vs. strategic/SOE is ambiguous. COFCO Capital HK is based in Hong Kong while its listed parent is on the Shenzhen Stock Exchange."
+}

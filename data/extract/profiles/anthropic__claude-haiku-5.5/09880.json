@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "E-Town International Holding (Hong Kong) Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Financial Audit Bureau of Beijing Economic-Technological Development Area (北京經濟技術開發區財政審計局)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent from the Company, its connected persons and existing Shareholders; the Company became acquainted with it through the Group's business network in the ordinary course of business.",
+      "investment_amount_text": "RMB500,000,000 (HK$544,850,000 equivalent for reference)",
+      "evidence": "E-Town International is a wholly-owned subsidiary of Beijing E-Town International Investment & Development Co., Ltd., which is wholly-owned by the Financial Audit Bureau of Beijing Economic-Technological Development Area.",
+      "source_page": 540
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The investor is incorporated in Hong Kong but its ultimate parent is a Beijing district government body, so domicile is recorded as mainland_china. Classification as local government platform is based on the ultimate parent chain. The chapter does not state the investor's exact fund or business beyond investments in scientific and technological innovation and industrial development. Only one cornerstone investor is described."
+}

@@ -1,0 +1,194 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Schroders",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (per chapter, p.359)",
+      "investment_amount_text": "US$142.00 million",
+      "evidence": "SIML, SIMSL and SIMHK act as discretionary investment managers for 28 funds and/or segregated accounts; ultimately wholly owned by Schroders plc, listed on LSE",
+      "source_page": 374
+    },
+    {
+      "name": "GIC",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (per chapter, p.359)",
+      "investment_amount_text": "US$90.00 million",
+      "evidence": "GIC Private Limited ... established in 1981 to secure Singapore's financial future. As the manager of Singapore's foreign reserves, GIC takes a long-term approach",
+      "source_page": 374
+    },
+    {
+      "name": "HK Greenwoods",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Affiliate of Shanghai Greenwoods; not named among existing minority Shareholders",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Greenwoods Asset Management Hong Kong Limited is a private fund management company incorporated in Hong Kong; subscribes as investment manager of Golden China Master Fund",
+      "source_page": 374
+    },
+    {
+      "name": "Shanghai Greenwoods and HTCI (in connection with the Greenwoods OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Company Limited (HTCI); Mr. Jiang Jinzhi (Shanghai Greenwoods)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "HTCI is a connected client of Huatai (joint sponsor, overall coordinator, underwriter); holds shares for Shanghai Greenwoods-managed private funds via OTC swaps; no issuer relationship stated",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "HTCI will hold the Offer Shares on a non-discretionary basis to hedge the Greenwoods OTC Swaps; HTCI Ultimate Clients (Greenwoods) are private funds managed by Shanghai Greenwoods",
+      "source_page": 375
+    },
+    {
+      "name": "Green Better",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Xiaomi Corporation (Stock Exchange listed); chapter does not state a business link to the issuer",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Green Better Limited is an investment company incorporated in the British Virgin Islands and a wholly-owned subsidiary of Xiaomi Corporation, listed on the Stock Exchange (stock code 1810)",
+      "source_page": 376
+    },
+    {
+      "name": "Verition",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Nicholas Maounis and related entities",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Verition Multi-Strategy Master Fund Ltd. is managed by Verition Fund Management LLC; manages a multi-strategy, multi-manager hedge fund focused on global investment strategies",
+      "source_page": 376
+    },
+    {
+      "name": "Eastern Bell Capital VIII",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Eastern Bell Capital Fund II, LP (general partner Eastern Bell Capital II Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Eastern Bell Capital II is a leading investor focusing on early and growth stage investments and manages US$800 million",
+      "source_page": 376
+    },
+    {
+      "name": "Mirae Securities",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Mirae Asset Securities Co., Ltd is one of the largest investment banks incorporated in the Republic of Korea, providing brokerage, wealth management, investment banking and principal investments",
+      "source_page": 377
+    },
+    {
+      "name": "ICBC Wealth",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "ICBC Wealth Management Co., Ltd. is a wholly-owned subsidiary of ICBC; business is public and non-public issuance of wealth management products and investment of entrusted assets",
+      "source_page": 377
+    },
+    {
+      "name": "PSBC Wealth",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited (via Postal Savings Bank of China Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "PSBC Wealth Management Co., Ltd. is held 100% by Postal Savings Bank of China and ultimately controlled by China Post Group Corporation Limited; issues wealth management products",
+      "source_page": 377
+    },
+    {
+      "name": "Taikang Life",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Taikang Life Insurance Co., Ltd is a company incorporated in China and a wholly owned subsidiary of Taikang Insurance Group Inc.; provides personal security and investment products",
+      "source_page": 378
+    },
+    {
+      "name": "Mega Prime",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (GBAHIL)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (per chapter, p.359)",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Mega Prime is a wholly-owned subsidiary of GBA Homeland Limited, owned by GBAHIL, which establishes private equity funds through its subsidiaries",
+      "source_page": 378
+    },
+    {
+      "name": "Wind Sabre",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chow Tai Fook (Nominee) Limited (via Well Smart Developments Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP is a fund established in the Cayman Islands and an independent third party; investment manager is Wind Sabre Capital Limited",
+      "source_page": 379
+    },
+    {
+      "name": "Martis Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Eric Li (via Pulsating Star GP Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Martis Fund, L.P. is an exempted limited partnership registered under the laws of Cayman Islands, focusing on healthcare, telecommunication, media, technology and consumer industries investment",
+      "source_page": 379
+    },
+    {
+      "name": "MSIP",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (per chapter, p.359)",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Morgan Stanley & Co. International plc is a company incorporated in the United Kingdom; ultimate parent is Morgan Stanley, a global financial services firm providing investment banking and sales and trading",
+      "source_page": 379
+    },
+    {
+      "name": "Jane Street",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (per chapter, p.359)",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Jane Street Asia Trading Limited engages in securities investment and trading activities; wholly owned by Jane Street Group, LLC, a Delaware limited liability company",
+      "source_page": 379
+    },
+    {
+      "name": "3W Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei WU",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth primarily through fundamental investment principle with value approach",
+      "source_page": 380
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts from the low-end price table (HK$21.21) in USD millions. Related_to_issuer false for those not named as existing minority Shareholders, per the chapter's blanket statement. Investor types for HK Greenwoods, Wind Sabre, Martis Fund, and Green Better (industry overlap not stated) are unclear from the chapter. Mega Prime classified as private equity based on GBAHIL's business description. Jane Street classified as broker/bank affiliate as a trading firm (proprietary trading not explicitly stated)."
+}

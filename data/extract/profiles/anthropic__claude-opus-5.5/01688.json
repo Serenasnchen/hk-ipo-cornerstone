@@ -1,0 +1,216 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited (GF Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder (or close associate), holding less than 1%",
+      "investment_amount_text": "US$42 million (GF Fund Management US$32 million; GF Fund HK US$10 million)",
+      "evidence": "AUM exceeded RMB2 trillion... subscribe as discretionary investment managers of certain funds under their management",
+      "source_page": 227
+    },
+    {
+      "name": "Kaide Global Investment Ltd",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Qingdong Wang",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$32 million",
+      "evidence": "BVI investment holding company principally engaged in equity investment; ultimate controlling shareholder is Qingdong Wang",
+      "source_page": 227
+    },
+    {
+      "name": "Qube Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Cayman master fund sub-managed by QRT, a global investment manager deploying diverse strategies combining data, research, technology and trading",
+      "source_page": 227
+    },
+    {
+      "name": "Ti-Capital (HK) Pioneer Fund III and Ti-Capital (HK) Pioneer Fund IV (Ti-Capital Funds)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Gao Yihui",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Sub-funds of an open-ended fund company that primarily engage in cornerstone and anchor investments; manager licensed by SFC",
+      "source_page": 228
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited (Value Partners)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million (US$24.5 million and US$5.5 million)",
+      "evidence": "one of Asia's largest independent asset management firms; procures investment funds under its discretionary management",
+      "source_page": 228
+    },
+    {
+      "name": "Hongxing International Technology Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Victory Giant Technology (HuiZhou) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "wholly owned by Victory Giant Technology (ChiNext 300476); engages in trading of electronic products and equity investment",
+      "source_page": 228
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder (or close associate), holding less than 1%",
+      "investment_amount_text": "US$29.9 million",
+      "evidence": "Morgan Stanley Group provides investment banking, sales and trading and other financial services",
+      "source_page": 228
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$23 million",
+      "evidence": "one of the largest and earliest China-focused asset managers; subscribes as investment manager of Golden China Master Fund",
+      "source_page": 229
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei Wu",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth with value approach",
+      "source_page": 229
+    },
+    {
+      "name": "Deliante Holdings Co., Ltd.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Tsai Eng-Meng (family trust)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "investment holding company holding financial assets for a family trust established by Mr. Tsai Eng-Meng",
+      "source_page": 229
+    },
+    {
+      "name": "Sunny Optical Capital Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunny Optical Technology (Group) Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "wholly owned by Sunny Optical Technology, a global leading manufacturer of integrated optical products",
+      "source_page": 229
+    },
+    {
+      "name": "Honor Information Technology Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen Municipal People's Government State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder (or close associate), holding less than 1%",
+      "investment_amount_text": "US$15 million",
+      "evidence": "engaged in sales of electronic products; controlling shareholder Shenzhen Zhixin develops and produces computers and related products",
+      "source_page": 230
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Robert Jain",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "strategies: fundamental equities, rates and macro, equity arbitrage, credit, systematic and commodities",
+      "source_page": 230
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Chris Fahy",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "investment management firm focused on opportunistic and event-driven strategies across global public and private markets",
+      "source_page": 230
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder (or close associate), holding less than 1%",
+      "investment_amount_text": "US$15 million",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group, an insurance and financial service conglomerate",
+      "source_page": 230
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Dacheng Fund Management Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder (or close associate), holding less than 1%",
+      "investment_amount_text": "US$10 million",
+      "evidence": "provides asset management services; investment manager with discretionary power for Da Cheng China Balanced Fund",
+      "source_page": 231
+    },
+    {
+      "name": "Everbright Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Everbright Bank Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "wealth management subsidiary of China Everbright Bank offering wealth management products; invests via QDII managed by GF Asset Management",
+      "source_page": 231
+    },
+    {
+      "name": "GRANITE ASIA IX VCC (for the account of and on behalf of GX ACCESS)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Ji-Xun Foo and Ms. Lee Hong Wei Jenny",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Singapore VCC managed/advised by Granite Asia Capital PTE. LTD.",
+      "source_page": 232
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Nicholas Maounis",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Verition manages a multi-strategy, multi-manager hedge fund",
+      "source_page": 232
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Everbright Wealth Management is a bank wealth-management subsidiary investing via a QDII run by GF Securities Asset Management; classified as asset manager (could be broker_or_bank_affiliate). Honor is SOE-controlled (Shenzhen SASAC) but operates in electronics; classified strategic. Granite Asia classification as PE/VC inferred from manager name; chapter does not describe strategy. Kaide Global Investment domicile not stated (BVI vehicle). Domiciles for Cayman/BVI vehicles based on manager location where stated."
+}

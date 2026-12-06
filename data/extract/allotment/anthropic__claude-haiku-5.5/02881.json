@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 5.5,
+  "offer_shares_total": 18300000,
+  "hk_public_offer_subscription_multiple": 337.57,
+  "international_offer_subscription_multiple": 0.92,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 23.13,
+  "top25_placees_pct_of_offer_shares": 81.96,
+  "notes": "No cornerstone section appears in the document. The Vastocean Capital Limited lock-up (controlling shareholder, 53.75%) is not a cornerstone allocation. Top 1 and Top 25 percentages are the 'Allotment as % of total Offer Shares' figures, assuming no Over-allotment Option exercise."
+}

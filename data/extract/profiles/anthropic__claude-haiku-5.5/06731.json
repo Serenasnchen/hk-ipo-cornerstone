@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hong Kong Technology Innovation Pioneer One Investment Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Dongguan Municipal People's Government SASAC and the Management Committee of Dongguan Songshan Lake High-tech Industrial Development Zone",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party with no relationship to the issuer's existing shareholders (other than Shenghai SP).",
+      "investment_amount_text": "HK$299,000,000 (exclusive of brokerage, SFC transaction levy, Stock Exchange trading fee and AFRC transaction levy)",
+      "evidence": "Subsidiary of Dongguan Technology Innovation, held 40% by GP ultimately wholly owned by Dongguan SASAC and 60% by LP ultimately wholly owned by Songshan Lake High-tech Zone Management Committee.",
+      "source_page": 244
+    },
+    {
+      "name": "JSC International Investment Fund SPC – Shenghai SP",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Beijing Financial Holdings Group Co., Ltd., wholly owned and supervised by the Beijing Municipal People's Government SASAC",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders and core connected persons of the issuer, as both are ultimately controlled by Beijing SASAC or Haidian SASAC.",
+      "investment_amount_text": "HK$173,002,500 (inclusive of brokerage, SFC transaction levy, Stock Exchange trading fee and AFRC transaction levy)",
+      "evidence": "Shenghai SP is a segregated portfolio of JSC International, controlled by JSC Yizhi Phase II, whose GP is ultimately wholly owned by Beijing Financial, which is wholly owned by Beijing SASAC.",
+      "source_page": 244
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Shenghai SP is inferred from its SOE-controlled fund structure (Beijing Financial Holdings and E-Town Investment chain) as the chapter does not describe a specific investment strategy. Shenghai SP is acting through JSC International for and on behalf of the segregated portfolio; the ultimate parent is given as Beijing Financial Holdings, with E-Town Investment also in the chain."
+}

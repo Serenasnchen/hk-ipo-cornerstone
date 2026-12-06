@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says the Company and cornerstone investors are independent except GIC; HHLRA is described as part of the Hillhouse Group.",
+      "investment_amount_text": "US$350 million",
+      "evidence": "HHLRA ... acts as the investment manager of relevant investment funds ... manages capital for global institutions, including non-profit foundations, endowments, and pensions.",
+      "source_page": 273
+    },
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder holding less than 1% of the issued share capital as of the prospectus date.",
+      "investment_amount_text": "US$60 million",
+      "evidence": "As the manager of Singapore's foreign reserves, GIC takes a long-term, disciplined approach to investing... GIC is an Existing Minority Shareholder holding less than 1%.",
+      "source_page": 274
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Royal Bank of Canada",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50 million",
+      "evidence": "RBC China Equity Fund and RBC Asia Pacific ex-Japan Equity Fund ... are sub-advised by RBC Global Asset Management (Asia) Limited, a member of RBC GAM, the asset management division of Royal Bank of Canada.",
+      "source_page": 274
+    },
+    {
+      "name": "China Pinnacle Equity Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50 million",
+      "evidence": "CPE Funds are managed by China Pinnacle Equity Management Limited ... licensed for Type 4 and Type 9 regulated activities ... principally engaged in fund management and investment advisory services.",
+      "source_page": 274
+    },
+    {
+      "name": "UBS AM Singapore",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "UBS Asset Management (Singapore) Ltd. ... as the delegate of the investment manager for and on behalf of the following funds (UBS Lux and UBS HK equity funds and mandates); wholly owned subsidiary of UBS Asset Management AG.",
+      "source_page": 275
+    },
+    {
+      "name": "Supercluster Universe Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Controlled subsidiary of Boyu Capital Opportunities Master Fund; Boyu Group LLC ultimately controlled by Mr. Xiaomeng Tong, described as an Independent Third Party.",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Boyu provides growth and transformational capital for leading businesses and entrepreneurs in areas that include technology, healthcare, consumer and business services.",
+      "source_page": 275
+    },
+    {
+      "name": "HSG Growth VII Holdco, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Neil Nanpeng Shen",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by HongShan Capital Growth Fund VII, L.P.; SNP China Enterprises Limited's sole shareholder is Neil Nanpeng Shen.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "HSG GVII Fund is an investment fund whose primary purpose is to make equity investments in private companies.",
+      "source_page": 275
+    },
+    {
+      "name": "Foshan Development Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Foshan State-owned Assets Supervision and Administration Commission",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Foshan Development ... is established in Hong Kong and is a wholly-owned subsidiary of Foshan Talent and Data Technology Group Co., Ltd., whose ultimate controller is the Foshan SASAC.",
+      "source_page": 276
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "HHLRA and CPE investor types are inferred from the business descriptions as the chapter does not state a category; HHLRA's Hillhouse Group parent and GIC's government parent are not specified beyond the descriptions given. Related_to_issuer false for non-GIC investors reflects the company's statement of independence."
+}

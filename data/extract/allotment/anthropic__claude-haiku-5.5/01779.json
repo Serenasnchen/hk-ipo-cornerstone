@@ -1,0 +1,278 @@
+{
+  "offer_price_hkd": 96.06,
+  "offer_shares_total": 14193150,
+  "hk_public_offer_subscription_multiple": 4762.58,
+  "international_offer_subscription_multiple": 10.94,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 80,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "OrbiMed Genesis Master Fund, L.P.",
+      "shares_allocated": 969900,
+      "pct_of_offer_shares": 6.83,
+      "pct_of_total_issued_shares_after": 1.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "The Biotech Growth Trust PLC",
+      "shares_allocated": 497150,
+      "pct_of_offer_shares": 3.5,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "TruMed Health Innovation Fund LP",
+      "shares_allocated": 692650,
+      "pct_of_offer_shares": 4.88,
+      "pct_of_total_issued_shares_after": 0.93,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "TruMed Healthcare Master Fund",
+      "shares_allocated": 285200,
+      "pct_of_offer_shares": 2.01,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Gaoyi Asset Management Partnership (Limited Partnership)",
+      "shares_allocated": 978050,
+      "pct_of_offer_shares": 6.89,
+      "pct_of_total_issued_shares_after": 1.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Wisdomshire Asset Management Co., Ltd",
+      "shares_allocated": 652000,
+      "pct_of_offer_shares": 4.59,
+      "pct_of_total_issued_shares_after": 0.88,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC - Vision Fund 1 SP",
+      "shares_allocated": 474650,
+      "pct_of_offer_shares": 3.34,
+      "pct_of_total_issued_shares_after": 0.64,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC - Global Superior Choice Fund 1 SP",
+      "shares_allocated": 258900,
+      "pct_of_offer_shares": 1.82,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC - Horizon Fund 1 SP",
+      "shares_allocated": 40750,
+      "pct_of_offer_shares": 0.29,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC - Horizon Next Fund SP",
+      "shares_allocated": 40750,
+      "pct_of_offer_shares": 0.29,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 685450,
+      "pct_of_offer_shares": 4.83,
+      "pct_of_total_issued_shares_after": 0.92,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 129550,
+      "pct_of_offer_shares": 0.91,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 570400,
+      "pct_of_offer_shares": 4.02,
+      "pct_of_total_issued_shares_after": 0.77,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Value Partners Limited",
+      "shares_allocated": 81500,
+      "pct_of_offer_shares": 0.57,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited for and on behalf of the managed account of Mega Prime Development Limited",
+      "shares_allocated": 407500,
+      "pct_of_offer_shares": 2.87,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "FR M CONSULTING CO., LTD",
+      "shares_allocated": 163000,
+      "pct_of_offer_shares": 1.15,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    },
+    {
+      "name": "Yuanfeng Future Growth Private Equity Securities Investment Fund",
+      "shares_allocated": 163000,
+      "pct_of_offer_shares": 1.15,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-04",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.96,
+  "waiver_allottees": [
+    {
+      "name": "TruMed Innovation Fund",
+      "shares_allocated": 692650,
+      "pct_of_offer_shares": 4.88,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "TruMed Master Fund",
+      "shares_allocated": 285200,
+      "pct_of_offer_shares": 2.01,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "O F CAPITAL TECH LPF",
+      "shares_allocated": 16100,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Changshu Kunsheng Equity Investment Fund Partnership Enterprise (Limited Partnership)",
+      "shares_allocated": 806850,
+      "pct_of_offer_shares": 5.68,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Changshu Guofa Venture Capital Co., Ltd.",
+      "shares_allocated": 403400,
+      "pct_of_offer_shares": 2.84,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "VPHKL",
+      "shares_allocated": 570400,
+      "pct_of_offer_shares": 4.02,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "VPL",
+      "shares_allocated": 81500,
+      "pct_of_offer_shares": 0.57,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 806850,
+      "pct_of_offer_shares": 5.68,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 57450,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 7100,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 8500,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.3,
+  "top25_placees_pct_of_offer_shares": 96.8,
+  "notes": "Cornerstone lock-up dates taken from the lock-up undertakings table (single date for all cornerstones, 2026-12-04). Placee concentration percentages are as stated assuming no over-allotment exercise; the Top 25 figure is as printed in the table."
+}

@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 27.5,
+  "offer_shares_total": 54875900,
+  "hk_public_offer_subscription_multiple": 1.56,
+  "international_offer_subscription_multiple": 1.57,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 112,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Changshu Southeast Industrial Investment Co., Ltd.",
+      "shares_allocated": 8520700,
+      "pct_of_offer_shares": 15.53,
+      "pct_of_total_issued_shares_after": 2.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-11",
+      "source_page": 5
+    },
+    {
+      "name": "Taicang High Tech Science and Innovation Development Co., Ltd.",
+      "shares_allocated": 8520700,
+      "pct_of_offer_shares": 15.53,
+      "pct_of_total_issued_shares_after": 2.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-11",
+      "source_page": 5
+    },
+    {
+      "name": "Wuxi Jianfa Xintou Aerospace Investment Partnership Enterprise (Limited Partnership)",
+      "shares_allocated": 6806400,
+      "pct_of_offer_shares": 12.4,
+      "pct_of_total_issued_shares_after": 1.86,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-11",
+      "source_page": 5
+    },
+    {
+      "name": "China Structural Reform Fund II Corporation Limited",
+      "shares_allocated": 5680500,
+      "pct_of_offer_shares": 10.35,
+      "pct_of_total_issued_shares_after": 1.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-11",
+      "source_page": 5
+    },
+    {
+      "name": "Wuxi Jintou Lianying Industrial Investment Partnership (Limited Partnership)",
+      "shares_allocated": 1420600,
+      "pct_of_offer_shares": 2.59,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-11",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 56.4,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 236700,
+      "pct_of_offer_shares": 0.43,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.53,
+  "top25_placees_pct_of_offer_shares": 99.96,
+  "notes": "All cornerstone lock-up dates are 11 January 2025 per the lock-up table on pages 6-7. Huatai Capital Investment Limited was placed under a prior consent under paragraph 5(1) of the Placing Guidelines as a connected client of a Joint Bookrunner."
+}

@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Wealth Strategy Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Kung Hung Ka",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the Company's best knowledge; introduced by one of the existing Shareholders. Indirectly wholly owned by Mr. Kung Hung Ka, an angel investor.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Investment holding company incorporated in Hong Kong on 15 October 2014, indirectly wholly owned by Mr. Kung Hung Ka, a highly reputable angel investor and entrepreneur.",
+      "source_page": 473
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the Company's best knowledge; introduced by one of the Underwriters. Wholly owned by Mr. Liu Haoran, its President and Chief Investment Officer.",
+      "investment_amount_text": "US2.80 million",
+      "evidence": "An investment institution established in Hong Kong in 2020, principally engaged in investment activities in capital markets, wholly owned by Mr. Liu Haoran.",
+      "source_page": 474
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Reynold Lemkins' investor type is not clearly stated (described only as an investment institution in capital markets), so classified as other_or_unclear. The amount is written as 'US2.80 million' in the table (missing dollar sign); it is consistent with the US$22.80 million total less WSH's US$20 million. Lock-up is six months from the Listing Date per the Restrictions section (page 465)."
+}

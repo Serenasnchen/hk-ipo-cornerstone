@@ -1,0 +1,206 @@
+{
+  "offer_price_hkd": 7.62,
+  "offer_shares_total": 160619000,
+  "hk_public_offer_subscription_multiple": 1590.56,
+  "international_offer_subscription_multiple": 14.46,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 107,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 13369500,
+      "pct_of_offer_shares": 8.32,
+      "pct_of_total_issued_shares_after": 0.79,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 6
+    },
+    {
+      "name": "Sunshine Life Insurance Corporation Limited",
+      "shares_allocated": 10284000,
+      "pct_of_offer_shares": 6.4,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 6
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "shares_allocated": 8227000,
+      "pct_of_offer_shares": 5.12,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 6
+    },
+    {
+      "name": "REDWOOD ELITE LIMITED",
+      "shares_allocated": 8227500,
+      "pct_of_offer_shares": 5.12,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 6
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "shares_allocated": 5142000,
+      "pct_of_offer_shares": 3.2,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 6
+    },
+    {
+      "name": "RIME Capital Limited",
+      "shares_allocated": 5142000,
+      "pct_of_offer_shares": 3.2,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 7
+    },
+    {
+      "name": "Hesai Hong Kong Limited",
+      "shares_allocated": 3085000,
+      "pct_of_offer_shares": 1.92,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 7
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "shares_allocated": 3085000,
+      "pct_of_offer_shares": 1.92,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 7
+    },
+    {
+      "name": "CR Construction Group Holdings Limited",
+      "shares_allocated": 3085000,
+      "pct_of_offer_shares": 1.92,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-16",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 37.14,
+  "waiver_allottees": [
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 8227500,
+      "pct_of_offer_shares": 5.12,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Sunshine Life",
+      "shares_allocated": 6125000,
+      "pct_of_offer_shares": 3.81,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 8227000,
+      "pct_of_offer_shares": 5.12,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Mirae Asset Securities",
+      "shares_allocated": 4100000,
+      "pct_of_offer_shares": 2.55,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "RIME",
+      "shares_allocated": 970000,
+      "pct_of_offer_shares": 0.6,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Hesai HK",
+      "shares_allocated": 2020000,
+      "pct_of_offer_shares": 1.26,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Guohui HK",
+      "shares_allocated": 2020000,
+      "pct_of_offer_shares": 1.26,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Zhejiang Construction International Limited",
+      "shares_allocated": 3085000,
+      "pct_of_offer_shares": 1.92,
+      "relationship": "Close associate of Cornerstone Investor (CR Construction)",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ABCI Asset Management Limited",
+      "shares_allocated": 1020000,
+      "pct_of_offer_shares": 0.64,
+      "relationship": "ABCI AM, ABCI Capital Limited and ABCI Securities Company Limited are group companies within the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 6125000,
+      "pct_of_offer_shares": 3.81,
+      "relationship": "Member of the same group as Guotai Junan Securities (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Linear Venture, Ltd.",
+      "shares_allocated": 1520000,
+      "pct_of_offer_shares": 0.95,
+      "relationship": "An existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "WONDER EDGE HOLDING LIMITED",
+      "shares_allocated": 1020000,
+      "pct_of_offer_shares": 0.64,
+      "relationship": "A close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.45,
+  "top25_placees_pct_of_offer_shares": 97.28,
+  "notes": "Placee concentration percentages are assuming no exercise of the Over-allotment Option; all cornerstone lock-ups end 2026-10-16. Cornerstone shares are subject to lock-up only for the cornerstone allocation, not for the additional placee allocations under the waiver section."
+}

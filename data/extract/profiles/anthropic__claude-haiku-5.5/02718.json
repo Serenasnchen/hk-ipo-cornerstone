@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Tencent, a close associate of Image Frame Investment (HK) Limited, Grace Gate Holding Limited and Master Power Holding Limited, which are existing shareholders and core connected persons.",
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "Huang River Investment Limited is a BVI company wholly owned by Tencent Holdings Limited, principally engaged in communication, social, digital content, games, marketing services, fintech and business services in the PRC.",
+      "source_page": 492
+    },
+    {
+      "name": "Ms. Minfang Guo (郭敏芳)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an independent third party.",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Ms. Minfang Guo is a private investor, an independent third party and a CFA charterholder with over 20 years of experience in the capital markets.",
+      "source_page": 492
+    },
+    {
+      "name": "Hundreds Capital",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Dr. Yanqing He (settlor of trust; beneficiaries Dr. He and family)",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "General partner of Hundreds ANTA Fund LP, Hundreds Golden Vision Fund L.P. and Hundreds Six Fund LP, existing shareholders; described as an associate of existing shareholders, not a connected person.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Hundreds Capital is an exempted company in the Cayman Islands ultimately wholly owned by a trust; settlor Dr. Yanqing He; beneficiaries Dr. He and his family.",
+      "source_page": 493
+    },
+    {
+      "name": "Ms. Lina Bao (包莉娜)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an independent third party.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Ms. Lina Bao is an individual professional investor... sole owner of Zac&na Capital Inc., a BVI investment vehicle with AUM of approximately USD35 million.",
+      "source_page": 493
+    },
+    {
+      "name": "Treasure-stone Investment Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Feng Du (杜鋒)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an independent third party; advised by We Capital Management Pte. Ltd. (Singapore) under common ownership with Feng Du.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Treasure-stone Investment Group Limited is a BVI company wholly-owned by Feng Du (杜鋒), focusing on SaaS and advanced technology investments in primary and secondary markets.",
+      "source_page": 493
+    },
+    {
+      "name": "GFH Financial Group B.S.C.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "middle_east",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an independent third party. Chapter describes it as a GCC asset manager with investment banking, commercial banking and proprietary investment activities.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "GFH Financial Group B.S.C., incorporated in the Kingdom of Bahrain in 1999, is one of the leading asset managers in the Gulf Cooperation Council region, with about US$24 billion AUM.",
+      "source_page": 493
+    },
+    {
+      "name": "QuantumPharm Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "XtalPi Holdings Limited (HKEX: 2228)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by XtalPi Holdings; described as an independent third party. Chapter does not state any business relationship with the issuer.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "QuantumPharm Limited is a private company limited by shares incorporated in Hong Kong and a wholly-owned company of XtalPi Holdings Limited (HKEX: 2228), an AI and robotics drug R&D company.",
+      "source_page": 494
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Lock-up stated as 270 days from Listing Date; converted to approximately 9 months. Domicile for Tencent-related and XtalPi-related investors inferred from chapter descriptions of business location, not stated explicitly. Classification of Huang River and QuantumPharm as strategic corporates is based on operating-company status; the chapter does not state the issuer's industry. GFH classification as asset manager is a judgement given its mixed business. Hundreds Capital is classed related=true as associate of existing shareholders, though chapter also states it is not a connected person."
+}

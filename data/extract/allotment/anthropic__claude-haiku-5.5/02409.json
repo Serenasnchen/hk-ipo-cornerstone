@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 3.27,
+  "offer_shares_total": 125000000,
+  "hk_public_offer_subscription_multiple": 1.14,
+  "international_offer_subscription_multiple": 1.09,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 152,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huzhou Wuxing",
+      "shares_allocated": 24950000,
+      "pct_of_offer_shares": 19.96,
+      "pct_of_total_issued_shares_after": 4.99,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-09-28",
+      "source_page": 15
+    },
+    {
+      "name": "Guodian Shipping",
+      "shares_allocated": 6948000,
+      "pct_of_offer_shares": 5.56,
+      "pct_of_total_issued_shares_after": 1.39,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-09-28",
+      "source_page": 15
+    },
+    {
+      "name": "Danube Bridge Shipping",
+      "shares_allocated": 3599000,
+      "pct_of_offer_shares": 2.88,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-09-28",
+      "source_page": 15
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 28.4,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 19.96,
+  "top25_placees_pct_of_offer_shares": 98.09,
+  "notes": "Offer shares of 125,000,000 are before the 10,245,000-share over-allotment option, which was not exercised as of the announcement. The top 1 and top 25 placee percentages are the 'subscription as % of total Offer Shares' figures assuming no over-allotment exercise; the top 25 figure includes cornerstone investors."
+}

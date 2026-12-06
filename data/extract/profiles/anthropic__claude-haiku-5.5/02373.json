@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "TruMed Healthcare Master Fund and TruMed Health Innovation Fund LP",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ting Wang",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$16,880,000",
+      "evidence": "TruMed Healthcare Master Fund is a healthcare focused pooled investment fund; TruMed Health Innovation Fund LP is a pooled investment fund primarily investing in healthcare equities. Ms. Ting Wang is ultimate beneficial owner; Independent Third Party.",
+      "source_page": 368
+    },
+    {
+      "name": "Kunming Botanee Bio-technology Sales Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Yunnan Botanee Bio-technology Co., Ltd. (listed on Shenzhen Stock Exchange, stock code 300957)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Operating healthcare/skincare group; subscribes via an asset manager QDII on its discretionary basis; company states it is an Independent Third Party.",
+      "investment_amount_text": "US$7,000,000",
+      "evidence": "Wholly-owned subsidiary of Yunnan Botanee Bio-technology Co., Ltd., a healthcare group integrating research, manufacturing and marketing focusing on skin and health care. Has engaged a QDII to subscribe on its behalf.",
+      "source_page": 368
+    },
+    {
+      "name": "Juzi Holding Co., Ltd",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Refulgence Holding Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Controlling shareholder of Giant Biogene Holding Co., Ltd. (listed stock code 2367), a leader in bioactive ingredient-based professional skin treatment products in China.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Wholly owned by Refulgence Holding Limited, holding indirectly about 58.60% of Giant Biogene; one of its controlling shareholders. Giant Biogene is a leader in bioactive ingredient-based skin treatment products.",
+      "source_page": 370
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Great Bay Investment SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Zheng Fuhua (ultimate beneficial owner of participating shareholder Navigator Technology Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Fund vehicle; management shares held by Harvest Global Investments Limited (wholly-owned by Harvest Fund Management Co., Ltd) and Harvest Global Capital Investments Limited; Independent Third Party.",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Fund established in February 2022 in the Cayman Islands; HGI is a wholly-owned subsidiary of Harvest Fund Management Co., Ltd, one of the first ten public fund management companies in China; HGCI engaged in asset management.",
+      "source_page": 370
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are stated in US$ with HK$ conversion per agreement. The chapter's table lists the Harvest investment amount; the Harvest entity is a Cayman fund with Hong Kong-incorporated asset managers, so domicile is coded as hong_kong_or_macau based on the management companies, which is an interpretation. Investor_type for Harvest and TruMed are classifications from the business descriptions given; the Botanee and Juzi classifications as strategic corporates reflect operating/industry relationships in the chapter. Ultimate parent for Juzi is the stated holding company Refulgence Holding Limited, which is not further identified in the chapter. The TruMed entry combines two funds with the same investment amount."
+}

@@ -1,0 +1,188 @@
+{
+  "offer_price_hkd": 6.68,
+  "offer_shares_total": 240570000,
+  "hk_public_offer_subscription_multiple": 393.71,
+  "international_offer_subscription_multiple": 5.46,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 86,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 11655600,
+      "pct_of_offer_shares": 4.84,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "shares_allocated": 5827600,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    },
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "shares_allocated": 5827600,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC – Bosideng Industry Investment Fund SP",
+      "shares_allocated": 17483600,
+      "pct_of_offer_shares": 7.27,
+      "pct_of_total_issued_shares_after": 0.63,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 11655600,
+      "pct_of_offer_shares": 4.84,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    },
+    {
+      "name": "Deep Source Holdings Limited",
+      "shares_allocated": 11655600,
+      "pct_of_offer_shares": 4.84,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    },
+    {
+      "name": "Profit Channel Development Limited",
+      "shares_allocated": 11655600,
+      "pct_of_offer_shares": 4.84,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    },
+    {
+      "name": "Shining Light Grace Limited",
+      "shares_allocated": 5827600,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    },
+    {
+      "name": "Space Z PTE. LTD.",
+      "shares_allocated": 5827600,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-16",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Space Z PTE. LTD.",
+      "shares_allocated": 11050000,
+      "pct_of_offer_shares": 4.59,
+      "relationship": "Existing Shareholder and cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Shining Light Grace Limited",
+      "shares_allocated": 5500000,
+      "pct_of_offer_shares": 2.29,
+      "relationship": "Existing Shareholder and cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "shares_allocated": 5450000,
+      "pct_of_offer_shares": 2.27,
+      "relationship": "Close associate of existing shareholder and cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Cithara Fund",
+      "shares_allocated": 18270000,
+      "pct_of_offer_shares": 7.59,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Infini",
+      "shares_allocated": 11050000,
+      "pct_of_offer_shares": 4.59,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Deep Source",
+      "shares_allocated": 10400000,
+      "pct_of_offer_shares": 4.32,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 11050000,
+      "pct_of_offer_shares": 4.59,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Epoch Vantage Limited",
+      "shares_allocated": 6900000,
+      "pct_of_offer_shares": 2.87,
+      "relationship": "An existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Blacklake Investment Management Ltd.",
+      "shares_allocated": 2220000,
+      "pct_of_offer_shares": 0.92,
+      "relationship": "An existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "DABANC Holding Limited",
+      "shares_allocated": 1100000,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "A close associate of the existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.86,
+  "top25_placees_pct_of_offer_shares": 93.17,
+  "notes": "Cornerstone table on page 5 has no total row for percentage of offer shares; the page 11 lock-up total of 87,416,400 shares matches the nine listed cornerstones. Waiver allottees on pages 6-7 are International placee allocations in addition to cornerstone allocations."
+}

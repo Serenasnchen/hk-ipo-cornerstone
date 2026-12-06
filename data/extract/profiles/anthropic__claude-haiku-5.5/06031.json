@@ -1,0 +1,260 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Temasek",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Temasek Holdings (Private) Limited",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among existing minority Shareholders on page 468 of the chapter.",
+      "investment_amount_text": "US$75.00 million (at HK$20.30 low-end)",
+      "evidence": "Aranda Investments Pte. Ltd. is an indirect wholly owned subsidiary of Temasek Holdings (Private) Limited, a global investment company headquartered in Singapore.",
+      "source_page": 474
+    },
+    {
+      "name": "Infore Funds Series 2 Open-ended Fund Company - Infore Technology Fund 2",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "He Jianfeng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$60.00 million (at HK$20.30 low-end)",
+      "evidence": "Sub-Fund of an HK open-ended fund company managed by Infore Capital Management (Hong Kong) Limited, ultimately controlled by Mr. He Jianfeng. Chapter does not state fund strategy type.",
+      "source_page": 474
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among existing minority Shareholders on page 468 of the chapter.",
+      "investment_amount_text": "US$50.00 million (at HK$20.30 low-end)",
+      "evidence": "HHLRA, part of the Hillhouse Group, is a Cayman Islands exempted company acting as investment manager of investment funds (Cayman limited partnerships). Type inferred from description.",
+      "source_page": 475
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million (at HK$20.30 low-end)",
+      "evidence": "Acts as delegate of investment manager for UBS (Lux) and UBS (HK) China equity funds; wholly owned subsidiary of UBS Asset Management AG, ultimately owned by UBS Group AG.",
+      "source_page": 475
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million (at HK$20.30 low-end)",
+      "evidence": "LMR Multi-Strategy Master Fund, managed by LMR Partners LLP, a global multi-strategy investment firm using market-neutral and relative value strategies to generate uncorrelated returns.",
+      "source_page": 475
+    },
+    {
+      "name": "BlackRock, Inc. subsidiaries (BlackRock Funds)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "BlackRock, Inc.",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among existing minority Shareholders on page 468 of the chapter.",
+      "investment_amount_text": "US$42.02 million (at HK$20.30 low-end)",
+      "evidence": "Investment management subsidiaries of BlackRock, Inc. have discretionary power over emerging markets and China funds and separately managed accounts.",
+      "source_page": 476
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited (sub-advisor for RBC Asia Pacific ex-Japan Equity Fund and RP Fonds Institutionnel Actions marches emergents)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Royal Bank of Canada",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40.00 million (at HK$20.30 low-end)",
+      "evidence": "Sub-advised funds by RBC Global Asset Management (Asia) Limited, the asset management division of Royal Bank of Canada.",
+      "source_page": 476
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40.00 million (at HK$20.30 low-end)",
+      "evidence": "Funds pursue absolute return and long-term capital appreciation investing in listed securities of PRC-exposed companies; WT Asset Management is 100% owned by Mr. Tongshu Wang, an Independent Third Party.",
+      "source_page": 476
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Brookfield Corporation",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million (at HK$20.30 low-end)",
+      "evidence": "Investment manager of Oaktree Emerging Markets Equity Fund, L.P. and related funds; global investment manager across credit, private equity, real assets and listed equities. Type is inferred.",
+      "source_page": 477
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC (GSC Fund 1 SP and Vision Fund 1 SP)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million (at HK$20.30 low-end)",
+      "evidence": "Funds managed by Foresight Fund (Hong Kong) Limited; investment advisor Foresight Fund Management Company is a Shanghai-based asset management company founded by Mr. Chen Guangming.",
+      "source_page": 477
+    },
+    {
+      "name": "Shanghai Gaoyi and CITIC Securities International Capital Management Limited (CITICS Back-to-back TRS and CITICS Client TRS)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "CSICM is listed among existing minority Shareholders on page 468; the Ultimate Clients (Gaoyi) are stated as independent third parties of the Company.",
+      "investment_amount_text": "US$24.00 million (at HK$20.30 low-end)",
+      "evidence": "CSICM, wholly owned by CITIC Securities Company Limited, enters back-to-back TRS for Ultimate Clients (Gaoyi), funds managed by Shanghai Gaoyi Asset Management Partnership on a discretionary basis.",
+      "source_page": 478
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among existing minority Shareholders on page 468, although page 479 describes the Perseverance Funds as Independent Third Parties; affiliate of Shanghai Gaoyi.",
+      "investment_amount_text": "US$6.00 million (at HK$20.30 low-end)",
+      "evidence": "Acts as investment advisor or investment manager on a discretionary basis of no more than three investment funds and/or separately managed accounts; holds Capital Markets Services License in Singapore.",
+      "source_page": 479
+    },
+    {
+      "name": "HK Greenwoods (Greenwoods Asset Management Hong Kong Limited)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million (at HK$20.30 low-end)",
+      "evidence": "Private fund management company in Hong Kong, investment manager of Golden China Master Fund; Mr. Jiang Jinzhi is Chairman, major shareholder and ultimate beneficial owner.",
+      "source_page": 480
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Wang Qiang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.60 million (at HK$20.30 low-end)",
+      "evidence": "Investment advisor of Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund; ultimately held 84.1% by Mr. Wang Qiang and 15.9% by Ms. Bao Jiarong.",
+      "source_page": 480
+    },
+    {
+      "name": "CICC Financial Trading Limited (Shanghai Pinpoint and CICC FT, Pinpoint OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICC Hong Kong Securities Limited; ultimate clients are stated as independent third parties.",
+      "investment_amount_text": "US$4.40 million (at HK$20.30 low-end)",
+      "evidence": "CICC FT is wholly owned by China International Capital Corporation Limited and holds Offer Shares on a non-discretionary basis to hedge Pinpoint OTC Swaps for domestic private funds managed by Shanghai Pinpoint.",
+      "source_page": 480
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Michael Germino",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million (at HK$20.30 low-end)",
+      "evidence": "Wholly owned by Ghisallo Master Fund LP, a Cayman pooled fund (AUM about US$5.4 billion); Michael Germino controls its general partners. Strategy not stated.",
+      "source_page": 482
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million (at HK$20.30 low-end)",
+      "evidence": "Private company formed in Hong Kong engaging in securities investment and trading; ultimate controlling shareholder is Jane Street Group, LLC, a Delaware LLC.",
+      "source_page": 482
+    },
+    {
+      "name": "FengHe Asia Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among existing minority Shareholders on page 468 of the chapter.",
+      "investment_amount_text": "US$30.00 million (at HK$20.30 low-end)",
+      "evidence": "Cayman exempted company with a long-short investment strategy in equities benefiting from Asia's economic transformation, managed by FengHe Fund Management Pte Ltd (Singapore).",
+      "source_page": 482
+    },
+    {
+      "name": "Qube Master Fund Ltd (QRT)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Abu Dhabi Investment Authority (indirect 31% owner)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million (at HK$20.30 low-end)",
+      "evidence": "Cayman exempted company sub-managed by Qube Research and Technologies Hong Kong Limited, a global investment manager deploying diverse strategies. ADIA indirectly owns 31%.",
+      "source_page": 482
+    },
+    {
+      "name": "Weichai Power Hong Kong International Development Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shandong Heavy Industry Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million (at HK$20.30 low-end)",
+      "evidence": "Wholly owned overseas subsidiary of Weichai Power Co., Ltd., engaged in core automotive components including engines; controlled by Shandong Heavy Industry Group, an SOE under Shandong SASAC.",
+      "source_page": 483
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Ministry of Finance of the People's Republic of China (via China Insurance Security Fund Company Limited)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among existing minority Shareholders on page 468 of the chapter. Table names it Dajia Insurance.",
+      "investment_amount_text": "US$20.00 million (at HK$20.30 low-end)",
+      "evidence": "Professional life insurance company, subsidiary of Dajia Insurance Group, ultimately controlled by China Insurance Security Fund Company Limited, wholly owned by the Ministry of Finance.",
+      "source_page": 483
+    },
+    {
+      "name": "Shaanxi Fast Auto Drive Group Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shaanxi Provincial People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million (at HK$20.30 low-end)",
+      "evidence": "World's largest production base for commercial vehicle transmissions and provider of automotive transmission systems; a state-owned enterprise controlled by Shaanxi SASAC.",
+      "source_page": 483
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million (at HK$20.30 low-end)",
+      "evidence": "Both are wholly owned subsidiaries of Value Partners Group Limited (HKEX stock code 806), an Asian independent asset management firm acting as investment manager for funds.",
+      "source_page": 484
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts in table are at the low-end price HK$20.30 and are rounded per board lot. Investor types for Infore, Foresight, Perseverance, HK Greenwoods, Pinpoint, Ghisallo, Jane Street and QRT are other_or_unclear because the chapter does not state their strategy. Temasek sovereign classification is inferred; chapter does not state state ownership. Perseverance is listed as an existing minority Shareholder on page 468 but described as independent on page 479. Table name for Dajia Life is Dajia Insurance. Investor CSICM and Shanghai Gaoyi share one entry, as do CICC FT and Shanghai Pinpoint."
+}

@@ -1,0 +1,161 @@
+{
+  "offer_price_hkd": 45.98,
+  "offer_shares_total": 24802200,
+  "hk_public_offer_subscription_multiple": 356.86,
+  "international_offer_subscription_multiple": 9.17,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 91,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 4261300,
+      "pct_of_offer_shares": 17.18,
+      "pct_of_total_issued_shares_after": 1.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 5
+    },
+    {
+      "name": "CPE Hemlock Investment Limited",
+      "shares_allocated": 2130600,
+      "pct_of_offer_shares": 8.59,
+      "pct_of_total_issued_shares_after": 0.97,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 5
+    },
+    {
+      "name": "Suzhou National High-tech Industrial Development Zone Management Committee",
+      "shares_allocated": 1704500,
+      "pct_of_offer_shares": 6.87,
+      "pct_of_total_issued_shares_after": 0.78,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 5
+    },
+    {
+      "name": "Hua Yuan International Limited",
+      "shares_allocated": 1193100,
+      "pct_of_offer_shares": 4.81,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 5
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "shares_allocated": 681800,
+      "pct_of_offer_shares": 2.75,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 5
+    },
+    {
+      "name": "CITIC-Prudential Fund Management Company Ltd.",
+      "shares_allocated": 303400,
+      "pct_of_offer_shares": 1.22,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 5
+    },
+    {
+      "name": "Purple Diamond Ltd",
+      "shares_allocated": 170400,
+      "pct_of_offer_shares": 0.69,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 42.11,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Prudential Fund",
+      "shares_allocated": 610200,
+      "pct_of_offer_shares": 2.46,
+      "relationship": "Existing Minority Shareholder, also acting as a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Prudential Fund",
+      "shares_allocated": 610200,
+      "pct_of_offer_shares": 2.46,
+      "relationship": "Connected client of CLSA Limited, member of same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 5200,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Member of same group as CLSA Limited, a distributor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 5200,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Member of same group as CLSA Limited, a distributor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 852200,
+      "pct_of_offer_shares": 3.44,
+      "relationship": "Member of same group as CLSA Limited, a distributor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 852200,
+      "pct_of_offer_shares": 3.44,
+      "relationship": "Cornerstone Investor (further allocation under paragraph 18 consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "shares_allocated": 594800,
+      "pct_of_offer_shares": 2.4,
+      "relationship": "Cornerstone Investor (further allocation under paragraph 18 consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Purple Diamond Ltd",
+      "shares_allocated": 169600,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "Cornerstone Investor (further allocation under paragraph 18 consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Prudential Fund",
+      "shares_allocated": 306800,
+      "pct_of_offer_shares": 1.24,
+      "relationship": "Cornerstone Investor (further allocation under paragraph 18 consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 20.62,
+  "top25_placees_pct_of_offer_shares": 83.49,
+  "notes": "Cornerstone and waiver tables include CITIC Prudential Fund under two headings (existing minority shareholder and connected client) with the same 610200 total, and the Panglin Group row is labelled Purple Diamond Ltd in the cornerstone table. All cornerstone lock-ups end 2027-01-08; the document does not give the cornerstone total pct of issued share capital."
+}

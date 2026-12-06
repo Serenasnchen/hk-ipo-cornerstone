@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "BlackRock Funds",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Summary table: BlackRock Funds (as defined below), subscription US$30.00 million, 3,113,300 Offer Shares. Type inferred from name only; the definition is not in the text.",
+      "source_page": 257
+    },
+    {
+      "name": "Barings",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Summary table: Barings (as defined below), subscription US$10.00 million, 1,037,700 Offer Shares. Type inferred from name only; the definition is not in the text.",
+      "source_page": 257
+    },
+    {
+      "name": "Taikang Life",
+      "investor_type": "insurance",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Summary table: Taikang Life (as defined below), subscription US$10.00 million, 1,037,700 Offer Shares. Type inferred from name only; the definition is not in the text.",
+      "source_page": 257
+    },
+    {
+      "name": "Shanghai Greenwoods and GTINV",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Investing in connection with Greenwoods OTC Swaps (as defined below)",
+      "investment_amount_text": "US$7.50 million",
+      "evidence": "Summary table: Shanghai Greenwoods and GTINV (in connection with Greenwoods OTC Swaps) (as defined below), subscription US$7.50 million, 778,300 Offer Shares.",
+      "source_page": 257
+    },
+    {
+      "name": "Dacheng Investors",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "Summary table: Dacheng Investors (as defined below), subscription US$7.00 million, 726,400 Offer Shares. The chapter gives no business description.",
+      "source_page": 257
+    },
+    {
+      "name": "ICBC Wealth",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Summary table: ICBC Wealth (as defined below), subscription US$5.00 million, 518,800 Offer Shares. Type inferred from name only; the definition is not in the text.",
+      "source_page": 257
+    },
+    {
+      "name": "Nova Kerry Inc.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Summary table: Nova Kerry Inc., subscription US$5.00 million, 518,800 Offer Shares. The chapter gives no business description.",
+      "source_page": 257
+    },
+    {
+      "name": "Mirae Asset Securities HK",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.00 million",
+      "evidence": "Summary table: Mirae Asset Securities HK (as defined below), subscription US$4.00 million, 415,100 Offer Shares. Type inferred from name only; the definition is not in the text.",
+      "source_page": 257
+    }
+  ],
+  "lockup_months": null,
+  "notes": "The text contains only the summary table of the Cornerstone Placing on page 257. Terms such as 'as defined below' refer to descriptions not included in the text, so investor types, ultimate parents, domicile, relationships and lock-up are inferred from names or left unknown/null. Investor types for BlackRock Funds, Barings, Taikang Life, ICBC Wealth and Mirae Asset Securities HK are name-based inferences. Lock-up period is not stated in the provided text. Source page is the PDF page 257 where the table appears."
+}

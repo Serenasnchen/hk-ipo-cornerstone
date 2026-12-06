@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "BlackRock Funds",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million (HK$235.06 million)",
+      "evidence": "Listed in the Cornerstone Placing table as 'BlackRock Funds (as defined below)'. No description in the provided text, so the type is inferred from the name only.",
+      "source_page": 257
+    },
+    {
+      "name": "Barings",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million (HK$78.35 million)",
+      "evidence": "Listed in the table as 'Barings (as defined below)'. No description in the provided text, so the type is inferred from the name only.",
+      "source_page": 257
+    },
+    {
+      "name": "Taikang Life",
+      "investor_type": "insurance",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million (HK$78.35 million)",
+      "evidence": "Listed in the table as 'Taikang Life (as defined below)'. 'Life' in the name suggests a life insurer. No description in the provided text.",
+      "source_page": 257
+    },
+    {
+      "name": "Shanghai Greenwoods and GTINV (in connection with Greenwoods OTC Swaps)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.50 million (HK$58.76 million)",
+      "evidence": "Listed in the table as 'Shanghai Greenwoods and GTINV (in connection with Greenwoods OTC Swaps)'. No description in the provided text.",
+      "source_page": 257
+    },
+    {
+      "name": "Dacheng Investors",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.00 million (HK$54.85 million)",
+      "evidence": "Listed in the table as 'Dacheng Investors (as defined below)'. No description in the provided text.",
+      "source_page": 257
+    },
+    {
+      "name": "ICBC Wealth",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million (HK$39.18 million)",
+      "evidence": "Listed in the table as 'ICBC Wealth (as defined below)'. The name suggests a bank wealth-management arm. No description in the provided text.",
+      "source_page": 257
+    },
+    {
+      "name": "Nova Kerry Inc.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million (HK$39.18 million)",
+      "evidence": "Listed in the table as 'Nova Kerry Inc.'. No description in the provided text.",
+      "source_page": 257
+    },
+    {
+      "name": "Mirae Asset Securities HK",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.00 million (HK$31.34 million)",
+      "evidence": "Listed in the table as 'Mirae Asset Securities HK (as defined below)'. The name indicates a securities firm. No description in the provided text.",
+      "source_page": 257
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Only the summary table (page 257) is provided. The per-investor descriptions referenced as 'as defined below' and the lock-up terms are missing. Investor types are therefore inferred from names alone, and ultimate parents, domiciles, relationships and the lock-up period cannot be determined. The total is US$78.50 million (HK$615.07 million) at an Offer Price of HK$75.50. The Shanghai Greenwoods/GTINV subscription is made in connection with OTC swaps, so GTINV is likely the swap counterparty holding shares for Greenwoods; this is not confirmed in the text."
+}

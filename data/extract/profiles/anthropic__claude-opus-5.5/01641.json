@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "FUHUIDA (HK) LIMITED",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Zheng Xiaoling and Lin Xi (controlling shareholders of Fuhuida Co., Ltd.)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB20.00 million (approximately HK$22.06 million)",
+      "evidence": "Wholly-owned subsidiary of Fuhuida Co., Ltd. (833532.NQ), which primarily engages in international import and export trade and supply chain management, focusing on agricultural products and consumer goods.",
+      "source_page": 163
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The parent, Fuhuida Co., Ltd., is a trading and supply chain company. The chapter does not describe it as being in the issuer's industry or value chain, so it is classified as other_or_unclear rather than strategic. The ultimate parent is a married couple (approx. 41.72% combined), both stated to be Independent Third Parties. The subsidiary is incorporated in Hong Kong. The parent is listed on NEEQ (stock code .NQ), which implies mainland China, but the chapter does not state this explicitly."
+}

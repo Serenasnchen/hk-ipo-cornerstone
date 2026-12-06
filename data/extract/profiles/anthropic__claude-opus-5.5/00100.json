@@ -1,0 +1,161 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Abu Dhabi Investment Authority",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Government of the Emirate of Abu Dhabi",
+      "domicile": "middle_east",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$65,000,000",
+      "evidence": "public institution established by the Government of the Emirate of Abu Dhabi in 1976 ... invest and reinvest those funds, for the general benefit of the Emirate of Abu Dhabi",
+      "source_page": 395
+    },
+    {
+      "name": "Alisoft China Holding Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Alibaba Group Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder; will be a substantial shareholder and its shares not counted towards public float",
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "indirect wholly-owned subsidiary of Alibaba Group ... holding company of certain PRC subsidiaries ... primarily involved in the operation of cloud computing business",
+      "source_page": 395
+    },
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder",
+      "investment_amount_text": "US$35,000,000",
+      "evidence": "incorporated and registered as a mutual fund in the Cayman Islands, managed by Aspex Management (HK) Limited, licensed for type 9 asset management",
+      "source_page": 395
+    },
+    {
+      "name": "Abstract Enigma Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder",
+      "investment_amount_text": "US$35,000,000",
+      "evidence": "controlled subsidiary of Boyu Capital Offshore Fund ... Boyu provides catalytic capital and strategic support for leading companies",
+      "source_page": 396
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "investment manager on a discretionary basis for and on behalf Better Supply Chain (HK) Holdings Co., Limited and Seraphim Advantage Inc.",
+      "source_page": 396
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "discretionary investment manager for two discretionary funds: an open-end mutual fund and a segregated mandate",
+      "source_page": 396
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "leading comprehensive asset management company in the PRC ... a QDII ... fund manager managing assets on behalf of its underlying clients",
+      "source_page": 397
+    },
+    {
+      "name": "IDG Breyer Capital Fund L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Chi Sing HO and Fei YANG",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "capital fund with a primary purpose of making equity and equity-related investments in next-generation technology sectors",
+      "source_page": 397
+    },
+    {
+      "name": "Janchor Partners Pan-Asian Master Fund and Janchor Partners Opportunities Master Fund III",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Janchor Partners Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder",
+      "investment_amount_text": "US$35,000,000",
+      "evidence": "investment funds in the Cayman Islands managed by Janchor Partners, a long-term industrialist investor licensed by the SFC for asset management",
+      "source_page": 397
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "exempted limited partnership focusing on healthcare, TMT and consumer investment; invested as pre-IPO and cornerstone investor",
+      "source_page": 398
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "one of the largest investment banks in the Republic of Korea, providing brokerage, wealth management, investment banking ... principal investments",
+      "source_page": 398
+    },
+    {
+      "name": "MPC VII Pte. Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "David Su",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholder",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "owned by MPC VII L.P. and MPC VII-A L.P., exempted limited partnerships with general partner MPC Management VII L.P.",
+      "source_page": 398
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25,000,000",
+      "evidence": "investment advisor or investment manager on a discretionary basis of no more than six investment funds and/or separated managed accounts",
+      "source_page": 399
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 399
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Boyu entry: subscribing entity is Abstract Enigma Limited (listed as existing shareholder/close associate). Aspex and Janchor classified as hedge funds based on fund structure; chapter does not explicitly say hedge fund. IDG Breyer Fund domicile not stated (Cayman LP). Mirae Asset Securities and Taikang Life relationship not explicitly stated beyond general independence statement; general statement says all are Independent Third Parties save the listed existing shareholders, so could be false. Alisoft China will become a substantial shareholder and not count toward public float."
+}

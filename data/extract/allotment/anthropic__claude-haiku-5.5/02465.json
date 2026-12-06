@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 5.5,
+  "offer_shares_total": 100000000,
+  "hk_public_offer_subscription_multiple": 3.99,
+  "international_offer_subscription_multiple": 3.23,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 128,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "shares_allocated": 20000000,
+      "pct_of_offer_shares": 20.0,
+      "pct_of_total_issued_shares_after": 3.01,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-29",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 20.0,
+  "waiver_allottees": [
+    {
+      "name": "MORGAN STANLEY & CO INTERNATIONAL PLC",
+      "shares_allocated": 2692000,
+      "pct_of_offer_shares": 2.69,
+      "relationship": "Existing Minority Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Infinitude Holding Limited",
+      "shares_allocated": 4957000,
+      "pct_of_offer_shares": 4.96,
+      "relationship": "Customer of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 20.0,
+  "top25_placees_pct_of_offer_shares": 103.27,
+  "notes": "Infinitude Holding Limited is listed under the customer/client/supplier allottee section rather than the waiver section, and is included here as a waiver-related allottee. The Top 25 placee figure of 103.27% is taken from the placee concentration table (assuming no over-allotment exercise) and exceeds 100% as stated; the cornerstone lock-up is a single date."
+}

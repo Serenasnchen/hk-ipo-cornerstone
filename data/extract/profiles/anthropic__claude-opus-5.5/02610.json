@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Glencore International AG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Glencore plc",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Top five customer during Track Record Period; entered 7.5-year alumina offtake agreement in January 2025",
+      "investment_amount_text": "HK$388.39 million",
+      "evidence": "Glencore plc...one of the world's largest global diversified natural resource companies...Glencore AG was one of the top five customers of our Group",
+      "source_page": 318
+    },
+    {
+      "name": "Hongkong Topway Trading Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiamen Xiangyu Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Xiamen Xiangyu was a top five customer; eight-year alumina offtake agreement signed March 2025 with offshore subsidiary of Xiamen Xiangyu",
+      "investment_amount_text": "HK$388.57 million",
+      "evidence": "Indirect subsidiary of Xiamen Xiangyu...one of the top five customers; engages in supply chain management...metal ores",
+      "source_page": 319
+    },
+    {
+      "name": "Reijong International Industrial Equipment (HK) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xue Kuanliang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$80.00 million",
+      "evidence": "Reijong is mainly engaged in trading of industrial equipment. Mr. Xue Kuanliang, an Independent Third Party, is the ultimate beneficial owner",
+      "source_page": 319
+    },
+    {
+      "name": "PT Indika Energy Tbk.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "PT Indika Energy Tbk.",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "A subsidiary was a bauxite supplier during Track Record Period; discussing new long-term bauxite offtake agreement; subscribing via PT Perkasa Investama Mineral",
+      "investment_amount_text": "HK$77.67 million",
+      "evidence": "Designated PIM, a bauxite mining investment company...A subsidiary of Indika Energy was a bauxite supplier to our Group",
+      "source_page": 319
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Aggregate stated as approx US$120.27 million; individual amounts given in HK$ at US$1=HK$7.7713. Reijong is an operating trading company owned by an individual; classification as family_office_or_individual is uncertain (could be other_or_unclear). Chapter states all cornerstone investors are Independent Third Parties, but Glencore, Hongkong Topway and Indika Energy are customers/supplier of the issuer."
+}

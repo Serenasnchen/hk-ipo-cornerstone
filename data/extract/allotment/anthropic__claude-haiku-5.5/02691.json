@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 12.0,
+  "offer_shares_total": 107659000,
+  "hk_public_offer_subscription_multiple": 1.91,
+  "international_offer_subscription_multiple": 0.99,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 32,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Arta Asset Management Limited",
+      "shares_allocated": 12841000,
+      "pct_of_offer_shares": 11.93,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 2069000,
+      "pct_of_offer_shares": 1.92,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 30.12,
+  "top25_placees_pct_of_offer_shares": 84.37,
+  "notes": "No cornerstone investor section appears in the announcement. Top 1 and Top 25 percentages use the 'Allotment as % of total Offer Shares' column; the Hong Kong and international subscription multiples are as stated."
+}

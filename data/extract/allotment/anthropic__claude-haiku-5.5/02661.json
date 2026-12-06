@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 22.68,
+  "offer_shares_total": 26540000,
+  "hk_public_offer_subscription_multiple": 1421.47,
+  "international_offer_subscription_multiple": 2.9,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 113,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Guangdong-Macao In-Depth Cooperation Zone In Hengqin Aoqin Heming Investment Partnership (Limited Partnership)",
+      "shares_allocated": 4801800,
+      "pct_of_offer_shares": 18.09,
+      "pct_of_total_issued_shares_after": 2.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-30",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Guangdong-Macao In-Depth Cooperation Zone In Hengqin Aoqin Heming Investment Partnership (Limited Partnership)",
+      "shares_allocated": 4801800,
+      "pct_of_offer_shares": 18.09,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 8400,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.09,
+  "top25_placees_pct_of_offer_shares": 84.82,
+  "notes": "The cornerstone lock-up of 4,801,800 shares is shown as June 30, 2026 under a voluntary undertaking, with no total row for the cornerstone table. Aoqin Heming is both a cornerstone and a consented connected-client allottee."
+}

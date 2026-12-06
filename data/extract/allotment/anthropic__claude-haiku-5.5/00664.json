@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 60.0,
+  "offer_shares_total": 7406800,
+  "hk_public_offer_subscription_multiple": 59.55,
+  "international_offer_subscription_multiple": 1.56,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 43,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Jiantou International (Hong Kong) Co., Limited",
+      "shares_allocated": 500000,
+      "pct_of_offer_shares": 6.75,
+      "pct_of_total_issued_shares_after": 0.78,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-30",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Wang Wenzhong (汪文忠)",
+      "shares_allocated": 1543600,
+      "pct_of_offer_shares": 20.84,
+      "relationship": "A placee and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 100000,
+      "pct_of_offer_shares": 1.35,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 20.84,
+  "top25_placees_pct_of_offer_shares": 81.59,
+  "notes": "Cornerstone table gives no total row, so the total is null. The cornerstone lock-up is a single date (2026-09-30) stated on page 11."
+}

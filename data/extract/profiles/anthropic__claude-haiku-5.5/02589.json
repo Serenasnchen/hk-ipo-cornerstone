@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Infore Holding (Hong Kong) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. He Haonan and Mr. He Jianfeng (individuals; Infore Group is wholly owned by Mr. He Jianfeng; the chapter does not state a controlling holder)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party of the Company and not an existing Shareholder or close associate; introduced to the Company through the Overall Coordinator.",
+      "investment_amount_text": "US$6,440,425",
+      "evidence": "Infore Holding is owned as to approximately 57.45% by Mr. He Haonan and 42.55% by Infore Group Co., Ltd., which is wholly owned by Mr. He Jianfeng. Both are Independent Third Parties of the Company.",
+      "source_page": 337
+    },
+    {
+      "name": "Sino Top Trading Limited (華置貿易有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huabao Flavours & Fragrances Co., Ltd. (華寶香精股份有限公司)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Huabao, which is the Company's supplier of popping boba under an arm's length procurement contract in the ordinary course of business.",
+      "investment_amount_text": "US$2,775,118",
+      "evidence": "Sino Top Trading Limited is wholly owned by Huabao Flavours & Fragrances Co., Ltd., listed on Shenzhen Stock Exchange (300741.SZ). Huabao is our supplier of popping boba.",
+      "source_page": 337
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are taken from the table column headed (USD) and are presented as stated in the chapter. Infore Holding's investor_type is inferred from its shareholding structure (individual-controlled holding vehicle) since the chapter does not describe its business. Ultimate controlling party for Infore Holding is not explicitly stated. Sino Top's ultimate parent beyond Huabao is not stated."
+}

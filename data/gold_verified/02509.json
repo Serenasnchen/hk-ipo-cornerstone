@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 19.8,
+  "offer_shares_total": 12046400,
+  "hk_public_offer_subscription_multiple": 163.15,
+  "international_offer_subscription_multiple": 0.9965,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 109,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huadong Medicine Investment Holding (Hong Kong) Limited",
+      "shares_allocated": 1976800,
+      "pct_of_offer_shares": 16.41,
+      "pct_of_total_issued_shares_after": 0.89,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-09-19",
+      "source_page": 3
+    },
+    {
+      "name": "Beevest Capital Limited",
+      "shares_allocated": 1976800,
+      "pct_of_offer_shares": 16.41,
+      "pct_of_total_issued_shares_after": 0.89,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-09-19",
+      "source_page": 3
+    },
+    {
+      "name": "JianXin Medical Technology Limited",
+      "shares_allocated": 5930400,
+      "pct_of_offer_shares": 49.23,
+      "pct_of_total_issued_shares_after": 2.67,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-09-19",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 82.05,
+  "waiver_allottees": [
+    {
+      "name": "Huadong Medicine Investment Holding (Hong Kong) Limited",
+      "shares_allocated": 1976800,
+      "pct_of_offer_shares": 16.41,
+      "relationship": "Core connected person and close associate of Zhongmei Huadong, an existing shareholder; waiver under Rules 9.09(b) and 10.04 and para 5(2) consent",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    },
+    {
+      "name": "JianXin Medical Technology Limited",
+      "shares_allocated": 5930400,
+      "pct_of_offer_shares": 49.23,
+      "relationship": "Core connected person and close associate of Taizhou Jianxin, an existing shareholder; waiver under Rules 9.09(b) and 10.04 and para 5(2) consent",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 49.23,
+  "top25_placees_pct_of_offer_shares": 82.09,
+  "notes": "Cornerstone table gives % of issued H Shares (0.97/0.97/2.90) and % of total issued share capital (0.89/0.89/2.67); the latter is used. Both waiver allottees are described as 'core connected person and existing shareholder or its close associate', so the category could also be director_employee_or_connected_person. 936,000 shares were reallocated to the HK offering even though the international offering was only 0.9965x subscribed; no offer size adjustment or over-allocation."
+}

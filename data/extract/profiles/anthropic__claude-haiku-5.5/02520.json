@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Mingyang Smart Energy Group Co., Ltd. (明陽智慧能源集團股份公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Former supplier of the Group for the two years ended December 31, 2021 and 2022 (0.7% and less than 0.1% of purchases); the Company became acquainted through business cooperation.",
+      "investment_amount_text": "HK$157.0 million",
+      "evidence": "Mingyang Smart Energy is a listed company engaged in the new energy industry... entails strategic value to our development strategy in setting foot in the new energy sector. Mingyang Smart Energy was a supplier of our Group.",
+      "source_page": 458
+    }
+  ],
+  "lockup_months": 36,
+  "notes": "Lock-up is stated as three years following the Listing Date (converted to 36 months). The chapter describes the investor as an Independent Third Party while also stating it was a supplier of the Group, so related_to_issuer is marked true based on the supplier relationship. No ultimate parent is stated. Investment amount is fixed at HK$157.0 million across the illustrative offer prices."
+}

@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jinhua Jinkai State Owned Capital Investments Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Jinhua Economic & Technological Development Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent from the Company and is not an existing Shareholder; investment amount is inclusive of certain brokerage and fees.",
+      "investment_amount_text": "HK$141.82 million",
+      "evidence": "Jinhua Jinkai is a company established in the PRC and is principally engaged in investment... Jinhua Jinkai is directly wholly-owned by Finance Bureau of Jinhua Economic & Technological Development Zone Management Committee.",
+      "source_page": 448
+    },
+    {
+      "name": "Chongqing Dazuhuaiyuan Construction Investment Co., Ltd",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Chongqing Dazu District Industrial Park Service Center",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are independent third parties and not existing Shareholders; no specific relationship described.",
+      "investment_amount_text": "HK$87.29 million",
+      "evidence": "Chongqing Dazuhuaiyuan is ultimately wholly owned by Chongqing Dazu District Industrial Park Service Center, a public institution.",
+      "source_page": 448
+    },
+    {
+      "name": "Jinhua Industrial Fund Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jinhua Municipal People's Government State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Held 75% by Jinhua Jintou Group, which is approximately 93.6% owned by Jinhua SASAC; 3% held by Jinhua Jinkai Lingxin; chapter states it is not an associate of Jinhua Jinkai.",
+      "investment_amount_text": "HK$87.28 million",
+      "evidence": "Jinhua Industrial is held directly or indirectly as to 75% by Jinhua Jintou Group Co., Ltd... Jinhua Jintou is owned as to approximately 93.6% by Jinhua State-owned Assets Supervision and Administration Commission.",
+      "source_page": 448
+    },
+    {
+      "name": "Hainan Dongfang Runze Private Equity Fund Management Co., Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Li Jianwei (75% direct shareholder); Xu Yingnan holds 20%",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states shareholders and ultimate beneficial owners are Independent Third Parties. Subscribes through Galaxy Jinhui, a QDII asset manager that is a connected client of CGIS, a Joint Lead Manager.",
+      "investment_amount_text": "HK$85.00 million",
+      "evidence": "Hainan Dongfang... is principally engaged in private equity investment and management services. Hainan Dongfang is directly owned as to 75% by Li Jianwei.",
+      "source_page": 449
+    },
+    {
+      "name": "Phylion Battery Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Supplier to the Company through Phylion Battery (ChuZhou) Co., Ltd.; Phylion Chuzhou was a top five supplier in 2020 to 2022. A daughter of Mr. Ni and Ms. Hu holds about 0.5% of Phylion Battery.",
+      "investment_amount_text": "HK$54.55 million",
+      "evidence": "Phylion Battery Co., Ltd. is a company established in the PRC and is principally engaged in the manufacture and production of lithium-ion battery.",
+      "source_page": 449
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are from the table in HK$ million at the HK$6.00 low-end price; Jinhua Jinkai amount includes certain fees. Hainan Dongfang invests via QDII Galaxy Jinhui on a discretionary basis, and a Listing Rule waiver applies. Phylion Battery related-party status is based on supplier relationship and a connected-person family link noted in the chapter. Lock-up is six months from the Listing Date. Ultimate parent for Jinhua Industrial is inferred from a chain of ownership percentages stated in the chapter."
+}

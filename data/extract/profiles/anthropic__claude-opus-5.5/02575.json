@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Beijing Denov Ruilang Phase XV Equity Investment Fund Center (Limited Partnership)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lin Yunfeng (via DNV Capital / Shenzhen Denov Kairui Investment Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; a fund managed by the same general partner (Shenzhen Denov No. 1) invested in the Series B financing, which was later repurchased by the Controlling Shareholders in 2024.",
+      "investment_amount_text": "HK$76,597,514",
+      "evidence": "Denov Ruilang Phase XV is a professional private equity investment fund duly established and registered in the PRC, focusing on investments in strategic emerging industries and high-growth enterprises.",
+      "source_page": 496
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Single cornerstone investor. A sister fund under the same GP (Shenzhen Denov No. 1) was a former Series B investor, but its shares were repurchased in 2024, and the chapter states the investor is an Independent Third Party. Significant LPs: Hong'an No. 9 (42.84%) and Sichuan Puxin (41.46%), the latter ultimately controlled by Luzhou Municipal SASAC."
+}

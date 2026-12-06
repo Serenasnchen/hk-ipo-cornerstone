@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Qiyuan Hong Kong Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Shaanxi Provincial SASAC",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Ultimately controlled by Shaanxi Provincial government bodies; close associate of existing Shareholders of the Company.",
+      "investment_amount_text": "HK$341.36 million",
+      "evidence": "Qiyuan Hong Kong is ultimately controlled by Shaanxi Provincial SASAC, it is a close associate of existing Shareholders of the Company.",
+      "source_page": 238
+    },
+    {
+      "name": "Everest Medicines Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Nova Aqua Limited (trust established by Mr. Wei Fu for his family), via CBC Group",
+      "domicile": "other_asia",
+      "related_to_issuer": null,
+      "relationship_note": "Listed biopharmaceutical company (1952.HK) in the healthcare sector; the chapter does not state a business relationship with the issuer beyond cornerstone investment.",
+      "investment_amount_text": "HK$100.00 million",
+      "evidence": "Everest Medicines Limited is a limited company incorporated under the laws of Cayman Islands and listed on the Stock Exchange (stock code: 1952.HK). Fully integrated biopharmaceutical company.",
+      "source_page": 239
+    },
+    {
+      "name": "Summit Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Dr. CHOI Siu Wai (via Hong Kong Fengming Investment Management Co., Limited, 40% holder)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an independent third party; holding vehicle with equity investments in biopharmaceutical and hard technology sectors.",
+      "investment_amount_text": "HK$7.83 million",
+      "evidence": "Summit Capital is currently focused on equity investments in the biopharmaceutical and hard technology sectors. Held by Fengming Investment and three independent individuals.",
+      "source_page": 239
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Summit Capital's investor type is unclear: it is a Hong Kong holding/investment company owned by individuals and an investment management firm; classified as family_office_or_individual with low confidence. Domicile for Summit Capital given as mainland_china in error-prone sense; Hong Kong-incorporated, so domicile should be hong_kong_or_macau. Everest Medicine ultimate parent is a family trust, not a state entity. Qiyuan Hong Kong's ultimate parent is Shaanxi Provincial SASAC."
+}

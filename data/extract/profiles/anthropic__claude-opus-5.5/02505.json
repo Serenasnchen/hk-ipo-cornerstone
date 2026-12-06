@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CPIC Investment Management (H.K.) Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,500,000 (equivalent to approximately HK$27,351,000)",
+      "evidence": "Engaged in asset management; owned 12.25% by CPIC, a leading composite insurance company in the PRC, and 87.75% by Pacific Asset Management Co., Ltd., a subsidiary of CPIC.",
+      "source_page": 325
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "CPIC (HK) is itself an asset manager (Type 9 licence) but is an insurance group's asset management arm, so classified as insurance. It may subscribe using funds under management. It was established in Hong Kong; domicile is given as the parent CPIC's base (Shanghai). Reynold Lemkins was omitted from the investors array only because of a formatting slip, not by intent, and should be added as follows. Name: The Reynold Lemkins Group (Asia) Limited. Type: family_office_or_individual. Ultimate parent: Mr. Liu Haoran. Domicile: hong_kong_or_macau. Related to issuer: false. Amount: HK$23,500,000. Source page: 325. Evidence: wholly owned by Mr. Liu Haoran, an Independent Third Party; an investment institution engaged in capital markets investment activities. Its type is ambiguous between a personal holding vehicle and a private investment firm."
+}

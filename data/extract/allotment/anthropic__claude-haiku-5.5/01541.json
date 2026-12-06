@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 18.6,
+  "offer_shares_total": 17147200,
+  "hk_public_offer_subscription_multiple": 9.98,
+  "international_offer_subscription_multiple": 1.06,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 161,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest",
+      "shares_allocated": 8420800,
+      "pct_of_offer_shares": 49.11,
+      "pct_of_total_issued_shares_after": 2.26,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-04",
+      "source_page": 11
+    },
+    {
+      "name": "Wuxi Venture",
+      "shares_allocated": 2101800,
+      "pct_of_offer_shares": 12.26,
+      "pct_of_total_issued_shares_after": 0.56,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-04",
+      "source_page": 11
+    },
+    {
+      "name": "RemeGen HK",
+      "shares_allocated": 1129000,
+      "pct_of_offer_shares": 6.58,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-03-04",
+      "source_page": 11
+    },
+    {
+      "name": "ClinChoice",
+      "shares_allocated": 833600,
+      "pct_of_offer_shares": 4.86,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-04",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 72.81,
+  "waiver_allottees": [
+    {
+      "name": "RemeGen HK",
+      "shares_allocated": 1129000,
+      "pct_of_offer_shares": 6.58,
+      "relationship": "Close associate of existing shareholder Rongchang Chuangtou",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 49.11,
+  "top25_placees_pct_of_offer_shares": 95.19,
+  "notes": "Cornerstone lock-up table shows March 4, 2024 for all cornerstones, consistent with six months from listing; the offer shares figure excludes the 917,800-share over-allotment option. Top 1/25 placee percentages are the total-offer-share figures assuming no over-allotment exercise."
+}

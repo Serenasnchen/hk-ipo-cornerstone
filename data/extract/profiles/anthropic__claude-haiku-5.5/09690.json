@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhejiang Leapmotor Technology Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Leapmotor is a Chinese NEV company with full-suite R&D across core systems and electronic components of its vehicles; it has no controlling or ultimate controlling shareholder. Subscribes via a QDII SMA.",
+      "source_page": 366
+    },
+    {
+      "name": "Gotion High-Tech Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Li Zhen",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Gotion is one of the earliest companies in China to engage in EV lithium-ion battery R&D, production and sales; ultimate controlling shareholder is Mr. Li Zhen, its founder and chairman.",
+      "source_page": 366
+    },
+    {
+      "name": "Image Frame Investment (HK) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; ultimately controlled by Tencent Holdings Limited, a substantial shareholder of the Company; holds anti-dilution option under shareholders' agreement.",
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Image Frame Investment (HK) Limited is a Hong Kong company ultimately controlled by Tencent Holdings Limited, a global technology company listed on the Stock Exchange, one of our substantial shareholders.",
+      "source_page": 367
+    },
+    {
+      "name": "Castrol Holdings International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BP p.l.c.",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Currently a business partner of the Group in the areas of lubricating oils sales and distribution.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Castrol Holdings is a subsidiary of BP p.l.c. and a world-leading manufacturer, distributor and marketer of premium lubricating oils and greases; it is currently a business partner of the Group.",
+      "source_page": 367
+    },
+    {
+      "name": "Shanghai Zizhu High-tech Zone (Group) Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Shanghai Zijiang (Group) Co., Ltd. (beneficial owner Mr. Shen Wen)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Entity established and approved by the PRC government to be responsible for development of transferred land plots in Shanghai Zizhu High-tech Zone; ultimately controlled by Shanghai Zijiang, a private investment holding group.",
+      "source_page": 368
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Image Frame's classification is unclear: the chapter describes it as controlled by Tencent but does not state its business, so other_or_unclear was chosen. Shanghai Zizhu is a development-zone entity per the chapter but its ultimate control is a private group, so classification is ambiguous. Related_to_issuer is false for Gotion, Leapmotor and Shanghai Zizhu based on the chapter's independence statement. Leapmotor and Gotion are classed as strategic industry corporates on the chapter's business description, though the chapter does not explicitly state the issuer's industry."
+}

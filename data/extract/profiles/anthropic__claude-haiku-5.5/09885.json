@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "ZGC International Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Zhongguancun Development Group Co., Ltd. (ZGC Group)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is an Independent Third Party and not a connected person; no substantial shareholder or Board representation after the Global Offering; not financed by the issuer or its connected persons.",
+      "investment_amount_text": "US$12.8 million (approximately HK$100.3 million)",
+      "evidence": "ZGC International Limited is a BVI company wholly-owned by ZGC International Holding Limited, which is wholly owned by ZGC Group, a state-owned enterprise established by the Beijing municipal government.",
+      "source_page": 320
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The BVI vehicle is classified by its ultimate parent, a Beijing municipal state-owned enterprise, so domicile is mainland China. The subscription amount is stated as up to approximately US$12.8 million, and the number of shares varies with the final Offer Price."
+}

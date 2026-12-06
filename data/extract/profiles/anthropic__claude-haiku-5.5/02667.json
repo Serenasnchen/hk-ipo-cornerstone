@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Airport Technology Capital (Hong Kong) Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Zhengzhou Airport Economic Experimental Zone Management Committee, a dispatched institution of the People's Government of Henan Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor and its owners are Independent Third Parties; the company says it became acquainted with each cornerstone investor through its business network, business partners or shareholder introduction.",
+      "investment_amount_text": "HK$219.0 million",
+      "evidence": "Owned by Zhengzhou Airport Herbal Formula (95%) and Zhengzhou Airport Fund (5%). Zhengzhou Airport Kechuang is wholly owned by Zhengzhou Airport Economic Experimental Zone Management Committee, a dispatched institution of the Henan provincial government.",
+      "source_page": 277
+    },
+    {
+      "name": "Aurora SF",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Aurora SF and its ultimate client Haikou Lanxin are independent third parties of the issuer. Haikou Lanxin is a PRC investment partnership that bears the full economic return and loss.",
+      "investment_amount_text": "HK$49.6 million",
+      "evidence": "Sub-fund of EasternGate Investments VCC, a Singapore VCC; investment objective is a diversified portfolio of fixed income, equity and externally managed funds with rebalancing by Fairshore.",
+      "source_page": 278
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Chapter states CICCFT and its ultimate client are independent third parties of CICCFT. Two beneficiaries of the ultimate client fund were introduced to the company by its suppliers Beijing Wantailike and Zhenxing Baicao.",
+      "investment_amount_text": "HK$27.5 million",
+      "evidence": "CICC Financial Trading Limited is a wholly owned subsidiary of China International Capital Corporation Limited, listed on the Shanghai Stock Exchange and the Stock Exchange; it enters OTC swaps to hedge the offer shares.",
+      "source_page": 279
+    }
+  ],
+  "lockup_months": 7,
+  "notes": "Aurora SF's investor type is inferred from its fund structure (multi-asset, diversified fund) since the chapter does not classify it. Its ultimate client Haikou Lanxin is a PRC partnership, not a state client. The domicile of CICCFT and its parent is not stated in the chapter. Lock-up is 7 months from the Listing Date."
+}

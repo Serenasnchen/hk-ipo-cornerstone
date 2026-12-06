@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Great Bay Investment SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Zheng Fuhua (ultimate beneficial owner of sole participating shareholder Navigator Technology Limited; the chapter also describes Harvest Fund Management Co., Ltd as the parent of its 91% manager HGI)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Harvest is a fund established in February 2022... independent third party. Managed through Harvest Global Investments Limited, a wholly-owned subsidiary of Harvest Fund Management Co., Ltd, one of the first ten public fund management companies in China.",
+      "source_page": 349
+    },
+    {
+      "name": "WuXi Venture",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "WuXi Biologics (Cayman) Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "WuXi Venture is wholly owned and ultimately controlled by WuXi Biologics (Cayman) Inc., a company listed on the Stock Exchange (stock code: 2269), a global CRDMO; the chapter states it is an independent third party.",
+      "source_page": 349
+    },
+    {
+      "name": "RemeGen Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "RemeGen Co., Ltd (ultimately controlled by a group of concert parties including Dr. Fang Jianmin and others, per the chapter)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder Rongchang Chuangtou, which holds less than 10% of the Company; permitted to participate under Guidance Letter HKEX-GL92-18 with a waiver under Rule 10.04.",
+      "investment_amount_text": "US$2.7 million (original HK$21,000,000)",
+      "evidence": "RemeGen HK is a wholly-owned subsidiary of RemeGen Co., Ltd... primarily engaging in research, development, consulting, production and sales of biotechnology.",
+      "source_page": 349
+    },
+    {
+      "name": "ClinChoice Medical Development Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Shareholders include Broad Street Investments Holding (Singapore), Lilly Asia Ventures III and Orchids Limited, some of whose controllers are close associates of existing Shareholders; chapter states none of ClinChoice's shareholders is a connected person of the Company.",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "ClinChoice is a full-service clinical CRO offering solutions to pharmaceutical, biotechnology, medical device and consumer products clients.",
+      "source_page": 350
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Harvest (fund with Cayman SPC, managed by Harvest group) and ClinChoice (CRO operating company) is inferred from business description; the chapter does not state a fund strategy for Harvest. ClinChoice's related_to_issuer set to null because its shareholders include close associates of existing shareholders, though the chapter says it is an independent third party. Harvest's ultimate parent is not clearly stated."
+}

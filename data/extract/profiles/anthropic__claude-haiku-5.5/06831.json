@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Wuxi Zixian Food Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Shanghai Ziyan Foods Co., Ltd. (SSE listed, stock code 603057). Chapter states no relationship with the issuer beyond general independence.",
+      "investment_amount_text": "US$35,000,000 (HK$268,815,496)",
+      "evidence": "Wuxi Zixian is principally engaged in food sales, packaging materials and products sales. Wuxi Zixian is a wholly owned subsidiary of Shanghai Ziyan Foods Co., Ltd., a listed food company.",
+      "source_page": 261
+    },
+    {
+      "name": "Anji Liangshan Rural Revitalization Equity Investment Partnership (Limited Partnership)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "China Merchants Group Limited, ultimately wholly owned by the State Council of the PRC (via GP Zhaoken Capital); largest LP ultimately owned by Anji County Finance Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says the partnership is a connected client of CMBI (Joint Sponsor/Overall Coordinator), not of the issuer.",
+      "investment_amount_text": "US$13,000,000 (HK$99,845,756)",
+      "evidence": "Anji Liangshan is a limited partnership primarily engaged in equity investment; its general partner Zhaoken Capital is a private equity fund manager. Largest LP is a county finance bureau-owned fund company.",
+      "source_page": 261
+    },
+    {
+      "name": "Action Chain International Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Shen Guojun (via Guojun Evergreen Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says Mr. Shen Guojun is founder and chairman of China Yintai Holdings Company Limited; no relationship with the issuer stated.",
+      "investment_amount_text": "US$13,000,000 (HK$100,852,700)",
+      "evidence": "Action Chain is a BVI company primarily engaged in investment activities, wholly owned by Guojun Evergreen Limited, which is ultimately owned by Mr. Shen Guojun.",
+      "source_page": 262
+    },
+    {
+      "name": "Chia Tai Food Investment Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Charoen Pokphand Group Company Limited (Thailand); CPG has dispersed shareholding. No issuer relationship stated.",
+      "investment_amount_text": "US$7,089,547 (HK$55,000,000)",
+      "evidence": "Chia Tai is a HK company primarily engaged in investment activities in PRC and a wholly owned subsidiary of CPG, engaged in agricultural and food products, retail and distribution.",
+      "source_page": 262
+    },
+    {
+      "name": "Sino Top Trading Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Huabao Flavours & Fragrances Co., Ltd (Shenzhen listed, stock code 300741). No issuer relationship stated.",
+      "investment_amount_text": "US$6,240,494 (HK$48,413,125)",
+      "evidence": "Sino Top is a HK company engaged in investment and trading, wholly owned by Huabao, which provides flavor, fragrance and food ingredient solutions.",
+      "source_page": 262
+    },
+    {
+      "name": "Wuxi Hexiang Food Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Sun Dedong",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Yantai Tongxiang Food Co., Ltd. is a supplier of the issuer; purchases were 0.09%, 2.56% and 3.04% of total purchases in 2022, 2023 and 2024.",
+      "investment_amount_text": "US$5,000,000 (HK$38,402,214)",
+      "evidence": "Wuxi Hexiang is principally engaged in food sales and is a wholly owned subsidiary of Yantai Tongxiang Food Co., Ltd., which is one of our suppliers.",
+      "source_page": 263
+    },
+    {
+      "name": "Wuxi Lvlian Food Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ms. Zheng Hongmei",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Shandong Lvlian Food Co., Ltd. is a supplier of the issuer; purchases were nil, 0.19% and 3.12% of total purchases in 2022, 2023 and 2024.",
+      "investment_amount_text": "US$5,000,000 (HK$38,402,214)",
+      "evidence": "Wuxi Lvlian is principally engaged in food sales and wholesale of agricultural products; wholly owned by Shandong Lvlian Food Co., Ltd., which is one of our suppliers.",
+      "source_page": 263
+    },
+    {
+      "name": "Wuxi Qinyu Food Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Liu Xiaoqing",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Shanghai Qinyu Food Co., Ltd. No issuer relationship stated.",
+      "investment_amount_text": "US$3,000,000 (HK$23,041,328)",
+      "evidence": "Wuxi Qinyu is principally engaged in food sales, import and export of goods and consultation services; wholly owned by Shanghai Qinyu Food Co., Ltd.",
+      "source_page": 263
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Anji Liangshan is ambiguous: it is a PE-style partnership with state-linked LPs; classified as private_equity_or_vc. Domicile for Action Chain (BVI vehicle) and ultimate owner location not stated; set to other. Chia Tai and Sino Top classified by HK investor entity domicile with PRC/Thai parents. Related_to_issuer false for entities where chapter gives general independence statement only. Source pages for Anji Liangshan and Wuxi Zixian start on page 261."
+}

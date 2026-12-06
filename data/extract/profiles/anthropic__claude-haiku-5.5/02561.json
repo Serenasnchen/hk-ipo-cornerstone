@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "AnkeBio (HongKong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Anhui Anke Biotechnology (Group) Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of AnkeBio, an A-share listed biopharmaceutical company; chapter states it is an Independent Third Party",
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "AnkeBio (HongKong) Co., Limited is a wholly owned subsidiary of Anhui Anke Biotechnology (Group) Co., Ltd. AnkeBio is an A-share listed company... focusing on the biopharmaceutical industry.",
+      "source_page": 473
+    },
+    {
+      "name": "Suzhou Harvest International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Suzhou Industrial Park Industrial Investment Fund (LP), a PRC fund whose ultimate controller is a government-owned chain under the Suzhou Industrial Park Administrative Committee; chapter states Independent Third Party",
+      "investment_amount_text": "US$18,000,000",
+      "evidence": "Suzhou Harvest... is wholly-owned by Suzhou Industrial Park Industrial Investment Fund (Limited Partnership)... ultimate controller... wholly-owned by Suzhou Industrial Park Administrative Committee, a PRC governmental authority.",
+      "source_page": 473
+    },
+    {
+      "name": "Vivo Capital",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "One of the Controlling Shareholders of the Company; participates under Stock Exchange waiver",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Vivo Capital is a wholly-owned subsidiary of Vivo Capital Fund IX (Cayman), L.P... Vivo Capital LLC provides a multi-fund investment platform, covering private equity including buyout, venture capital.",
+      "source_page": 474
+    },
+    {
+      "name": "WuXi Biologics HealthCare Venture",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "WuXi Biologics (Cayman) Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned entity of WuXi Biologics (Cayman) Inc., a HKEX-listed CRDMO; the Company will collaborate with WuXi Biologics to manufacture lonapegsomatropin for commercial supply",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "WuXi Biologics Venture is a wholly owned entity of WuXi Biologics (Cayman) Inc... a leading open-access biologics CRDMO listed on the Stock Exchange (HKEX: 2269). We will collaborate with WuXi Biologics.",
+      "source_page": 474
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Liu Haoran, described as an Independent Third Party of the Group",
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "Reynold Lemkins is an investment institution established in Hong Kong in 2020. Reynold Lemkins is principally engaged in investment activities in capital markets.",
+      "source_page": 474
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are the US$ totals in the placing table (US$72.0 million aggregate). Reynold Lemkins fund type is not specified, so classified as other_or_unclear. Vivo Capital ultimate beneficial owners are individuals (Frank Kung, Ed Engleman, Fu Shan, Mahendra Shah, Michael J. Chang, Jack Nielsen) and no single ultimate parent is stated. The chapter says WuXi Biologics Venture is an Independent Third Party group per the general statement, but also describes a collaboration with the Company, so related_to_issuer is set true as a business partner. Vivo domicile not stated; Cayman Islands is the incorporation place."
+}

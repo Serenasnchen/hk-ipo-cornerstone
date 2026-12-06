@@ -1,0 +1,305 @@
+{
+  "offer_price_hkd": 100.0,
+  "offer_shares_total": 31287300,
+  "hk_public_offer_subscription_multiple": 927.37,
+  "international_offer_subscription_multiple": 8.43,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 101,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Emerald Prime",
+      "shares_allocated": 4706800,
+      "pct_of_offer_shares": 15.04,
+      "pct_of_total_issued_shares_after": 0.91,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 2353400,
+      "pct_of_offer_shares": 7.52,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 757000,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Gaoyi and HTCI (in connection with the Huatai Back-to-back TRS and the Huatai Client TRS)",
+      "shares_allocated": 784400,
+      "pct_of_offer_shares": 2.51,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "Huaqin Singapore",
+      "shares_allocated": 1176700,
+      "pct_of_offer_shares": 3.76,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "ICBC Wealth",
+      "shares_allocated": 1176700,
+      "pct_of_offer_shares": 3.76,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "Arrow Target",
+      "shares_allocated": 1019800,
+      "pct_of_offer_shares": 3.26,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "China Universal (HK)",
+      "shares_allocated": 941300,
+      "pct_of_offer_shares": 3.01,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "CloudAlpha Capital",
+      "shares_allocated": 941300,
+      "pct_of_offer_shares": 3.01,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "Heading Pioneer 10 Fund LPF",
+      "shares_allocated": 784400,
+      "pct_of_offer_shares": 2.51,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    },
+    {
+      "name": "Dream'ee HK Fund",
+      "shares_allocated": 392200,
+      "pct_of_offer_shares": 1.25,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-24",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 48.05,
+  "waiver_allottees": [
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 78400,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Close associate of existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China Life Franklin Asset Management Co., Limited",
+      "shares_allocated": 156800,
+      "pct_of_offer_shares": 0.5,
+      "relationship": "Close associate of existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 1239400,
+      "pct_of_offer_shares": 3.96,
+      "relationship": "A Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 94000,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "A close associate of GF Fund, a Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China Universal (HK)",
+      "shares_allocated": 376500,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "A Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "ICBC(ASIA)LTD-ICBC LTD-GFAM GYGGCL NO.2 AMA",
+      "shares_allocated": 39200,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "A close associate of ICBC Wealth, a Cornerstone Investor, and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "ICBC(ASIA)LTD-ICBC LTD-GFAM GYJXCL NO.1 ASSET MANAGEMENT AC",
+      "shares_allocated": 78400,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "A close associate of ICBC Wealth, a Cornerstone Investor, and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "EPF GUANGYING OVERSEAS NO.38 QDII SMA",
+      "shares_allocated": 39200,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "A close associate of ICBC Wealth, a Cornerstone Investor, and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "ICBC(ASIA)LTD-ICBC LTD-CICC Gong Yin JXCL No.1 CIS",
+      "shares_allocated": 235100,
+      "pct_of_offer_shares": 0.75,
+      "relationship": "A close associate of ICBC Wealth, a Cornerstone Investor, and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "SpreadCom Limited",
+      "shares_allocated": 392200,
+      "pct_of_offer_shares": 1.25,
+      "relationship": "A close associate of Arrow Target, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huaqin Singapore",
+      "shares_allocated": 392200,
+      "pct_of_offer_shares": 1.25,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Head Pioneer 10 Fund LPF",
+      "shares_allocated": 235300,
+      "pct_of_offer_shares": 0.75,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Head Pioneer 8 Fund LPF",
+      "shares_allocated": 62700,
+      "pct_of_offer_shares": 0.2,
+      "relationship": "A close associate of Head Pioneer 10 Fund LPF, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Dream'ee JuneBeast Fund",
+      "shares_allocated": 78400,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "A close associate of Dreem'ee HK Fund, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Shanghai Gaoyi and HTCI (in connection with the Huatai Back-to-back TRS and the Huatai Client TRS)",
+      "shares_allocated": 784400,
+      "pct_of_offer_shares": 2.51,
+      "relationship": "Connected client as Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Shanghai GTHT",
+      "shares_allocated": 1176700,
+      "pct_of_offer_shares": 3.76,
+      "relationship": "Connected client investing as an asset manager of ICBC Wealth as Cornerstone Investor and placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Universal (HK)",
+      "shares_allocated": 1317800,
+      "pct_of_offer_shares": 4.21,
+      "relationship": "Connected client as Cornerstone Investor and placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 235200,
+      "pct_of_offer_shares": 0.75,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 313700,
+      "pct_of_offer_shares": 1.0,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China International Capital Corporation Limited",
+      "shares_allocated": 235100,
+      "pct_of_offer_shares": 0.75,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 15600,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.04,
+  "top25_placees_pct_of_offer_shares": 93.33,
+  "notes": "Claw-back shown as N/A and HK final shares equal initial shares, so reallocation is recorded as false. Cornerstone lock-up ends 2027-02-24 for all cornerstones; the waiver table lists the pct column as the percentage of total H shares after the offering, which equals the percentage of offer shares."
+}

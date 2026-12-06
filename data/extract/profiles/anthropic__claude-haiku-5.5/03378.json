@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Fund Resources Investment Holding Group Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "Funde Sino Life Insurance Company Limited (no shareholder holds 30% or more)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor and its ultimate beneficial owner is an Independent Third Party; introduced via the Company's business partners.",
+      "investment_amount_text": "US$5.00 million (HK$38.92 million, illustrative)",
+      "evidence": "Fund Resources is wholly owned by Funde Sino Life Insurance Company Limited, a national professional life insurance company based in Shenzhen.",
+      "source_page": 462
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each of Sage Partners and its management company is an Independent Third Party; managed by Sage Partners Limited (SFC Type 9).",
+      "investment_amount_text": "US$1.50 million (HK$11.67 million, illustrative)",
+      "evidence": "Sage Partners is an exempted company incorporated in the Cayman Islands... a discretionary fund and it primarily focuses on investment opportunities in the healthcare sector and other emerging technologies.",
+      "source_page": 462
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (in connection with the Kunyang OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Indirectly wholly owned by GTHT, which is also parent of Haitong International Securities (an underwriter), so GTINV is a connected client of that underwriter. Holds shares for the GTHT Ultimate Client (Kunyang), stated to be an independent third party.",
+      "investment_amount_text": "US$1.41 million (HK$11.00 million; RMB10 million)",
+      "evidence": "GTINV is indirectly wholly owned by GTHT, a leading securities firm in China... will hold the Offer Shares on a non-discretionary basis to hedge the Kunyang OTC Swaps.",
+      "source_page": 462
+    },
+    {
+      "name": "TFI Investment Fund SPC (acting for and on behalf of its segregated portfolio, TFI Lakeside SP)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Tianfeng Securities Co., Ltd (Shanghai Stock Exchange: 601162)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager and management company indirectly wholly owned by Tianfeng Securities, which also owns TFI Securities (an underwriter); the fund is a connected client of TFI Securities. Chapter states it is an Independent Third Party.",
+      "investment_amount_text": "US$1.28 million (HK$10.00 million, illustrative)",
+      "evidence": "TFI Lakeside SP is a segregated portfolio... and is an Independent Third Party. TFI Asset Management Limited is indirectly wholly owned by Tianfeng Securities Co., Ltd.",
+      "source_page": 463
+    },
+    {
+      "name": "Main Source Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xue Shouguang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party.",
+      "investment_amount_text": "US$1.28 million (HK$10.00 million, illustrative)",
+      "evidence": "Main Source Capital Limited is an investment company incorporated in Hong Kong on 8 December 2022... wholly owned by Mr. Xue Shouguang, who is a veteran investor.",
+      "source_page": 464
+    },
+    {
+      "name": "YStem Holding Limited (YStem Capital)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Deng Han (60%) and Mr. Song Yibo (40%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states both shareholders are Independent Third Parties.",
+      "investment_amount_text": "US$1.00 million (HK$7.78 million, illustrative)",
+      "evidence": "YStem Capital is held as to 60% by Mr. Deng Han... and 40% by Mr. Song Yibo... both of whom are Independent Third Parties.",
+      "source_page": 464
+    },
+    {
+      "name": "Awaken Thunder Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Zhou Yuan (34%), Mr. Wu Bo (33%) and Mr. Zhang Wenzhen (33%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each shareholder is an Independent Third Party.",
+      "investment_amount_text": "US$0.51 million (HK$4.00 million, illustrative)",
+      "evidence": "Awaken Thunder Capital Limited is an investment company incorporated in Hong Kong and licensed by the SFC to carry out Type 1, Type 4 and Type 9 regulated activities... owned by three individuals.",
+      "source_page": 464
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Sage Partners and Awaken Thunder investor types are not explicitly stated in the chapter and were classified as other_or_unclear. Fund Resources' ultimate parent is an insurer with no 30% holder. Independence for all investors is per the general confirmation on page 461 that each Cornerstone Investor is an Independent Third Party. Amounts are as stated in the table at the HK$32.00 maximum price and are illustrative conversions."
+}

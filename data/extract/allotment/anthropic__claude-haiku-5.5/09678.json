@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 205.0,
+  "offer_shares_total": 1560980,
+  "hk_public_offer_subscription_multiple": 91.66,
+  "international_offer_subscription_multiple": 1.7,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 119,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "SensePower",
+      "shares_allocated": 211020,
+      "pct_of_offer_shares": 13.52,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Nebula",
+      "shares_allocated": 146340,
+      "pct_of_offer_shares": 9.37,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Runjian International Limited",
+      "shares_allocated": 105500,
+      "pct_of_offer_shares": 6.76,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.65,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 25.62,
+  "top25_placees_pct_of_offer_shares": 74.88,
+  "notes": "Cornerstone lock-up dates are from the cornerstone lock-up table on page 13; the allocation table names the investor as Runjian International, while the footnote gives Runjian International Limited. No waiver allottees are identified in the document. Placee percentages assume no exercise of the Over-allotment Option."
+}

@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Foresight Funds (Foresight Global Superior Choice SPC—Global Superior Choice Fund 1 SP, —Vision Fund 1 SP, —Horizon Fund 1 SP, —Horizon Next Fund SP, and Foresight International Series–Foresight China Equity Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Foresight Fund Management Company Limited (Mr. Chen Guangming holds approx. 47.57%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "All of the Foresight Funds are currently managed in full discretion by Foresight Fund (Hong Kong) Limited... Foresight Fund Management is a Shanghai-based asset management company",
+      "source_page": 262
+    },
+    {
+      "name": "Key Broad Future Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the Xuancheng People's Government (via 83.34% LP); GP Kaibo (Hubei) Private Equity Fund Management Co., Ltd. (UBO Zheng Xuyi)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Wholly owned by Xuancheng Kaibo, 83.34% held by Xuancheng Economic Development Zone Key Industry Investment Partnership, ultimately controlled by Xuancheng SASAC",
+      "source_page": 263
+    },
+    {
+      "name": "LBC HK Opportunity Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Lake Bleu Capital (Hong Kong) Limited (UBO Bin Li)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "LBC HK is a long-bias fund that primarily invests in publicly traded equities... managed by Lake Bleu Capital (Hong Kong) Limited on a discretionary basis",
+      "source_page": 263
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Sage Partners Limited (UBO Mr. Wang Fei)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Cayman exempted company managed by Sage Partners Limited, SFC Type 9; a discretionary fund focusing on healthcare and emerging technologies",
+      "source_page": 264
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Xiao Jian",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Harbourview Investment pursues a long-short investment strategy in managing the assets of Panjing Fund",
+      "source_page": 264
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 264
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Foresight Funds are five sub-funds reported as one group with an aggregate US$25.0 million; listed as a single entry. Key Broad's GP is a PE manager (Kaibo PE) while its majority LP is a Xuancheng SASAC-controlled fund, with a minority LP managed by Orient Securities' PE platform, so its classification is ambiguous. Sage Partners' strategy (discretionary, long-term fundamental) is not explicitly described as a hedge fund; classified as hedge_fund given its master fund structure."
+}

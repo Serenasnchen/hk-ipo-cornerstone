@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "China Mobile International Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "China Mobile Limited (direct wholly-owning parent; ultimate controller not stated in chapter)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is an Independent Third Party and not a connected person of the Company or its close associate; no other relationship described.",
+      "investment_amount_text": "HK$148.5 million",
+      "evidence": "China Mobile International, a limited liability company established under the laws of Hong Kong, is directly wholly owned by China Mobile Limited which is listed on the Main Board of the Stock Exchange (stock code: 941)... principally engaged in investment holding.",
+      "source_page": 405
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Only one cornerstone investor. Investor type is inferred as an investment arm of a listed telecom group (China Mobile Limited); the chapter does not state the Company's industry or any link to it, so the strategic classification is uncertain and could be other_or_unclear. The chapter does not state the ultimate controller. Six-month lock-up runs from the Listing Date. The investor's stated maximum amount is HK$148.5 million, with share numbers varying by offer price (12,375,000 at HK$12.0; 9,900,000 at HK$15.0; 8,250,000 at HK$18.0). Investor's investment-table entry appears on page 393 and its description on page 405.\n"
+}

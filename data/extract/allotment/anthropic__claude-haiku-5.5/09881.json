@@ -1,0 +1,79 @@
+{
+  "offer_price_hkd": 10.0,
+  "offer_shares_total": 18400000,
+  "hk_public_offer_subscription_multiple": 275.96,
+  "international_offer_subscription_multiple": 0.96,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 118,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hongkong Linktech Technology Co., Limited",
+      "shares_allocated": 1000000,
+      "pct_of_offer_shares": 5.43,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-09",
+      "source_page": 5
+    },
+    {
+      "name": "Cao Ke",
+      "shares_allocated": 500000,
+      "pct_of_offer_shares": 2.72,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-09",
+      "source_page": 5
+    },
+    {
+      "name": "Lin Xiaojian",
+      "shares_allocated": 2000000,
+      "pct_of_offer_shares": 10.87,
+      "pct_of_total_issued_shares_after": 2.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-09",
+      "source_page": 5
+    },
+    {
+      "name": "Sinos Group Limited",
+      "shares_allocated": 1000000,
+      "pct_of_offer_shares": 5.43,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-09",
+      "source_page": 5
+    },
+    {
+      "name": "Li Shuhan",
+      "shares_allocated": 200000,
+      "pct_of_offer_shares": 1.09,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-09",
+      "source_page": 5
+    },
+    {
+      "name": "Main Achieve Holdings Limited",
+      "shares_allocated": 3000000,
+      "pct_of_offer_shares": 16.3,
+      "pct_of_total_issued_shares_after": 3.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-09",
+      "source_page": 5
+    },
+    {
+      "name": "Ng Chi Fat",
+      "shares_allocated": 330000,
+      "pct_of_offer_shares": 1.79,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-09",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.64,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 16.3,
+  "top25_placees_pct_of_offer_shares": 86.19,
+  "notes": "Reallocation of 589,000 H Shares from International to Hong Kong Public Offering was applied, though the claw-back triggered field reads No. Cornerstone lock-up end date 9 December 2025 is taken from the lock-up table on page 8; the document names no waiver allottees."
+}

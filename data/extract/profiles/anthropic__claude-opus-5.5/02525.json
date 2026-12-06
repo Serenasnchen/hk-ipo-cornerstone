@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "A close associate of HHLRA is an existing minority Shareholder of the Company",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "HHLRA, part of the Hillhouse Group, ... acts as the investment manager of investment funds ... manages capital for global institutions, including non-profit foundations, endowments, and pensions.",
+      "source_page": 457
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$28.0 million",
+      "evidence": "Taikang Life ... is a wholly owned subsidiary of Taikang Insurance Group Inc. ... an insurance and financial service conglomerate",
+      "source_page": 457
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "The Funds pursue to achieve absolute return and long-term capital appreciation by investing primarily in the listed securities of companies ... exposure ... by the PRC.",
+      "source_page": 458
+    },
+    {
+      "name": "Grab Inc.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Grab Holdings Limited",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Grab Holdings Limited is Southeast Asia's leading superapp, operating primarily across the deliveries, mobility and digital financial services sectors",
+      "source_page": 458
+    },
+    {
+      "name": "Hongda Group (Hong Kong) Co., Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Sherman Tai",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Hongda Group ... primarily engages in medium- and long-term investments in sectors such as finance and emerging technology ... solely owned by Mr. Sherman Tai",
+      "source_page": 459
+    },
+    {
+      "name": "Commando Global Fund",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Ding Ying",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Commando Global Fund is a private equity investment fund managed on a discretionary basis by Commando Capital Management Company",
+      "source_page": 459
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "HHLRA classified as hedge_fund (Hillhouse HHLR secondary-market manager); chapter only describes it as investment manager of funds, so could be private_equity/asset manager. HHLRA domicile: Cayman-incorporated, Hillhouse location not stated. Grab's relationship to issuer not stated beyond general independence statement; Grab domicile inferred as Singapore from description (Cayman incorporated). WT Asset Management describes absolute return objective. Commando Global Fund domicile not stated."
+}

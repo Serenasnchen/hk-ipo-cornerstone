@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 1.2,
+  "offer_shares_total": 238910000,
+  "hk_public_offer_subscription_multiple": 42.82,
+  "international_offer_subscription_multiple": 1.07,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 117,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Zhongsheng Holdings Company Limited",
+      "shares_allocated": 23890000,
+      "pct_of_offer_shares": 10.0,
+      "pct_of_total_issued_shares_after": 2.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-20",
+      "source_page": 6
+    },
+    {
+      "name": "Genesis M Co., Limited",
+      "shares_allocated": 32614000,
+      "pct_of_offer_shares": 13.65,
+      "pct_of_total_issued_shares_after": 3.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-20",
+      "source_page": 6
+    },
+    {
+      "name": "Prosperity Steel United Singapore Pte. Ltd.",
+      "shares_allocated": 32614000,
+      "pct_of_offer_shares": 13.65,
+      "pct_of_total_issued_shares_after": 3.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-20",
+      "source_page": 6
+    },
+    {
+      "name": "Max Success Group Holdings Limited",
+      "shares_allocated": 32614000,
+      "pct_of_offer_shares": 13.65,
+      "pct_of_total_issued_shares_after": 3.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-20",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 13.65,
+  "top25_placees_pct_of_offer_shares": 74.44,
+  "notes": "Cornerstone lock-up expiry is 20 June 2024 per the cornerstone lock-up table; no cornerstone total row is stated. The cover page shows 167,236,000 International Placing Shares including reserved shares, while page 5 shows 166,086,622 after reallocation plus 1,149,378 reserved shares."
+}

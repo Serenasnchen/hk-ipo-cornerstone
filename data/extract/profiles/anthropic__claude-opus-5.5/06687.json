@@ -1,0 +1,150 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Blue Lake Capital Opportunity Fund I, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder and close associate of existing minority Shareholder Shanghai Blue Lake (pre-IPO investor)",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Blue Lake Capital Opportunity Fund I, L.P. is our existing minority Shareholder; details referred to Pre-IPO Investors section.",
+      "source_page": 289
+    },
+    {
+      "name": "China Universal Asset Management Co., Ltd / China Universal Asset Management (Hong Kong) Company Limited (CUAM Entities)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd (largest shareholder Orient Securities Co., Ltd, 35.412%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "CUAM is principally engaged in fund and asset management covering mutual funds, segregated accounts, international business and pension funds; managed 363 mutual funds.",
+      "source_page": 289
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Dymon Asia Capital Ltd (controlled by Yong Ming Chong)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "DAMSIMF is a multi-manager, multi-asset class fund which seeks to generate absolute consistent uncorrelated returns with minimal volatility.",
+      "source_page": 291
+    },
+    {
+      "name": "Fourier Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Fourier Global Master Fund is a long short equity fund managed by Fourier Capital Management Limited, HK type 9 licensed.",
+      "source_page": 291
+    },
+    {
+      "name": "GRANITE ASIA VIII INVESTMENTS PTE. LTD.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder and close associate of existing minority Shareholder Seashine Capital Limited (pre-IPO investor)",
+      "investment_amount_text": "US$10 million",
+      "evidence": "GRANITE ASIA VIII INVESTMENTS PTE. LTD. is our existing minority Shareholder; details referred to Pre-IPO Investors section.",
+      "source_page": 291
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "One of the largest and earliest China-focused asset managers; subscribing as investment manager of Golden China Master Fund.",
+      "source_page": 291
+    },
+    {
+      "name": "GTCS Holdings Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Hong Jing",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Wholly owned by Gaocheng Fund II, L.P., whose GP is ultimately controlled by Ms. Hong Jing; AUM approx. US$968 million.",
+      "source_page": 292
+    },
+    {
+      "name": "HSG Growth VI Holdco F, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Neil Nanpeng Shen",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Wholly owned by HongShan Capital Growth Fund VI, L.P., an investment fund whose primary purpose is to make equity investments in private companies.",
+      "source_page": 292
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Robert Jain",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Capital deployed in fundamental equities, rates and macro, equity arbitrage, credit, systematic and commodities strategies.",
+      "source_page": 292
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Investment manager of funds incl. Perseverance China All Shares Long Only Fund, primarily investing in Greater China equities; MAS fund management licence.",
+      "source_page": 292
+    },
+    {
+      "name": "Stoneylake Global Alpha Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Cayman exempted company fund aiming to maximize long-term capital growth through active investment; manager Stoneylake Asset (Cayman) Limited (Mr. Zhang Fan >30%).",
+      "source_page": 293
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "The WT Funds pursue to achieve absolute return and long-term capital appreciation by investing primarily in listed securities with PRC exposure.",
+      "source_page": 293
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei Wu",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth through fundamental value investing.",
+      "source_page": 294
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "CUAM and China Universal (HK) are two Cornerstone Investors grouped as 'CUAM Entities' with a combined US$10 million allocation; China Universal (HK) subscribes partly for E.I.P. multi-strategy/convertible funds. DAMSIMF has an Australian sovereign wealth fund holding >30% but is classified as hedge fund by its strategy. Stoneylake, WT and 3W classification as hedge fund is based on absolute-return/active strategy descriptions and is somewhat ambiguous. Domiciles for Blue Lake, GTCS and Stoneylake not clearly stated (Cayman vehicles). Investors other than existing shareholders are stated to be independent of the Company."
+}

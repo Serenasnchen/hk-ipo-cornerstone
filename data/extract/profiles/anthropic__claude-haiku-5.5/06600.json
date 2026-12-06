@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HACF, L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "HACF, L.P. is a Cayman Islands limited partnership managed by HHLR Advisors, Ltd., an Independent Third Party. HHLRA manages capital for non-profit foundations, endowments and pensions. Strategy type not stated.",
+      "source_page": 366
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC - Bosideng Industry Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Cayman SPC whose objective is to deliver risk adjusted absolute return with a focus on long-term capital preservation; investment manager Cithara is HK-incorporated, ultimately wholly owned by Zhang Jun.",
+      "source_page": 367
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Infini Capital Global",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Infini Global Master Fund is a multi-strategy discretionary investment fund managed by Infini Capital Management Limited, with dual headquarters in Hong Kong and Abu Dhabi; wholly owned by Infini Capital Global.",
+      "source_page": 367
+    },
+    {
+      "name": "China Orient Enhanced Income Fund",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Central Huijin Investment Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7,000,000",
+      "evidence": "Ultimately controlled by Central Huijin Investment Ltd, a state-owned investment company mandated to exercise investor rights in major state-owned financial enterprises on behalf of the PRC.",
+      "source_page": 367
+    },
+    {
+      "name": "China Orient Multi-Strategy Master Fund",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Central Huijin Investment Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Managed via China Orient International Asset Management; ultimately controlled by Central Huijin Investment Ltd, a state-owned investment company acting on behalf of the PRC.",
+      "source_page": 367
+    },
+    {
+      "name": "Wind Sabre Opportunities Fund SP (Wind Sabre Fund SPC)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chow Tai Fook (Nominee) Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "May obtain external prime broker financing; shares not charged to lender.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Cayman fund controlled by HK-incorporated investment manager Wind Sabre Capital Limited; Well Smart Developments Limited, wholly owned by Chow Tai Fook (Nominee) Limited, holds over 30% interest. Strategy not stated.",
+      "source_page": 368
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chang Hongna",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,980,000",
+      "evidence": "Singapore company primarily engaged in international commodity trading and global capital market investments; wholly owned by Gallantlion Resources Pte. Ltd., which is wholly owned by Ms. Chang Hongna.",
+      "source_page": 368
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Wang Fei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Cayman master fund managed by HK-incorporated SFC Type 9 licensed Sage Partners Limited; a discretionary fund investing in emerging technologies with a long-term fundamental-based approach.",
+      "source_page": 368
+    },
+    {
+      "name": "Sage Sunshine 1 Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wang Fei",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "BVI investment vehicle to invest in emerging technologies; ultimate beneficial owner Mr. Wang Fei is the only person owning more than 30% interest.",
+      "source_page": 368
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter states all Cornerstone Investors are Independent Third Parties with no close association to existing shareholders, so related_to_issuer is false for all. Strategy types for HACF, Wind Sabre and Yield Royal are not stated and classed as other_or_unclear. Wind Sabre domicile reflects Cayman fund with HK manager. Investment amounts are in US$ as stated in the table; HK$700.0 million aggregate is approximate. Lock-up is six months from Listing Date."
+}

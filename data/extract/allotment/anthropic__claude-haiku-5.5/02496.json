@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 16.0,
+  "offer_shares_total": 11001200,
+  "hk_public_offer_subscription_multiple": 13.81,
+  "international_offer_subscription_multiple": 1.57,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 118,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Guanggu Health",
+      "shares_allocated": 2686000,
+      "pct_of_offer_shares": 24.42,
+      "pct_of_total_issued_shares_after": 1.39,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-03-24",
+      "source_page": 12
+    },
+    {
+      "name": "Chuxing Yourui",
+      "shares_allocated": 2485200,
+      "pct_of_offer_shares": 22.59,
+      "pct_of_total_issued_shares_after": 1.29,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-24",
+      "source_page": 12
+    },
+    {
+      "name": "Puhua Kaizhi",
+      "shares_allocated": 1342600,
+      "pct_of_offer_shares": 12.2,
+      "pct_of_total_issued_shares_after": 0.7,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-03-24",
+      "source_page": 12
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 59.21,
+  "waiver_allottees": [
+    {
+      "name": "Guanggu Health",
+      "shares_allocated": 2686000,
+      "pct_of_offer_shares": 24.42,
+      "relationship": "existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    },
+    {
+      "name": "Puhua Kaizhi",
+      "shares_allocated": 1342600,
+      "pct_of_offer_shares": 12.2,
+      "relationship": "close associate of Yuan Qian and Dr. Zhou Hongfeng, existing Shareholders and non-executive Directors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 30.54,
+  "top25_placees_pct_of_offer_shares": 104.83,
+  "notes": "Offer shares total is before any Over-allotment Option exercise, which had not been exercised. The top 25 placee percentage exceeds 100% of offer shares as stated in the concentration table; Chuxing Yourui's existing-shareholder status is not stated."
+}

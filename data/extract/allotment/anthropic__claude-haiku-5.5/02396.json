@@ -1,0 +1,61 @@
+{
+  "offer_price_hkd": 38.2,
+  "offer_shares_total": 17648800,
+  "hk_public_offer_subscription_multiple": 791.95,
+  "international_offer_subscription_multiple": 6.05,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 73,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Shanhai Technology Industry Investment Co., Limited",
+      "shares_allocated": 1724800,
+      "pct_of_offer_shares": 9.773,
+      "relationship": "A close associate of Qingdao Hitech, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Huatai Capital Investment Limited (For onshore)",
+      "shares_allocated": 6400,
+      "pct_of_offer_shares": 0.036,
+      "relationship": "A connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Huatai Capital Investment Limited (For offshore)",
+      "shares_allocated": 259000,
+      "pct_of_offer_shares": 1.468,
+      "relationship": "A connected client Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 5200,
+      "pct_of_offer_shares": 0.029,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 2600,
+      "pct_of_offer_shares": 0.015,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 9.77,
+  "top25_placees_pct_of_offer_shares": 70.98,
+  "notes": "Claw-back is shown as N/A and the H Share public offering stayed at its initial 1,765,000 shares, so reallocation is treated as not triggered. No cornerstone investor section appears in the document."
+}

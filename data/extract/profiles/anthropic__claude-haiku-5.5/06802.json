@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "BYD is one of the issuer's suppliers; Golden Link is wholly owned by BYD (H.K.) Co., Limited, a wholly-owned subsidiary of BYD Company Limited.",
+      "investment_amount_text": "HK$100 million",
+      "evidence": "Golden Link ... whose shares are wholly owned by BYD (H.K.) Co., Limited, which is in turn a wholly-owned subsidiary of BYD Company Limited... BYD is headquartered in Shenzhen... BYD is one of our suppliers.",
+      "source_page": 226
+    },
+    {
+      "name": "Taiwan ZMAX Optech Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "ZMAX Optics, the parent of Taiwan ZMAX, was one of the issuer's five largest suppliers during the Track Record Period.",
+      "investment_amount_text": "HK$10 million",
+      "evidence": "Taiwan ZMAX ... is a wholly-owned subsidiary of Jiaxing ZMAX Optech Co., Ltd. ... ZMAX Optics was one of our five largest suppliers during the Track Record Period.",
+      "source_page": 226
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Taiwan ZMAX's domicile is inferred from its name and Taiwan-style registration; the chapter does not state its place of incorporation. Its ultimate controlling party is not stated as a controller: ZMAX Optics (Shanghai-listed, Jiaxing) is the immediate parent, and Zhang Pinghua holds about 33.63% of ZMAX Optics, so ultimate_parent is left null. Investor descriptions start on page 226; the cornerstone table appears on page 216."
+}

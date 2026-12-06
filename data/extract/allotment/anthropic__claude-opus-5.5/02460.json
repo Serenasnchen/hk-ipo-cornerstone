@@ -1,0 +1,215 @@
+{
+  "offer_price_hkd": 14.5,
+  "offer_shares_total": 347826200,
+  "hk_public_offer_subscription_multiple": 234.49,
+  "international_offer_subscription_multiple": 24.47,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 129,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 58900800,
+      "pct_of_offer_shares": 16.93,
+      "pct_of_total_issued_shares_after": 2.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "China Travel Service (Holdings) Hong Kong Limited",
+      "shares_allocated": 37482200,
+      "pct_of_offer_shares": 10.78,
+      "pct_of_total_issued_shares_after": 1.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Wildlife Willow Limited",
+      "shares_allocated": 16063800,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "China Post Life Insurance Company Limited",
+      "shares_allocated": 16063800,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "shares_allocated": 16063800,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "PT Indadi Juver",
+      "shares_allocated": 5354600,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Athos Capital Limited",
+      "shares_allocated": 5354600,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Ghisallo Master Fund LP",
+      "shares_allocated": 5354600,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Pamalican Fund Ltd.",
+      "shares_allocated": 5354600,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 47.72,
+  "waiver_allottees": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 58900800,
+      "pct_of_offer_shares": 16.93,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 39090000,
+      "pct_of_offer_shares": 11.24,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 1109600,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 537000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 537000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 43000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 41400,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 39090000,
+      "pct_of_offer_shares": 11.24,
+      "relationship": "Cornerstone Investor (further allocation as placee)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Boyu Capital Opportunities Master Fund",
+      "shares_allocated": 537000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Close associate of Wildlife Willow Limited, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Post Life Insurance Company Limited",
+      "shares_allocated": 10710000,
+      "pct_of_offer_shares": 3.08,
+      "relationship": "Cornerstone Investor (further allocation as placee)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Athos Capital Limited",
+      "shares_allocated": 214600,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Cornerstone Investor (further allocation as placee)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Ghisallo Master Fund LP",
+      "shares_allocated": 214600,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Cornerstone Investor (further allocation as placee)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Pamalican Fund Ltd.",
+      "shares_allocated": 214600,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Cornerstone Investor (further allocation as placee)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 28.17,
+  "top25_placees_pct_of_offer_shares": 70.92,
+  "notes": "UBS AM Singapore's 39,090,000 placee shares are listed twice in the waiver table (under the paragraph 5(1) connected-client consent and the Chapter 4.15 cornerstone double-dipping consent); these are the same shares, not additional allocations."
+}

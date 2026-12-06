@@ -1,0 +1,287 @@
+{
+  "offer_price_hkd": 36.3,
+  "offer_shares_total": 279031700,
+  "hk_public_offer_subscription_multiple": 918.15,
+  "international_offer_subscription_multiple": 22.93,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 317,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HHLRA Advisors, Ltd.",
+      "shares_allocated": 75635600,
+      "pct_of_offer_shares": 27.11,
+      "pct_of_total_issued_shares_after": 1.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-18",
+      "source_page": 5
+    },
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 12966100,
+      "pct_of_offer_shares": 4.65,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-18",
+      "source_page": 5
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "shares_allocated": 10805000,
+      "pct_of_offer_shares": 3.87,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-18",
+      "source_page": 6
+    },
+    {
+      "name": "China Pinnacle Equity Management Limited",
+      "shares_allocated": 10805000,
+      "pct_of_offer_shares": 3.87,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-18",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 6483000,
+      "pct_of_offer_shares": 2.32,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-18",
+      "source_page": 6
+    },
+    {
+      "name": "Supercluster Universe Limited",
+      "shares_allocated": 6483000,
+      "pct_of_offer_shares": 2.32,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-18",
+      "source_page": 6
+    },
+    {
+      "name": "HSG Growth VII Holdco, Ltd.",
+      "shares_allocated": 3241500,
+      "pct_of_offer_shares": 1.16,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-18",
+      "source_page": 6
+    },
+    {
+      "name": "Foshan Development Co., Ltd.",
+      "shares_allocated": 2161000,
+      "pct_of_offer_shares": 0.77,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-18",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 46.08,
+  "waiver_allottees": [
+    {
+      "name": "HHLRA Advisors, Ltd.",
+      "shares_allocated": 23750000,
+      "pct_of_offer_shares": 8.51,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 12966100,
+      "pct_of_offer_shares": 4.65,
+      "relationship": "Cornerstone investor and existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "shares_allocated": 1080000,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "China Pinnacle Equity Management Limited",
+      "shares_allocated": 3235000,
+      "pct_of_offer_shares": 1.16,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 2160000,
+      "pct_of_offer_shares": 0.77,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Boyu Capital Management Singapore Pte. Ltd.",
+      "shares_allocated": 2161000,
+      "pct_of_offer_shares": 0.77,
+      "relationship": "Close associate of Supercluster Universe Limited, a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "HSG Growth VII Holdco, Ltd.",
+      "shares_allocated": 3241500,
+      "pct_of_offer_shares": 1.16,
+      "relationship": "Cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HCEP Management Limited",
+      "shares_allocated": 10800,
+      "pct_of_offer_shares": 0.004,
+      "relationship": "Close associate of HSG Growth, a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 436900,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Morgan Stanley Investment Management, Singapore",
+      "shares_allocated": 432000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 432000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd",
+      "shares_allocated": 108000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 648000,
+      "pct_of_offer_shares": 0.23,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 216000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 5374800,
+      "pct_of_offer_shares": 1.93,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1080000,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 108000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 993500,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 216000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 122000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Southern Fund Management Co., Ltd.",
+      "shares_allocated": 21500,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Shenzhen Victory Investment Fund Management Company Limited",
+      "shares_allocated": 1052400,
+      "pct_of_offer_shares": 0.38,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 35.62,
+  "top25_placees_pct_of_offer_shares": 78.28,
+  "notes": "Offer size adjustment option fully exercised (15,794,200 shares) and included in offer shares; cornerstone and waiver percentages are of offer shares before over-allotment. The waiver consent for existing minority shareholders listed only Nil entries, so no names are included for it. Cornerstone lock-up is a single date of 2025-12-18."
+}

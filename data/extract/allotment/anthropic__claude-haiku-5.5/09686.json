@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 4.76,
+  "offer_shares_total": 133805500,
+  "hk_public_offer_subscription_multiple": 0.9,
+  "international_offer_subscription_multiple": 1.15,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 106,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Ningbo Industrial Fund",
+      "shares_allocated": 12594000,
+      "pct_of_offer_shares": 9.41,
+      "pct_of_total_issued_shares_after": 1.5,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-09-27",
+      "source_page": 10
+    },
+    {
+      "name": "Haishu Investment",
+      "shares_allocated": 12594000,
+      "pct_of_offer_shares": 9.41,
+      "pct_of_total_issued_shares_after": 1.5,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-09-27",
+      "source_page": 10
+    },
+    {
+      "name": "INFO EXPERT",
+      "shares_allocated": 21404000,
+      "pct_of_offer_shares": 16.0,
+      "pct_of_total_issued_shares_after": 2.54,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-09-27",
+      "source_page": 10
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 34.82,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 18.82,
+  "top25_placees_pct_of_offer_shares": 91.0,
+  "notes": "Top 1 placee figure aggregates Ningbo Industrial Fund and Haishu Investment subscriptions. The Hong Kong public offering subscription multiple is stated as 0.90 in the summary and 0.9 in the detailed section; the Top 25 figure is the stated 91.00% for total offer shares. No waiver allottees are explicitly listed in the document."
+}

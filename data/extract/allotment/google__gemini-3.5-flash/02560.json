@@ -1,0 +1,70 @@
+{
+  "offer_price_hkd": 3.0,
+  "offer_shares_total": 144974000,
+  "hk_public_offer_subscription_multiple": 25.83,
+  "international_offer_subscription_multiple": 1.04,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 116,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Gotion High-tech Co., Ltd.* (國軒高科股份有限公司)",
+      "shares_allocated": 17543000,
+      "pct_of_offer_shares": 12.1,
+      "pct_of_total_issued_shares_after": 3.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Anhui Shengchang Chemical Co., Ltd.* (安徽盛昌化工有限公司)",
+      "shares_allocated": 23342000,
+      "pct_of_offer_shares": 16.1,
+      "pct_of_total_issued_shares_after": 4.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Wuhu Artec Biotechnology Co., Ltd.* (蕪湖阿泰克生物科技有限公司)",
+      "shares_allocated": 17675000,
+      "pct_of_offer_shares": 12.19,
+      "pct_of_total_issued_shares_after": 3.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "SCGC Capital Holding Company Limited",
+      "shares_allocated": 15703000,
+      "pct_of_offer_shares": 10.83,
+      "pct_of_total_issued_shares_after": 2.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Guangdong Zongxing Technology Co., Ltd* (廣東縱行科技有限公司)",
+      "shares_allocated": 6756000,
+      "pct_of_offer_shares": 4.66,
+      "pct_of_total_issued_shares_after": 1.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Shenzhen Gaodeng Computer Technology Co., Ltd.* (深圳高燈計算機科技有限公司)",
+      "shares_allocated": 20351000,
+      "pct_of_offer_shares": 14.04,
+      "pct_of_total_issued_shares_after": 3.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-08",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 69.92,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 16.1,
+  "top25_placees_pct_of_offer_shares": 69.94,
+  "notes": "The Over-allotment Option was not exercised and lapsed upon Listing."
+}

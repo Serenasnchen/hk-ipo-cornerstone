@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "June Star Global Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "LI Guozhen",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million (or approximately HK$39.2 million)",
+      "evidence": "BVI company engaged in medium- to long-term investments; wholly-owned by LI Guozhen, an independent third party and an experienced investor",
+      "source_page": 445
+    },
+    {
+      "name": "Ginkgo Capital Global Fund SPC-XtalPi AI Fund SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "XtalPi Holdings Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.0 million (or approximately HK$15.7 million)",
+      "evidence": "Segregated portfolio managed by Ginkgo Capital Co., Limited (SFC Type 4/9 licensed); participating shares owned 58% by XtalPi Holdings, 34.5% by SY Holdings",
+      "source_page": 445
+    },
+    {
+      "name": "Marketingforce Management Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.0 million (or approximately HK$7.8 million)",
+      "evidence": "HK-listed (2556) leading marketing and sales SaaS solution provider in China",
+      "source_page": 445
+    },
+    {
+      "name": "DENG Haifeng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "DENG Haifeng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.0 million (or approximately HK$7.8 million)",
+      "evidence": "Individual investor and independent third party; partner and CIO of China Vision Capital (Hong Kong) Limited",
+      "source_page": 445
+    },
+    {
+      "name": "LI Huifeng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "LI Huifeng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.0 million (or approximately HK$7.8 million)",
+      "evidence": "Individual investor and independent third party; managing director of Vision Charm International Limited",
+      "source_page": 446
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Order follows the subscription table (description section lists Marketingforce before Ginkgo Fund). Ginkgo Fund is a managed segregated portfolio but its economic owners are listed corporates XtalPi (58%) and SY Holdings (34.5%); could alternatively be viewed as strategic corporate vehicle. Marketingforce is an operating SaaS company whose link to the issuer's industry is not stated. Domiciles of individuals inferred from their Hong Kong affiliated companies; June Star's owner domicile not stated (BVI incorporated). Total HKD figure in table (HK$74.6m) differs from earlier HK$78.5m. Company became acquainted with investors via business network, existing Shareholder and Directors, but all stated to be independent third parties."
+}

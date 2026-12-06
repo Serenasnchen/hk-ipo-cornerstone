@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 12.0,
+  "offer_shares_total": 43956800,
+  "hk_public_offer_subscription_multiple": 20.58,
+  "international_offer_subscription_multiple": 0.98,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 112,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Tianjin Haitai Capital",
+      "shares_allocated": 6473600,
+      "pct_of_offer_shares": 14.73,
+      "pct_of_total_issued_shares_after": 2.37,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-28",
+      "source_page": 3
+    },
+    {
+      "name": "Matrix Capital (on behalf of Matrix Income SP)",
+      "shares_allocated": 3565600,
+      "pct_of_offer_shares": 8.11,
+      "pct_of_total_issued_shares_after": 1.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-28",
+      "source_page": 3
+    },
+    {
+      "name": "Solid Elegance",
+      "shares_allocated": 2392400,
+      "pct_of_offer_shares": 5.44,
+      "pct_of_total_issued_shares_after": 0.88,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-28",
+      "source_page": 3
+    },
+    {
+      "name": "Bright Ambition",
+      "shares_allocated": 3542600,
+      "pct_of_offer_shares": 8.06,
+      "pct_of_total_issued_shares_after": 1.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-28",
+      "source_page": 3
+    },
+    {
+      "name": "Swift Grace",
+      "shares_allocated": 1505800,
+      "pct_of_offer_shares": 3.43,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-28",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.77,
+  "waiver_allottees": [
+    {
+      "name": "Tianjin Haitai Capital",
+      "shares_allocated": 6473600,
+      "pct_of_offer_shares": 14.73,
+      "relationship": "Immediate holding company of Tianjin Haikai Xinchuang, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 4
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.01,
+  "top25_placees_pct_of_offer_shares": 79.92,
+  "notes": "Cornerstone lock-up dates are all May 28, 2025 per the lock-up table; the cornerstone total of 39.77% of offer shares is stated in the cornerstone table. The Tianjin Haitai Capital row carries an existing-shareholder relationship via its parent, Tianjin Haikai Xinchuang."
+}

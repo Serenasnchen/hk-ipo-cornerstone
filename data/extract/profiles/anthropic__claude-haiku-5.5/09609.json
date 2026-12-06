@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Horizon Splendor Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Zhu Yong, Zhu Shaopeng and Zheng Jianping (Independent Third Parties) via Funland Management Limited; Changxing County Finance Bureau controls a limited partner of Changxing Huili",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Horizon Splendor is a connected client of Huizhi International Capital Holdings, one of the Joint Global Coordinators, Joint Bookrunners and Underwriters (wholly owned by Funland Management); Horizon Splendor is not an issuer shareholder or related to the issuer as stated.",
+      "investment_amount_text": "approximately HK$218.22 million",
+      "evidence": "Horizon Splendor Limited is a limited company incorporated in Hong Kong, primarily engaged in investment business. Huizhi International is wholly owned by Funland Management; Horizon Splendor is a connected client of Huizhi International.",
+      "source_page": 315
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter describes the cornerstone investor as primarily engaged in investment business without stating a fund strategy; investor_type of private_equity_or_vc is an inference from its holding structure (partnership and PE fund manager) and is not explicitly stated. The chapter says the investor is an Independent Third Party to the issuer, but it is a connected client of an underwriter, so related_to_issuer is set to true. The investment amount is the aggregate amount for the cornerstone placing (approx. HK$218.22 million), and the chapter gives 15,129,000 Offer Shares at HK$14.28. Ultimate control is described as Funland Management held by three individuals, with Changxing County Finance Bureau controlling a limited partner indirectly."
+}

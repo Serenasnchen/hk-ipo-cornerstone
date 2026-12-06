@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sun Mass Energy Development Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "China Ruyi Holdings Limited (HKEX: 136)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is an Independent Third Party and not a connected person; the company became acquainted with Ruyi through its business network and cites potential business synergies.",
+      "investment_amount_text": "US$7.9 million",
+      "evidence": "Sun Mass Energy is an investment holding company directly wholly owned by China Ruyi Holdings Limited, listed on the Stock Exchange (stock code: 136), principally engaged in content production, online streaming and game business.",
+      "source_page": 283
+    },
+    {
+      "name": "Maoyan Entertainment (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Maoyan Entertainment (HKEX: 1896)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is an Independent Third Party and not a connected person; the company became acquainted with Maoyan Entertainment through its business network and cites potential business synergies.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Maoyan HK is an investment holding company wholly-owned by Maoyan Entertainment, listed on the Stock Exchange (stock code: 1896), a leading technology and pan-entertainment service provider in China.",
+      "source_page": 283
+    },
+    {
+      "name": "Mr. Ding Shijia",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is an Independent Third Party and not a connected person; he is executive director and deputy chairman of ANTA Sports Products Limited (HKEX: 2020), which is not the issuer.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Mr. Ding Shijia is the executive director and the deputy chairman of ANTA Sports Products Limited, listed on the Stock Exchange (stock code: 2020), primarily responsible for supply chain management.",
+      "source_page": 283
+    },
+    {
+      "name": "TradArt Investment SP (IPO Mixed Strategy Investment SP, managed by TradArt Asset Management Co., Limited)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Gu Wei (ultimate beneficial owner)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the ultimate beneficial owner is an Independent Third Party; the company became acquainted with TradArt through the introduction of one of the Joint Bookrunners.",
+      "investment_amount_text": "US$2 million",
+      "evidence": "TradArt Asset Management Co., Limited (SFC type 4 and type 9 licensed) is investment manager of TradArt Flagship Investment SPC on behalf of IPO Mixed Strategy Investment SP, managing investment on a discretionary basis.",
+      "source_page": 284
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Issuer's industry is not named in the excerpt, so strategic classification of Sun Mass Energy and Maoyan HK relies on the chapter's stated business synergies. TradArt's strategy type (hedge, long-only or PE) is not stated, so it is classed as other_or_unclear. Domicile for Sun Mass Energy and Mr. Ding is not stated in the chapter. Sun Mass Energy is a BVI company, and its parent Ruyi's headquarters are not stated. Lock-up is twelve months from the Listing Date."
+}

@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "SensePower Management Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "SenseTime Group Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Pre-IPO Investor Jiujiang Youdi, an existing minority shareholder; both ultimately owned by SenseTime Group Inc.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Indirect wholly-owned subsidiary of SenseTime (0020.HK), principally engaged in research, development and application of AI infrastructure and big models.",
+      "source_page": 231
+    },
+    {
+      "name": "CYGG Holding Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Yao Jinbo (via Quantum Bloom Group Ltd; Tencent holds >30%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Wuba Qianmo, an existing minority shareholder, both ultimately controlled by Mr. Yao Jinbo.",
+      "investment_amount_text": "US$1,000,000",
+      "evidence": "Wholly-owned subsidiary of 58.com Inc.; 58 Group invests in innovative niche businesses including AI and embodied AI; investment holding.",
+      "source_page": 231
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Lock-up period is nine months. SenseTime has no controlling owner >=30%; domicile assigned by HK listing. CYGG classified as corporate investment arm of 58 Group (internet operator); could alternatively be viewed as investment holding/other. 58 Group domicile inferred as mainland China (Beijing 58 Information Technology)."
+}

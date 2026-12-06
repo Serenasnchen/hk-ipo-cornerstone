@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 12.26,
+  "offer_shares_total": 23263000,
+  "hk_public_offer_subscription_multiple": 2309.25,
+  "international_offer_subscription_multiple": 1.65,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 106,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "FUHUIDA (HK) LIMITED",
+      "shares_allocated": 1781000,
+      "pct_of_offer_shares": 7.66,
+      "pct_of_total_issued_shares_after": 1.81,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 7.66,
+  "waiver_allottees": [
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 4359000,
+      "pct_of_offer_shares": 18.74,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.7,
+  "top25_placees_pct_of_offer_shares": 89.8,
+  "notes": "Cornerstone lock-up is a single date (six months after listing). Top 1 and top 25 placee percentages are taken from the placee concentration table on an offer-shares basis; the Orient AM connected-client placement is the top placee."
+}

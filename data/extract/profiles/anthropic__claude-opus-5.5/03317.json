@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "SinoMedia Holding Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "listed on the Main Board (0623); early pioneer in China's city image and tourism brand creative communication field",
+      "source_page": 346
+    },
+    {
+      "name": "Alphahill Future Fund, Manifold Master Fund and York House Investment Limited (Alphahill Funds)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Alphahill Capital Limited (investment manager)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Alphahill Capital Limited acts for or on behalf of Alphahill Funds as investment manager; SFC Type 4 and Type 9 licensed",
+      "source_page": 346
+    },
+    {
+      "name": "New Golden Future Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Yu Feng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Wholly owned by Yunfeng Investments Limited, majority-owned and controlled by Mr. Yu Feng",
+      "source_page": 346
+    },
+    {
+      "name": "Wealth Strategy Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Kung Hung Ka",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Investment holding company indirectly wholly owned by Mr. Kung Hung Ka, an angel investor and entrepreneur",
+      "source_page": 346
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Infini Capital Global",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "a multi-strategy discretionary investment fund with wide investor base, managed by Infini Capital Management Limited",
+      "source_page": 347
+    },
+    {
+      "name": "Vered Holdings (Hong Kong) Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Vered Holdings Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$20.00 million",
+      "evidence": "Vered Holdings participates in industrial development incl. venture capital investment, M&A investment, and secondary market investment",
+      "source_page": 347
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC – Bosideng Industry Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "objective is to deliver risk adjusted absolute return; managed by Cithara Investment International Limited",
+      "source_page": 347
+    },
+    {
+      "name": "Factorial Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Barun Agarwal",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "managed by Factorial Management Limited as investment manager on a discretionary basis; SFC Type 9 licensed",
+      "source_page": 347
+    },
+    {
+      "name": "Joy Mobile Network Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Chen Qiuying",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "a game R&D and operations company that focuses on the Asian game market",
+      "source_page": 347
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Issuer's industry not stated in chapter, so SinoMedia (media/communications) and Joy Mobile (gaming) classified as other_or_unclear rather than strategic. Cithara Fund ultimate beneficial owner Song Yan (>30%); manager Cithara owned by Zhang Jun. Hedge-fund classification for Alphahill and FMF inferred from discretionary fund structure (master fund)."
+}

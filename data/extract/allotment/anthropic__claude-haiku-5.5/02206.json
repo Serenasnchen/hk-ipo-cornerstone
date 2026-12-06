@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 40.2,
+  "offer_shares_total": 6517300,
+  "hk_public_offer_subscription_multiple": 2190.99,
+  "international_offer_subscription_multiple": 1.25,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 117,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Ms. Cai Ying (蔡穎)",
+      "shares_allocated": 512500,
+      "pct_of_offer_shares": 7.86,
+      "relationship": "A placee and a close associate of an existing minority Shareholder (Chengdu Yiyi Technology Co., Ltd.)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 22.9,
+  "top25_placees_pct_of_offer_shares": 89.65,
+  "notes": "No cornerstone section appears in the announcement. Placee concentration percentages of total Offer Shares are used; the International Offering percentages were 25.45% (top 1) and 99.61% (top 25)."
+}

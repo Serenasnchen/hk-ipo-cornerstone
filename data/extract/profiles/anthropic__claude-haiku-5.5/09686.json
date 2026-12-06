@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Ningbo Industrial Development Fund Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Ningbo Municipal Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are independent of the Company, its connected persons and their associates; no business relationship described.",
+      "investment_amount_text": "US$7.65 million (at HK$4.76 low-end Offer Price); 12,594,000 Offer Shares",
+      "evidence": "Wholly owned by Ningbo Commerce Holdings Group Co., Ltd., which is wholly owned by the State-owned Assets Supervision and Administration Commission of Ningbo Municipal Government; principally engaged in equity investment.",
+      "source_page": 386
+    },
+    {
+      "name": "Ningbo Haishu Industrial Investment Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Ningbo Haishu State-owned Assets Management Center of Haishu District (90% via Haishu Guotou) and Zhejiang Provincial Department of Finance (10% via Zhejiang Provincial Finance Development Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are independent of the Company, its connected persons and their associates; no business relationship described.",
+      "investment_amount_text": "US$7.65 million (at HK$4.76 low-end Offer Price); 12,594,000 Offer Shares",
+      "evidence": "Wholly owned by Ningbo Haishu State-owned Capital Investment Operation Group Co., Ltd., owned 90% by Haishu District State-owned Assets Management Center and 10% by Zhejiang Provincial Finance Development Co., Ltd.; principally engaged in equity and direct investment.",
+      "source_page": 386
+    },
+    {
+      "name": "INFO EXPERT SERVICES LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Tian Suning (田溯寧), via Wisdom Ascend Ventures Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are independent of the Company, its connected persons and their associates. Mr. Tian is founder/chairman of AsiaInfo Technologies (1675.HK) and controlling shareholder of Asiainfo Security Technologies (688225.SH); no link to the issuer stated.",
+      "investment_amount_text": "US$13.00 million; 21,404,000 Offer Shares at HK$4.76",
+      "evidence": "Wholly owned by Wisdom Ascend Ventures Limited, which is wholly owned by Mr. Tian Suning; a professional investor principally engaged in equity investment and stock transactions, BVI-incorporated.",
+      "source_page": 386
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Investor classification of INFO EXPERT is ambiguous: described as a professional investor but it is a holding vehicle wholly owned via an individual, so classified as family_office_or_individual. Domicile for INFO EXPERT is the BVI company; the ultimate individual's domicile is not stated. Amounts quoted are at the low-end price HK$4.76 per the table; the 12,594,000 share figures for the two Ningbo/Haishu entities are fixed. The lock-up is 12 months from the Listing Date."
+}

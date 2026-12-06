@@ -1,0 +1,161 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "RBC",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Royal Bank of Canada",
+      "domicile": "north_america",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$22,013,000",
+      "evidence": "RBC Asia Pacific ex-Japan Equity Fund, RBC China Equity Fund and RP Fonds Institutionnel Actions marches emergents are discretionary funds sub-advised by RBC Global Asset Management (Asia) Limited, the asset management division of Royal Bank of Canada.",
+      "source_page": 225
+    },
+    {
+      "name": "3W",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Cornerstone investment table lists 3W with subscription amount US$20,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "Boyu",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Cornerstone investment table lists Boyu with subscription amount US$15,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "HHLRA",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Cornerstone investment table lists HHLRA with subscription amount US$10,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "UBS AM Singapore",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Cornerstone investment table lists UBS AM Singapore with subscription amount US$10,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "CDH",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Cornerstone investment table lists CDH with subscription amount US$10,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "Cithara Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Cornerstone investment table lists Cithara Fund with subscription amount US$5,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "Fullgoal Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,100,000",
+      "evidence": "Cornerstone investment table lists Fullgoal Fund with subscription amount US$2,100,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "Fullgoal HK",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$900,000",
+      "evidence": "Cornerstone investment table lists Fullgoal HK with subscription amount US$900,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "China AMC",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Cornerstone investment table lists China AMC with subscription amount US$3,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "Shanghai Minhang",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Cornerstone investment table lists Shanghai Minhang with subscription amount US$3,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "TT International",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Cornerstone investment table lists TT International with subscription amount US$3,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "Mirae Asset",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Cornerstone investment table lists Mirae Asset with subscription amount US$3,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    },
+    {
+      "name": "GSAM",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Cornerstone investment table lists GSAM with subscription amount US$3,000,000; no investor description appears on the supplied pages.",
+      "source_page": 225
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Only the RBC description appears in the supplied pages. The other 13 investors are taken from the summary table only, so their type, domicile and relationship fields are unknown and set to other_or_unclear/unknown/null. Lock-up period is not stated in the supplied text. Ultimate parent for RBC is inferred from the stated GAM-to-Royal Bank of Canada division relationship."
+}

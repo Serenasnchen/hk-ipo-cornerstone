@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JSC International Investment Fund SPC (for and on behalf of Shenghai SP)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Beijing Financial Holdings Group Co., Ltd. (wholly owned and supervised by the SASAC of the Beijing Municipal People's Government)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors other than OAP IV are independent third parties; no other relationship described.",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Shenghai SP is controlled via JSC Yizhi Phase II; Beijing Financial is wholly owned and supervised by the SASAC of Beijing Municipal People's Government; E-Town Investment owned by Beijing Economic-Technological Development Area Finance and SOA Bureau.",
+      "source_page": 228
+    },
+    {
+      "name": "OAP IV (HK) Limited (奧博亞洲四期(香港)有限公司)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "OrbiMed Asia Partners IV, L.P. (Cayman Islands; general partner OrbiMed Asia GP IV, L.P.)",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder (Pre-IPO Investor) with Board representation; subscribes pursuant to anti-dilution right.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "OAP IV is a private investment fund specializing in healthcare investments primarily in Asia and is an existing shareholder of the Company.",
+      "source_page": 229
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited (大灣區發展基金管理有限公司) for and on behalf of the Managed Account of Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (大灣區共同家園投資有限公司), jointly owned by ten shareholders",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states independence from the Group; GBAD Fund Management is wholly owned by GBAHIL and licensed for Types 1, 4 and 9.",
+      "investment_amount_text": "US$4.00 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and the establishment or management of private equity funds through its subsidiaries, focusing on Greater Bay Area development.",
+      "source_page": 229
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited (大灣區發展基金管理有限公司) for and on behalf of the Managed Account of Poly Platinum Enterprises Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (大灣區共同家園投資有限公司), jointly owned by ten shareholders",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Poly Platinum is wholly controlled by Greater Bay Area Homeland Development Fund LP (Cayman private fund) under discretionary management of GBAD Fund Management.",
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "Poly Platinum is wholly-controlled by Greater Bay Area Homeland Development Fund LP; GBAHIL business encompasses establishment or management of private equity funds.",
+      "source_page": 229
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for the two GBAD Fund Management entries are inferred from the parent GBAHIL's private equity business rather than an explicit classification. Ultimate parent for GBAD entries is GBAHIL; its shareholders are not named. JSC International subscription amount is inclusive of fees; the others are exclusive of fees. Whether the Cornerstone Investors are independent (beyond OAP IV) is stated generally in the chapter."
+}

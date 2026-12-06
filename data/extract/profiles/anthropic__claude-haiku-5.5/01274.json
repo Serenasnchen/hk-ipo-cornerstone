@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhejiang Qixin Zhixing Information Technology Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Jiaxing Municipal People's Government State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Company became acquainted with it through an investment bank; chapter does not state a business relationship with the issuer.",
+      "investment_amount_text": "US$30 million (inclusive of brokerage and levies)",
+      "evidence": "Zhejiang Qixin is principally engaged in information technology consulting, technology development and software development; held 52% by Jiaxing Qixin, ultimately controlled by Jiaxing municipal SASAC (93.33%); 48% by Jiaxing Zhixin.",
+      "source_page": 368
+    },
+    {
+      "name": "Suzhou Industrial Park Industrial Investment Fund (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Company became acquainted with it through Suzhou Industrial Park Administrative Committee; Company headquarters are in Suzhou Industrial Park.",
+      "investment_amount_text": "US$20 million (inclusive of brokerage and levies)",
+      "evidence": "Venture capital and equity investment fund; GP Suzhou Yuanfeng ultimately controlled by Suzhou Industrial Zhaorun Investment Holding Group, wholly owned by Suzhou Industrial Park Administrative Committee, a PRC governmental authority.",
+      "source_page": 369
+    },
+    {
+      "name": "SilkyWater Absolute Return LPF",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "All limited partners are Independent Third Parties; introduced by an investment bank.",
+      "investment_amount_text": "US$10 million (exclusive of brokerage and levies)",
+      "evidence": "Limited partnership fund established in Hong Kong focusing on investment consultancy and customized asset allocation; manager SilkyWater Asset Management is licensed for type 9 asset management.",
+      "source_page": 369
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Prosperity II SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; introduced by an investment bank.",
+      "investment_amount_text": "US$7.0 million (exclusive of brokerage and levies)",
+      "evidence": "Fund launched November 2023 in Cayman Islands SPC; 91% held by Harvest Global Investments Limited, a wholly-owned subsidiary of Harvest Fund Management Co., Ltd, a public fund manager.",
+      "source_page": 370
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Harvest is inferred from its public fund manager parent; the chapter does not explicitly describe its strategy. SilkyWater Absolute Return is classified as hedge_fund based on absolute-return name and investment consultancy/asset allocation focus; chapter does not use the word hedge fund. Zhejiang Qixin's ultimate parent is given as the Jiaxing SASAC via its controlling shareholder Jiaxing Qixin. Investor_type for Zhejiang Qixin is inferred as strategic corporate from its IT business, though the chapter does not state a strategic relationship with the issuer; it may be better classed as other_or_unclear. Related-party status for Zhejiang Qixin and Suzhou fund is not stated explicitly as independence; set to null."
+}

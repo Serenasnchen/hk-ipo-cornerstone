@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "SensePower Management Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "SenseTime Group Inc. (listed on Main Board, stock code 0020.HK; no ultimate beneficial owner with 30% or more as of December 31, 2024)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Indirect wholly-owned subsidiary of SenseTime Group Inc., an AI software company; chapter states all Cornerstone Investors are independent of the Company.",
+      "investment_amount_text": "HK$43,698,177",
+      "evidence": "SensePower is a company incorporated in the BVI and is principally engaged in investment holding. It is an indirect wholly-owned subsidiary of SenseTime Group Inc., a leading AI software company.",
+      "source_page": 300
+    },
+    {
+      "name": "Nebula Asset Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CHENG, NGA YIN",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimate beneficial owner is CHENG, NGA YIN, stated to be an Independent Third Party; chapter states all Cornerstone Investors are independent of the Company.",
+      "investment_amount_text": "HK$30 million",
+      "evidence": "Nebula is a licensed asset management company based in Hong Kong, focused on fundamental research and value investing, primarily investing in companies in the greater China region.",
+      "source_page": 300
+    },
+    {
+      "name": "Runjian International (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Li Jianguo and Jiang Libei (together control 47.83% of Runjian Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Runjian Co., Ltd. (Shenzhen Stock Exchange, 002929), a digital intelligent operation and maintenance service provider; chapter states all Cornerstone Investors are independent of the Company.",
+      "investment_amount_text": "RMB 20 million",
+      "evidence": "Runjian International is incorporated in Hong Kong and is a wholly-owned subsidiary of Runjian Co., Ltd., a leading digital intelligent operation and maintenance service provider in the PRC.",
+      "source_page": 300
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Classification of Nebula as asset_manager_long_only is inferred from its description as a licensed asset manager doing value investing; the chapter does not state whether it manages long-only client money. SensePower's and Runjian's domicile is based on the place of incorporation of the investor or its parent as stated; SenseTime's place of domicile is not stated in the chapter. Amounts are as stated in the Cornerstone Placing table at the low-end price; the chapter gives total HK$95.5 million. Lock-up is twelve months from the Listing Date."
+}

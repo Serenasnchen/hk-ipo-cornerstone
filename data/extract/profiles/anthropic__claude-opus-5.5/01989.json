@@ -1,0 +1,139 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "China Pinnacle Equity Management Limited (CPE), on behalf of CPE Greater China Enterprises Growth Fund and CPE Growth Fund #1",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.90 million",
+      "evidence": "CPE Funds (growth funds) managed by CPE, licensed for Type 4 and Type 9, principally engaged in fund management and investment advisory services to professional investors",
+      "source_page": 262
+    },
+    {
+      "name": "Beijing Yuanfeng Asset Management L.L.P. and Guotai Junan Investments (Hong Kong) Limited (in connection with the Yuanfeng OTC Swaps)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$14.10 million",
+      "evidence": "Yuanfeng Asset Management is a private fund manager registered with AMAC, principally engaged in management of private securities investment fund; GTINV holds shares via OTC swaps",
+      "source_page": 262
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd and CITIC Securities International Capital Management Limited (in connection with CITICS Back-to-back TRS and CITICS Client TRS)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Co., Ltd. (for CSICM); Mr. Jiang Jinzhi is ultimate beneficial owner of Shanghai Greenwoods",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "CSICM is an Existing Minority Shareholder or close associate of one; CSICM is a connected client of CLSA Limited",
+      "investment_amount_text": "US$0.82 million",
+      "evidence": "Shanghai Greenwoods is one of the largest and earliest PRC domestic asset managers... focuses on fundamental research, value investments; invests via a domestic private fund through TRS",
+      "source_page": 263
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Affiliate of Shanghai Greenwoods (another cornerstone investor)",
+      "investment_amount_text": "US$29.18 million",
+      "evidence": "private fund management company... one of the largest and earliest China-focused asset managers; subscribes as investment manager of Golden China Master Fund and Greenwoods Value Income Fund",
+      "source_page": 264
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder or close associate of one",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "delegate of the investment manager on a discretionary basis for UBS (Lux) Equity Fund and other funds; subsidiary of UBS Asset Management AG",
+      "source_page": 264
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million (US$25.10 million and US$4.90 million respectively)",
+      "evidence": "Value Partners is one of Asia's largest independent asset management firms; acts as investment manager to investment funds",
+      "source_page": 265
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "acting as discretionary investment manager for an open-end mutual fund and a segregated mandate; manages US$286 billion in assets",
+      "source_page": 265
+    },
+    {
+      "name": "Mega Prime Development Limited and Poly Platinum Enterprises Limited (GBAHIL)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and the establishment or management of private equity funds; managed by GBADFML",
+      "source_page": 266
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Masahiko Yamaguchi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "managed by MY.Alpha, a hedge fund manager; catalyst-driven, fundamental value approach, returns relatively independent of the overall market",
+      "source_page": 266
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Barings Group is an over US$481 billion global asset management firm; invests as investment manager for Barings Hong Kong China Fund",
+      "source_page": 267
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited (wholly owned by the Ministry of Finance of the PRC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder or close associate of one",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "professional life insurance company which is a subsidiary of Dajia Insurance Group",
+      "source_page": 267
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "business scope is issuance of wealth management products and investment and management of entrusted assets for investors; wholly-owned subsidiary of ICBC",
+      "source_page": 267
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Independence stated generally for all investors, except Dajia Life, CSICM and UBS AM Singapore which are Existing Minority Shareholders or close associates. Yuanfeng (private securities fund via GTINV swaps) classified as hedge_fund and Shanghai Greenwoods (via CSICM TRS) as asset manager; both are broker-intermediated swap structures and could alternatively be classed as broker_or_bank_affiliate. CPE classified as PE/growth based on fund names; chapter only describes it as a fund manager. ICBC Wealth is a bank-owned wealth manager; could be broker_or_bank_affiliate. Barings ultimate parent is an insurer (MassMutual) but Barings acts as asset manager."
+}

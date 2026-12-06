@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "AnkeBio (HongKong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Anhui Anke Biotechnology (Group) Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "Wholly owned subsidiary of AnkeBio, an A-share listed company focusing on the biopharmaceutical industry; R&D, production and sales of genetic engineering products and oncology drugs.",
+      "source_page": 473
+    },
+    {
+      "name": "Suzhou Harvest International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$18,000,000",
+      "evidence": "Wholly-owned by SIP Industrial Investment Fund; GP's ultimate controller wholly-owned by Suzhou Industrial Park Administrative Committee, a PRC governmental authority.",
+      "source_page": 473
+    },
+    {
+      "name": "Vivo Capital",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Vivo Capital IX (Cayman), LLC",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "One of the Controlling Shareholders of the Company; Directors Fu Shan and Michael J. Chang are beneficial owners of its general partner.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Wholly-owned subsidiary of Vivo Capital Fund IX (Cayman), L.P.; Vivo Capital LLC multi-fund platform covering private equity, venture capital and public equity in healthcare.",
+      "source_page": 474
+    },
+    {
+      "name": "WuXi Biologics HealthCare Venture",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "WuXi Biologics (Cayman) Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Issuer will collaborate with WuXi Biologics (Shanghai), a subsidiary of its parent, to manufacture lonapegsomatropin for commercial supply in China.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Wholly owned entity of WuXi Biologics (Cayman) Inc., a leading biologics CRDMO listed on HKEX (2269); invests in biopharmaceutical and healthcare companies.",
+      "source_page": 474
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "Investment institution established in Hong Kong in 2020, principally engaged in capital market investment; wholly owned by Mr. Liu Haoran, an Independent Third Party.",
+      "source_page": 474
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Vivo Capital domicile set to north_america based on Vivo Capital LLC (general knowledge: US-based); chapter only states Cayman incorporation. WuXi Biologics Venture is incorporated in Hong Kong but its parent is a China-based CRDMO; it is stated as Independent Third Party generally, but the issuer has a manufacturing collaboration with its affiliate. Reynold Lemkins could also be viewed as an investment firm; classified as individual holding vehicle since wholly owned by one individual."
+}

@@ -1,0 +1,183 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "MassMutual",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Barings is an over US$470 billion global asset management firm that partners with institutional, insurance, and intermediary clients. Barings is a subsidiary of MassMutual.",
+      "source_page": 394
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder or close associate of one, per the chapter's waiver disclosure.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Morgan Stanley & Co. International plc is a UK company; ultimate parent is Morgan Stanley, a global financial services firm. Provides investment banking, sales and trading services.",
+      "source_page": 394
+    },
+    {
+      "name": "HCEP Master Fund and HCEP Long Only Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Cayman Islands investment funds whose primary purpose is to make China-related equity investments; investment manager HCEP Management Limited, a Hong Kong company. No single UBO holds 30% or more.",
+      "source_page": 394
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Fund management company incorporated in Singapore, A/I LFMC licensed, specializing in asset management with a primary focus on equity investment funds. Investment manager to Enreal China Master Fund.",
+      "source_page": 394
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Global-leading hedge fund manager focused on technology investment, headquartered in Hong Kong, manages equity long-short hedge funds. Fully controlled by Yang Jin, Wang Yen Kang and Yan Peide, all Independent Third Parties.",
+      "source_page": 395
+    },
+    {
+      "name": "Funds managed by Weiss Asset Management LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Global, multi-strategy investment manager headquartered in Boston, registered with the SEC as an investment adviser, developing proprietary strategies for risk-adjusted returns.",
+      "source_page": 395
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC - Bosideng Industry Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun (manager owner); Song Yan (more than 30% beneficial interest in fund)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Exempted segregated portfolio company in Cayman Islands; objective is risk adjusted absolute return. Investment manager Cithara is a Hong Kong company wholly owned by Zhang Jun, an Independent Third Party.",
+      "source_page": 395
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Unnamed Independent Third Party",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Incorporated in Hong Kong, licensed for Type 9. Procures 3W Global Fund, which pursues absolute return and long-term capital growth via value approach. Ultimately wholly owned by an Independent Third Party.",
+      "source_page": 396
+    },
+    {
+      "name": "Schonfeld Global Master Fund L.P. and Schonfeld IR Master Fund Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Schonfeld Strategic Partners Fund LLC",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Schonfeld is a global, diversified alternative investment management firm. GMF is Cayman Islands and IRMF is Singapore incorporated. Ultimate beneficial owner is Schonfeld Strategic Partners Fund LLC.",
+      "source_page": 396
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Tony Chin",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Multi-strategy discretionary investment fund managed by Infini Capital Management Limited, dual headquarters in Hong Kong and Abu Dhabi. Ultimate beneficial owner is Tony Chin.",
+      "source_page": 396
+    },
+    {
+      "name": "Alpine Flagship Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Tony Tianyuan Song (ultimate beneficial owner of investment manager)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Exempted company incorporated in Cayman Islands. Investment manager Alpine Investment Management Limited holds SFC Type 9 licence. Ultimate beneficial owner is Tony Tianyuan Song, an Independent Third Party.",
+      "source_page": 397
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Australian sovereign wealth fund (over 30% interest)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Cayman Islands fund; multi-manager, multi-asset class fund seeking absolute consistent uncorrelated returns. Managed by Dymon Asia Capital (Singapore). An Australian sovereign wealth fund holds over 30% interest.",
+      "source_page": 397
+    },
+    {
+      "name": "Aqua Ocean Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong (via Boyu Group, LLC)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "BVI company and controlled subsidiary of Boyu Capital Opportunities Master Fund, managed by Boyu Capital Management (Singapore). Boyu provides growth and transformational capital for leading companies.",
+      "source_page": 397
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li (via Pulsating Star GP Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Cayman exempted limited partnership focusing on healthcare, telecommunication, media, technology and consumer investment. Mr. Eric Li, a Hong Kong citizen, invests as pre-IPO and cornerstone investor via funds.",
+      "source_page": 398
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder or close associate of one, per the chapter's waiver disclosure.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Company incorporated in China and a wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate providing life insurance and asset management.",
+      "source_page": 398
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Established May 2019 in Beijing, wholly-owned subsidiary of Industrial and Commercial Bank of China Limited. Will subscribe through QDIIs.",
+      "source_page": 398
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investors HCEP, GMF/IRMF and Weiss/Funds managed by Weiss are grouped as single entries per the table, though the chapter describes multiple vehicles. Several investor types (Arc Avenue, Alpine, HCEP) are other_or_unclear because the chapter does not state their business clearly. Barings domicile is not stated in the text. Related-party status for non-exempted investors follows the chapter's general statement that they are independent of the issuer."
+}

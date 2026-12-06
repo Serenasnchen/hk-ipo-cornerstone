@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Shangrao High-speed Industrial Investment",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Shangrao State-owned Assets Supervision and Administration Commission (51%) and Shangrao High-speed Rail Economy Experimental Zone Administration Commission (49%), via Shangrao High-speed Rail Economy Experimental Zone Investment Construction Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the company is an independent third party; the company became acquainted with it through local advertising activities in Shangrao, Jiangxi.",
+      "investment_amount_text": "RMB30.00 million",
+      "evidence": "Wholly owned by Shangrao High-speed Rail Economy Experimental Zone Investment Construction Co., Ltd., owned by Shangrao SASAC (51%) and the Experimental Zone Administration Commission (49%); engages Changsheng Fund (QDII) to hold shares.",
+      "source_page": 376
+    },
+    {
+      "name": "4399 Net Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "LUO Haijian and LI Xingping (and other minority shareholders) of 4399 Network Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Business cooperation with the company in its ordinary course of business since 2018; the chapter also describes it as an independent third party.",
+      "investment_amount_text": "US$4.00 million",
+      "evidence": "Wholly-owned subsidiary of 4399 Network Co., Ltd., a well-known comprehensive online game company in China; company became acquainted with 4399 in business cooperation since 2018.",
+      "source_page": 376
+    },
+    {
+      "name": "Hong Kong Longsin Co., Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "FANG Peiying",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states independent third party; company became acquainted with the issuer through industry activities.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Incorporated in Hong Kong; businesses include software development and distribution, advertising and IT consulting; ultimately owned by FANG Peiying, who has game industry experience.",
+      "source_page": 377
+    },
+    {
+      "name": "Aofei Data International Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "FENG Kang (90%) and SUN Yanbin (10%), through Guangzhou Haomeng Computer Technology Co., Ltd., the largest shareholder of Guangdong Aofei Data Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states independent third party; company became acquainted with it through introduction by co-founder Mr. WU Xubo.",
+      "investment_amount_text": "HK$9.40 million (inclusive of brokerage, SFC transaction levy, Stock Exchange trading fee and AFRC transaction levy)",
+      "evidence": "Wholly-owned subsidiary of Guangdong Aofei Data Technology Co., Ltd. (Shenzhen Stock Exchange: 300738), a provider of cloud computing and big data solutions in China.",
+      "source_page": 377
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Classification of Longsin is ambiguous because its business is described as software, advertising and IT consulting with no explicit link to the issuer's value chain. 4399 is marked related_to_issuer true because it is described as a business cooperation partner, despite the chapter also stating it is an independent third party. Domicile for subsidiaries of PRC-owned groups is set to the ultimate parent's location where it is stated; Longsin's owner location is not stated."
+}

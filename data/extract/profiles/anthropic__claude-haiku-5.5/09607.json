@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CNCB (Hong Kong) Investment Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Group Corporation",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$18.0 million (HK$141.2 million)",
+      "evidence": "Wholly-owned subsidiary of China CITIC Bank Corporation Limited, ultimately controlled by CITIC Group Corporation; holds HK Money Lenders Licence; investment banking and fund management businesses.",
+      "source_page": 201
+    },
+    {
+      "name": "Full Truck Alliance Co. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Zhang Hui",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million (HK$156.8 million)",
+      "evidence": "Cayman-incorporated company listed on NYSE; one of the leading digital freight platforms in the PRC. Mr. Zhang Hui, an Independent Third Party, controls 77.2% of voting rights.",
+      "source_page": 201
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Lin Lijun",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million (HK$78.4 million)",
+      "evidence": "Investment vehicle of Loyal Valley Capital, a private equity firm; described as a mutual fund established in 2022. Ultimately controlled by Mr. Lin Lijun, an Independent Third Party. Fund manager LVC SG Management PTE Ltd.",
+      "source_page": 201
+    },
+    {
+      "name": "Goldshore Company Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Wang Xuning",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$45.0 million (HK$353.3 million)",
+      "evidence": "BVI investment holding company; one of the investment vehicles under the CJ Wang Family Office, the family office of Mr. Wang Xuning. Directly and wholly owned by Mr. Wang Xuning, an Independent Third Party.",
+      "source_page": 201
+    },
+    {
+      "name": "Happy Wisdom Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Tan Qing",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Ms. Tan Qing, who with her spouse is an existing Shareholder holding less than 1% of issued shares.",
+      "investment_amount_text": "US$15.0 million (HK$117.8 million)",
+      "evidence": "BVI investment holding company primarily engaged in investment activities; directly and wholly owned by Ms. Tan Qing, an Independent Third Party. Ms. Tan Qing and her spouse are existing Shareholders.",
+      "source_page": 201
+    },
+    {
+      "name": "Prinx Chengshan (Hong Kong) Tire Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Prinx Chengshan (HK-listed, stock code 1809); ultimate beneficial owners include Ms. Li Xiuxiang and Mr. Che Baozhen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Customer of the Group during the Track Record Period; the Group held about 5.12% of Prinx Chengshan as at 30 June 2026; the Company's independent non-executive Director also serves as an independent non-executive director of Prinx Chengshan.",
+      "investment_amount_text": "US$5.3 million (HK$41.5 million at mid-point; US$5.0 million (HK$39.0 million) at low-end)",
+      "evidence": "Wholly owned by Prinx Chengshan, listed on HKEX (1809); principally engaged in investment holding and trading of tire products. During the Track Record Period, Prinx Chengshan is a customer of the Group.",
+      "source_page": 202
+    },
+    {
+      "name": "Mr. Yang Quanhai",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Former initial shareholder of the Company and former chairman of Sino Legend (resigned 2016); not an existing Shareholder or close associate as of the Latest Practicable Date.",
+      "investment_amount_text": "US$5.0 million (HK$39.2 million)",
+      "evidence": "Mr. Yang Quanhai is an individual Cornerstone Investor and an Independent Third Party. Mr. Yang has many years of experience in the chemicals industry.",
+      "source_page": 202
+    },
+    {
+      "name": "Ms. Zhou Bo",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder holding less than 1% of the total issued shares of the Company as at the Latest Practicable Date.",
+      "investment_amount_text": "US$8.0 million (HK$62.8 million)",
+      "evidence": "Ms. Zhou Bo is an individual Cornerstone Investor and an Independent Third Party. Ms. Zhou has approximately 27 years of operating and investment experience in the chemicals industry. Existing Shareholder holding less than 1%.",
+      "source_page": 202
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Golden Valley Master is described both as a PE firm's vehicle and as a mutual fund; classified as asset_manager_long_only based on the mutual fund description. Full Truck's link to the issuer's industry is not stated, so classified as other_or_unclear. Domicile for CNCB Investment is HK (incorporated there) though ultimate parent is mainland. Individual and BVI investor domiciles of Yang Quanhai and Zhou Bo are not stated. Chapter says all investors are Independent Third Parties save for Happy Wisdom and Ms. Zhou Bo as existing minority Shareholders; Prinx Chengshan HK is a customer and is marked related_to_issuer true."
+}

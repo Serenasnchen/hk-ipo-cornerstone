@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "UBS AM Singapore",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated.",
+      "investment_amount_text": "US$110 million",
+      "evidence": "UBS AM Singapore is delegate of the investment manager for UBS funds (e.g., UBS (Lux) Equity Fund - Greater China); wholly owned by UBS Asset Management AG, a business division of UBS Group AG.",
+      "source_page": 399
+    },
+    {
+      "name": "China Travel Service (Holdings) Hong Kong Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "China Tourism Group Corporation Limited (CTG)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated.",
+      "investment_amount_text": "US$70 million",
+      "evidence": "CTS is a company incorporated in Hong Kong, wholly owned by China Tourism Group Corporation Limited (CTG), a state-owned enterprise with travel agencies, hotels, duty-free retail and other businesses.",
+      "source_page": 400
+    },
+    {
+      "name": "Wildlife Willow Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Capital Opportunities Master Fund",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated.",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Wildlife Willow Limited is a controlled subsidiary of Boyu Capital Opportunities Master Fund; Boyu provides growth and transformational capital for leading businesses and entrepreneurs.",
+      "source_page": 400
+    },
+    {
+      "name": "China Post Life Insurance Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Post Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated.",
+      "investment_amount_text": "US$30 million",
+      "evidence": "China Post Insurance is a life insurance company controlled by China Post Group Co., Ltd., which is controlled by the Ministry of Finance of the State Council; investment made through QDII programs.",
+      "source_page": 400
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated.",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Oaktree is the investment manager of certain separately managed accounts within its Emerging Markets Equity strategy; a Delaware limited partnership registered with the US SEC as an investment adviser.",
+      "source_page": 401
+    },
+    {
+      "name": "PT Indadi Juver",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated. Mr. Indra Boedijono, commissioner of Kapal Api Group, is a 40% shareholder.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "PT Indadi is a privately held enterprise based in Jakarta, Indonesia; Mr. Indra Boedijono, commissioner of the Kapal Api Group, is a 40% shareholder; holds one third of Kapal Api food and beverage conglomerate.",
+      "source_page": 401
+    },
+    {
+      "name": "Athos Capital Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Matthew Love Moskey and Friedrich Bela Schulte-Hillen",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Athos serves as investment manager of Athos Asia Event Driven Master Fund and other funds, pursuing a variety of investment strategies; wholly owned by Matthew Love Moskey and Friedrich Bela Schulte-Hillen.",
+      "source_page": 401
+    },
+    {
+      "name": "Ghisallo Master Fund LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Ghisallo is a Cayman Islands limited partnership with an event driven strategy focused on capital markets liquidity; no ultimate beneficial owner or general partner owns more than 30%.",
+      "source_page": 401
+    },
+    {
+      "name": "Pamalican Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter's general statement says cornerstone investors are independent of the Company; no specific relationship stated.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Pamalican Asset Management Limited is investment manager of Pamalican, a Cayman exempted company, pursuing a variety of investment strategies; no ultimate beneficial owner holds more than 30%.",
+      "source_page": 401
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for CTS (SOE operating group, issuer industry not stated), PT Indadi (Kapal Api-linked holding), Oaktree (manager of EM equity SMAs) and the Cayman vehicles are judgment calls. Domicile for Wildlife Willow uses the Singapore manager; the parent fund is Cayman-based. Related_to_issuer false is based on the chapter's general independence statement. Lock-up is six months from Listing Date."
+}

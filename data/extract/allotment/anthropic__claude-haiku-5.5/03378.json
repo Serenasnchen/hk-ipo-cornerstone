@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 32.0,
+  "offer_shares_total": 18321000,
+  "hk_public_offer_subscription_multiple": 3074.09,
+  "international_offer_subscription_multiple": 5.78,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 65,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Fund Resources Investment Holding Group Company Limited",
+      "shares_allocated": 1216100,
+      "pct_of_offer_shares": 6.64,
+      "pct_of_total_issued_shares_after": 0.89,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-22",
+      "source_page": 5
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "shares_allocated": 364800,
+      "pct_of_offer_shares": 1.99,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-22",
+      "source_page": 5
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 343700,
+      "pct_of_offer_shares": 1.88,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-22",
+      "source_page": 5
+    },
+    {
+      "name": "TFI Investment Fund SPC (acting for and on behalf of its segregated portfolio, TFI Lakeside SP)",
+      "shares_allocated": 312500,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-22",
+      "source_page": 5
+    },
+    {
+      "name": "Main Source Capital Limited",
+      "shares_allocated": 312500,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-22",
+      "source_page": 5
+    },
+    {
+      "name": "YStem Holding Limited",
+      "shares_allocated": 243200,
+      "pct_of_offer_shares": 1.33,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-22",
+      "source_page": 5
+    },
+    {
+      "name": "Awaken Thunder Capital Limited",
+      "shares_allocated": 125000,
+      "pct_of_offer_shares": 0.68,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-22",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 15.93,
+  "waiver_allottees": [
+    {
+      "name": "GTINV",
+      "shares_allocated": 1739000,
+      "pct_of_offer_shares": 9.49,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Huatai Capital Investment Limited (HTCI)",
+      "shares_allocated": 1555200,
+      "pct_of_offer_shares": 8.49,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.29,
+  "top25_placees_pct_of_offer_shares": 78.77,
+  "notes": "Cornerstone lock-up dates are from the separate cornerstone lock-up table on page 8 (all June 22, 2026). GTINV appears both as a cornerstone (343,700 shares) and as a waiver allottee in total 1,739,000 shares under connected client placing."
+}

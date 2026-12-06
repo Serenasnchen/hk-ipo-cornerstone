@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Tianjin Haitai Capital Investment Management Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Management committee of Tianjin Binhai Hi-Tech Industrial Development Zone",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Holding company of Tianjin Haikai Xinchuang, an existing Pre-IPO Shareholder (~4.37%); close associate; subscribes via HiTai (Hong Kong) Limited",
+      "investment_amount_text": "RMB73,000,000.00 (HK$78,466,885)",
+      "evidence": "Wholly-owned subsidiary of Tianjin Haitai Group, owned 91.1522% by Tianjin Binhai Hi-Tech Zone management committee; a large-scale state-owned enterprise; private equity fund management",
+      "source_page": 439
+    },
+    {
+      "name": "Matrix Capital Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Liaw Lin-Hsiang",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB40,000,000.00 (HK$43,219,881)",
+      "evidence": "BVI investment holding and assets management company investing on behalf of Matrix Income SP, a segregated portfolio of Matrix Income SPC (Cayman), AUM over US$127 million",
+      "source_page": 439
+    },
+    {
+      "name": "Solid Elegance International (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Beneficial owners are provincial-dealers of the Company (revenue contribution 8.7%-11.0%)",
+      "investment_amount_text": "RMB26,980,000.00 (HK$28,999,814)",
+      "evidence": "The beneficial owners of Solid Elegance are provincial-dealers of our Company.",
+      "source_page": 440
+    },
+    {
+      "name": "Bright Ambition International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sun Haifeng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Beneficial owners are provincial-dealers and/or franchisees of the Company and their family members",
+      "investment_amount_text": "RMB39,980,000.00 (HK$42,939,955)",
+      "evidence": "Beneficial owners consist of provincial-dealers and/or franchisees of our Company and family members of such provincial-dealers and/or franchisees.",
+      "source_page": 440
+    },
+    {
+      "name": "Swift Grace (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhang Zongkui",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Beneficial owners are franchisees of the Company and their family members",
+      "investment_amount_text": "RMB16,980,000.00 (HK$18,251,886)",
+      "evidence": "The beneficial owners of Swift Grace consist of franchisees of our Company and family members of such franchisees.",
+      "source_page": 440
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Matrix Capital is described as investment holding and assets management investing via a Cayman SPC segregated portfolio with seven investors; classified as hedge_fund but could be asset_manager_long_only. Matrix Capital domicile BVI (owner Liaw Lin-Hsiang, location not stated). Ultimate parents of Bright Ambition (Sun Haifeng 62.50%) and Swift Grace (Zhang Zongkui 94.17%) inferred from majority indirect shareholding; Solid Elegance majority holder is Taiyuan Hongshen Jewellery (66.67%, owned 60% by Ma Jun). Tianjin Haitai Group also 8.8478% indirectly owned by Tianjin Finance Bureau."
+}

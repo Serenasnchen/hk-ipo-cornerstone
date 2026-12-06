@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Tasly (Hong Kong) Pharmaceutical Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Yan Kaijing (ultimately beneficially controls Tasly Group, which indirectly owns Tasly Pharmaceuticals, a Shanghai-listed company)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Became aware of the cornerstone opportunity through commercial cooperation with the Company; parent Tasly Pharmaceuticals is a pharmaceutical company listed in Shanghai (600535).",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Tasly (Hong Kong) is an investment holding company indirectly wholly owned by Tasly Pharmaceutical Group; Tasly Pharmaceuticals engaged in Chinese and chemical medicinal products. Became aware through commercial cooperation with the Company.",
+      "source_page": 411
+    },
+    {
+      "name": "Tasly (International) Healthcare Investment&Development Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Yan Kaijing",
+      "domicile": "other",
+      "related_to_issuer": null,
+      "relationship_note": "Indirectly wholly owned by Tasly Bio-Medicine Industry Group through TianJin Tasly Healthcare Capital; became aware of opportunity through introduction of previous investors of the Company. Chapter states cornerstone investors are independent third parties; relationship to the Company otherwise not described.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Tasly International is a BVI company indirectly wholly-owned by Tasly Bio-Medicine Industry Group; principally engaged in overseas medical investment & holding and medical management services.",
+      "source_page": 412
+    },
+    {
+      "name": "Mr. Huang Guangwei (黃光偉)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder of the Company and a pre-IPO investor; subscribes as cornerstone investor under a waiver from Rule 10.04 of the Listing Rules.",
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "Mr. Huang Guangwei has agreed to subscribe for Offer Shares with aggregate amount of US$4,000,000; Stock Exchange granted waiver from Rule 10.04 as he is an existing Shareholder.",
+      "source_page": 412
+    },
+    {
+      "name": "Suzhou Ceyuan Fuhai Enterprise Management Partnership (Limited Partnership) (蘇州策源扶海企業管理合夥企業(有限合夥))",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administration Committee (PRC state-owned entity), with Chengdu High-tech Industrial Development Zone Finance Bureau controlling Orinno Investment",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Established in November 2024 for the Cornerstone Placing; became aware of opportunity through introduction of a Chengdu government authority. No issuer relationship described.",
+      "investment_amount_text": "US$29,500,000 (inclusive of brokerage, SFC transaction levy, AFRC transaction levy and Hong Kong Stock Exchange trading fee)",
+      "evidence": "Orinno Investment is a PRC state-owned entity owned by Chengdu High-tech state-owned entities and Sichuan Provincial Finance Department; SIP Oriza owned by Suzhou Industrial Park Administration Committee, a PRC-state owned entity.",
+      "source_page": 413
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Tasly (Hong Kong) faces a potential change in control to China Resources Sanjiu (pending share transfer); its lock-up continues after any change. Mr. Huang's domicile is not stated in the chapter. Tasly International's relationship to the Company is ambiguous (introduction by previous investors). Suzhou Ceyuan's ultimate controller is described as multiple PRC state entities, so ultimate_parent is a simplification. The chapter states all cornerstone investors are independent third parties except Mr. Huang."
+}

@@ -1,0 +1,323 @@
+{
+  "offer_price_hkd": 43.24,
+  "offer_shares_total": 27722200,
+  "hk_public_offer_subscription_multiple": 1091.94,
+  "international_offer_subscription_multiple": 25.18,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 175,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Abu Dhabi Investment Authority",
+      "shares_allocated": 2699000,
+      "pct_of_offer_shares": 9.74,
+      "pct_of_total_issued_shares_after": 0.7,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 1799300,
+      "pct_of_offer_shares": 6.49,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "OrbiMed Genesis Master Fund, L.P.",
+      "shares_allocated": 1799300,
+      "pct_of_offer_shares": 6.49,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 899600,
+      "pct_of_offer_shares": 3.25,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "LYFE Capital Fund IV (Dragon), L.P.",
+      "shares_allocated": 899600,
+      "pct_of_offer_shares": 3.25,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 1.95,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 359800,
+      "pct_of_offer_shares": 1.3,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 899600,
+      "pct_of_offer_shares": 3.25,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "China Alpha Fund Management (HK) Ltd",
+      "shares_allocated": 899600,
+      "pct_of_offer_shares": 3.25,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Tekful Limited",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 1.95,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 1.95,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 1.95,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 1.95,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 1.95,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 48.68,
+  "waiver_allottees": [
+    {
+      "name": "OrbiMed Genesis",
+      "shares_allocated": 1799300,
+      "pct_of_offer_shares": 6.49,
+      "relationship": "A Cornerstone Investor, an existing shareholder and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "LYFE Capital Fund IV (Dragon), L.P.",
+      "shares_allocated": 899600,
+      "pct_of_offer_shares": 3.25,
+      "relationship": "A Cornerstone Investor and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 1.95,
+      "relationship": "A Cornerstone Investor and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 359800,
+      "pct_of_offer_shares": 1.3,
+      "relationship": "A Cornerstone Investor and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 1.95,
+      "relationship": "A Cornerstone Investor and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "3H Health Investment Fund II, L.P.",
+      "shares_allocated": 540000,
+      "pct_of_offer_shares": 1.95,
+      "relationship": "A placee and a close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Dragon Warrior Investments Limited",
+      "shares_allocated": 90000,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "A placee and a close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 1800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A placee, a connected client of GF Securities (Hong Kong) Brokerage and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 1800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A placee, a connected client of GF Securities (Hong Kong) Brokerage and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 98800,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "A placee, a connected client of GF Securities (Hong Kong) Brokerage and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 9200,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "A placee, a connected client of GF Securities (Hong Kong) Brokerage and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 5000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A placee, a connected client of GF Securities (Hong Kong) Brokerage and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Taibai Investments Pte. Ltd.",
+      "shares_allocated": 900000,
+      "pct_of_offer_shares": 3.25,
+      "relationship": "A placee and a close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "shares_allocated": 3500,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A placee and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited",
+      "shares_allocated": 90000,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "A placee and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 6500,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A placee, a connected client of CICCHKS and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "ChinaAMC (HK)",
+      "shares_allocated": 899600,
+      "pct_of_offer_shares": 3.25,
+      "relationship": "A Cornerstone Investor and a connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 1799300,
+      "pct_of_offer_shares": 6.49,
+      "relationship": "A placee and a connected client of UBS AG Singapore Branch",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., Ltd.",
+      "shares_allocated": 125000,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "A placee and a connected client of UBS AG Singapore",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 741400,
+      "pct_of_offer_shares": 2.67,
+      "relationship": "A placee and a connected client of CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 9.7,
+  "top25_placees_pct_of_offer_shares": 80.8,
+  "notes": "Final international offer shares after over-allocation are stated as 29,108,200 (91.30%) while the base is 24,949,900; top1/top25 figures use the no-over-allotment basis. Cornerstone lock-up dates use July 8, 2026 from the cornerstone lock-up table; the pre-IPO and controlling shareholder lock-ups run to January 8, 2027."
+}

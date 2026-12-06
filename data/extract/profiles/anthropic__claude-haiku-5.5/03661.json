@@ -1,0 +1,282 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among Relevant Investors that are existing minority Shareholders or close associates, each holding 1% or less of issued share capital",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "GIC Private Limited is a leading global investment firm established in 1981 to secure Singapore's financial future. As the manager of Singapore's foreign reserves...",
+      "source_page": 249
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among Relevant Investors that are existing minority Shareholders or close associates, each holding 1% or less of issued share capital",
+      "investment_amount_text": "US$49.0 million",
+      "evidence": "JPMAMAPL, as investment advisor or manager for and on behalf of JPMorgan China A-share and China funds and certain other pooled funds and mandates",
+      "source_page": 250
+    },
+    {
+      "name": "CPE Ginkgo Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Global Opportunities Fund II, L.P.",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$38.0 million",
+      "evidence": "CPE Ginkgo is a BVI company whose primary activity is investment holding; subsidiary of CPE GOF II, a Cayman fund focusing on companies with high growth potentials across China",
+      "source_page": 250
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Dacheng Fund Management Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned subsidiary of Dacheng Fund Management Company Limited; asset manager offering public funds, private funds and discretionary account portfolios; NSSF investment manager qualification",
+      "source_page": 250
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among Relevant Investors that are existing minority Shareholders or close associates, each holding 1% or less of issued share capital",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Dajia Life is a professional life insurance company, subsidiary of Dajia Insurance Group, ultimately controlled by China Insurance Security Fund Company Limited, wholly owned by the Ministry of Finance",
+      "source_page": 251
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "DAMSIMF is a Cayman multi-manager, multi-asset class fund seeking absolute consistent uncorrelated returns with minimal volatility; managed by Dymon Asia Capital (Singapore) Pte. Ltd.",
+      "source_page": 251
+    },
+    {
+      "name": "First Sentier Investors (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mitsubishi UFJ Financial Group, Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among Relevant Investors that are existing minority Shareholders or close associates, each holding 1% or less of issued share capital",
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "SFC licensed asset manager and discretionary asset manager; indirect wholly-owned subsidiary of First Sentier Group Limited, itself a wholly-owned indirect subsidiary of MUFG",
+      "source_page": 252
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Fund manager with RMB 2 trillion+ AUM across active equity, bonds, money market, FOF; controlling shareholder GF Securities Co., Ltd. holds 54.53%; subscribes as discretionary manager of funds",
+      "source_page": 252
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of GF Fund Management Co., Ltd.",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "GF Fund HK is a wholly-owned subsidiary of GF Fund Management; SFC licensed for Type 1, 4 and 9 regulated activities; subscribes as discretionary investment manager of certain funds",
+      "source_page": 252
+    },
+    {
+      "name": "Golden Continent Global Vision Open-ended Fund Company-Value Opportunity Fund N0.2",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Qi Mingyang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "SFC-authorized open-ended fund company managed by Golden Continent Asset Management; primarily invests in high-quality listed company securities aiming for long-term capital appreciation",
+      "source_page": 252
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among Relevant Investors that are existing minority Shareholders or close associates, each holding 1% or less of issued share capital",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "HGI is licensed by SFC for asset management; wholly-owned subsidiary of Harvest Financial Group, which is wholly owned by HFM; subscribes as discretionary investment manager for funds and mandate accounts",
+      "source_page": 253
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$39.0 million (HHLRA funds) and US$10.0 million (SMA managed for CPP Investments)",
+      "evidence": "Cayman exempted company acting as investment manager of Cayman limited partnership funds and segregated management accounts; manages capital for global institutions including endowments and pensions",
+      "source_page": 253
+    },
+    {
+      "name": "Huadeng Tech Ace Investment Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "BVI company; its affiliates have a solid industrial and investment background in the semiconductor and AI industries; no shareholder holds 30% or more",
+      "source_page": 254
+    },
+    {
+      "name": "HQ TELECOM SINGAPORE PTE. LTD.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huaqin Co., Ltd.",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Huaqin is a customer of the Company",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Singapore company primarily engaged in electronic product sales and equity investment; wholly owned by Huaqin Co., Ltd., a globally leading smart product platform company and customer of the Company",
+      "source_page": 254
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sungrow Power Supply Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Sungrow is a customer of the Company",
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Wholly-owned subsidiary of Sungrow Power Supply Co., Ltd., listed in Shenzhen, specialized in new energy equipment; Sungrow is a customer of the Company",
+      "source_page": 254
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned subsidiary of ICBC; subscribes as discretionary investment manager of certain wealth management products under its discretionary management",
+      "source_page": 254
+    },
+    {
+      "name": "iSoftStone Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "iSoftStone Information Technology (Group) Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned subsidiary of iSoftStone Information Technology (Group) Co., Ltd., listed in Shenzhen; iSoftStone is a leading full-stack intelligent products and services provider in China",
+      "source_page": 255
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Cayman fund managed by LMR Partners LLP, a global multi-strategy investment firm specializing in liquid, market-neutral trading strategies seeking uncorrelated returns",
+      "source_page": 255
+    },
+    {
+      "name": "Millennium Capital Management (Singapore) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Principal investment manager of Integrated Core Strategies (Asia) Pte. Ltd., part of Millennium, a global diversified alternative investment management firm",
+      "source_page": 255
+    },
+    {
+      "name": "Ninety One Asia Pte. Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Listed among Relevant Investors that are existing minority Shareholders or close associates, each holding 1% or less of issued share capital",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "MAS-regulated fund management company; discretionary investment manager for Enreal China Master Fund and Forreal China Value Fund, both Great China focused long-only funds",
+      "source_page": 255
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tongfu Microelectronics Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Tongfu is a supplier of the Company",
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Wholly-owned subsidiary of Tongfu Microelectronics Co., Ltd., listed in Shenzhen, an integrated circuit packaging and testing provider; Tongfu is a supplier of the Company",
+      "source_page": 256
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned by Postal Savings Bank of China, which is ultimately controlled by China Post Group Corporation Limited; subscribes as discretionary investment manager of wealth management products",
+      "source_page": 256
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Company incorporated in China and wholly-owned subsidiary of Taikang Insurance Group Inc., providing personal security, investment and wealth management products and services",
+      "source_page": 256
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.1 million",
+      "evidence": "Acts as investment manager or advisor to multiple investment funds; wholly-owned subsidiary of Value Partners Group Limited, an Asian independent asset management firm listed in Hong Kong",
+      "source_page": 256
+    },
+    {
+      "name": "Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.9 million",
+      "evidence": "Acts as investment manager or advisor to multiple investment funds; wholly-owned subsidiary of Value Partners Group Limited, an Asian independent asset management firm listed in Hong Kong",
+      "source_page": 256
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "HHLRA appears twice in the allocation table (HHLRA and HHLRA as manager of an SMA for CPP Investments) and is merged into one entry; CPP Investments is not described as a state fund in the chapter so type left unclear. Chapter states all cornerstones are independent third parties, yet Huaqin, Sungrow and Ocean Fine (via Tongfu) are described as customers or suppliers; flagged as related. Ultimate parents not stated for DAMSIMF, LMR, Millennium, Ninety One and HHLRA. Huadeng Technology type is unclear from the chapter. iSoftStone HK classified as strategic from its listed-group description only, with no stated business link to the issuer."
+}

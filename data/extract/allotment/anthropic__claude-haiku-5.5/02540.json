@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 1.1,
+  "offer_shares_total": 125000000,
+  "hk_public_offer_subscription_multiple": 22.35,
+  "international_offer_subscription_multiple": 1.46,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 242,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 4.8,
+  "top25_placees_pct_of_offer_shares": 50.68,
+  "notes": "No cornerstone investors section appears in the document; the lock-up table covers only the Controlling Shareholder Ka Lok Holdings Limited, not cornerstones. No waiver or consent allottees are identified. Placee concentration percentages are taken from the 'Allotment as % of total Offer Shares' column."
+}

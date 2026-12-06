@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party (Company's best knowledge). Investing through HACF, L.P.",
+      "investment_amount_text": "US$15.00 million (or approximately HK$117.52 million)",
+      "evidence": "HHLRA, part of the Hillhouse Group, is an exempted company incorporated in the Cayman Islands that acts as the investment manager of investment funds; manages capital for non-profit foundations, endowments, and pensions.",
+      "source_page": 265
+    },
+    {
+      "name": "Yuanbao Family Office Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Wei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party (Company's best knowledge).",
+      "investment_amount_text": "US$15.00 million (or approximately HK$117.52 million)",
+      "evidence": "Yuanbao Family Office Limited is a company incorporated in Hong Kong. Mr. Zhang Wei, founder and ultimate beneficial owner, holds 30% or more of the ownership interests.",
+      "source_page": 266
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wu Weiwei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party (Company's best knowledge). Subscribes via 3W Global Fund.",
+      "investment_amount_text": "US$10.00 million (or approximately HK$78.35 million)",
+      "evidence": "3W Fund is licensed by the SFC for Type 9 activity; 3W Global Fund pursues to maximize absolute return and seek long-term capital growth. 3W Fund is wholly owned by Mr. Wu Weiwei.",
+      "source_page": 266
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. (with GF International Investment Management Limited)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party (Company's best knowledge). GF Securities holds 54.53% of GF Fund Management.",
+      "investment_amount_text": "US$6.00 million (or approximately HK$47.01 million)",
+      "evidence": "GF Fund Management, established 2003, AUM exceeds RMB 2 trillion, offers active equity, bonds, money market and FOF products; subscribes as discretionary investment manager of certain funds.",
+      "source_page": 266
+    },
+    {
+      "name": "Ruihua (International) Investment Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Jianbin",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party (Company's best knowledge). Wholly owned by Hong Kong Ruihua Investment Management Limited.",
+      "investment_amount_text": "US$5.00 million (or approximately HK$39.17 million)",
+      "evidence": "Ruihua Investment is a BVI company principally engaged in equity investment in global markets, wholly owned by Hong Kong Ruihua, ultimately controlled by Mr. Zhang Jianbin, an independent third party.",
+      "source_page": 266
+    },
+    {
+      "name": "Splendid Zhonghe (Tianjin) Investment Management Co., Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Zhang Jingting (30.80% beneficial owner)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party (Company's best knowledge). Wholly owned by Splendid Zhonghe (Beijing) Capital Co., Ltd. (Zhonghe Capital).",
+      "investment_amount_text": "US$3.00 million (or approximately HK$23.50 million)",
+      "evidence": "Zhonghe Capital is a full-industry-chain investment platform with cumulative AUM exceeding RMB29 billion, completed strategic investments in more than 200 listed companies and growth enterprises.",
+      "source_page": 267
+    },
+    {
+      "name": "Yishao Capital Management (HK) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Wang Ruxian",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party (Company's best knowledge). Invests on a proprietary basis.",
+      "investment_amount_text": "US$3.00 million (or approximately HK$23.50 million)",
+      "evidence": "Yishao Capital is a company incorporated in Hong Kong investing on a proprietary basis, ultimately controlled by Mr. Wang Ruxian; no other shareholder holds 30% or more.",
+      "source_page": 267
+    },
+    {
+      "name": "Nova Kerry Inc.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Dr. Wang Jun",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party (Company's best knowledge). Wholly owned subsidiary of ACCF Capital, which is 90% owned by JW New Energy Limited.",
+      "investment_amount_text": "US$2.00 million (or approximately HK$15.67 million)",
+      "evidence": "Nova Kerry Inc. is investing on a proprietary basis, wholly owned by Advantage China Consumer Fund (ACCF Capital), which invests primarily in technology and consumer space; Dr. Wang Jun is a private equity investor.",
+      "source_page": 267
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for HHLRA, Yishao Capital and Ruihua are inferred from limited business descriptions; the chapter does not state their exact fund type. Nova Kerry and ACCF Capital domiciles are not stated. GF Fund HK (Hong Kong subsidiary) also subscribes alongside GF Fund Management; the combined investor is listed once. Subscription amounts are for each named investor as stated in the table. Zhonghe Capital's ultimate parent is not stated as a controlling person; Zhang Jingting is the largest beneficial owner at 30.80%."
+}

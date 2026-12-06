@@ -1,0 +1,183 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "OrbiMed Genesis Master Fund, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "OrbiMed Advisors LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$11.9 million",
+      "evidence": "Cayman exempted LP; general partner managed by OrbiMed Advisors, which invests globally in the healthcare sector from early-stage private companies to large multinationals",
+      "source_page": 262
+    },
+    {
+      "name": "The Biotech Growth Trust PLC",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "OrbiMed Capital LLC (portfolio manager)",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.1 million",
+      "evidence": "BIOG is a publicly listed trust organized under the laws of England; OrbiMed Capital LLC is the portfolio manager",
+      "source_page": 262
+    },
+    {
+      "name": "TruMed Health Innovation Fund LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Ting Wang",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder Hainan Renze (0.30%), under common control of Ms. Ting Wang; Stock Exchange consent obtained",
+      "investment_amount_text": "US$8.5 million",
+      "evidence": "pooled investment fund primarily investing in healthcare equities; GP wholly owned by Ms. Ting Wang",
+      "source_page": 262
+    },
+    {
+      "name": "TruMed Healthcare Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Ting Wang",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder Hainan Renze (0.30%), under common control of Ms. Ting Wang",
+      "investment_amount_text": "US$3.5 million",
+      "evidence": "healthcare-focused pooled investment fund managed by TruMed Investment Management Limited with discretionary authority",
+      "source_page": 263
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "HTCI, indirect wholly-owned subsidiary of Huatai Securities, holds shares via back-to-back TRS for Ultimate Clients (funds managed by Shanghai Gaoyi and Wisdomshire AM)",
+      "source_page": 263
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Vision Fund 1 SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Foresight Fund Management Company Limited (Mr. Chen Guangming ~47.57%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.8 million",
+      "evidence": "sub fund managed in full discretion by Foresight HK, subsidiary of Shanghai-based asset management company Foresight Fund Management",
+      "source_page": 264
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Global Superior Choice Fund 1 SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Foresight Fund Management Company Limited (Mr. Chen Guangming ~47.57%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.2 million",
+      "evidence": "sub fund managed in full discretion by Foresight HK, subsidiary of Shanghai-based asset management company Foresight Fund Management",
+      "source_page": 264
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Horizon Fund 1 SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Foresight Fund Management Company Limited (Mr. Chen Guangming ~47.57%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$0.5 million",
+      "evidence": "sub fund managed in full discretion by Foresight HK, subsidiary of Shanghai-based asset management company Foresight Fund Management",
+      "source_page": 264
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Horizon Next Fund SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Foresight Fund Management Company Limited (Mr. Chen Guangming ~47.57%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$0.5 million",
+      "evidence": "sub fund managed in full discretion by Foresight HK, subsidiary of Shanghai-based asset management company Foresight Fund Management",
+      "source_page": 264
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.4 million",
+      "evidence": "fund management company; subscribing via open-ended publicly raised securities investment funds registered with the CSRC; QDII",
+      "source_page": 264
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.6 million",
+      "evidence": "wholly owned subsidiary of Fullgoal Fund with SFC Type 1/4/9 licences, subscribing as investment manager of funds under its management",
+      "source_page": 265
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of Overall Coordinator GF Securities (GF Securities Co., Ltd. holds 20.04% of Value Partners); not a relationship with the issuer",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Value Partners is a major independent Asian asset manager; acts as discretionary investment manager of the subscribing funds",
+      "source_page": 265
+    },
+    {
+      "name": "Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of Overall Coordinator GF Securities; not a relationship with the issuer",
+      "investment_amount_text": "US$1.0 million",
+      "evidence": "Value Partners is a major independent Asian asset manager; acts as discretionary investment manager of the subscribing funds",
+      "source_page": 265
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "investment company active as HK IPO cornerstone; parent GBAHIL engages in investment and establishment/management of private equity funds",
+      "source_page": 266
+    },
+    {
+      "name": "FR M CONSULTING CO., LTD",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Guofeng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "BVI company principally engaged in securities investments; Mr. Zhang Guofeng is the ultimate beneficial owner",
+      "source_page": 266
+    },
+    {
+      "name": "China Galaxy International Investment Company Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Galaxy Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "CGII holds shares non-discretionarily to hedge OTC swaps with CGS for Yuanfeng Future Growth Fund, managed by Beijing Yuanfeng Asset Management",
+      "source_page": 266
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "OrbiMed Genesis and TruMed funds' strategy (long-only vs hedge) is not explicitly stated; classification is judgment-based. HTCI's economic exposure passes to Ultimate Clients (Shanghai Gaoyi US$12.0m and Wisdomshire US$8.0m funds); CGII's to Yuanfeng Future Growth Fund (private securities fund). Foresight Funds listed per sub-fund. Domicile of TruMed and FR M not stated (Cayman/BVI vehicles). Fullgoal HK domicile set to mainland via parent."
+}

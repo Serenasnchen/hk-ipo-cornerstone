@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Oriza Naxin International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$90.00 million",
+      "evidence": "Oriza Holdings is controlled by Suzhou Industrial Park Economic Development Co., Ltd., held 90% by Suzhou Industrial Park Administrative Committee and 10% by Department of Finance of Jiangsu Province",
+      "source_page": 341
+    },
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$9.88 million",
+      "evidence": "Wholly owned by BYD (H.K.), a subsidiary of BYD, principally engaged in automotive business focused on new energy vehicles, mobile phone parts, batteries and photovoltaic",
+      "source_page": 341
+    },
+    {
+      "name": "Hield International (H.K.) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Zhang Daocai, Mr. Zhang Yabo and Mr. Zhang Shaobo",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wholly owned by Sanhua Holding, primarily focused on R&D, production and investment of automotive components and household electrical appliances",
+      "source_page": 342
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Acts as investment advisor or manager on a discretionary basis of no more than six investment funds; holds a CMS License for fund management with MAS",
+      "source_page": 342
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei Wu",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth through fundamental value approach",
+      "source_page": 342
+    },
+    {
+      "name": "Green Better Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Wholly-owned subsidiary of Xiaomi Corporation, engaged in smartphones, IoT, smart electric vehicles and investment business",
+      "source_page": 343
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Private open-ended umbrella fund company primarily engaged in cornerstone investment; manager Dream'ee (Hong Kong) Capital licensed for Type 9 asset management",
+      "source_page": 343
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Oriza Naxin's largest LP (52.5%) is Huaxin Dingxin, held 99.9% by China Integrated Circuit Industry Investment Fund (Phase III), a national fund; classified by GP/manager control (Suzhou Industrial Park). Dream'ee HK Fund manager is wholly owned by Lan Kun; H&T Intelligent Control holds ~32.6% of the participating sub-fund; type could alternatively be other_or_unclear. Xiaomi domicile not explicitly stated in chapter."
+}

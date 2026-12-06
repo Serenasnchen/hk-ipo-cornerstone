@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Cayman exempted company acting as investment manager of the HHLRA Funds; manages capital for global institutions, including non-profit foundations, endowments, and pensions.",
+      "source_page": 221
+    },
+    {
+      "name": "CPE Hemlock Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12.50 million",
+      "evidence": "BVI investment holding company, subsidiary of CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership with corporate and entrepreneurial investors.",
+      "source_page": 223
+    },
+    {
+      "name": "Suzhou High-tech Zone (Suzhou Taihu Golden Valley Construction and Development Co., Ltd. and Suzhou Science and Technology City Development Group Co., Ltd.)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou National High-tech Industrial Development Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Taihu Golden Valley and Kefa Group are ultimately controlled by the Suzhou National High-tech Industrial Development Zone Management Committee; invest in high-tech projects.",
+      "source_page": 222
+    },
+    {
+      "name": "Hua Yuan International Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "Wholly owned by Zhongxin VC, owned by Oriza Holdings, which is 59.98% owned by Suzhou Industrial Park Economic Development Co., 90% owned by Suzhou Industrial Park Administrative Committee.",
+      "source_page": 222
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sungrow Power Supply Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.00 million",
+      "evidence": "Principally engaged in sale of PV inverter and energy storage systems; wholly owned subsidiary of Sungrow Power, a renewable energy equipment maker listed in Shenzhen.",
+      "source_page": 222
+    },
+    {
+      "name": "CITIC-Prudential Fund Management Company Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company; Rule 10.04 waiver granted for allocation.",
+      "investment_amount_text": "US$1.78 million",
+      "evidence": "Leading comprehensive asset management company in the PRC; a QDII and fund manager managing assets on behalf of underlying clients (individuals and corporates).",
+      "source_page": 223
+    },
+    {
+      "name": "Panglin Group (Purple Diamond Ltd)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Yu Pang Lin Charitable Trust",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "Purple Diamond Ltd (BVI), asset management and strategic investment company, ultimately wholly owned by Panglin Group Limited, wholly owned by Yu Pang Lin Charitable Trust.",
+      "source_page": 222
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Order follows the cornerstone table; descriptions appear in a different order. Suzhou High-tech Zone entry comprises two subscribers (Taihu Golden Valley and Kefa Group) subscribing via QDII. Hua Yuan and Suzhou High-tech Zone together form 'Suzhou Investors' subtotal US$17.00m. CITIC Prudential Fund is 49% Citic Trust (ultimate owner PRC Ministry of Finance), 49% Prudential, 2% China-Singapore Suzhou Industrial Park Venture (apparently same entity as Hua Yuan's parent Zhongxin VC). Panglin Group classification ambiguous (described as asset management/strategic investment company owned by a charitable trust). HHLR could alternatively be viewed as a hedge fund; chapter only describes it as an investment manager. CPE Hemlock has no controlling holder of 30% or more."
+}

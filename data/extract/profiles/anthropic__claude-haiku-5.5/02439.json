@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "ZhongBaoNew materials Ltd",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Zhejiang Anji Economic Development Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party with no prior business relationship with the Group apart from the Cornerstone Placing; not a connected person; not accustomed to taking instructions from the Company or its insiders.",
+      "investment_amount_text": "RMB90.0 million (approximately HK$99.4 million)",
+      "evidence": "ZhongBaoNew materials is a BVI company held entirely by Beijing Anji Fenghan LLP, a private investment fund (limited partnership); ultimately Guocheng Industrial, a wholly state-owned enterprise wholly owned by Anji Economic Development Zone Management Committee.",
+      "source_page": 434
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Ultimate parent is a state-owned enterprise owned by a development zone management committee, which may indicate local_government_or_soe_platform; the chapter describes the vehicle as a private investment fund, so classified as private_equity_or_vc with ambiguity noted. Investor name appears as 'ZhongBaoNew materials. Ltd' on page 430 and 'ZhongBaoNew materials Ltd' is inferred from BVI incorporation; the chapter uses 'ZhongBaoNew materials'. Ultimate parent field records the state-owned chain. Chapter states one cornerstone investor only. Lock-up of six months after Listing Date. Investment amount in the chapter is stated as RMB90.0 million (approximately HK$99.4 million)."
+}

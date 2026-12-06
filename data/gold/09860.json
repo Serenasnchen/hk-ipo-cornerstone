@@ -1,0 +1,89 @@
+{
+  "offer_price_hkd": 12.32,
+  "offer_shares_total": 33192500,
+  "hk_public_offer_subscription_multiple": 1.06,
+  "international_offer_subscription_multiple": 1.8,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 108,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "MR Global",
+      "shares_allocated": 9542500,
+      "pct_of_offer_shares": 28.75,
+      "pct_of_total_issued_shares_after": 1.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-12-30",
+      "source_page": 11
+    },
+    {
+      "name": "Snibe Hong Kong",
+      "shares_allocated": 6361500,
+      "pct_of_offer_shares": 19.17,
+      "pct_of_total_issued_shares_after": 0.88,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-12-30",
+      "source_page": 11
+    },
+    {
+      "name": "Fosun Diagnostics",
+      "shares_allocated": 3180500,
+      "pct_of_offer_shares": 9.58,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-12-30",
+      "source_page": 11
+    },
+    {
+      "name": "Timestar Elite",
+      "shares_allocated": 2410500,
+      "pct_of_offer_shares": 7.26,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-12-30",
+      "source_page": 11
+    },
+    {
+      "name": "Corelink Group Limited",
+      "shares_allocated": 2152000,
+      "pct_of_offer_shares": 6.48,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2023-12-30",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 71.24,
+  "waiver_allottees": [
+    {
+      "name": "Corelink Group Limited",
+      "shares_allocated": 2152000,
+      "pct_of_offer_shares": 6.48,
+      "relationship": "Existing Shareholder wholly owned by Mr. LIN Jixun, a Founder and non-executive Director; subscribed as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "BlackRock Health Sciences Term Trust",
+      "shares_allocated": 1750000,
+      "pct_of_offer_shares": 5.27,
+      "relationship": "Existing Shareholder; fund managed by BlackRock investment subsidiaries",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Reach Sight Limited",
+      "shares_allocated": 310000,
+      "pct_of_offer_shares": 0.93,
+      "relationship": "Existing Shareholder; wholly owned by Cenova China Healthcare Fund IV, L.P.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 28.75,
+  "top25_placees_pct_of_offer_shares": 104.82,
+  "notes": "Page numbers are within the 'Summary' part. Cornerstone names other than Corelink are short defined names (legal names are not given); the cornerstone total row has no label, and the lock-up date comes from one aggregated Cornerstone Investors row. The international subscription is stated as 'approximately 1.8 times'; Corelink could also be classed as a director's associate."
+}

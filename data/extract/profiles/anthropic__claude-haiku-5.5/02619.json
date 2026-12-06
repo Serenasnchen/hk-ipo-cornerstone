@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hubei Shunjie Investment (Hong Kong) Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Qichun County People's Government (via State-owned Assets Operation Centre of Qichun County)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party, not an existing Shareholder or close associate; acquainted through the Group's business network.",
+      "investment_amount_text": "RMB40,000,000",
+      "evidence": "Wholly-owned subsidiary of Hubei Shunjie Tourism Co., Ltd, indirectly wholly-owned by the State-owned Assets Operation Centre of Qichun County in Hubei, directly under Qichun County People's Government.",
+      "source_page": 322
+    },
+    {
+      "name": "Hong Kong Xinghuang Holdings Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Huanggang Municipal People's Government State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party, not an existing Shareholder or close associate; acquainted through the Group's business network.",
+      "investment_amount_text": "RMB30,000,000",
+      "evidence": "Wholly-owned subsidiary of the State-owned Assets Management Co., Ltd. of Huanggang City in Hubei, which is wholly-owned by the Huanggang Municipal People's Government SASAC.",
+      "source_page": 323
+    },
+    {
+      "name": "Hong Kong Yunxing Technology Trade Management Co., Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Xu Tiantian (apparent ultimate owner through majority ownership chain, as described in chapter)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party, not an existing Shareholder or close associate; acquainted through the Group's business network.",
+      "investment_amount_text": "RMB10,000,000",
+      "evidence": "Wholly-owned subsidiary of Hubei Xingfulong Technology Co., Ltd., owned 67% by Hangzhou Gongwang Wine, which chain runs through private individuals; chapter does not state a state or corporate controller.",
+      "source_page": 323
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Lock-up periods differ by investor and are stated as five years (Shunjie Investment), three years (Xinghuang Holdings) and three years (Yunxing Technology), so no single lockup_months value is given. The restrictions section spells the third investor as 'Yuxing Technology' while elsewhere it is 'Yunxing Technology'; the latter is used. Yunxing Technology's investor_type and ultimate_parent are inferred from the ownership chain and the chapter does not classify it. Domicile is based on the mainland operations described, though each entity is incorporated in Hong Kong."
+}

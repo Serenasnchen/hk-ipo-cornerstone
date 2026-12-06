@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Allianz Global Investors Asia Pacific Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Allianz SE",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "AllianzGI is a leading global asset manager... subscription made by AllianzGI AP in its capacity as the discretionary investment manager of two funds",
+      "source_page": 303
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited for and on behalf of the Managed Account of Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,400,000",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and the establishment or management of private equity funds through its subsidiaries",
+      "source_page": 303
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,800,000",
+      "evidence": "Harvest Oriental SP is a fund... 91% of management shares held by Harvest Global Investments Limited, a wholly-owned subsidiary of Harvest Fund Management Co., Ltd",
+      "source_page": 304
+    },
+    {
+      "name": "VEKEN (HONGKONG) ECONOMIC AND TRADE CO., LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Veken Holdings Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$20,000,000",
+      "evidence": "Veken Holdings... diversified high-tech group covering new energy, new materials, intelligent manufacturing, textiles, trade and logistics, financial investment",
+      "source_page": 304
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Veken Holdings is held 43.77% by He Chengming; ultimate parent given as Veken Holdings. Harvest classification as asset manager (fund managed by Harvest Global/HFM); strategic classification of Veken HK is uncertain as the chapter does not state a business relationship with the issuer. Issuer's industry not stated in chapter. All cornerstone investors stated to be Independent Third Parties."
+}

@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 10.19,
+  "offer_shares_total": 58575000,
+  "hk_public_offer_subscription_multiple": 0.35,
+  "international_offer_subscription_multiple": 1.2,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 106,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Chengdu High-tech Orinno Youchan Equity Investment Fund Partnership (Limited Partnership)",
+      "shares_allocated": 15381000,
+      "pct_of_offer_shares": 26.26,
+      "pct_of_total_issued_shares_after": 2.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-11-24",
+      "source_page": 10
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 26.26,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 34.18,
+  "top25_placees_pct_of_offer_shares": 96.42,
+  "notes": "The Hong Kong public offer was under-subscribed (0.35 times) and 3,799,500 shares were reallocated to the International Offering. The cornerstone lock-up is six months from listing, shown in the lock-up table as November 24, 2023. Percentages for top placees use total Offer Shares of 58,575,000."
+}

@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Eastspring, acting as the discretionary investment manager for and on behalf of two discretionary funds... an open-end mutual fund and a segregated mandate; manages US$275 billion",
+      "source_page": 482
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Michael Germino",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate Ghisallo Master Fund LP is an existing shareholder holding approx. 0.6% of the Company",
+      "investment_amount_text": "US$50 million",
+      "evidence": "wholly owned by Ghisallo Master Fund LP, a pooled investment fund domiciled in the Cayman Islands with notional AUM of approximately US$5.9 billion",
+      "source_page": 483
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Yunmin Chai",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder holding approx. 0.1% of the Company prior to the Global Offering",
+      "investment_amount_text": "US$15 million",
+      "evidence": "HVMF's investment objective is to preserve capital and seek risk adjusted absolute returns",
+      "source_page": 483
+    },
+    {
+      "name": "Athos Capital Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Matthew Love Moskey and Mr. Friedrich Bela Schulte-Hillen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25 million",
+      "evidence": "discretionary investment manager of Athos Asia Event Driven Master Fund and New Holland Tactical Alpha Fund LP",
+      "source_page": 484
+    },
+    {
+      "name": "Ocean Arete Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Li Zemin and Ms. Yang Yiqi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "discretionary investment manager of Arete Macro Fund and sub-investment manager of Tycho Arete Macro Fund (a UCITS fund)",
+      "source_page": 484
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investors listed in order introduced (Hel Ved before Athos), differing from table order. Domiciles of Ghisallo (Cayman fund, US/HK managers) and Athos (domicile not explicitly stated, HK-style 'responsible officers') are inferred. Hedge fund classification for Ghisallo/Athos/Ocean Arete based on fund names/strategies (event driven, macro, master fund structures)."
+}

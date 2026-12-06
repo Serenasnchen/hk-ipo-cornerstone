@@ -1,0 +1,206 @@
+{
+  "offer_price_hkd": 48.0,
+  "offer_shares_total": 22500000,
+  "hk_public_offer_subscription_multiple": 7.24,
+  "international_offer_subscription_multiple": 3.1,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 49,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "SinoMedia Holding Limited",
+      "shares_allocated": 1620600,
+      "pct_of_offer_shares": 7.2,
+      "pct_of_total_issued_shares_after": 0.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "York House Investment Limited",
+      "shares_allocated": 1620600,
+      "pct_of_offer_shares": 7.2,
+      "pct_of_total_issued_shares_after": 0.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 7
+    },
+    {
+      "name": "Wealth Strategy Holdings Limited",
+      "shares_allocated": 810300,
+      "pct_of_offer_shares": 3.6,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 7
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 810300,
+      "pct_of_offer_shares": 3.6,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 7
+    },
+    {
+      "name": "Vered Holdings (Hong Kong) Limited",
+      "shares_allocated": 416600,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 7
+    },
+    {
+      "name": "New Golden Future Limited",
+      "shares_allocated": 324100,
+      "pct_of_offer_shares": 1.44,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 7
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC - Bosideng Industry Investment Fund SP",
+      "shares_allocated": 324100,
+      "pct_of_offer_shares": 1.44,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 7
+    },
+    {
+      "name": "Factorial Master Fund",
+      "shares_allocated": 324100,
+      "pct_of_offer_shares": 1.44,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 8
+    },
+    {
+      "name": "Joy Mobile Network Pte. Ltd.",
+      "shares_allocated": 162000,
+      "pct_of_offer_shares": 0.72,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 28.5,
+  "waiver_allottees": [
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "shares_allocated": 104100,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Close associate of GBA Fund, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Mr. Wang Wei",
+      "shares_allocated": 231200,
+      "pct_of_offer_shares": 1.03,
+      "relationship": "General partner and ultimate beneficial owner of two existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Ms. Pan Honglan",
+      "shares_allocated": 56900,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "General partner and ultimate beneficial owner of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "SinoMedia Holding Limited",
+      "shares_allocated": 1596000,
+      "pct_of_offer_shares": 7.09,
+      "relationship": "Discretionary account holder of Orient Sun Rise Navigator No.9 Fund; also Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Alphahill Funds and Alphahill China Focus Fund",
+      "shares_allocated": 810300,
+      "pct_of_offer_shares": 3.6,
+      "relationship": "Alphahill Funds is the Cornerstone Investor; Alphahill China Focus Fund is a close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Wealth Strategy Holdings Limited",
+      "shares_allocated": 1195200,
+      "pct_of_offer_shares": 5.31,
+      "relationship": "One of the Cornerstone Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Vered Holdings (Hong Kong) Limited",
+      "shares_allocated": 416600,
+      "pct_of_offer_shares": 1.85,
+      "relationship": "One of the Cornerstone Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "New Golden Future Limited",
+      "shares_allocated": 324100,
+      "pct_of_offer_shares": 1.44,
+      "relationship": "One of the Cornerstone Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 810300,
+      "pct_of_offer_shares": 3.6,
+      "relationship": "Close associate of Shenzhen Tencent Industry Win-Win Co., Ltd. and Guangxi Tencent Venture Capital Co., Ltd., existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Hong Tai International W LPF",
+      "shares_allocated": 163600,
+      "pct_of_offer_shares": 0.73,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 81000,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1933000,
+      "pct_of_offer_shares": 8.59,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.8,
+  "top25_placees_pct_of_offer_shares": 97.04,
+  "notes": "Cornerstone lock-up dates are June 29, 2026 per the lock-up table; the Top 25 placee figure exceeds 100% of International Offering shares in the source table, so only the total offer share column is used. Cornerstone shares of the Global Offering are shown as 28.50% of offer shares and the total row was taken as stated."
+}

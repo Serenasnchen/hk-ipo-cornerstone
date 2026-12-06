@@ -1,0 +1,107 @@
+{
+  "offer_price_hkd": 60.35,
+  "offer_shares_total": 27738300,
+  "hk_public_offer_subscription_multiple": 5999.96,
+  "international_offer_subscription_multiple": 38.6,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 198,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 2574600,
+      "pct_of_offer_shares": 9.28,
+      "pct_of_total_issued_shares_after": 1.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 2574600,
+      "pct_of_offer_shares": 9.28,
+      "pct_of_total_issued_shares_after": 1.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 900900,
+      "pct_of_offer_shares": 3.25,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 386100,
+      "pct_of_offer_shares": 1.39,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-09",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 23.2,
+  "waiver_allottees": [
+    {
+      "name": "Gaintex Investment Limited",
+      "shares_allocated": 642600,
+      "pct_of_offer_shares": 2.3,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Plus Force Enterprise Limited",
+      "shares_allocated": 258000,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "A close associate of Hongshan Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Merron Ventures Limited",
+      "shares_allocated": 1929000,
+      "pct_of_offer_shares": 7.0,
+      "relationship": "A close associate of BlueCo Investment L.P., an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 642000,
+      "pct_of_offer_shares": 2.3,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 255000,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 53400,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.6,
+  "top25_placees_pct_of_offer_shares": 57.57,
+  "notes": "Cornerstone lock-up expiry of July 9, 2025 is from the page 11 table; the offer-share percentages use the no-over-allotment column. Concentration figures use the column assuming full Offer Size Adjustment Option and no Over-allotment Option exercise."
+}

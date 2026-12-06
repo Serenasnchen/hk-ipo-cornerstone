@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "M&G Investors (funds managed by M&G Investments)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "M&G plc",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Investors comprise The Prudential Assurance Company Limited, an existing shareholder, and other close associates of the existing minority Shareholder.",
+      "investment_amount_text": "US$85 million",
+      "evidence": "M&G Investments comprises management companies and/or investment managers whose ultimate holding company is M&G plc, an English public limited company, headquartered in London, United Kingdom.",
+      "source_page": 289
+    },
+    {
+      "name": "CPE Elm Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of the existing minority Shareholder C-Open Education Investment Limited.",
+      "investment_amount_text": "US$30 million",
+      "evidence": "CPE GOF II, an exempted limited partnership formed under the laws of the Cayman Islands, wholly owns CPE Investment; CPE Investment is close associate of C-Open Education Investment Limited.",
+      "source_page": 289
+    },
+    {
+      "name": "Anatole Investment Management Limited (for Anatole Partners Master Fund, L.P. and/or Anatole Partners Enhanced Master Fund, L.P.)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Xiaofan Yang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Anatole Investment Management Limited was founded in 2016 and is an international investment management firm based in Hong Kong; ultimate beneficial owner is Mr. Xiaofan Yang.",
+      "source_page": 290
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "IvyRock is a discretionary investment manager of certain commingled funds and institutional separate managed account; licensed by the SFC for type 9 asset management; ultimately owned by Mr. Yong HUANG.",
+      "source_page": 290
+    },
+    {
+      "name": "CoreView Capital Management Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Vincent Leyi Gao and Ms. Yijun Jiang (ultimate beneficial owners)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "The ultimate beneficial owners of CoreView are Independent Third Parties Mr. Vincent Leyi Gao and Ms. Yijun Jiang. CoreView is investment manager of CoreView Master Fund Limited.",
+      "source_page": 290
+    },
+    {
+      "name": "Schonfeld Strategic Advisors (Hong Kong) Limited (for Schonfeld Global Master Fund L.P. and Schonfeld IR Master Fund Pte. Ltd.)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Schonfeld Strategic Partners Fund LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Schonfeld is a global, diversified alternative investment management firm... An Independent Third Party based in the United States has a controlling ownership interest of greater than 30% in Schonfeld.",
+      "source_page": 290
+    },
+    {
+      "name": "Burkehill Global Management, LP (for Burkehill Fund Ltd and Burkehill Master Fund LP)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Christopher Rich",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Burkehill is a Delaware limited partnership registered as an investment adviser with the SEC; global investment management firm; Christopher Rich is the only ultimate beneficial owner holding 30% or more.",
+      "source_page": 291
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts are in US$ per the table at the low-end HK$12.70 price; investment amounts shown are the stated subscription amounts. Investor types for AIM, IvyRock, CoreView and Burkehill are not stated explicitly in the chapter and were classified as other_or_unclear. Schonfeld's related_to_issuer is inferred from the chapter's general statement that cornerstones other than M&G and CPE are independent third parties. CPE Investment's ultimate parent is not stated beyond natural-person shareholders, so it is set to null."
+}

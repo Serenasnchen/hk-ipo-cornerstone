@@ -1,0 +1,215 @@
+{
+  "offer_price_hkd": 34.0,
+  "offer_shares_total": 104225400,
+  "hk_public_offer_subscription_multiple": 27.9,
+  "international_offer_subscription_multiple": 4.08,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 81,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Guizhou New Industrialization Development Equity Investment Fund Partnership (Limited Partnership)",
+      "shares_allocated": 22159800,
+      "pct_of_offer_shares": 21.26,
+      "pct_of_total_issued_shares_after": 2.13,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 6
+    },
+    {
+      "name": "Pointer Investment (Hong Kong) Limited",
+      "shares_allocated": 6383400,
+      "pct_of_offer_shares": 6.12,
+      "pct_of_total_issued_shares_after": 0.61,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 6
+    },
+    {
+      "name": "CALB Group Co., Ltd.",
+      "shares_allocated": 4523000,
+      "pct_of_offer_shares": 4.34,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 6
+    },
+    {
+      "name": "Dongsheng Pulead Technology and Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 3426400,
+      "pct_of_offer_shares": 3.29,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 6
+    },
+    {
+      "name": "NR 1 SP",
+      "shares_allocated": 3426400,
+      "pct_of_offer_shares": 3.29,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Gaoyi and Huatai Capital Investment Limited",
+      "shares_allocated": 2512800,
+      "pct_of_offer_shares": 2.41,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 6
+    },
+    {
+      "name": "Hunan Xingxiang Emerging Industry Investment Fund Partnership (Limited Partnership)",
+      "shares_allocated": 2284200,
+      "pct_of_offer_shares": 2.19,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 6
+    },
+    {
+      "name": "Lens International (HK) Limited",
+      "shares_allocated": 2284200,
+      "pct_of_offer_shares": 2.19,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 7
+    },
+    {
+      "name": "Sunwoda Treasury Hong Kong) Limited",
+      "shares_allocated": 1595800,
+      "pct_of_offer_shares": 1.53,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-05-15",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 46.63,
+  "waiver_allottees": [
+    {
+      "name": "Guizhou New Industrialization Development Equity Investment Fund Partnership (Limited Partnership)",
+      "shares_allocated": 22159800,
+      "pct_of_offer_shares": 21.26,
+      "relationship": "An existing shareholder and Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Ultimate Client (Gaoyi)",
+      "shares_allocated": 2512800,
+      "pct_of_offer_shares": 2.41,
+      "relationship": "An existing shareholder and ultimate client of back-to-back total return swap with a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Pointer Investment (Hong Kong) Limited",
+      "shares_allocated": 3191000,
+      "pct_of_offer_shares": 3.06,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "NR 1 SP",
+      "shares_allocated": 480200,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "shares_allocated": 2485400,
+      "pct_of_offer_shares": 2.38,
+      "relationship": "A close associate of Ultimate Client (Gaoyi), an existing shareholder and ultimate client of back-to-back total return swap with a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Hunan Xingxiang Emerging Industry Parent Fund",
+      "shares_allocated": 456800,
+      "pct_of_offer_shares": 0.44,
+      "relationship": "An existing shareholder and Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Lens International (HK) Limited",
+      "shares_allocated": 2284200,
+      "pct_of_offer_shares": 2.19,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Sunwoda Treasury Hong Kong) Limited",
+      "shares_allocated": 146800,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "An existing shareholder and Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 9822200,
+      "pct_of_offer_shares": 9.42,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Shenwan Hongyuan (International) Holdings Limited",
+      "shares_allocated": 228600,
+      "pct_of_offer_shares": 0.22,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 456800,
+      "pct_of_offer_shares": 0.44,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 4570400,
+      "pct_of_offer_shares": 4.39,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "shares_allocated": 342600,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.26,
+  "top25_placees_pct_of_offer_shares": 90.71,
+  "notes": "All cornerstone lock-ups end May 15, 2026 per page 11; the Ultimate Client (Gaoyi) waiver row is treated as separate from the Shanghai Gaoyi cornerstone entry. Cornerstone and placee percentages assume no over-allotment exercise; Sunwoda Treasury name is as printed with a missing opening parenthesis."
+}

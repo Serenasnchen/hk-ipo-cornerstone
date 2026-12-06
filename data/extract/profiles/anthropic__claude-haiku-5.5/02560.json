@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Gotion High-tech Co., Ltd. (國軒高科股份有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent, not an existing shareholder, and not a customer or supplier of the Group. No single controlling parent; Li Zhen, Li Chen and Nanjing Gotion Holding Group are the largest voting holders collectively at 16.87%.",
+      "investment_amount_text": "RMB52.6 million",
+      "evidence": "Gotion High-tech is a new energy battery enterprise and green energy solution provider, with global competitiveness. It principally engages in lithium iron phosphate materials and batteries, power battery packs, energy storage.",
+      "source_page": 401
+    },
+    {
+      "name": "Anhui Shengchang Chemical Co., Ltd. (安徽盛昌化工有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent of the Group. Held 37.5% by Tiancheng Investment, 37.5% by Jinshi Investment and 25.0% by Fuyang Wanyuan; no controlling parent stated.",
+      "investment_amount_text": "RMB70.0 million",
+      "evidence": "Anhui Shengchang is a company incorporated in the PRC with limited liability principally engaged in the production and sales of chemical products (including natural gas and ammonia).",
+      "source_page": 401
+    },
+    {
+      "name": "Wuhu Artec Biotechnology Co., Ltd. (蕪湖阿泰克生物科技有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Liang Xiaojun (梁曉軍)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent of the Group. Wholly owned by Hubei Artec, which is 80% held by Liang Xiaojun.",
+      "investment_amount_text": "RMB53.0 million",
+      "evidence": "Wuhu Artec is principally engaged in the research and development on bio-based material, as well as technical services, consulting and promotion of bio-based material.",
+      "source_page": 402
+    },
+    {
+      "name": "SCGC Capital Holding Company Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shenzhen Municipal Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent of the Group. Indirect wholly-owned subsidiary of Shenzhen Capital Group Co., Ltd., which is about 46.63% held by the Shenzhen SASAC directly and indirectly.",
+      "investment_amount_text": "RMB46.2 million (actual HK$50,000,000)",
+      "evidence": "SCGC Capital is ... principally engaged in asset management and investment. It is an indirect wholly-owned subsidiary of Shenzhen Capital Group Co., Ltd. Shenzhen Capital Group is a venture capital firm in the PRC.",
+      "source_page": 402
+    },
+    {
+      "name": "Guangdong Zongxing Technology Co., Ltd (廣東縱行科技有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhang Dezhao (張德兆)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent of the Group. Subscribes through Zhonghai Trust Co., Ltd., a QDII, on its behalf.",
+      "investment_amount_text": "RMB20.0 million",
+      "evidence": "Guangdong Zongxing is ... principally engaged in the business of the use of robotic technology to enhance the intelligence level in the work relating to security and sanitation. Ultimately controlled by Zhang Dezhao.",
+      "source_page": 402
+    },
+    {
+      "name": "Shenzhen Gaodeng Computer Technology Co., Ltd.* (深圳高燈計算機科技有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is independent of the Group. No single controlling shareholder; a group of shareholders acting in concert controls over 30%. Subscribes through Ping An of China Securities (Hong Kong), a QDII.",
+      "investment_amount_text": "RMB60.0 million",
+      "evidence": "Shenzhen Gaodeng is a company incorporated in the PRC ... principally engaged in the business of the use of intelligent trading services to enhance experience in various industries.",
+      "source_page": 403
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not state the issuer's own industry, so the strategic_industry_corporate classification for the four operating companies (Gotion, Anhui Shengchang, Wuhu Artec, Guangdong Zongxing, Shenzhen Gaodeng) is provisional and based only on their operating business. SCGC Capital is classified by its Shenzhen municipal state-owned parent. The chapter gives no direct control statement for Shenzhen Capital Group. Ultimate parents are null where no single controlling party is stated. Relationship language is taken from the general statement that no cornerstone investor is a customer or supplier of the Group."
+}

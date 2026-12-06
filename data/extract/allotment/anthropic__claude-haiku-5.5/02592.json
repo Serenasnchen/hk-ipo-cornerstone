@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 10.1,
+  "offer_shares_total": 60582000,
+  "hk_public_offer_subscription_multiple": 78.78,
+  "international_offer_subscription_multiple": 0.89,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 168,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Wealth Strategy Holding Limited",
+      "shares_allocated": 15544000,
+      "pct_of_offer_shares": 25.66,
+      "pct_of_total_issued_shares_after": 1.85,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-02",
+      "source_page": 5
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "shares_allocated": 2176000,
+      "pct_of_offer_shares": 3.59,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-02",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.25,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 231500,
+      "pct_of_offer_shares": 0.38,
+      "relationship": "Fellow subsidiary of Huatai Financial Holdings (Hong Kong) Limited, an Overall Coordinator, under Huatai Securities; connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 25.66,
+  "top25_placees_pct_of_offer_shares": 78.7,
+  "notes": "The document marks claw-back as 'No' yet states 6,057,000 shares were reallocated from the International Offering to the Hong Kong Public Offering; reallocation is recorded as true. Cornerstone lock-up dates are taken from the page 11 table."
+}

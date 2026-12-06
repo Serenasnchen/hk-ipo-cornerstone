@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "RTW Funds (RTW Master Fund, Ltd., RTW Innovation Master Fund, Ltd. and RTW Biotech Opportunities Ltd)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "RTW Investments, LP (Rod Wong, sole member of its general partner)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Private investment funds / listed investment fund managed by RTW Investments, a healthcare and biotech investment management firm based in New York",
+      "source_page": 495
+    },
+    {
+      "name": "TruMed (TruMed Healthcare Master Fund and TruMed Health Innovation Fund LP)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Ting Wang",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12,500,000",
+      "evidence": "Healthcare focused pooled investment fund whose investment manager is TruMed Investment Management Limited; pooled fund primarily investing in healthcare equities",
+      "source_page": 495
+    },
+    {
+      "name": "OrbiMed (OrbiMed Genesis Master Fund, L.P., The Biotech Growth Trust PLC and OrbiMed Partners Master Fund Limited)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "OrbiMed Advisors LLC / OrbiMed Capital LLC",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12,500,000",
+      "evidence": "Investment funds managed by OrbiMed Advisors or OrbiMed Capital investing in life sciences and biotechnology companies",
+      "source_page": 496
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Delegate of the investment manager for and on behalf of discretionary funds such as UBS (Lux) Equity Fund — Greater China",
+      "source_page": 497
+    },
+    {
+      "name": "Vivo Funds (Vivo Opportunity Fund Holdings, L.P. and Vivo Opportunity Cayman Fund, L.P.)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Vivo Capital, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Private funds that primarily invest in public companies in the healthcare and life sciences sector, managed by Vivo Capital, LLC",
+      "source_page": 497
+    },
+    {
+      "name": "CUAM Entities (China Universal Asset Management Company Limited and China Universal Asset Management (Hong Kong) Company Limited)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Principally engaged in fund and asset management covering mutual funds, segregated accounts, international business and pension funds",
+      "source_page": 498
+    },
+    {
+      "name": "Fullgoal Entities (Fullgoal Fund Management Co., Ltd. and Fullgoal Asset Management (HK) Limited)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Fund management company; relevant funds are open-ended publicly raised securities investment funds registered with the CSRC",
+      "source_page": 499
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of CITIC Securities (Hong Kong) Limited and CLSA Limited; holds shares via OTC swaps for private funds managed by Tibet Longrising",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Wholly-owned subsidiary of CITICS holding Offer Shares on non-discretionary basis to hedge Tibet Longrising OTC Swaps",
+      "source_page": 500
+    },
+    {
+      "name": "Lake Bleu Entities (Lake Bleu Prime Healthcare Master Fund Limited, Lake Bleu Innovation Healthcare Master Fund Limited and LBC HK Opportunity Fund Limited)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Bin LI (via Lake Bleu Capital (Hong Kong) Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associates of an existing minority Shareholder of the Company; waiver granted under Rule 10.04",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Long-bias fund that primarily invests in publicly traded equities including healthcare, managed by Lake Bleu Capital",
+      "source_page": 502
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investors listed at group level as introduced in the chapter; amounts are group totals (sub-entity splits in table). Classification of RTW, TruMed, OrbiMed and Vivo as hedge funds is a judgment; chapter describes them as private/pooled investment funds. CITIC CSICM economic exposure borne by private funds managed by Tibet Longrising (absolute-return private fund manager). UBS AM Singapore ultimate parent UBS Group AG is Swiss."
+}

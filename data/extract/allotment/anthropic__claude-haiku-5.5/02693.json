@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 7.3,
+  "offer_shares_total": 24300000,
+  "hk_public_offer_subscription_multiple": 6876.17,
+  "international_offer_subscription_multiple": 2.01,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 94,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Pingmei Shenma (Hong Kong) International Investment Limited",
+      "shares_allocated": 4068000,
+      "pct_of_offer_shares": 16.74,
+      "pct_of_total_issued_shares_after": 4.19,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-02",
+      "source_page": 6
+    },
+    {
+      "name": "Hong Kong Chuangli Yingtai Investment Limited",
+      "shares_allocated": 3390000,
+      "pct_of_offer_shares": 13.95,
+      "pct_of_total_issued_shares_after": 3.49,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-02",
+      "source_page": 6
+    },
+    {
+      "name": "Hong Kong Jinyuan Industry and Trade Limited",
+      "shares_allocated": 1491500,
+      "pct_of_offer_shares": 6.14,
+      "pct_of_total_issued_shares_after": 1.53,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-02",
+      "source_page": 6
+    },
+    {
+      "name": "Degao Mining Technology Limited",
+      "shares_allocated": 1491500,
+      "pct_of_offer_shares": 6.14,
+      "pct_of_total_issued_shares_after": 1.53,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-06-02",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 42.97,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 16.74,
+  "top25_placees_pct_of_offer_shares": 89.97,
+  "notes": "Final international offer shares of 23,361,500 includes 1,491,500 over-allocation, so 24,300,000 is the base total before over-allotment option; the page 4 figure is inconsistent with the summary's 21,870,000 international shares. Cornerstone lock-up date is June 2, 2026 for all four; no waiver allottees are identified in the document."
+}

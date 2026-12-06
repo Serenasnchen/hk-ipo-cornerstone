@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhejiang Qixin Zhixing Information Technology Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiaxing Municipal People's Government State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Held 52% by Jiaxing Qixin, ultimately controlled by Jiaxing Municipal SASAC (93.33%); remaining 48% by Jiaxing Zhixin with Jiaxing Qixin and Nanhu District SASAC vehicle as LPs.",
+      "source_page": 368
+    },
+    {
+      "name": "Suzhou Industrial Park Industrial Investment Fund (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Issuer headquartered in Suzhou Industrial Park; introduced via Suzhou Industrial Park Administrative Committee",
+      "investment_amount_text": "US$20 million",
+      "evidence": "GP Suzhou Yuanfeng ultimately controlled by Zhaorun group, wholly-owned by Suzhou Industrial Park Administrative Committee, a PRC governmental authority; LPs SIP state-owned entities.",
+      "source_page": 368
+    },
+    {
+      "name": "SilkyWater Absolute Return LPF",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Water Wealth Holdings Limited (Tan Kok Hui 52.5%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Absolute return limited partnership fund established in Hong Kong; manager SilkyWater Asset Management licensed for types 1, 4 and 9.",
+      "source_page": 369
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Prosperity II SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "KAN Jun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Cayman SPC fund whose management shares are held by HGI (subsidiary of Harvest Fund Management, a PRC public fund manager) and HGCI, an asset manager.",
+      "source_page": 370
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Harvest: management shares held by Harvest Global Investments (subsidiary of Harvest Fund Management, PRC) but sole participating shareholder is Brand Boutique (Hong Kong) Limited owned by KAN Jun; ultimate parent given as KAN Jun, could alternatively be viewed as a single-investor vehicle (family_office_or_individual). SPC is Cayman-incorporated. Table total US$67.0 million vs text ~US$66.5 million (inclusive/exclusive fee differences). SilkyWater classified as hedge fund based on 'Absolute Return' name; chapter describes it as investment consultancy and customized asset allocation."
+}

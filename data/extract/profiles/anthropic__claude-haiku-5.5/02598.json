@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hangzhou Urban Investment Industrial Development Investment Partnership (LP)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Hangzhou Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described by the Company as an Independent Third Party and not a connected person; no other relationship stated.",
+      "investment_amount_text": "US$23.32 million (at the low-end Offer Price, per the illustrative table)",
+      "evidence": "Hangzhou Urban Construction is controlled by Hangzhou Municipal People's Government; Hangzhou Urban Investment is a PRC limited partnership with RMB10 billion AUM. Subscribes via QDII manager Changsheng Fund Management.",
+      "source_page": 385
+    },
+    {
+      "name": "Hangzhou High-tech Venture Capital Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Hangzhou High-tech Industrial Development Zone and Finance Bureau of Binjiang District of Hangzhou",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described by the Company as an Independent Third Party and not a connected person; no other relationship stated.",
+      "investment_amount_text": "US$23.32 million (at the low-end Offer Price, per the illustrative table)",
+      "evidence": "Wholly-owned subsidiary of Hangzhou Hi Tech Financial Investment Holding Group, wholly owned by the Finance Bureau of Hangzhou High-tech Industrial Development Zone and the Finance Bureau of Binjiang District. Venture capital business.",
+      "source_page": 386
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Hangzhou High-tech (a venture capital company) is classified by its government ownership; the chapter does not describe its investment mandate beyond venture capital. Investment amounts are illustrative and based on the low-end Offer Price of HK$10.21 with the Offer Size Adjustment Option not exercised; the chapter also gives amounts at other prices. Both investors subscribe through the QDII manager Changsheng Fund Management Co., Ltd. The lock-up is six months from the Listing Date."
+}

@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 12.42,
+  "offer_shares_total": 45398800,
+  "hk_public_offer_subscription_multiple": 675.83,
+  "international_offer_subscription_multiple": 1.18,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 108,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Alibaba Health (Hong Kong) Technology Company Limited",
+      "shares_allocated": 1488000,
+      "pct_of_offer_shares": 3.28,
+      "pct_of_total_issued_shares_after": 0.61,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-27",
+      "source_page": 3
+    },
+    {
+      "name": "Fosun Industrial Co., Limited",
+      "shares_allocated": 2505000,
+      "pct_of_offer_shares": 5.52,
+      "pct_of_total_issued_shares_after": 1.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-27",
+      "source_page": 3
+    },
+    {
+      "name": "Jointown International Group Company Limited",
+      "shares_allocated": 1503000,
+      "pct_of_offer_shares": 3.31,
+      "pct_of_total_issued_shares_after": 0.61,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-27",
+      "source_page": 3
+    },
+    {
+      "name": "Heda Jinyuan (HK) Co., Limited",
+      "shares_allocated": 12400400,
+      "pct_of_offer_shares": 27.31,
+      "pct_of_total_issued_shares_after": 5.05,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-27",
+      "source_page": 3
+    },
+    {
+      "name": "Mr. Wu",
+      "shares_allocated": 1369200,
+      "pct_of_offer_shares": 3.02,
+      "pct_of_total_issued_shares_after": 0.56,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-27",
+      "source_page": 3
+    },
+    {
+      "name": "Delta Capital Hong Kong Limited",
+      "shares_allocated": 772800,
+      "pct_of_offer_shares": 1.7,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-27",
+      "source_page": 3
+    },
+    {
+      "name": "Hong Kong King-Friend Industrial Company Limited",
+      "shares_allocated": 2505000,
+      "pct_of_offer_shares": 5.52,
+      "pct_of_total_issued_shares_after": 1.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-27",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.66,
+  "waiver_allottees": [
+    {
+      "name": "Mr. Wu",
+      "shares_allocated": 1369200,
+      "pct_of_offer_shares": 3.02,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 4
+    },
+    {
+      "name": "Heda Jinyuan (HK) Co., Limited",
+      "shares_allocated": 12400400,
+      "pct_of_offer_shares": 27.31,
+      "relationship": "A close associate of an existing Shareholder (Hangzhou Investment)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 4
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.31,
+  "top25_placees_pct_of_offer_shares": 49.96,
+  "notes": "Cornerstone lock-up dates are the 27 May 2025 six-month restriction from the cornerstone lock-up table; Heda HK name taken from the announcement text. Public and international offers each adjusted to 22,699,400 shares after clawback of 18,159,400 shares."
+}

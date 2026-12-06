@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 9.34,
+  "offer_shares_total": 67000000,
+  "hk_public_offer_subscription_multiple": 6.28,
+  "international_offer_subscription_multiple": 1.28,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 40,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Heron Neutron Medical Corp.",
+      "shares_allocated": 25001500,
+      "pct_of_offer_shares": 37.32,
+      "pct_of_total_issued_shares_after": 8.01,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-21",
+      "source_page": 5
+    },
+    {
+      "name": "Cowealth Medical China Co., Ltd.",
+      "shares_allocated": 6600500,
+      "pct_of_offer_shares": 9.85,
+      "pct_of_total_issued_shares_after": 2.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-21",
+      "source_page": 5
+    },
+    {
+      "name": "Suzhou Zhanxingtou Industrial Fund Partnership (Limited Partnership)",
+      "shares_allocated": 1650000,
+      "pct_of_offer_shares": 2.46,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-21",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.63,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 37.32,
+  "top25_placees_pct_of_offer_shares": 89.74,
+  "notes": "Claw-back is shown as N/A and the Hong Kong offer remained at its initial 10% (6,700,000 shares), so reallocation is treated as not triggered. The document does not mention any waiver or consent allottees, so that list is empty."
+}

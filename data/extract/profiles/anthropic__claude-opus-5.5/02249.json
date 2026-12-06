@@ -1,0 +1,227 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hefei Chipone (Hong Kong) Co., Limited and Chipone (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Beijing Chipone Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Beijing Chipone was a customer of the Company during the Track Record Period (processed wafers)",
+      "investment_amount_text": "US$49.53 million (mid-point; denominated in HK$)",
+      "evidence": "Beijing Chipone is a globally leading display chip design company... was a customer of the Company",
+      "source_page": 230
+    },
+    {
+      "name": "Puxin Technology Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Li Haitao (actual controller of Jade Stone Venture Capital)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate; LP Guangzhou Guanggang Gases & Energy (>30%) is a supplier of gases to the Company",
+      "investment_amount_text": "US$49.03 million (mid-point; denominated in RMB)",
+      "evidence": "wholly owned by Hefei Puxin, a specialized fund managed by Jade Stone Venture Capital, focusing on investments in hard technology fields such as semiconductors",
+      "source_page": 230
+    },
+    {
+      "name": "Smartsens Technology (HK) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Smartsens Technology (Shanghai) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Smartsens was a customer of the Company (processed wafers)",
+      "investment_amount_text": "US$48.22 million (mid-point)",
+      "evidence": "principally engaged in the research, design and sale of high-performance CMOS image sensor chips... was a customer of the Company",
+      "source_page": 230
+    },
+    {
+      "name": "Chery Automobile HongKong Trade Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Chery Automobile Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$42.43 million (mid-point)",
+      "evidence": "wholly-owned subsidiary of Chery Automobile, a passenger vehicle company headquartered in Wuhu, China",
+      "source_page": 231
+    },
+    {
+      "name": "Goertek (HongKong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Goertek Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Goertek was a customer of the Company (processed wafers)",
+      "investment_amount_text": "US$28.93 million (mid-point)",
+      "evidence": "Goertek is a global innovative technology company focusing on precision components... was a customer of the Company",
+      "source_page": 231
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of existing shareholder (<5%)",
+      "investment_amount_text": "US$34.72 million (mid-point)",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 231
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of existing shareholder (<5%)",
+      "investment_amount_text": "US$34.72 million (mid-point)",
+      "evidence": "AUM exceeded RMB2 trillion... subscribe as discretionary investment managers of certain funds under their management",
+      "source_page": 231
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps; Shanghai Gaoyi)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "China International Capital Corporation Limited (legal holder); funds managed by Shanghai Gaoyi Asset Management Partnership",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of CICCHKS; ultimate clients are Shanghai Gaoyi funds, independent third parties",
+      "investment_amount_text": "US$10.61 million (mid-point)",
+      "evidence": "CICC FT holds Offer Shares to hedge OTC swaps for funds managed by Shanghai Gaoyi, a private investment fund manager focused on secondary market",
+      "source_page": 232
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Affiliate of Shanghai Gaoyi; funds are Independent Third Parties",
+      "investment_amount_text": "US$6.75 million (mid-point)",
+      "evidence": "investment advisor or manager on a discretionary basis of investment funds and/or SMAs; affiliate of private fund manager Shanghai Gaoyi",
+      "source_page": 233
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of existing shareholder (<5%)",
+      "investment_amount_text": "US$17.36 million (mid-point)",
+      "evidence": "subsidiary of CUAM, engaged in fund and asset management covering mutual funds, segregated accounts... pension funds",
+      "source_page": 233
+    },
+    {
+      "name": "NGS Super Pty Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$14.47 million (mid-point)",
+      "evidence": "trustee of NGS Super, a superannuation fund for education and community-based professionals",
+      "source_page": 234
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$14.47 million (mid-point)",
+      "evidence": "investment manager of HHLRA Funds; manages capital for global institutions including foundations, endowments and pensions",
+      "source_page": 234
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party",
+      "investment_amount_text": "US$14.47 million (mid-point)",
+      "evidence": "The Funds pursue to achieve absolute return and long-term capital appreciation",
+      "source_page": 234
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of existing shareholder (<5%)",
+      "investment_amount_text": "US$14.47 million (mid-point)",
+      "evidence": "discretionary investment manager of commingled funds and SMAs pursuing long-term capital appreciation",
+      "source_page": 235
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Nicholas Maounis (via Verition Fund Management NY, Inc.)",
+      "domicile": "north_america",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$13.50 million (mid-point)",
+      "evidence": "Verition manages a multi-strategy, multi-manager hedge fund",
+      "source_page": 235
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Qiang (84.1%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of existing shareholder (<5%)",
+      "investment_amount_text": "US$13.50 million (mid-point)",
+      "evidence": "investment advisor of Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund",
+      "source_page": 235
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Dacheng Fund Management Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of existing shareholder (<5%)",
+      "investment_amount_text": "US$7.71 million (mid-point)",
+      "evidence": "investment manager with discretionary power for Da Cheng China Balanced Fund; public funds, private funds",
+      "source_page": 236
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of ICBC International Securities Limited; underlying clients Independent Third Parties",
+      "investment_amount_text": "US$7.71 million (mid-point)",
+      "evidence": "wholly-owned subsidiary of ICBC; issues wealth management products and manages entrusted assets",
+      "source_page": 236
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Subscribes via QDII GF Securities Asset Management (Guangdong)",
+      "investment_amount_text": "US$3.86 million (mid-point)",
+      "evidence": "wholly owned by Postal Savings Bank of China; invests on behalf of wealth management products",
+      "source_page": 236
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of existing shareholder (<5%)",
+      "investment_amount_text": "US$3.86 million (mid-point)",
+      "evidence": "discretionary investment manager for certain funds and mandate accounts; subsidiary of HFM, one of the largest asset managers in China",
+      "source_page": 237
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts quoted at mid-point Offer Price HK$31.15 (low/high-end figures also given). Chipone and GF Fund each comprise two entities. Shanghai Gaoyi/CICC FT classified as hedge_fund based on Shanghai Gaoyi being a private secondary-market fund manager; could alternatively be broker vehicle. HHLRA and NGS Super relationship not explicitly stated. Chery's relationship to issuer not stated."
+}

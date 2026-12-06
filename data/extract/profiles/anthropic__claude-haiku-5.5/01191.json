@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Beijing SASAC (State-owned Assets Supervision and Administration Commission of the Beijing Municipal People's Government)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders Beijing InfoDev Fund and Beijing ETDA Upgrade Fund II.",
+      "investment_amount_text": "HK$250,000,000",
+      "evidence": "Jingxin SP is indirectly wholly owned by JSC Jingxin (Beijing); JSC Management Consulting is controlled by Beijing Financial Holdings Group, wholly owned by Beijing SASAC via Beijing State Owned Capital Operation.",
+      "source_page": 213
+    },
+    {
+      "name": "Winwin Technology Investment Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Biwin Storage Technology Co., Ltd. (Shanghai Stock Exchange stock code 688525)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned via Biwin Semiconductor (HK) by Biwin Storage; the issuer entered a strategic cooperation agreement with Biwin Storage in Q2 2026 on CPO/NPO solutions.",
+      "investment_amount_text": "HK$200,000,000",
+      "evidence": "Winwin Technology is wholly owned by Biwin Semiconductor (HK) Company Limited, which is wholly owned by Biwin Storage, a company listed on the Shanghai Stock Exchange.",
+      "source_page": 213
+    },
+    {
+      "name": "Kingsoft Cloud Network Corporation Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Kingsoft Cloud Holdings Limited (listed on the Stock Exchange and NASDAQ)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Subsidiary of Kingsoft Cloud Holdings, which is 10.29% beneficially owned by Lei Jun, ultimate controlling shareholder of Xiaomi Zhizao (a Pre-IPO Investor). Chapter does not state a direct business relationship with the issuer.",
+      "investment_amount_text": "HK$39,172,500",
+      "evidence": "Kingsoft Cloud Network is a subsidiary of Kingsoft Cloud Holdings Limited, listed on the Stock Exchange and NASDAQ; principal activity is investment holding.",
+      "source_page": 214
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$156,690,000",
+      "evidence": "Acts as delegate of the investment manager for UBS (Lux) Equity Fund and other funds; wholly owned subsidiary of UBS Asset Management AG, wholly ultimately owned by UBS Group AG.",
+      "source_page": 214
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$78,345,000",
+      "evidence": "Acts as investment advisor or investment manager of certain investment funds and/or separated managed accounts (Perseverance Funds), each an independent third party.",
+      "source_page": 214
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$39,172,500",
+      "evidence": "E Fund Management is a QDII approved by the relevant PRC authority and a fund manager managing assets on behalf of underlying clients; no ultimate beneficial owner holds 30% or more of managed funds.",
+      "source_page": 215
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Kingsoft Cloud Network related_to_issuer left null: chapter says it is independent except as an exception tied to Lei Jun/Xiaomi Zhizao. Perseverance classification is other_or_unclear because the chapter does not say whether its funds are long-only. Winwin domicile set to mainland China based on the Shenzhen-listed parent. Amounts are the subscription amounts in the table; Perseverance and E Fund amounts were converted from US$ in the chapter. E Fund's ultimate parent is not stated; shareholders are listed without a controller."
+}

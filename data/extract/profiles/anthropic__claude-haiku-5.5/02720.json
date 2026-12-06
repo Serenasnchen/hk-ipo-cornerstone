@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Orbit Venture Capital Management Co., Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. He Haonan (何浩男)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the company believes cornerstone investors and their ultimate beneficial owners are independent of the Company, its connected persons and associates.",
+      "investment_amount_text": "HK$80 million",
+      "evidence": "Orbit VC is a company incorporated under the laws of Hong Kong... an investment holding vehicle focused primarily on equity investments in the primary and secondary markets. Its ultimate beneficial owner is Mr. He Haonan.",
+      "source_page": 330
+    },
+    {
+      "name": "Huangshan Dejun Enterprise Management Co., Ltd. (黃山德鈞企業管理有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Huzhou Moganshan High-tech Industrial Development Zone Management Committee (湖州莫干山高新技術產業開發區管理委員會), per the chapter's ownership chain; Deqing County Finance Bureau also controls part of the chain",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the company believes cornerstone investors and their ultimate beneficial owners are independent of the Company, its connected persons and associates.",
+      "investment_amount_text": "HK$50 million",
+      "evidence": "Huangshan Dejun... wholly owned by Deqing County Industrial Development Investment Fund Co., Ltd., a state-owned company... owned as to 40% by Huzhou Moganshan High-Tech Industrial Investment and Development Group Co., Ltd.",
+      "source_page": 330
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Offer price references are inconsistent: text cites HK$12.25 as the high end and HK$11.25 as the low end, while the cornerstone table header says HK$12.75 (high end) and the table's other figures use HK$11.75 and HK$11.25. Huangshan Dejun's ultimate parent is not stated as a single entity; the chapter describes a multi-tier state ownership chain, and the Zone Management Committee and Deqing County Finance Bureau are both named as controllers. Orbit VC's domicile is based on Hong Kong incorporation; the chapter does not state the beneficial owner's location. The chapter also gives the lock-up as twelve months from the Listing Date."
+}

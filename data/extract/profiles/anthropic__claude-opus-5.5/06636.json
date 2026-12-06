@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhengjin (Hong Kong) International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jinan Shizhong District Finance Bureau (via Jinan Shizhong Government Project Fund Service Center and Jinan Shizhong Finance Investment Group Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of the existing Shareholders; waiver granted under Rule 10.04 and Paragraph 1C(2) of Appendix F1; shares not counted towards public float.",
+      "investment_amount_text": "HK$45,200,000",
+      "evidence": "Wholly owned by JSFIG, which is wholly owned by Jinan Shizhong Government Project Fund Service Center, a direct supervisory institution of Jinan Shizhong District Finance Bureau, a government body",
+      "source_page": 216
+    },
+    {
+      "name": "George Kent International Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "George Kent (Malaysia) Berhad",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$2,000,000",
+      "evidence": "Wholly-owned by GKM, an engineering company that manufactures water meters; GKI's main business is marketing GKM's water meters for export to 42 countries and regions",
+      "source_page": 216
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Lock-up period is stated as from the Listing Date to December 31, 2026 rather than in months; with allotment results around March 27, 2026, this is approximately 9 months. GKI is a Singapore subsidiary of George Kent (Malaysia) Berhad, which is listed on Bursa Malaysia. The strategic classification for GKI rests on its water meter business; the chapter does not explicitly describe a business relationship with the issuer. GKI is treated as an Independent Third Party under the general statement covering all investors other than Zhengjin International."
+}

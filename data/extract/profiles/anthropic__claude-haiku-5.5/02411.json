@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HK Baijiada",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Stated by the issuer to be an independent third party and not a connected person of the issuer",
+      "investment_amount_text": "HKD50.0 million",
+      "evidence": "To the best knowledge of our Company, (i) each of the Cornerstone Investors is an independent third party and is not a connected person of our Company; the chapter does not describe its business",
+      "source_page": 421
+    },
+    {
+      "name": "Douson",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Stated by the issuer to be an independent third party and not a connected person of the issuer",
+      "investment_amount_text": "HKD50.0 million",
+      "evidence": "To the best knowledge of our Company, (i) each of the Cornerstone Investors is an independent third party and is not a connected person of our Company; the chapter does not describe its business",
+      "source_page": 421
+    },
+    {
+      "name": "Mr. Yip",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Stated by the issuer to be an independent third party and not a connected person of the issuer",
+      "investment_amount_text": "HKD50.0 million",
+      "evidence": "Named as an individual (Mr. Yip) in the cornerstone table; the chapter states each Cornerstone Investor is an independent third party and not a connected person",
+      "source_page": 421
+    }
+  ],
+  "lockup_months": null,
+  "notes": "The chapter only lists three cornerstone investors in tables with names and amounts. It gives no business description, domicile or lock-up period for any of them. HK Baijiada and Douson are classified as other_or_unclear because their business is not stated. Mr. Yip is classified as an individual based on the honorific name alone. Source page is the table page where the investors first appear."
+}

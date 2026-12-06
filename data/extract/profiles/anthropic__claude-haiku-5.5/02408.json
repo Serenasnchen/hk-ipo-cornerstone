@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no business relationship described.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "HHLR Advisors, Ltd. (HHLRA), part of the Hillhouse Group, is an exempted company incorporated in the Cayman Islands that acts as the investment manager of investment funds; manages capital for institutions including pensions.",
+      "source_page": 293
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states GTINV is an Independent Third Party; it holds the shares on a non-discretionary basis for the GTHT Ultimate Client (Dream'ee) under OTC swaps.",
+      "investment_amount_text": "US$2.6 million",
+      "evidence": "GTINV is a Hong Kong incorporated company... principal business activities are trading and investments... indirectly wholly owned by Guotai Haitong Securities Co., Ltd., a leading securities firm in China.",
+      "source_page": 303
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investment manager is Dream'ee Hong Kong, wholly owned by Mr. Lan Kun, an Independent Third Party; Mr. Lan holds 45% of the participating sub-fund.",
+      "investment_amount_text": "US$2.4 million",
+      "evidence": "Dream'ee HK Fund is a private open-ended fund company incorporated in Hong Kong in August 2025 as an umbrella fund governed by the SFO, primarily engaged in cornerstone investment.",
+      "source_page": 303
+    },
+    {
+      "name": "Hong Kong Shengying Investment Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Wang Zhao and Mr. Sha Hanghang (50% each)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states both beneficial owners are Independent Third Parties; no business relationship with the issuer described.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Hong Kong Shengying Investment Limited... primarily engages in investment management activities. Ultimate beneficial owners are Mr. Wang Zhao and Mr. Sha Hanghang, each holding 50% interest.",
+      "source_page": 304
+    },
+    {
+      "name": "Zeta Wisdom OFC",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Zhu Xuejun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Zeta Capital is wholly owned by Mr. Zhu Xuejun, an Independent Third Party; the participating sub-fund LI Fund has one investor, Mr. Yang Xianjun, also an Independent Third Party.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Zeta Wisdom OFC is an open-ended fund company incorporated in Hong Kong in November 2024 as an umbrella fund governed by the SFO, which is primarily engaged in investment holding.",
+      "source_page": 304
+    },
+    {
+      "name": "Hai Di Lao Holdings Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Haidilao International Holding Ltd.",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is a wholly-owned subsidiary of Haidilao, listed in Hong Kong (6862), and that each Cornerstone Investor is an Independent Third Party; no business link to the issuer is described.",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "Hai Di Lao Holdings Pte. Ltd. is a private company limited by shares incorporated in Singapore and a wholly-owned subsidiary of Haidilao International Holding Ltd.; Haidilao is principally engaged in hot pot restaurant business.",
+      "source_page": 304
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for HHLRA, Dream'ee HK Fund, Shengying Investment, Zeta Fund and Haidilao Singapore are inferred from limited descriptions; the chapter does not state the issuer's industry, so the strategic_industry_corporate label for Haidilao Singapore is uncertain. Investment amounts are from the summary table in US$ million. Dream'ee Investors are listed as two separate investors (GTINV and Dream'ee HK Fund)."
+}

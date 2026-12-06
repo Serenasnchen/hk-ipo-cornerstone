@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Beijing Xunrui Enterprise Management Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiujiang SASAC (Jiujiang State-owned Assets Supervision and Administration Commission)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party and not a connected person; Beijing Xunrui was established on March 13, 2025 for participating in the Global Offering.",
+      "investment_amount_text": "US$50,000,000",
+      "evidence": "Limited partner Jiujiang Modern Industry Guidance Fund (L.P.) holds 99.9973%; Dinghui Hongying (GP, 0.0027%) is 55% held by Jiujiang Industrial Investment, indirectly wholly-owned by Jiujiang SASAC.",
+      "source_page": 488
+    },
+    {
+      "name": "Evergreen Gate Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Fosun International Limited (stated as indirect parent; listed on the Stock Exchange, stock code 656.HK)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Cornerstone Investors are Independent Third Parties and not connected persons; the chapter does not state the issuer's industry relation to Fosun.",
+      "investment_amount_text": "US$7,920,126",
+      "evidence": "Limited company incorporated in Hong Kong on November 16, 2023, primarily engaged in external investment holdings; wholly-owned subsidiary of Fosun Wealth International Holdings Limited, indirectly wholly owned by Fosun Intl.",
+      "source_page": 488
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Evergreen Gate's investor type is unclear from the chapter: it is described only as an external investment holding company within the Fosun group, so no category was assigned with confidence. The chapter does not name an ultimate controlling person for Fosun Intl beyond its listed status. Lock-up of six months from the Listing Date is stated."
+}

@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "XIANG SHANG GAMES CO., LTD. (向上國際科技股份有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. KU, Kang-Wei and Ms. PU, Chung-Yen (who together hold 74.38% directly and indirectly; a further 24.87% is held by Mr. Ku Che-Ming and 0.75% by three individuals)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "The chapter states the investor is an Independent Third Party with no past or present business relationship with the Group. A non-binding MOU contemplates a separate potential slot machine procurement from its wholly-owned subsidiary Velvix Corporation, which is preliminary and not a condition of the cornerstone investment.",
+      "investment_amount_text": "HK$70,000,000",
+      "evidence": "The Cornerstone Investor is a private company incorporated in Taiwan and engages in the provision of slot machines and social games. The Cornerstone Investor has no past or present business relationship with our Group.",
+      "source_page": 399
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The investor is described as a private company engaged in slot machines and social games, with no stated parent company; ownership is by individuals, so the ultimate parent is taken from the ownership percentages. Classification as strategic industry corporate is based on its operating business in the gaming industry. related_to_issuer is set to false per the independent third party statement, although the potential Velvix procurement is a prospective commercial link. The investor's description begins on PDF page 399, while the cornerstone placing terms start on page 398."
+}

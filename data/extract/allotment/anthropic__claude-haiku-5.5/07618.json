@@ -1,0 +1,224 @@
+{
+  "offer_price_hkd": 14.1,
+  "offer_shares_total": 211208800,
+  "hk_public_offer_subscription_multiple": 60.52,
+  "international_offer_subscription_multiple": 7.88,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 93,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "M&G Investors",
+      "shares_allocated": 46936200,
+      "pct_of_offer_shares": 22.22,
+      "pct_of_total_issued_shares_after": 1.75,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-10",
+      "source_page": 6
+    },
+    {
+      "name": "CPE Investment",
+      "shares_allocated": 16565600,
+      "pct_of_offer_shares": 7.84,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-10",
+      "source_page": 6
+    },
+    {
+      "name": "AIM",
+      "shares_allocated": 11043800,
+      "pct_of_offer_shares": 5.23,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-10",
+      "source_page": 6
+    },
+    {
+      "name": "IvyRock",
+      "shares_allocated": 8282800,
+      "pct_of_offer_shares": 3.92,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-10",
+      "source_page": 6
+    },
+    {
+      "name": "CoreView",
+      "shares_allocated": 5521800,
+      "pct_of_offer_shares": 2.61,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-10",
+      "source_page": 6
+    },
+    {
+      "name": "Schonfeld",
+      "shares_allocated": 2760800,
+      "pct_of_offer_shares": 1.31,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-10",
+      "source_page": 6
+    },
+    {
+      "name": "Burkehill",
+      "shares_allocated": 2760800,
+      "pct_of_offer_shares": 1.31,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-10",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 44.45,
+  "waiver_allottees": [
+    {
+      "name": "M&G Investors",
+      "shares_allocated": 46936200,
+      "pct_of_offer_shares": 22.22,
+      "relationship": "A Cornerstone Investor, an existing Shareholder and close associates of the existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CPE Investment",
+      "shares_allocated": 16565600,
+      "pct_of_offer_shares": 7.84,
+      "relationship": "A Cornerstone Investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Expansion Project Technologies Holding SPV RSC Ltd",
+      "shares_allocated": 12970600,
+      "pct_of_offer_shares": 6.14,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "MIC Capital Management 20 RSC Ltd",
+      "shares_allocated": 12970600,
+      "pct_of_offer_shares": 6.14,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "HCEP",
+      "shares_allocated": 5400000,
+      "pct_of_offer_shares": 2.56,
+      "relationship": "Close associates of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "HSG Growth V Holdco F, Ltd.",
+      "shares_allocated": 1297000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Alosa Limited",
+      "shares_allocated": 3891200,
+      "pct_of_offer_shares": 1.84,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 11000000,
+      "pct_of_offer_shares": 5.21,
+      "relationship": "A connected client of UBS AG Hong Kong Branch",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 175000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "A connected client of Haitong International Securities Company Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 295000,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "M&G Investors",
+      "shares_allocated": 7782400,
+      "pct_of_offer_shares": 3.68,
+      "relationship": "A Cornerstone Investor, an existing Shareholder and close associates of the existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "AIM",
+      "shares_allocated": 5400000,
+      "pct_of_offer_shares": 2.56,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "IvyRock",
+      "shares_allocated": 650000,
+      "pct_of_offer_shares": 0.31,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CoreView",
+      "shares_allocated": 4250000,
+      "pct_of_offer_shares": 2.01,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Schonfeld",
+      "shares_allocated": 535000,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Burkehill",
+      "shares_allocated": 535000,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 25.91,
+  "top25_placees_pct_of_offer_shares": 96.99,
+  "notes": "Offer shares are shown assuming no over-allotment exercise; the Claw-back line reads N/A and HK final shares equal initial shares. Waiver allottee rows for M&G Investors and CPE Investment appear on page 7 with the same counts as their cornerstone allocations; M&G also has a separate further allocation on page 9."
+}

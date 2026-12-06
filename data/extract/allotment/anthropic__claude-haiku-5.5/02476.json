@@ -1,0 +1,926 @@
+{
+  "offer_price_hkd": 209.88,
+  "offer_shares_total": 95850000,
+  "hk_public_offer_subscription_multiple": 431.15,
+  "international_offer_subscription_multiple": 18.5,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 341,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "CPE Rosewood Investment Limited",
+      "shares_allocated": 2800700,
+      "pct_of_offer_shares": 2.92,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 6
+    },
+    {
+      "name": "Janchor Partners Pan-Asian Master Fund",
+      "shares_allocated": 2800700,
+      "pct_of_offer_shares": 2.92,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 6
+    },
+    {
+      "name": "Yunfeng Capital New Alternative Limited",
+      "shares_allocated": 1493700,
+      "pct_of_offer_shares": 1.56,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 6
+    },
+    {
+      "name": "New Golden Future Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 6
+    },
+    {
+      "name": "Deliante Holdings Co., Ltd.",
+      "shares_allocated": 1979200,
+      "pct_of_offer_shares": 2.06,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 6
+    },
+    {
+      "name": "Hong Kong Mason Electronics Co., Ltd.",
+      "shares_allocated": 1867100,
+      "pct_of_offer_shares": 1.95,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 6
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 1307000,
+      "pct_of_offer_shares": 1.36,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 6
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC (Global Superior Choice Fund 1 SP, Vision Fund 1 SP and Horizon Fund 1 SP)",
+      "shares_allocated": 1120300,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 6
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 1120300,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "shares_allocated": 1120300,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Sunshine Life Insurance Corporation Limited",
+      "shares_allocated": 1120300,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Tanwan Inc.",
+      "shares_allocated": 1120300,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Tropical Terrain Limited",
+      "shares_allocated": 1120300,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Yong Rong (HK) Asset Management Limited",
+      "shares_allocated": 1120300,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Huizhou Huilian Investment Partnership (Limited Partnership)",
+      "shares_allocated": 1073500,
+      "pct_of_offer_shares": 1.12,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 933500,
+      "pct_of_offer_shares": 0.97,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Cloudview Capital Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "CNCB (Hong Kong) Investment Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited / Mega Prime Development Limited",
+      "shares_allocated": 466700,
+      "pct_of_offer_shares": 0.49,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 7
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "shares_allocated": 280000,
+      "pct_of_offer_shares": 0.29,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Golden K2 Falcon Open-ended Fund Company",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Infore Funds Series 1 Open-ended Fund Company",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Metazone Link (HK) Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Ovata Capital Management Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "SR Wealth Securities Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Ruihua (International) Investment Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Tianhong Asset Management Co., Ltd.",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Ye Guofu",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 560100,
+      "pct_of_offer_shares": 0.58,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Everbright Wealth Management Co., Ltd.",
+      "shares_allocated": 560100,
+      "pct_of_offer_shares": 0.58,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 560100,
+      "pct_of_offer_shares": 0.58,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Luhua Daosheng (Beijing) Enterprise Management & Development Co., Ltd.",
+      "shares_allocated": 560100,
+      "pct_of_offer_shares": 0.58,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 8
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "shares_allocated": 560100,
+      "pct_of_offer_shares": 0.58,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 9
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "shares_allocated": 560100,
+      "pct_of_offer_shares": 0.58,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 9
+    },
+    {
+      "name": "Wind Sabre Fund SPC",
+      "shares_allocated": 560100,
+      "pct_of_offer_shares": 0.58,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 9
+    },
+    {
+      "name": "Black Dragon AP SPV1",
+      "shares_allocated": 373400,
+      "pct_of_offer_shares": 0.39,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 9
+    },
+    {
+      "name": "HQ TELECOM SINGAPORE PTE. LTD.",
+      "shares_allocated": 373400,
+      "pct_of_offer_shares": 0.39,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-20",
+      "source_page": 9
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 38.83,
+  "waiver_allottees": [
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 102300,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Existing minority shareholder group; also connected client",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 17700,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Wholly owned by E Fund",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Janchor Partners Limited",
+      "shares_allocated": 2800700,
+      "pct_of_offer_shares": 2.92,
+      "relationship": "Close associate of Janchor Fund, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "New Golden Future Limited",
+      "shares_allocated": 1867100,
+      "pct_of_offer_shares": 1.95,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 660000,
+      "pct_of_offer_shares": 0.69,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Foresight Fund (Hong Kong) Limited",
+      "shares_allocated": 500000,
+      "pct_of_offer_shares": 0.52,
+      "relationship": "Close associate of Foresight, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 522800,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "shares_allocated": 522800,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Sunshine Life Insurance Corporation Limited",
+      "shares_allocated": 522800,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Boyu Capital Management (Singapore) Pte. Ltd.",
+      "shares_allocated": 522800,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Close associate of Tropical Terrain Limited, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "YR Asset Management",
+      "shares_allocated": 522800,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "HK Greenwoods",
+      "shares_allocated": 396600,
+      "pct_of_offer_shares": 0.41,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd. and Huatai Capital Investment Limited (OTC swap)",
+      "shares_allocated": 44000,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Shanghai Greenwoods is close associate of HK Greenwoods, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 746800,
+      "pct_of_offer_shares": 0.78,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Cloudview Capital Limited",
+      "shares_allocated": 351000,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "CNCB (Hong Kong) Investment Limited",
+      "shares_allocated": 351000,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 120000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Close associate of CNCB Investment, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 219400,
+      "pct_of_offer_shares": 0.23,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "shares_allocated": 131600,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Infore Funds Series 1 Open-ended Fund Company (Infore Capital)",
+      "shares_allocated": 133600,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Infore Capital Management Co., Ltd. and CITIC Securities Asset Management Company Limited (OTC swap)",
+      "shares_allocated": 70000,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Close associate of Infore Capital, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Infore Capital Management and GF Global Capital Limited (OTC swap)",
+      "shares_allocated": 147400,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Close associate of Infore Capital, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Li Dongsheng",
+      "shares_allocated": 351000,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Close associate of Metazone, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "shares_allocated": 351000,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Ovata Equity Strategies Master Fund",
+      "shares_allocated": 300000,
+      "pct_of_offer_shares": 0.31,
+      "relationship": "Close associate of Ovata Capital, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "SR Wealth Securities Limited",
+      "shares_allocated": 351000,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Ruihua (International) Investment Limited",
+      "shares_allocated": 313600,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 186700,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "Everbright Wealth Management Co., Ltd.",
+      "shares_allocated": 186700,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd. (via EPF GUANGYING OVERSEAS NO.38 QDII SMA)",
+      "shares_allocated": 11000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Asset manager is close associate of Everbright Wealth Management, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 261000,
+      "pct_of_offer_shares": 0.27,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "Luhua Daosheng (Beijing) Enterprise Management & Development Co., Ltd.",
+      "shares_allocated": 149300,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "shares_allocated": 223700,
+      "pct_of_offer_shares": 0.23,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited",
+      "shares_allocated": 37300,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Close associate of Mirae Asset, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "shares_allocated": 186700,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "Wind Sabre Fund SPC",
+      "shares_allocated": 186700,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "Black Dragon AP SPV1",
+      "shares_allocated": 373400,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "China Securities (International) Investment Company Limited",
+      "shares_allocated": 3700,
+      "pct_of_offer_shares": 0.004,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 45000,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 38800,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Value Partners Limited",
+      "shares_allocated": 6200,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 102300,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 17700,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 2529700,
+      "pct_of_offer_shares": 2.64,
+      "relationship": "Connected client as asset manager of certain cornerstone investors and placees",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 166100,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 3651000,
+      "pct_of_offer_shares": 3.81,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "ABCI Asset Management Limited",
+      "shares_allocated": 55000,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "HTCI",
+      "shares_allocated": 4428000,
+      "pct_of_offer_shares": 4.62,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 45000,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 1493600,
+      "pct_of_offer_shares": 1.56,
+      "relationship": "Connected client as a cornerstone investor and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 14
+    },
+    {
+      "name": "Guotai Junan Financial Products Limited",
+      "shares_allocated": 9405800,
+      "pct_of_offer_shares": 9.81,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "HuaAn Fund Management Co., Ltd.",
+      "shares_allocated": 3700,
+      "pct_of_offer_shares": 0.004,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 107000,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 19300,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., Ltd. and ICBC UBS Asset Management (International) Company Limited",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Limited",
+      "shares_allocated": 180000,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "BOCHK Asset Management Limited",
+      "shares_allocated": 25000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 240000,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "SR Wealth Securities Limited",
+      "shares_allocated": 1097800,
+      "pct_of_offer_shares": 1.15,
+      "relationship": "Connected client as a cornerstone investor and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 15
+    },
+    {
+      "name": "China Galaxy International Investment Company Limited",
+      "shares_allocated": 1317800,
+      "pct_of_offer_shares": 1.37,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 15
+    },
+    {
+      "name": "Shenwan Hongyuan Group Co., Ltd. (through GF Securities AM)",
+      "shares_allocated": 15000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 16
+    },
+    {
+      "name": "Eligible Core Connected Person Participants",
+      "shares_allocated": 445032,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Eligible employees who are directors, supervisors or chief executives of subsidiaries and/or close associates",
+      "relationship_category": "director_employee_or_connected_person",
+      "is_also_cornerstone": false,
+      "source_page": 16
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 5.84,
+  "top25_placees_pct_of_offer_shares": 56.04,
+  "notes": "Clawback marked N/A; 351,400 under-subscribed Overseas Employee Reserved Shares were reallocated within the Hong Kong offering, not from International. All cornerstone lock-ups end 2026-10-20; cornerstone 'Greater Bay Area Homeland Investments Limited' and 'Mega Prime Development Limited' and Foresight entities appear in combined rows in the source tables."
+}

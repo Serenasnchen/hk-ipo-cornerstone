@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hongxing International Technology Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Victory Giant Technology (HuiZhou) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Victory Giant Technology (HuiZhou), whose A Shares are listed on Shenzhen Stock Exchange; chapter states all cornerstone investors are independent third parties",
+      "investment_amount_text": "US$60.0 million",
+      "evidence": "Hongxing International is a limited company established under the laws of Hong Kong and is wholly owned by Victory Giant Technology (HuiZhou) Co., Ltd. ... listed on the Shenzhen Stock Exchange",
+      "source_page": 319
+    },
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; described as manager of Singapore's foreign reserves",
+      "investment_amount_text": "US$90.0 million",
+      "evidence": "GIC Private Limited is a leading global investment firm established in 1981 to secure Singapore's financial future. As the manager of Singapore's foreign reserves, it takes a long-term approach",
+      "source_page": 319
+    },
+    {
+      "name": "Schroders (Schroder Investment Management (Singapore) Ltd and Schroder Investment Management (Hong Kong) Limited)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Discretionary investment managers for funds/segregated accounts focused on Asian Equities; each fund an Independent Third Party per chapter",
+      "investment_amount_text": "US$75.0 million",
+      "evidence": "SIMSL, acting as a discretionary investment manager for and on behalf of certain funds and/or segregated accounts with a focus on Asian Equities... ultimately wholly owned by Schroders plc",
+      "source_page": 320
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager on behalf of HHLRA Funds (Cayman limited partnerships); no individual LP holds 30% or more",
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "HHLR Advisors, Ltd. (HHLRA), an exempted company incorporated in the Cayman Islands, will subscribe ... in its capacity as an investment manager and on behalf of the investment funds",
+      "source_page": 320
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company, subscribing on a principal basis",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "MSIP is an existing minority Shareholder. Morgan Stanley & Co. International plc will subscribe ... on a principal basis. Ultimate parent undertaking and controlling entity is Morgan Stanley",
+      "source_page": 321
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd. (immediate parent; ultimate parent not stated)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Fullgoal Fund; invests proprietary and for Independent Third Party clients",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Fullgoal HK will subscribe ... both on a proprietary investment basis and on behalf of its clients who are Independent Third Parties. Fullgoal HK is a wholly owned subsidiary of Fullgoal Fund",
+      "source_page": 321
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes on behalf of clients who are Independent Third Parties; open-ended public securities funds registered with CSRC; shareholders include Guotai Haitong Securities, Shenwan Hongyuan Securities, Bank of Montreal and Shandong Financial Asset Management",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Fullgoal Fund will subscribe for and hold the relevant number of Offer shares ... on behalf of its clients who are Independent Third Parties. Fullgoal Fund is a fund management company established in China in April 1999",
+      "source_page": 321
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Tibet Longrising OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Holds shares on non-discretionary basis to hedge OTC swaps with ultimate clients (five private funds managed by Tibet Longrising Asset Management); CICC FT is a connected client of CICCHKS; chapter states ultimate clients are independent third parties",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "CICC Financial Trading Limited and China International Capital Corporation Limited will enter into a series of cross border delta-one OTC swap transactions... CICC FT will hold the Offer Shares on a non-discretionary basis",
+      "source_page": 322
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of ICBC; subscribes as investment manager of wealth management products under discretionary management",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "ICBC Wealth Management Co., Ltd. was established in May 2019 in Beijing... wholly-owned subsidiary of Industrial and Commercial Bank of China Limited... wealth management products",
+      "source_page": 324
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Cayman Islands fund holding securities on discretionary basis for Independent Third Party clients; investment manager Wind Sabre Capital Limited (Hong Kong); may use prime broker financing; Well Smart Developments Limited holds 30% or more",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Wind Sabre is a fund established in the Cayman Islands holding securities on a discretionary basis on behalf of its clients who are Independent Third Parties",
+      "source_page": 324
+    },
+    {
+      "name": "OmniVision Semiconductor Limited (OmniVision HK)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "OmniVision Integrated Circuits Group, Inc.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of OmniVision, listed on Shanghai and Stock Exchange; semiconductor design and sales; chapter does not state a relationship to the issuer",
+      "investment_amount_text": "US$9.8 million",
+      "evidence": "OmniVision HK is a limited liability company incorporated under the laws of Hong Kong in 2008 principally engaged in the business of semiconductor design and sales. wholly-owned subsidiary of OmniVision",
+      "source_page": 325
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Schroders is described via two entities (SIMSL and SIMHK) combined in the table into one line of US$75.0 million. The table lists a separate Fullgoal line (US$10.0 million) with no matching description; the text describes Fullgoal HK (US$3.0m) and Fullgoal Fund (US$7.0m) which sum to US$10.0m. Ultimate parent for Fullgoal HK and Wind Sabre not fully stated. Strategic classification of Hongxing and OmniVision is inferred from their operating business since the chapter does not name the issuer's industry."
+}

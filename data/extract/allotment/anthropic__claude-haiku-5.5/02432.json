@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 18.8,
+  "offer_shares_total": 40000000,
+  "hk_public_offer_subscription_multiple": 9.25,
+  "international_offer_subscription_multiple": 2.64,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 124,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 5680800,
+      "pct_of_offer_shares": 14.2,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Zheshang International Financial Holdings Co., Limited",
+      "shares_allocated": 2659400,
+      "pct_of_offer_shares": 6.65,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Leading Securities Company Limited",
+      "shares_allocated": 2106200,
+      "pct_of_offer_shares": 5.27,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Nanshan Emerging Industry (Hong Kong) Co., Limited",
+      "shares_allocated": 19680000,
+      "pct_of_offer_shares": 49.2,
+      "relationship": "A close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 49.2,
+  "top25_placees_pct_of_offer_shares": 109.93,
+  "notes": "No cornerstone investor section appears in this announcement. The Top 25 figure of 109.93% is as stated in the placee concentration table (assuming no over-allotment exercise) and exceeds 100%, so it may reflect overlapping or double-counted placees; the Top 1 placee is Nanshan Emerging Industry."
+}

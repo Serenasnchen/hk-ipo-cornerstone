@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Glencore International AG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Glencore PLC",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Customer since 2025 purchasing copper cathodes; offtake agreement entered November 2025",
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "Wholly-owned subsidiary of Glencore PLC, one of the world's largest diversified natural resource companies; became our customer in 2025 buying copper cathodes",
+      "source_page": 364
+    },
+    {
+      "name": "Stoneylake Global Alpha Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Cayman exempted company; investment fund managed on a discretionary basis by Stoneylake Asset (Cayman) Limited, aiming to maximize long-term capital growth through active investment",
+      "source_page": 364
+    },
+    {
+      "name": "NR 1 SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "NR 1 SP is a hedge fund and segregated portfolio of North Rock SPC, managed by North Rock Capital Management, a global multi-PM investment platform",
+      "source_page": 364
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of underwriters CLSA Limited (same CITIC Securities group) and Futu Securities; Stock Exchange consent obtained",
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Holds Offer Shares as discretionary fund manager on behalf of underlying clients; a top Chinese fund management company in Hong Kong",
+      "source_page": 365
+    },
+    {
+      "name": "New Asia Ferrell Asset Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Yang Qing",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Licensed Type 4/9 asset manager holding shares as discretionary management account manager on behalf of underlying individual clients",
+      "source_page": 366
+    },
+    {
+      "name": "Bridge Zone Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Bi Xuewen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000 (including brokerage and levies)",
+      "evidence": "HK company focusing on cross-border investment and financing, asset management and consulting; wholly owned by Bi Xuewen",
+      "source_page": 366
+    },
+    {
+      "name": "Zhengxin Group Investment Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Su Ruitong",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "BVI investment holding company specializing in Hong Kong equity investments; wholly owned by Mr. Su Ruitong",
+      "source_page": 366
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Wholly owned by Sunwoda Electronic, a global leading lithium-ion battery enterprise listed in Shenzhen",
+      "source_page": 367
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Glencore AG additionally agreed not to dispose of more than one third of its shares during 30 months after the 6-month lock-up. Zhengxin Group is BVI-incorporated; owner's base not stated. Stoneylake Global classified as hedge fund based on active-investment discretionary fund description (could be long-only). Sunwoda Electronic's relationship to issuer not stated beyond Independent Third Party; it is a value-chain battery maker."
+}

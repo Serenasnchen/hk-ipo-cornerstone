@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Invesco Advisers, Inc.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Invesco Ltd.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "IAI Managed Funds (open-end mutual funds, collective trust funds and pooled vehicles) are stated to be Independent Third Parties.",
+      "investment_amount_text": "HK$782.2 million",
+      "evidence": "IAI, acting as discretionary investment adviser for and on behalf of various discretionary funds (the IAI Managed Funds), has agreed to participate... The IAI Managed Funds are open-end mutual funds, collective trust fund and other pooled investment vehicles.",
+      "source_page": 301
+    },
+    {
+      "name": "General Atlantic Singapore SPV 64 Pte. Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent third parties to the best of the Company's knowledge.",
+      "investment_amount_text": "HK$391.1 million",
+      "evidence": "General Atlantic Singapore Fund Pte. Ltd. is a private equity fund based in Singapore that makes and holds investments in growth companies in Asia.",
+      "source_page": 301
+    },
+    {
+      "name": "Al-Rayyan Holding LLC",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Qatar Investment Authority",
+      "domicile": "middle_east",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$352.0 million",
+      "evidence": "Al-Rayyan Holding LLC is a subsidiary of Qatar Investment Authority, the sovereign wealth fund of the State of Qatar.",
+      "source_page": 301
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Investment advisor for UBS Funds, stated to be independent third parties; UBS Group AG is listed on SIX and NYSE.",
+      "investment_amount_text": "HK$312.9 million",
+      "evidence": "UBS AM Singapore... has entered into a cornerstone investment agreement... as the investment advisor for and on behalf of the following funds (the UBS Funds).",
+      "source_page": 302
+    },
+    {
+      "name": "HongShan Funds",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Neil Nanpeng Shen",
+      "domicile": "other",
+      "related_to_issuer": null,
+      "relationship_note": "Chapter elsewhere lists HSG Growth VII Holdco and HCHP Master Fund among exceptions to the independent third party statement, but also states they are independent third parties; unclear.",
+      "investment_amount_text": "HK$234.7 million",
+      "evidence": "HongShan Capital Growth Fund VII is an investment fund whose primary purpose is to make equity investments in private companies. HCHP Master Fund makes China-related public equity investments in healthcare.",
+      "source_page": 302
+    },
+    {
+      "name": "Novo Holdings A/S",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Novo Nordisk Foundation",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by the Novo Nordisk Foundation; board of the foundation stated to be independent third parties. Novo Holdings is controlling shareholder of Novo Nordisk A/S and Novozymes A/S, which are not stated as issuer relations.",
+      "investment_amount_text": "HK$195.5 million",
+      "evidence": "Novo Holdings A/S is a holding and investment company that is responsible for managing the assets and wealth of the Novo Nordisk Foundation. Wholly owned by the Novo Nordisk Foundation.",
+      "source_page": 303
+    },
+    {
+      "name": "Lake Bleu Funds",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Lake Bleu Prime and Lake Bleu innovation listed as exceptions to the independent third party statement, but also stated to be independent third parties; unclear.",
+      "investment_amount_text": "HK$78.2 million",
+      "evidence": "Lake Bleu Prime is a long-bias public equity fund focusing in Asia/Greater China healthcare. The fund primarily invests in public equities. Managed by Lake Bleu Capital (Hong Kong) Limited.",
+      "source_page": 303
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are the per-investor amounts at the low-end offer price from the placing table. Classification of Lake Bleu Funds as hedge fund is inferred from long-bias public equity description, not stated. Domicile for HongShan Funds and Lake Bleu is inferred from Cayman entities and Hong Kong manager; relatedness of HongShan and Lake Bleu is contradictory in the chapter."
+}

@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Horizon Together Holding Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Horizon Robotics (listed on the Stock Exchange, stock code 9660)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says all Cornerstone Investors are independent third parties; no specific relationship with the issuer is described.",
+      "investment_amount_text": "RMB200 million (or approximately HK$219.0 million)",
+      "evidence": "Wholly-owned by Horizon Robotics, a company listed on the Stock Exchange (stock code 9660) and a leading intelligent driving technology company. Incorporated in the Cayman Islands.",
+      "source_page": 448
+    },
+    {
+      "name": "Huangshan SP",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Beijing Municipal People's Government (via Beijing Financial Holdings Group Limited)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says all Cornerstone Investors are independent third parties; no specific relationship with the issuer is described.",
+      "investment_amount_text": "RMB190 million (or approximately HK$208.0 million)",
+      "evidence": "Zhi Lian Gao Ke is 90.6% owned by Huangshan Municipal Finance Bureau; ultimately controlled by Beijing Financial Holdings, indirectly wholly owned by Beijing SASAC.",
+      "source_page": 448
+    },
+    {
+      "name": "Smart Ventures Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Gao Kewen",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says all Cornerstone Investors are independent third parties; SV is wholly owned and managed by Mr. Gao Kewen, who is described as an independent third party.",
+      "investment_amount_text": "US$5 million (or approximately HK$38.9 million)",
+      "evidence": "SV is wholly owned and managed by Mr. Gao Kewen, its chairman and ultimate beneficial owner, who is an independent third party. SV is primarily engaged in research-driven investments.",
+      "source_page": 448
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Horizon Together's domicile is not stated beyond Cayman Islands incorporation, so 'other' is used; Horizon Robotics' headquarters is not given in the chapter. Smart Ventures is an investment firm wholly owned by an individual; classified as family_office_or_individual, but its business description could also fit private_equity_or_vc. Chapter does not name the issuer."
+}

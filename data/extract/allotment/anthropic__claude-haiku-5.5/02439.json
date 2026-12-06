@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 1.05,
+  "offer_shares_total": 250000000,
+  "hk_public_offer_subscription_multiple": 6.33,
+  "international_offer_subscription_multiple": null,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 158,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Cornerstone Investor",
+      "shares_allocated": 97402000,
+      "pct_of_offer_shares": 38.96,
+      "pct_of_total_issued_shares_after": 9.74,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-09-30",
+      "source_page": 15
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 38.96,
+  "top25_placees_pct_of_offer_shares": 68.33,
+  "notes": "The cornerstone investor is not named in the announcement and is labelled only as the Cornerstone Investor; no total row is stated and the international oversubscription multiple is not given (described only as under-subscribed). Over-allotment option not exercised; 25,000,000 shares reallocated to the Hong Kong public offering."
+}

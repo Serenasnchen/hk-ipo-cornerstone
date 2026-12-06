@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JinkoSolar Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Jinko Holdings Limited (NYSE: JKS); ultimately controlled by Mr. Li Xiande, Mr. Chen Kangping and Mr. Li Xianhua",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing minority Shareholders Jiaxing Jinmu (2.23%, GP is a Jinko subsidiary) and Jinko Technology (0.56%); waiver granted for placing to existing shareholders' close associate",
+      "investment_amount_text": "HK$5.00 million",
+      "evidence": "Investment holding company wholly owned by Jinko Holdings Limited, listed on NYSE (JKS); Jinko-affiliated entities are existing Shareholders of the Company",
+      "source_page": 276
+    },
+    {
+      "name": "Kamshin Oriental (HK) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Jiang Yueqing (90% of Zhejiang Jinshuo Trading Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$55.00 million",
+      "evidence": "Principal business is wholesale distribution of electronic components and trading of bulk chemical commodities; wholly owned by Zhejiang Jinshuo Trading, owned 90% by Jiang Yueqing and 10% by Lu Tao",
+      "source_page": 276
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "JinkoSolar's classification as strategic is inferred from its parent being a solar manufacturer (Jinko); chapter only describes it as investment holding. Kamshin is an operating trading company held by individuals; classified as individual holding vehicle, could alternatively be other_or_unclear. Kamshin domicile inferred from Zhejiang parent; Kamshin itself incorporated in Hong Kong."
+}

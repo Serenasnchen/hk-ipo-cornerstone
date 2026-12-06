@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 95.6,
+  "offer_shares_total": 6900000,
+  "hk_public_offer_subscription_multiple": 5657.2,
+  "international_offer_subscription_multiple": 18.62,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 83,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 230700,
+      "pct_of_offer_shares": 3.34,
+      "relationship": "Connected client and a close associate of an existing Shareholder as a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 4850,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client and a close associate of an existing Shareholder as a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Hongkong Embodied Intelligence Capital Limited",
+      "shares_allocated": 2748000,
+      "pct_of_offer_shares": 39.83,
+      "relationship": "A close associate of an existing Shareholder as a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Guotai Junan Investment (Hong Kong) Limited",
+      "shares_allocated": 800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 39.83,
+  "top25_placees_pct_of_offer_shares": 92.98,
+  "notes": "No cornerstone section appears in the announcement. Luxshare Precision Limited (206,500 shares, customer/supplier) is listed separately and not under a waiver or consent, so it is excluded from waiver_allottees. Percentages are assuming the Over-allotment Option is not exercised."
+}

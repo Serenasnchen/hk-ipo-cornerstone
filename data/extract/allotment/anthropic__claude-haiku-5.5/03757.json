@@ -1,0 +1,395 @@
+{
+  "offer_price_hkd": 436.0,
+  "offer_shares_total": 11876000,
+  "hk_public_offer_subscription_multiple": 8.65,
+  "international_offer_subscription_multiple": 5.97,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Temasek",
+      "shares_allocated": 809350,
+      "pct_of_offer_shares": 6.82,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Sunpeak Asset",
+      "shares_allocated": 719450,
+      "pct_of_offer_shares": 6.06,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "IvyRock",
+      "shares_allocated": 539550,
+      "pct_of_offer_shares": 4.54,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 173550,
+      "pct_of_offer_shares": 1.46,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 6250,
+      "pct_of_offer_shares": 0.05,
+      "pct_of_total_issued_shares_after": 0.003,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "CIG",
+      "shares_allocated": 179850,
+      "pct_of_offer_shares": 1.51,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Winner Global Fund",
+      "shares_allocated": 269750,
+      "pct_of_offer_shares": 2.27,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Wind Sabre",
+      "shares_allocated": 179850,
+      "pct_of_offer_shares": 1.51,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Vestide Lumir",
+      "shares_allocated": 179850,
+      "pct_of_offer_shares": 1.51,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Arrowpoint",
+      "shares_allocated": 134850,
+      "pct_of_offer_shares": 1.14,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Sino Opulence Fund",
+      "shares_allocated": 71900,
+      "pct_of_offer_shares": 0.61,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Roofer Asset Management",
+      "shares_allocated": 55750,
+      "pct_of_offer_shares": 0.47,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Bloom Capital",
+      "shares_allocated": 53950,
+      "pct_of_offer_shares": 0.45,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Mr. Lai Pak Lam",
+      "shares_allocated": 539550,
+      "pct_of_offer_shares": 4.54,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Mr. Xia Shengli",
+      "shares_allocated": 126100,
+      "pct_of_offer_shares": 1.06,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Mr. Zhu Guodong",
+      "shares_allocated": 89900,
+      "pct_of_offer_shares": 0.76,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    },
+    {
+      "name": "Mr. Zheng Xiaofeng",
+      "shares_allocated": 50450,
+      "pct_of_offer_shares": 0.42,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 35.2,
+  "waiver_allottees": [
+    {
+      "name": "Temasek",
+      "shares_allocated": 809350,
+      "pct_of_offer_shares": 6.82,
+      "relationship": "A Cornerstone Investor; existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 173550,
+      "pct_of_offer_shares": 1.46,
+      "relationship": "A Cornerstone Investor and close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 6250,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "A Cornerstone Investor and close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Mr. Xia Shengli",
+      "shares_allocated": 73200,
+      "pct_of_offer_shares": 0.62,
+      "relationship": "A Cornerstone Investor and close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Sunpeak Asset",
+      "shares_allocated": 215800,
+      "pct_of_offer_shares": 1.82,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CIG",
+      "shares_allocated": 179850,
+      "pct_of_offer_shares": 1.51,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Jin Peilin",
+      "shares_allocated": 13050,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Close associate of Winner Global Fund, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Wind Sabre",
+      "shares_allocated": 179850,
+      "pct_of_offer_shares": 1.51,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Arrowpoint",
+      "shares_allocated": 134850,
+      "pct_of_offer_shares": 1.14,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "RIME Capital Limited",
+      "shares_allocated": 49450,
+      "pct_of_offer_shares": 0.42,
+      "relationship": "Close associate of Sino Opulence Fund, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Roofer Asset Management",
+      "shares_allocated": 54800,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Bloom Capital",
+      "shares_allocated": 35950,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Mr. Lai Pak Lam",
+      "shares_allocated": 539550,
+      "pct_of_offer_shares": 4.54,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Mr. Zhu Guodong",
+      "shares_allocated": 179850,
+      "pct_of_offer_shares": 1.51,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 53900,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 27100,
+      "pct_of_offer_shares": 0.23,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 143000,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HuaAn Fund Management Co., Ltd",
+      "shares_allocated": 250,
+      "pct_of_offer_shares": 0.002,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 173550,
+      "pct_of_offer_shares": 1.46,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 173550,
+      "pct_of_offer_shares": 1.46,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 6250,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 6250,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 143000,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 250,
+      "pct_of_offer_shares": 0.002,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Victory Privilege Fund OFC - Winner Global Fund",
+      "shares_allocated": 269750,
+      "pct_of_offer_shares": 2.27,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.63,
+  "top25_placees_pct_of_offer_shares": 86.96,
+  "notes": "Cornerstone lock-up is six months from listing, shown as 2027-03-28; the waiver table lists some investors twice (E Fund Management, E Fund HK) as both cornerstone-linked and placee allocations, and both rows are kept. Jin Peilin and RIME Capital are close associates of cornerstones with no stated existing-shareholder status, so category is other."
+}

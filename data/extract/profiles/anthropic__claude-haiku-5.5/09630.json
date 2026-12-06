@@ -1,0 +1,216 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hefei Jianhui Zhanxin Cornerstone Investment Company Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Hefei SASAC (State-owned Assets Supervision and Administration Commission of Hefei Municipal People's Government)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.72 million (at HK$246.41 mid-point)",
+      "evidence": "Wholly owned by Jianhui Fund, a general partner of which is actually controlled by Hefei SASAC. Chapter states cornerstone investors other than five named ones are independent of the Company.",
+      "source_page": 221
+    },
+    {
+      "name": "Hong Kong Xinyao Investment Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Hefei SASAC (via Hefei Innovation Technology Venture Capital Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$9.75 million (at HK$246.41 mid-point)",
+      "evidence": "Wholly-owned subsidiary of Hefei Innovation VC, which is controlled by Hefei SASAC and engages in venture capital investment in hard technology sectors.",
+      "source_page": 221
+    },
+    {
+      "name": "Nexchip Semiconductor Hong Kong Corporation Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Nexchip Semiconductor Corporation (controlling shareholder Hefei Construction Investment Holding (Group) Co., Ltd., an SOE under Hefei SASAC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Group does not have direct business relationship with Nexchip.",
+      "investment_amount_text": "US$7.80 million (at HK$246.41 mid-point)",
+      "evidence": "Wholly-owned subsidiary of Nexchip, an A-share listed 12-inch wafer foundry service provider for integrated circuits.",
+      "source_page": 221
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$19.50 million (at HK$246.41 mid-point)",
+      "evidence": "Discretionary investment advisor or manager for JPMorgan China A share funds; ultimately wholly owned by JPMorgan Chase & Co., a US Delaware corporation listed on NYSE.",
+      "source_page": 222
+    },
+    {
+      "name": "Victory Giant Technology Holdings (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Chen Tao (70%) and Mr. He Lianqi (30%) via Huizhou Hongda Investment Development Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Victory Giant Technology is a customer of the Company; the Company mainly supplies it with PCB direct imaging equipment.",
+      "investment_amount_text": "US$19.50 million (at HK$246.41 mid-point)",
+      "evidence": "Substantial shareholder of Victory Giant Technology, a leading PCB manufacturer in the PRC. Victory Giant Technology is a customer of the Company during the Track Record Period.",
+      "source_page": 222
+    },
+    {
+      "name": "CPE Chestnut Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Global Opportunities Fund II, L.P. (Cayman; no limited partner holds 30% or more)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$17.55 million (at HK$246.41 mid-point)",
+      "evidence": "Subsidiary of CPE Global Opportunities Fund II, L.P., an exempted limited partnership focusing on high growth companies in healthcare, consumer, technology and industrial sectors across China.",
+      "source_page": 222
+    },
+    {
+      "name": "Lion Global Investors Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Great Eastern Holdings Limited (70%) and Orient Holdings Private Limited (30%), both subsidiaries of Oversea-Chinese Banking Corporation Limited",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$17.55 million (at HK$246.41 mid-point)",
+      "evidence": "Singapore asset management company acting as principal on discretionary basis for LionGlobal funds and segregated accounts for The Great Eastern Life Assurance Company Limited.",
+      "source_page": 223
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Greenwoods OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited (listed on SSE and HKEX)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICCHKS (sponsor side), not stated as related to the Company. Ultimate clients are domestic private funds managed by Shanghai Greenwoods.",
+      "investment_amount_text": "US$11.70 million (at HK$246.41 mid-point)",
+      "evidence": "Holds Offer Shares on a non-discretionary basis to hedge cross-border delta-one OTC swaps with ultimate clients (Greenwoods private funds); wholly owned by China International Capital Corporation Limited.",
+      "source_page": 223
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$11.70 million (at HK$246.41 mid-point)",
+      "evidence": "Cayman Islands exempted company acting as investment manager of Cayman limited partnership investment funds; manages capital for institutions including foundations, endowments and pensions. Fund strategy not stated.",
+      "source_page": 225
+    },
+    {
+      "name": "Huadeng Victorious Way Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.24 million (at HK$246.41 mid-point)",
+      "evidence": "BVI company; its affiliates have a profound background in the semiconductor industry and investment. No shareholder holds 30% or more. Introduced via investor meetings arranged by the Sponsor Overall Coordinator.",
+      "source_page": 225
+    },
+    {
+      "name": "Montage Hong Kong Holdings Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Montage Technology Co., Ltd. (listed on STAR Market and Hong Kong Main Board)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Montage Technology is a business partner of customers of the Company and does not have any direct business relationship with the Company.",
+      "investment_amount_text": "US$9.75 million (at HK$246.41 mid-point)",
+      "evidence": "Wholly owned subsidiary of Montage Technology, a fabless IC design company, serving as its overseas investment arm.",
+      "source_page": 225
+    },
+    {
+      "name": "HK Yonglian Investment Development Co., Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Everrising Holdings Co., Ltd. (no ultimate beneficial owner holds more than 30%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$9.75 million (at HK$246.41 mid-point)",
+      "evidence": "Investment company incorporated in Hong Kong, owned by Everrising Holdings, a diversified industrial manufacturing group covering new energy, new materials, industrial investment and AI.",
+      "source_page": 225
+    },
+    {
+      "name": "Monterey Park Finance Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhen Ding Technology Holding Limited (listed on Taiwan Stock Exchange)",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Zhen Ding is a customer of the Company; the Company mainly supplies it with PCB direct imaging and semiconductor direct-writing lithography equipment. Chapter also lists it among existing Shareholders or close associates.",
+      "investment_amount_text": "US$9.27 million (at HK$246.41 mid-point)",
+      "evidence": "Wholly-owned subsidiary of Zhen Ding, a PCB manufacturer listed in Taiwan. During the Track Record Period Zhen Ding is a customer of the Company.",
+      "source_page": 226
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Bosera Asset Management Co., Limited (49% owned by China Merchants Securities; 55% and 45% shareholdings of China Merchants Fund Management noted)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter lists Bosera International among the existing Shareholders or close associates of existing Shareholders.",
+      "investment_amount_text": "US$6.82 million (at HK$246.41 mid-point)",
+      "evidence": "Holds Type 1, 4 and 9 SFC licences. Participates in the Global Offering as discretionary investment advisor or manager for certain funds.",
+      "source_page": 226
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter lists China Universal (HK) among the existing Shareholders or close associates of existing Shareholders.",
+      "investment_amount_text": "US$6.82 million (at HK$246.41 mid-point)",
+      "evidence": "Wholly owned subsidiary of China Universal Asset Management Co., Ltd.; subscribes as investment manager on discretionary basis for CUAM Flexible Strategy Fund SP and discretionary accounts.",
+      "source_page": 226
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited and Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter states Fullgoal HK and Fullgoal Fund are existing Shareholders or close associates of existing Shareholders.",
+      "investment_amount_text": "US$6.82 million (at HK$246.41 mid-point)",
+      "evidence": "Fullgoal HK is wholly owned by Fullgoal Fund, a QDII-approved fund management company; subscribes on discretionary basis for funds it manages. Shareholders include Guotai Haitong and Shenwan Hongyuan.",
+      "source_page": 227
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (holds 54.53% of GF Fund Management)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.82 million (at HK$246.41 mid-point)",
+      "evidence": "Subscribes as discretionary investment managers of certain funds under their management; each fund is stated to be an independent third party with no ultimate beneficial owner holding 30% or more.",
+      "source_page": 227
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tongfu Microelectronics Co., Ltd. (listed on Shenzhen Stock Exchange)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Tongfu is a customer of the Company; the Company mainly supplies Tongfu and its subsidiaries with direct-writing lithography equipment.",
+      "investment_amount_text": "US$4.87 million (at HK$246.41 mid-point)",
+      "evidence": "Wholly owned subsidiary of Tongfu Microelectronics, an IC packaging and testing service provider. During the Track Record Period, Tongfu is a customer of the Company.",
+      "source_page": 228
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sungrow Power Supply Co., Ltd. (listed on Shenzhen Stock Exchange)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Sungrow Power and its subsidiaries are downstream customers within the Company's industry chain; the Group does not have direct business relationship with Sungrow Power.",
+      "investment_amount_text": "US$4.87 million (at HK$246.41 mid-point)",
+      "evidence": "Wholly owned subsidiary of Sungrow Power Supply, a renewable energy equipment maker listed in Shenzhen; principally engaged in sale of PV inverters and energy storage systems.",
+      "source_page": 228
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription amounts are taken from the mid-point (HK$246.41) table; amounts differ at low and high end. Chapter states that Monterey Park, Bosera International, China Universal (HK), Fullgoal HK and Fullgoal Fund are existing Shareholders or close associates. Investor types for HHLR, Huadeng Victorious and Yonglian Investment are unclear from the chapter. Chapter says CICC FT ultimate clients are domestic private funds managed by Shanghai Greenwoods, and the Greenwoods OTC swap structure is noted. Lock-up is six months from Listing Date."
+}

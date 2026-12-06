@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 1.25,
+  "offer_shares_total": 160000000,
+  "hk_public_offer_subscription_multiple": 195.99,
+  "international_offer_subscription_multiple": 1.5,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 133,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 14.85,
+  "top25_placees_pct_of_offer_shares": 49.87,
+  "notes": "No cornerstone investor section appears in the document. Placee concentration percentages are taken from the 'Allotment as % of total Offer Shares' column; the controlling shareholder lock-up first period ends 2 January 2025 and the second period 2 July 2025."
+}

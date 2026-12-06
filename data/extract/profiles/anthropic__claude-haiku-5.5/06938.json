@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million (HK$38.90 million)",
+      "evidence": "Fund management company incorporated in Singapore and regulated by MAS; manages investment funds for accredited and institutional investors, primarily equity investment funds; discretionary investment manager to Enreal China Master Fund and Forreal China Value Fund.",
+      "source_page": 480
+    },
+    {
+      "name": "Bright Stone Holdings Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Xu Hang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.00 million (HK$31.12 million)",
+      "evidence": "Wholly owned by Win Bright Worldwide Limited, ultimately owned by Xu Hang, an Independent Third party. Principally engaged in equity investments in AI, semiconductor and biotechnology sectors.",
+      "source_page": 480
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million (HK$116.71 million)",
+      "evidence": "Wholly-owned subsidiary of China Asset Management Co., Ltd., owned as to 62.2% by CITIC Securities Company Limited. Holds Offer Shares on behalf of funds managed on a discretionary basis.",
+      "source_page": 481
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited and Dacheng Fund Management Company Limited (Dacheng HKIPO Selected Mixed Securities Investment Fund (QDII))",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million in total (US$12.00 million Da Cheng International; US$3.00 million Dacheng Fund) (HK$116.71 million)",
+      "evidence": "Da Cheng International is a wholly-owned subsidiary of Dacheng Fund Management Company Limited. Dacheng Fund shares are held for a QDII fund with all underlying investors Independent Third Parties.",
+      "source_page": 481
+    },
+    {
+      "name": "Erik Selin Fastigheter Aktiebolag",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Erik Selin",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Substantial shareholder (32.65%) of Ribocure AB, a subsidiary of the Company; therefore a core connected person of the Company.",
+      "investment_amount_text": "US$10.00 million (HK$77.81 million)",
+      "evidence": "Erik Selin is the ultimate beneficial owner as well as sole shareholder of Erik Selin Fastigheter AB, a private limited company in Sweden primarily engaged in property ownership and holding listed stakes.",
+      "source_page": 482
+    },
+    {
+      "name": "Himension Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Cao Ting and Chen Jie (collectively own the manager Himension Capital (Singapore) Pte. Ltd.)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million (HK$77.81 million)",
+      "evidence": "Exempted company in the Cayman Islands pursuing a global, multi-asset class strategy; managed on a discretionary basis by Himension Capital (Singapore). All investors are said to be Independent Third Parties.",
+      "source_page": 483
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.00 million (HK$31.12 million)",
+      "evidence": "Licensed by SFC for Type 9 asset management; discretionary investment manager of commingled funds and separate accounts that invest primarily in listed securities with a fundamentals-driven approach.",
+      "source_page": 483
+    },
+    {
+      "name": "Mingxin Growth Ventures LS2 Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "WEN Baoma",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million (HK$77.81 million)",
+      "evidence": "Incorporated in British Virgin Islands; business scope mainly equity investment in biotechnology industry. 99.9% owned by Regal Gardens Fort Limited, wholly owned by WEN Baoma, an Independent Third Party.",
+      "source_page": 483
+    },
+    {
+      "name": "Springs Capital (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million (HK$77.81 million)",
+      "evidence": "Hong Kong company primarily engaged in asset management, licensed for Type 1, 4 and 9 activities; acts as investment manager on behalf of three Springs Funds; founder is Mr. Zhao Jun.",
+      "source_page": 484
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12.00 million (HK$93.37 million)",
+      "evidence": "Company incorporated in China and wholly-owned subsidiary of Taikang Insurance Group Inc.; provides personal security, investment and wealth management products; no shareholder holds 30% or more of the group.",
+      "source_page": 484
+    },
+    {
+      "name": "Tenbagger Nengxin, Tenbagger Ziran and Huatai Capital Investment Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million (HK$38.90 million)",
+      "evidence": "HTCI is an indirectly wholly-owned subsidiary of Huatai Securities, holds Offer Shares as counterparty to back-to-back TRS for Ultimate Clients; orders placed by Tenbagger Nengxin and Tenbagger Ziran as investment managers.",
+      "source_page": 484
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Tenbagger Nengxin, Tenbagger Ziran and HTCI are combined in one entry as the chapter presents them together; the Ultimate Clients are private investment schemes managed by Tenbagger Capital, and the classification as broker_or_bank_affiliate follows the Huatai TRS structure. HTCI's domicile is not stated; mainland_china is inferred from its parent. Da Cheng International and Dacheng Fund are combined in one entry; Dacheng Fund's ultimate controller is not stated as a single party (Zhongtai Trust chain leads to Beijing Municipality government), so ultimate_parent is null. Himension and Springs investor types are inferred from strategy descriptions. Arc Avenue and Springs Capital ultimate parents are not stated."
+}

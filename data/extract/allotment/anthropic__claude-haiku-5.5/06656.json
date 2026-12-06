@@ -1,0 +1,350 @@
+{
+  "offer_price_hkd": 324.2,
+  "offer_shares_total": 13573900,
+  "hk_public_offer_subscription_multiple": 1102.05,
+  "international_offer_subscription_multiple": 31.2,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 428,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Aranda Investments Pte. Ltd",
+      "shares_allocated": 797200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Lujiazui (Group) Co., Ltd.",
+      "shares_allocated": 697900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 5
+    },
+    {
+      "name": "Goldman Sachs Asset Management (Hong Kong) Limited",
+      "shares_allocated": 507300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 338200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "Hillhouse Investment Management, Ltd.",
+      "shares_allocated": 169100,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 507300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "AXA Investment Managers UK Limited",
+      "shares_allocated": 362300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "CPE Energy Investment Limited",
+      "shares_allocated": 362300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "Lazurite Hime L.P.",
+      "shares_allocated": 362300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "Charoen Pokphand Robot Limited",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "CPIC Investment Management (H.K.) Company Limited",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 72500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 169000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 7
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 7
+    },
+    {
+      "name": "Huadeng Technology Space Ventures Ltd",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 7
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 7
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 7
+    },
+    {
+      "name": "Scene Cloud Global Limited",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 7
+    },
+    {
+      "name": "Tropical Terrain Limited",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 8
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 241500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-15",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited (Eastern Bell Capital Investment)",
+      "shares_allocated": 36000,
+      "pct_of_offer_shares": null,
+      "relationship": "Close associate of Jiaxing Dingyun",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Mr. Pan Jian (潘健)",
+      "shares_allocated": 24000,
+      "pct_of_offer_shares": null,
+      "relationship": "Close associate of Andaman International",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Temasek Group",
+      "shares_allocated": 289800,
+      "pct_of_offer_shares": null,
+      "relationship": "Close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Goldman Sachs Asset Management (Singapore) Pte. Ltd.",
+      "shares_allocated": 96400,
+      "pct_of_offer_shares": null,
+      "relationship": "Close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "HHLRA",
+      "shares_allocated": 168400,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "UBS Global AM (SG)",
+      "shares_allocated": 96400,
+      "pct_of_offer_shares": null,
+      "relationship": "Close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "AXA IM",
+      "shares_allocated": 48000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CPE GROWTH FUND #1; Guotai Junan Investments (Hong Kong) Limited - Yuanfeng Asset Management L.L.P.",
+      "shares_allocated": 96500,
+      "pct_of_offer_shares": null,
+      "relationship": "Close associates of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Lazurite Hime L.P.",
+      "shares_allocated": 11750,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CPIC IMHK",
+      "shares_allocated": 11750,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (CSI)",
+      "shares_allocated": 68300,
+      "pct_of_offer_shares": null,
+      "relationship": "Member of same group as CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Galaxy International Investment Company Limited (CGII)",
+      "shares_allocated": 87200,
+      "pct_of_offer_shares": null,
+      "relationship": "Member of same group as China Galaxy International Securities (Hong Kong) Co., Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "AXA IM",
+      "shares_allocated": 362300,
+      "pct_of_offer_shares": null,
+      "relationship": "Member of same group as BNP Paribas Securities (Asia) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited (CITIC Asset Management)",
+      "shares_allocated": 10400,
+      "pct_of_offer_shares": null,
+      "relationship": "Member of same group as CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited (CITIC AM HK)",
+      "shares_allocated": 1800,
+      "pct_of_offer_shares": null,
+      "relationship": "Member of same group as CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited (China AMC HK)",
+      "shares_allocated": 24000,
+      "pct_of_offer_shares": null,
+      "relationship": "Member of same group as CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 8.01,
+  "top25_placees_pct_of_offer_shares": 65.97,
+  "notes": "Clawback shows N/A and HK final shares equal initial shares, so treated as no reallocation. Cornerstone total row gives 4.84% and 2.74% of H shares and share capital, not of offer shares, so pct_of_offer_shares is null; listed cornerstone allocations sum to about 6,519,000 versus the stated total of 6,760,400."
+}

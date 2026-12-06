@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "J.P. Morgan Investment Management Inc.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholders",
+      "investment_amount_text": "US$66 million",
+      "evidence": "Investment advisor or investment manager for and on behalf of JPMorgan emerging markets funds; registered with the SEC as an investment advisor",
+      "source_page": 263
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of UBS Securities Hong Kong Limited and UBS AG Hong Kong Branch (same group)",
+      "investment_amount_text": "US$66 million",
+      "evidence": "Investment manager for and on behalf of UBS (Lux) Equity Fund — Greater China and other funds",
+      "source_page": 264
+    },
+    {
+      "name": "New Alternative Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Yu Feng (Yunfeng Capital)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$45 million",
+      "evidence": "Wholly-owned by Yunfeng Capital Limited; Yunfeng Capital majority-owned and controlled by Mr. Yu Feng, co-founder and chairman",
+      "source_page": 264
+    },
+    {
+      "name": "New Golden Future Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Yu Feng (Yunfeng Capital)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$21 million",
+      "evidence": "Wholly owned by Yunfeng Capital, majority-owned and controlled by Mr. Yu Feng",
+      "source_page": 264
+    },
+    {
+      "name": "Alisoft China Holding Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Alibaba Group Holding Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$55 million",
+      "evidence": "Holding company of certain PRC subsidiaries of Alibaba Group primarily involved in the operation of cloud computing business",
+      "source_page": 265
+    },
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$42 million",
+      "evidence": "Cayman master fund managed by Aspex Management (HK) Limited, SFC type 9 licensed; Mr. Li Ho Kei ultimate beneficial owner",
+      "source_page": 265
+    },
+    {
+      "name": "Janchor Partners Pan-Asian Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$42 million",
+      "evidence": "Cayman master fund managed by Janchor Partners, SFC-licensed long-term industrialist investor",
+      "source_page": 265
+    },
+    {
+      "name": "abrdn Asia Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Aberdeen Group plc",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholders",
+      "investment_amount_text": "US$19 million",
+      "evidence": "Investment manager on a discretionary basis for abrdn SICAV I and abrdn OEIC I funds",
+      "source_page": 266
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholders",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Part of Barings Group, global asset management firm; invests as investment manager for Barings Hong Kong China Fund",
+      "source_page": 266
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "One of the largest investment banks in Korea providing brokerage, wealth management, investment banking and principal investments",
+      "source_page": 266
+    },
+    {
+      "name": "AGIC Partners Holding (Cayman) II Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Hongping Cai",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Subsidiary of AGIC Fund II L.P.; provides capital and strategic support for leading companies in advanced industrial and healthcare technology",
+      "source_page": 267
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Yunmin Chai",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Investment objective is to preserve capital and seek risk adjusted absolute returns",
+      "source_page": 267
+    },
+    {
+      "name": "Huaqin Telecom Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huaqin Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Overseas holding platform of Huaqin Technology, a globally leading intelligent product company",
+      "source_page": 267
+    },
+    {
+      "name": "Huadeng Summit Fortitude Ventures Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8 million",
+      "evidence": "BVI company; it and its affiliates have a profound background in the semiconductor industry and investment",
+      "source_page": 268
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8 million",
+      "evidence": "Invests on behalf of 5 wealth management products managed on a discretionary basis; held via GF Securities AM as QDII",
+      "source_page": 268
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of existing Shareholders",
+      "investment_amount_text": "US$8 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group Inc., investing on a proprietary basis",
+      "source_page": 268
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Masahiko Yamaguchi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Managed by MY.Alpha, a hedge fund manager with SFC Type 4 and Type 9 licenses",
+      "source_page": 269
+    },
+    {
+      "name": "Qube Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Sub-managed by Qube Research & Technologies; global investment manager deploying diverse strategies combining data, research, technology and trading",
+      "source_page": 269
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Yunfeng Capital invests via two vehicles (New Alternative, New Golden Future), listed separately. Huadeng Technology's business is vague (semiconductor industry and investment), classified as other_or_unclear. PSBC Wealth is a bank wealth-management subsidiary investing client products; classified as long-only asset manager. Janchor classified as hedge fund based on master fund structure; chapter describes it as a long-term investor. Barings' parent MassMutual is an insurer but Barings acts as asset manager. UBS AM is a connected client of UBS underwriting entities. Domiciles of Yunfeng vehicles and AGIC not clearly stated."
+}

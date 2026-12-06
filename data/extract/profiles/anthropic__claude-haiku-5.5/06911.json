@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Lancang Green Resource Investment Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government of Lancang County (via Lancang County State-owned Assets Supervision and Administration Commission)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; acquainted through introduction by the local government.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Lancang Green Resource was incorporated in Lancang County, Yunnan Province, the PRC, which is a local state-owned capital equity investment platform, wholly owned by Lancang County Investment Holding Group.",
+      "source_page": 293
+    },
+    {
+      "name": "HARVEST INTERNATIONAL PREMIUM VALUE (SECONDARY MARKET) FUND SPC acting on behalf of and for the account of HARVEST PROSPERITY II SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Kan Jun (ultimate beneficial owner); fund manager HGCI, a subsidiary-linked asset manager of Harvest Fund Management Company Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; acquainted through introduction by the syndicate members.",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Harvest is a fund launched in November 2023 with HGCI as its fund manager; HGCI is principally engaged in asset management and investment advisory business.",
+      "source_page": 294
+    },
+    {
+      "name": "China Ocean View Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wang Chen (50%) and Zhang Liang (50%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; acquainted through introduction by China Securities (International) Corporate Finance Company Limited.",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "China Ocean View was incorporated in Hong Kong... owned by Wang Chen and Zhang Liang as to 50% and 50%, respectively; Wang Chen is an individual investor.",
+      "source_page": 294
+    },
+    {
+      "name": "Mr. Wang Chunyu (王春宇)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; acquainted through introduction by the syndicate members.",
+      "investment_amount_text": "HK$20.0 million",
+      "evidence": "Mr. Wang Chunyu, an individual investor, has experience in equity investments.",
+      "source_page": 295
+    },
+    {
+      "name": "ROSY DAY INVESTMENTS LIMITED (興日投資有限公司)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Zhang Xiao (50%) and Wang Bing Xiao (50%)",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Affiliate of a supplier of package materials to the Company; the supplier's controlling shareholder is Wang Bing Xiao, a co-owner of Rosy Day.",
+      "investment_amount_text": "HK$10.0 million",
+      "evidence": "Rosy Day was incorporated in Samoa as an international company, being primarily engaged in the investment. Rosy Day is owned by Zhang Xiao and Wang Bing Xiao as to 50% and 50%.",
+      "source_page": 295
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Harvest's classification as asset_manager_long_only is inferred from its manager HGCI; the chapter does not state the fund's strategy, so this is uncertain. Harvest's domicile is recorded as other (Cayman Islands SPC). Mr. Wang Chunyu's domicile is not stated. China Ocean View's investor type is inferred from its ownership by two individuals as a holding vehicle."
+}

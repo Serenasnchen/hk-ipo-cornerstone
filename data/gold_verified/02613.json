@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 31.8,
+  "offer_shares_total": 10000000,
+  "hk_public_offer_subscription_multiple": 55.33,
+  "international_offer_subscription_multiple": 0.95,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 118,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Oriental SP",
+      "shares_allocated": 2443000,
+      "pct_of_offer_shares": 24.43,
+      "pct_of_total_issued_shares_after": 6.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-08",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 24.43,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 24.43,
+  "top25_placees_pct_of_offer_shares": 80.96,
+  "notes": "International Offering undersubscribed (0.95 times); 894,200 Offer Shares reallocated to the Hong Kong Public Offering. No waiver/consent allottee section. Cornerstone % of total share capital assumes Pre-IPO Share Option Scheme options not exercised; no Over-allotment Option."
+}

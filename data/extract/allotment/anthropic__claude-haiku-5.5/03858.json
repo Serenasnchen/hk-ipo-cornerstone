@@ -1,0 +1,179 @@
+{
+  "offer_price_hkd": 10.92,
+  "offer_shares_total": 109808800,
+  "hk_public_offer_subscription_multiple": 2041.62,
+  "international_offer_subscription_multiple": 21.11,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 149,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "CHINA CINDA (HK) ASSET MANAGEMENT CO., LIMITED",
+      "shares_allocated": 27472400,
+      "pct_of_offer_shares": 25.02,
+      "pct_of_total_issued_shares_after": 6.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-27",
+      "source_page": 5
+    },
+    {
+      "name": "LUYIN TRADING PTE. LTD.",
+      "shares_allocated": 9157200,
+      "pct_of_offer_shares": 8.34,
+      "pct_of_total_issued_shares_after": 2.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-27",
+      "source_page": 5
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "shares_allocated": 6182000,
+      "pct_of_offer_shares": 5.63,
+      "pct_of_total_issued_shares_after": 1.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-27",
+      "source_page": 5
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 4600400,
+      "pct_of_offer_shares": 4.19,
+      "pct_of_total_issued_shares_after": 1.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-27",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 2150000,
+      "pct_of_offer_shares": 1.96,
+      "pct_of_total_issued_shares_after": 0.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-27",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 2428400,
+      "pct_of_offer_shares": 2.21,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-27",
+      "source_page": 5
+    },
+    {
+      "name": "Zhengxin Group Investment Limited",
+      "shares_allocated": 2914000,
+      "pct_of_offer_shares": 2.65,
+      "pct_of_total_issued_shares_after": 0.66,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-27",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 50.0,
+  "waiver_allottees": [
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "shares_allocated": 790400,
+      "pct_of_offer_shares": 0.72,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 6397600,
+      "pct_of_offer_shares": 5.83,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 800,
+      "pct_of_offer_shares": 0.00073,
+      "relationship": "Close associate of GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 735600,
+      "pct_of_offer_shares": 0.67,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 2011600,
+      "pct_of_offer_shares": 1.83,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Zhengxin Group Investment Limited",
+      "shares_allocated": 2725600,
+      "pct_of_offer_shares": 2.48,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CICC Financial Trading Limited (CICC FT)",
+      "shares_allocated": 749600,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (CSI)",
+      "shares_allocated": 1326800,
+      "pct_of_offer_shares": 1.21,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited (HSBC AM)",
+      "shares_allocated": 215600,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd (Bosera AM)",
+      "shares_allocated": 143600,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited (China AMHK)",
+      "shares_allocated": 143600,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 25.02,
+  "top25_placees_pct_of_offer_shares": 93.48,
+  "notes": "All cornerstone lock-ups end February 27, 2026 per page 10; the Chapter 4.15 size-based exemption and connected-client placements are disclosed separately. The waiver allottee list pairs cornerstone-related allottees with the other category since the document does not give a specific category."
+}

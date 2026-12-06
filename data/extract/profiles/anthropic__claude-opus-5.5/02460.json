@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$110 million",
+      "evidence": "Delegate of the investment manager for UBS equity funds; UBS Asset Management is a global large-scale and diversified asset manager with USD1.7 trillion AUM.",
+      "source_page": 399
+    },
+    {
+      "name": "China Travel Service (Holdings) Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "China Tourism Group Corporation Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$70 million",
+      "evidence": "Wholly owned by China Tourism Group, a state-owned enterprise with travel agencies, scenic areas, hotels, duty-free retail, tourism transportation.",
+      "source_page": 400
+    },
+    {
+      "name": "Wildlife Willow Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Capital Opportunities Master Fund",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Controlled subsidiary of Boyu fund; Boyu provides growth and transformational capital for leading businesses and entrepreneurs.",
+      "source_page": 400
+    },
+    {
+      "name": "China Post Life Insurance Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Post Group Co., Ltd. (Ministry of Finance of the State Council)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "A life insurance company controlled by China Post Group Co., Ltd.; investment through QDII programs in the PRC.",
+      "source_page": 400
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Investment manager of separately managed accounts within its Emerging Markets Equity strategy; global investment management firm.",
+      "source_page": 401
+    },
+    {
+      "name": "PT Indadi Juver",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Indra Boedijono (40% shareholder)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Privately held enterprise in Jakarta; Mr. Indra Boedijono, commissioner of Kapal Api Group, is a 40% shareholder.",
+      "source_page": 401
+    },
+    {
+      "name": "Athos Capital Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Matthew Love Moskey and Mr. Friedrich Bela Schulte-Hillen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Investment manager of Athos Asia Event Driven Master Fund and others for global institutional investors.",
+      "source_page": 401
+    },
+    {
+      "name": "Ghisallo Master Fund LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Cayman limited partnership with an event driven strategy focused on capital markets liquidity; manager Ghisallo Capital Management LLC, US RIA.",
+      "source_page": 401
+    },
+    {
+      "name": "Pamalican Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Managed by Pamalican Asset Management Limited (SFC licensed), pursuing a variety of investment strategies for a global institutional investor base.",
+      "source_page": 401
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Domiciles of Athos, Pamalican and Ghisallo not explicitly stated beyond Cayman fund/SFC licence/US adviser; inferred from manager. UBS AM Singapore mandates include hedge-style funds (Nineteen77, O'Connor long/short) alongside long-only funds. Oaktree classified as asset manager given listed equities SMA strategy. CTS is SOE tourism group; strategic classification inferred from industry, independence stated generally."
+}

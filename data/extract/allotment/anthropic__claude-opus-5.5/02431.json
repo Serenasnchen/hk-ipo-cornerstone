@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 17.0,
+  "offer_shares_total": 39190000,
+  "hk_public_offer_subscription_multiple": 14.04,
+  "international_offer_subscription_multiple": 1.09,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 115,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "KCH International Investment Limited",
+      "shares_allocated": 31092800,
+      "pct_of_offer_shares": 79.34,
+      "pct_of_total_issued_shares_after": 7.79,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-06-27",
+      "source_page": 5
+    },
+    {
+      "name": "Horizon Together Holding Ltd.",
+      "shares_allocated": 685800,
+      "pct_of_offer_shares": 1.75,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-27",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 81.09,
+  "waiver_allottees": [
+    {
+      "name": "KCH International Investment Limited",
+      "shares_allocated": 31092800,
+      "pct_of_offer_shares": 79.34,
+      "relationship": "Close associate of Kangchengheng, a Pre-IPO Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 79.34,
+  "top25_placees_pct_of_offer_shares": 91.94,
+  "notes": "Placee concentration table treats KCH International Investment Limited and Kangchengheng as one shareholder for shareholding figures; the public float section mentions an Offer Size Adjustment Option although the summary states Offer Price Adjustment was not exercised."
+}

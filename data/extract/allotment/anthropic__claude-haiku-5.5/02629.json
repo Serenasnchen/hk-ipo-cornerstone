@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 23.3,
+  "offer_shares_total": 46620000,
+  "hk_public_offer_subscription_multiple": 25.51,
+  "international_offer_subscription_multiple": 0.98,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 116,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Beijing Xunrui Enterprise Management Partnership (Limited Partnership)",
+      "shares_allocated": 16649200,
+      "pct_of_offer_shares": 35.71,
+      "pct_of_total_issued_shares_after": 6.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-23",
+      "source_page": 5
+    },
+    {
+      "name": "Evergreen Gate Limited",
+      "shares_allocated": 2637200,
+      "pct_of_offer_shares": 5.66,
+      "pct_of_total_issued_shares_after": 0.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-23",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 41.37,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 35.71,
+  "top25_placees_pct_of_offer_shares": 87.32,
+  "notes": "The Hong Kong public offering section shows Claw-back triggered as No, but the reallocation section states the reallocation procedure was applied, moving Offer Shares from 4,662,000 to 5,873,700; reallocation is recorded as true. No waiver allottee section is stated in the document."
+}

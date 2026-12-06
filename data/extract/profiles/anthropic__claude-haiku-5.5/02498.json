@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Shenzhen Nanshan Strategic Emerging Industries Investment Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Shenzhen Nanshan District State-owned Assets Supervision and Administration Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted through its business relationship; chapter states it is an Independent Third Party and not a connected person, not financed by the Company or its connected parties.",
+      "investment_amount_text": "US$100 million (approximately HK$781.1 million)",
+      "evidence": "Nanshan SEI Investment is wholly owned by Shenzhen Nanshan District State-owned Assets Supervision and Administration Bureau. It is a strategic investment platform in Nanshan District, Shenzhen.",
+      "source_page": 268
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription is made by the investor or its QDII; the chapter does not name the QDII. Investor name appears as 'Nanshan SEI Investment' in the table and is given in full on page 268. Chapter describes the investor as an independent third party while also noting a business relationship with the Company."
+}

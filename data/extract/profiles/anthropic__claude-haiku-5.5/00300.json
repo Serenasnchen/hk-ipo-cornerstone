@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "COSCO SHIPPING Holdings (Hong Kong) Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "COSCO SHIPPING Holdings Co., Ltd. / State-owned Assets Supervision and Administration Commission of the State Council",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$281.20 million",
+      "evidence": "Wholly-owned subsidiary of COSCO SHIPPING Holdings Co., Ltd, which is ultimately controlled by the State-owned Assets Supervision and Administration Commission of the State Council. Container shipping and logistics platform.",
+      "source_page": 382
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of an existing minority Shareholder (per chapter p.376).",
+      "investment_amount_text": "US$100.00 million",
+      "evidence": "Delegate of the investment manager for UBS (LUX) and UBS (HK) China and Greater China equity funds. UBS Asset Management is an investment management company, wholly ultimately owned by UBS Group AG.",
+      "source_page": 382
+    },
+    {
+      "name": "China Structural Reform Fund II Corporation Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the State Council (SASAC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$96.19 million",
+      "evidence": "Indirectly and ultimately controlled by SASAC; China Chengtong Holdings Group holds about 35.29% equity. Engaged in equity and private equity fund investment with registered capital RMB62.7 billion.",
+      "source_page": 383
+    },
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Midea Group and BYD have a business cooperation relationship: Midea supplies air conditioners and KUKA robot products to BYD; BYD supplies IGBT products to Midea.",
+      "investment_amount_text": "US$99.00 million",
+      "evidence": "Shares wholly owned by BYD (H.K.) Co., Limited, a wholly-owned subsidiary of BYD Company Limited, based in Shenzhen and principally engaged in automotive business and new energy vehicles.",
+      "source_page": 383
+    },
+    {
+      "name": "Splendor Achieve Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yang Shaopeng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$100.04 million",
+      "evidence": "Indirectly wholly-owned by Mr. Yang Shaopeng, controlling shareholder and honorary life chairman of SITC International Holdings, a Hong Kong listed shipping and integrated logistics business.",
+      "source_page": 383
+    },
+    {
+      "name": "Supercluster Universe Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Capital Opportunities Master Fund",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$100.00 million",
+      "evidence": "Controlled subsidiary of Boyu Capital Opportunities Master Fund, an investment fund managed by Boyu Capital Management (Singapore). Boyu provides growth and transformational capital.",
+      "source_page": 384
+    },
+    {
+      "name": "HCEP Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Exempted company incorporated in the Cayman Islands; investment fund whose primary purpose is to make China-related equity investments. Investment manager HCEP Management Limited.",
+      "source_page": 384
+    },
+    {
+      "name": "Foresight Funds (Global Superior Choice Series Fund 1 SP and Vision Fund 1 SP)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of an existing minority Shareholder (per chapter p.376).",
+      "investment_amount_text": "US$50.02 million",
+      "evidence": "Sub funds of Foresight Global Superior Choice SPC, Cayman Islands. Managed by Foresight Fund (Hong Kong) Limited; investment advisor Foresight Fund Management Company is Shanghai-based asset manager.",
+      "source_page": 384
+    },
+    {
+      "name": "CPE Investment XVI Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "BVI company wholly owned by CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership whose general partner is CPE GOF GP Limited. No ultimate beneficial owner holds more than 30%.",
+      "source_page": 384
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of an existing minority Shareholder (per chapter p.376).",
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Professional life insurance company, a subsidiary of Dajia Insurance Group ultimately controlled by China Insurance Security Fund Company Limited. Headquartered in Beijing.",
+      "source_page": 385
+    },
+    {
+      "name": "Metazone (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "TCL Industries Holdings Co., Ltd. (ultimate beneficial owner Mr. Li Dongsheng)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Wholly owned subsidiary of TCL Industries Holdings Co., Ltd, one of the major home appliance and consumer electronics conglomerates with a global presence.",
+      "source_page": 385
+    },
+    {
+      "name": "Enreal Asset Management Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of an existing minority Shareholder (per chapter p.376).",
+      "investment_amount_text": "US$35.00 million",
+      "evidence": "Licensed Hong Kong corporation for Type 9 regulated activities; investment manager to Enreal China Master Fund and Forreal China Value Fund investing in China technology-driven opportunities.",
+      "source_page": 385
+    },
+    {
+      "name": "Vanguard Focus Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Senior executive of IDG Capital (not named)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "BVI business company, investment holding company of IDG Capital, wholly owned by a senior executive of IDG Capital. IDG Capital is a pioneer in introducing foreign venture capital into China.",
+      "source_page": 385
+    },
+    {
+      "name": "PSBC Wealth Management",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited (via Postal Savings Bank of China Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$28.50 million",
+      "evidence": "Established December 18, 2019; Postal Savings Bank of China holds 100% and is ultimately controlled by China Post Group Corporation Limited. Business includes wealth management products.",
+      "source_page": 386
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of an existing minority Shareholder (per chapter p.376).",
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Member of Jump Trading Group, one of the largest global financial trading groups, headquartered in Chicago. Capital markets investment team based in Hong Kong makes strategic investments.",
+      "source_page": 386
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$38.00 million",
+      "evidence": "Fund established in the Cayman Islands, managed by MY.Alpha Management HK Advisors Limited. Catalyst-driven fundamental value approach aiming for returns relatively independent of the overall market.",
+      "source_page": 386
+    },
+    {
+      "name": "Athos Capital Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Matthew Love Moskey and Mr. Friedrich Bela Schulte-Hillen",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Investment manager of Athos Asia Event Driven Master Fund, New Holland Tactical Alpha Fund LP and BlueHarbour MAP I LP; pursues a variety of investment strategies for global institutional clients.",
+      "source_page": 387
+    },
+    {
+      "name": "Pamalican Fund Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Exempted company incorporated in the Cayman Islands; investment manager Pamalican Asset Management Limited, licensed by the SFC for asset management, pursues a variety of investment strategies for institutional investors.",
+      "source_page": 387
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription amounts taken from the low-end (HK$52.00) table; actual amounts vary with Offer Price except fixed-USD tranches noted by the chapter. Splendor Achieve amount is price-dependent. COSCO classification is ambiguous: chapter gives SASAC control but no strategic business link to the issuer. Several investor types (HCEP, Foresight Funds, Enreal AM, Pamalican) are not stated by the chapter and are classified as other_or_unclear. Related-party status for investors not listed on p.376 is inferred from the general independence statement. Golden Link and UBS AM Singapore domicile reflects investing entity; ultimate parents are in mainland China and Switzerland respectively."
+}

@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 43.0,
+  "offer_shares_total": 22909800,
+  "hk_public_offer_subscription_multiple": 0.58,
+  "international_offer_subscription_multiple": 1.28,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 121,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Shenzhen Nanshan Strategic Emerging Industries Investment Co., Ltd.",
+      "shares_allocated": 18166000,
+      "pct_of_offer_shares": 79.29,
+      "pct_of_total_issued_shares_after": 4.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-07-04",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 79.29,
+  "waiver_allottees": [
+    {
+      "name": "Zhuji Kangchengheng Juchuang Equity Investment Partnership (Limited Partnership)",
+      "shares_allocated": 6066700,
+      "pct_of_offer_shares": 26.48,
+      "relationship": "Close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 79.29,
+  "top25_placees_pct_of_offer_shares": 106.61,
+  "notes": "Public offer had 952,000 shares reallocated to the International Offer (claw-forward) with claw-back not triggered, so the reallocation flag is false. The placee concentration table reports Top 25 at 106.61% of offer shares, which exceeds 100% as stated in the document."
+}

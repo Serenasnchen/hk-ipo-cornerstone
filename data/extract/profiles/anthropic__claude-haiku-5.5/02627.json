@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huatai Capital Investment Limited (HTCI), together with Jiaxing Xinyang as ultimate client arrangement",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI is an indirectly wholly-owned subsidiary of Huatai Securities Co., Ltd. It acts as counterparty to a back-to-back TRS for the Ultimate Client (Xinyang), Xinyang Tianyi Private Securities Investment Fund, managed by Jiaxing Xinyang Private Equity Asset Management Co., Ltd. The chapter states the Ultimate Client and HTCI are Independent Third Parties of the Company.",
+      "investment_amount_text": "US$13.0 million (approximately HK$102.0 million)",
+      "evidence": "HTCI will act as the single counterparty of a back-to-back total return swap transaction... HTCI is an indirectly wholly-owned subsidiary of Huatai Securities Co., Ltd., the shares of which are listed on the Shanghai Stock Exchange",
+      "source_page": 436
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Only one cornerstone investor. The subscribing entity is HTCI, a Huatai Securities subsidiary, acting as hedging counterparty for a TRS with Ultimate Client (Xinyang), a private securities investment fund managed by Jiaxing Xinyang on a discretionary basis. Classified as broker_or_bank_affiliate per the broker-managed vehicle rule; the ultimate client is not a sovereign or state client, so no reclassification applied. HTCI's own domicile is not explicitly stated; mainland_china is inferred from its Huatai Securities parent. Ultimate Client Xinyang Tianyi is ultimately controlled by Chen Xian per the chapter. Lock-up is six months from the Listing Date and applies to HTCI as subscriber."
+}

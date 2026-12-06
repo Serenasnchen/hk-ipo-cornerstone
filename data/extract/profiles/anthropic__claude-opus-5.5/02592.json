@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Wealth Strategy Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Kung Hung Ka",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by an existing Shareholder; stated to be an Independent Third Party",
+      "investment_amount_text": "US$20 million",
+      "evidence": "investment holding company incorporated in Hong Kong on 15 October 2014, which is indirectly wholly owned by Mr. Kung Hung Ka... a highly reputable angel investor and entrepreneur",
+      "source_page": 473
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by an Underwriter; stated to be an Independent Third Party",
+      "investment_amount_text": "US$2.80 million",
+      "evidence": "investment institution established in Hong Kong in 2020... principally engaged in investment activities in capital markets... wholly owned by Mr. Liu Haoran",
+      "source_page": 474
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Reynold Lemkins amount printed as 'US2.80 million' in the table (typo for US$2.80 million). Reynold Lemkins is an investment institution wholly owned by an individual; classified as individual holding vehicle, could alternatively be other_or_unclear."
+}

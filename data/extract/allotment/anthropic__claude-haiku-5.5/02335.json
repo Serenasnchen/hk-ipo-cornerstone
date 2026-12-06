@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 18.2,
+  "offer_shares_total": 58054400,
+  "hk_public_offer_subscription_multiple": 1181.46,
+  "international_offer_subscription_multiple": 2.52,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 73,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Qiyuan Hong Kong",
+      "shares_allocated": 18756200,
+      "pct_of_offer_shares": 32.31,
+      "pct_of_total_issued_shares_after": 5.65,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-23",
+      "source_page": 5
+    },
+    {
+      "name": "Everest Medicine",
+      "shares_allocated": 5494400,
+      "pct_of_offer_shares": 9.46,
+      "pct_of_total_issued_shares_after": 1.66,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-23",
+      "source_page": 5
+    },
+    {
+      "name": "Summit Capital",
+      "shares_allocated": 430400,
+      "pct_of_offer_shares": 0.74,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-23",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 42.51,
+  "waiver_allottees": [
+    {
+      "name": "Qiyuan Hong Kong",
+      "shares_allocated": 18756200,
+      "pct_of_offer_shares": 32.31,
+      "relationship": "A close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 32.31,
+  "top25_placees_pct_of_offer_shares": 89.21,
+  "notes": "Cornerstone lock-up table gives December 23, 2026 as the last day, while the prospectus describes a six-month lock-up from the Listing Date; the table date was used. Cornerstone percentages of total issued shares are from the allotment results table."
+}

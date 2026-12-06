@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sanshui Venture Capital Co., Limited (三水創業投資有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Taizhou State-owned Assets Supervision and Administration Commission (泰州市政府國有資產監督管理委員會)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party, not a connected person, and not an existing Shareholder or close associate of the Group.",
+      "investment_amount_text": "RMB220 million (approximately HK$241.93 million)",
+      "evidence": "Sanshui VC is incorporated in Hong Kong and is a wholly-owned subsidiary of Taizhou Sanshui Investment Development Co., Ltd., a company ultimately controlled by Taizhou State-owned Assets Supervision and Administration Commission.",
+      "source_page": 330
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "The chapter names only one cornerstone investor. It is first introduced on page 327 and described under 'The Cornerstone Investor' on page 330; source_page uses 330. The lock-up period is stated as 12 months following the Listing Date. The ultimate parent is a state-owned assets commission, so investor type is classed as local government/SOE platform based on that stated control. Investor is incorporated in Hong Kong but its ultimate parent is in mainland China, so domicile is recorded as mainland_china."
+}

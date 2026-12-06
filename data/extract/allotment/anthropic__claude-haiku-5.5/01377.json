@@ -1,0 +1,404 @@
+{
+  "offer_price_hkd": 380.0,
+  "offer_shares_total": 12632000,
+  "hk_public_offer_subscription_multiple": 354.64,
+  "international_offer_subscription_multiple": 24.5,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 227,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "VICTORY GIANT TECHNOLOGY HOLDINGS (HONG KONG) LIMITED",
+      "shares_allocated": 618600,
+      "pct_of_offer_shares": 4.9,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "HHLR ADVISORS, LTD.",
+      "shares_allocated": 618600,
+      "pct_of_offer_shares": 4.9,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "ASPEX MASTER FUND",
+      "shares_allocated": 618600,
+      "pct_of_offer_shares": 4.9,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "KINGBOARD INVESTMENTS LIMITED",
+      "shares_allocated": 412400,
+      "pct_of_offer_shares": 3.26,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "CPE INVESTMENT XV LIMITED",
+      "shares_allocated": 412400,
+      "pct_of_offer_shares": 3.26,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 412400,
+      "pct_of_offer_shares": 3.26,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "E FUND MANAGEMENT CO., LTD.",
+      "shares_allocated": 103100,
+      "pct_of_offer_shares": 0.82,
+      "pct_of_total_issued_shares_after": 0.02,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "E FUND MANAGEMENT (HONG KONG) CO., LTD.",
+      "shares_allocated": 206200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "VERITION MULTI-STRATEGY MASTER FUND LTD.",
+      "shares_allocated": 309300,
+      "pct_of_offer_shares": 2.45,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "TAIKANG LIFE INSURANCE CO., LTD",
+      "shares_allocated": 206200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "ATHOS CAPITAL LIMITED",
+      "shares_allocated": 206200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "HEL VED MASTER FUND",
+      "shares_allocated": 206200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 206200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "IFUND SPC — Vision IX SP",
+      "shares_allocated": 206200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "BARING ASSET MANAGEMENT (ASIA) LIMITED",
+      "shares_allocated": 164900,
+      "pct_of_offer_shares": 1.31,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "shares_allocated": 164900,
+      "pct_of_offer_shares": 1.31,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    },
+    {
+      "name": "DYNAMIC HOLDING CO., LTD.",
+      "shares_allocated": 164100,
+      "pct_of_offer_shares": 1.3,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 41.45,
+  "waiver_allottees": [
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 206200,
+      "pct_of_offer_shares": 1.63,
+      "relationship": "A cornerstone investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "TAIKANG LIFE INSURANCE CO., LTD",
+      "shares_allocated": 20600,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 10300,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 20600,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Ms. Liu Chunlan",
+      "shares_allocated": 205200,
+      "pct_of_offer_shares": 1.62,
+      "relationship": "Director of VICTORY GIANT TECHNOLOGY HOLDINGS (HONG KONG) LIMITED, a cornerstone investor",
+      "relationship_category": "director_employee_or_connected_person",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 185500,
+      "pct_of_offer_shares": 1.47,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Aspex Master Fund",
+      "shares_allocated": 185500,
+      "pct_of_offer_shares": 1.47,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "KINGBOARD INVESTMENTS LIMITED",
+      "shares_allocated": 103100,
+      "pct_of_offer_shares": 0.82,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CPE INVESTMENT XV LIMITED",
+      "shares_allocated": 123700,
+      "pct_of_offer_shares": 0.98,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 103100,
+      "pct_of_offer_shares": 0.82,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "VERITION MULTI-STRATEGY MASTER FUND LTD.",
+      "shares_allocated": 30900,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "HEL VED MASTER FUND",
+      "shares_allocated": 20900,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Athos Capital Limited",
+      "shares_allocated": 20900,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Millennium ICSA",
+      "shares_allocated": 20900,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "DYNAMIC HOLDING CO., LTD",
+      "shares_allocated": 20800,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (CSICM)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited (CITICS AM)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited (CITICS AM HK)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited (China AMC HK)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC-Prudential Fund Management Company Ltd.",
+      "shares_allocated": 1000,
+      "pct_of_offer_shares": 0.008,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd. (CSAM)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1000,
+      "pct_of_offer_shares": 0.008,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Huatai Capital Investment Limited (HTCI)",
+      "shares_allocated": 303100,
+      "pct_of_offer_shares": 2.4,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 113400,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "Connected client as a cornerstone investor and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 226800,
+      "pct_of_offer_shares": 1.8,
+      "relationship": "Connected client as a cornerstone investor and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Existing Shareholder Employee Participants",
+      "shares_allocated": 911300,
+      "pct_of_offer_shares": 7.21,
+      "relationship": "Eligible Employees",
+      "relationship_category": "director_employee_or_connected_person",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.52,
+  "top25_placees_pct_of_offer_shares": 73.97,
+  "notes": "Clawback marked N/A; the 66,000 under-subscribed Overseas Employee Reserved Shares went to the HK public offering, and the 225,500 PRC employee shortfall went to the International Offering. Cornerstone lock-up ends 2027-01-08 for all cornerstones; the Existing Shareholder Employee Participants row is an aggregate of 116 PRC employees."
+}

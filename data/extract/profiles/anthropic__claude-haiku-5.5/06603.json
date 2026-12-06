@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Delegate of the investment manager for UBS funds (Lux/HK/CAY China equity funds); wholly owned subsidiary of UBS Asset Management AG, ultimately owned by UBS Group AG.",
+      "source_page": 324
+    },
+    {
+      "name": "Black Dragon AP SPV1",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Soopakij Chearavanont (indirect holder of more than 30% interest)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.5 million",
+      "evidence": "Multi-strategy investment fund formed in the Cayman Islands, managed by Black Dragon Asset Management Limited (HK); the only >30% investor is indirectly held by Mr. Soopakij Chearavanont, an Independent Third Party.",
+      "source_page": 324
+    },
+    {
+      "name": "Enreal China Master Fund and Forreal China Value Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Unnamed global institutional investor holding 30% or more of the funds",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.5 million",
+      "evidence": "Arc Avenue Asset Management Pte. Ltd. (Singapore) is investment manager to the two equity investment funds focused on China technology-driven opportunities; fund type not specified.",
+      "source_page": 324
+    },
+    {
+      "name": "HCEP Master Fund and HCEP Long Only Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "HCEP Management Holding Limited (owns investment manager HCEP Management Limited)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.5 million",
+      "evidence": "Cayman Islands exempted companies; investment manager HCEP Management Limited (HK, incorporated 2020) is wholly owned by HCEP Management Holding Limited; primary purpose is China-related equity investment.",
+      "source_page": 325
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Subscribes as manager of certain mutual funds under its discretionary management; shareholders include Huatai Securities (41.16%) and Industrial Securities (9.15%).",
+      "source_page": 325
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "GF Securities Co., Ltd. (controlling shareholder of GF Fund Management Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned subsidiary of GF Fund Management Co., Ltd., whose controlling shareholder is GF Securities Co., Ltd.; subscribes as investment manager of a client account.",
+      "source_page": 325
+    },
+    {
+      "name": "Harvest Oriental SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Dehui Yang (owner of sole participating shareholder Fortuna Capital Management Limited)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Segregated portfolio of Harvest International Premium Value (Secondary Market) Fund SPC (Cayman); manager HGI is a subsidiary of Harvest Fund Management Co., Ltd.; sole participating shareholder owned by Mr. Dehui Yang.",
+      "source_page": 326
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned subsidiary of Industrial and Commercial Bank of China Limited; subscribes as investment manager of certain wealth management products under discretionary management.",
+      "source_page": 326
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Robert Jain (99% owner of Jain Global LLC)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Cayman Islands fund managed by Jain Global LLC, 99% owned by Mr. Robert Jain; pursues multi-strategy investments across fundamental equities, rates and macro, credit, and commodities.",
+      "source_page": 327
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Private company formed in Hong Kong engaging in securities investment and trading; ultimate controlling shareholder is Jane Street Group, LLC, a Delaware LLC.",
+      "source_page": 327
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Wholly-owned subsidiary of GBA Homeland Limited, wholly owned by Greater Bay Area Homeland Investments Limited (HK), which engages in establishing or managing private equity funds; no ultimate controller holds 30% or more.",
+      "source_page": 327
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts are US$ as stated in the cornerstone table (HK$ equivalents at the chapter's exchange rate not repeated). Chapter states all cornerstone investors and their ultimate beneficial owners are Independent Third Parties, so related_to_issuer is false for each. Investor types for Enreal/Forreal, HCEP, Harvest Oriental SP and Jane Street are unclear from the chapter and set to other_or_unclear. ICBC Wealth classified as bank affiliate; the chapter does not state state ownership of ICBC. Mega Prime classified as private equity based on GBAHIL's business description, with the subscribing account managed by Greater Bay Area Development Fund Management Limited."
+}

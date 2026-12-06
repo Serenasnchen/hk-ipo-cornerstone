@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 4.51,
+  "offer_shares_total": 121952000,
+  "hk_public_offer_subscription_multiple": 5248.15,
+  "international_offer_subscription_multiple": 2.68,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 164,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Sparky International Company Limited",
+      "shares_allocated": 32000000,
+      "pct_of_offer_shares": 26.24,
+      "pct_of_total_issued_shares_after": 6.56,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-18",
+      "source_page": 5
+    },
+    {
+      "name": "GIGA Industries Limited",
+      "shares_allocated": 11086000,
+      "pct_of_offer_shares": 9.09,
+      "pct_of_total_issued_shares_after": 2.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-18",
+      "source_page": 5
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "shares_allocated": 6651000,
+      "pct_of_offer_shares": 5.45,
+      "pct_of_total_issued_shares_after": 1.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-18",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 40.78,
+  "waiver_allottees": [
+    {
+      "name": "BAOXIANG INVESTMENT (HONG KONG) LIMITED",
+      "shares_allocated": 8450000,
+      "pct_of_offer_shares": 6.93,
+      "relationship": "Ultimate beneficial owner also UBO of a customer of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 26.24,
+  "top25_placees_pct_of_offer_shares": 85.15,
+  "notes": "Cornerstone rows GIGA Industries and Poly Platinum sit under the Greater Bay Area Homeland Investments Limited heading; listed as separate names. Lock-up is six months per page 7; the date 18 June 2026 is taken as stated, and the 'Allottees who are customer(s) or client(s) / supplier(s)' group is included as waiver allottees."
+}

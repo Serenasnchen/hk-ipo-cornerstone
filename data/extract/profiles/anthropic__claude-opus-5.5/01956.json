@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "China Orient Enhanced Income Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Central Huijin Investment Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6,000 thousand",
+      "evidence": "a discretionary fund managed by China Orient International Asset Management Limited... ultimately controlled by Central Huijin Investment Ltd, a state-owned investment company",
+      "source_page": 263
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6,000 thousand",
+      "evidence": "licensed by the SFC for asset management... will subscribe in its capacity as the discretionary investment manager for and on behalf of certain funds and mandate accounts",
+      "source_page": 263
+    },
+    {
+      "name": "First Seafront Asset Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "First Seafront Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000 thousand",
+      "evidence": "First Seafront Fund Series SPC... is a discretionary fund... controlled by First Seafront Asset Management Limited as the investment manager on a discretionary basis",
+      "source_page": 264
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shandong Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000 thousand",
+      "evidence": "wholly owned by Shandong Development Investment Holding Group, owned ~97.88% by Shandong Provincial SASAC",
+      "source_page": 264
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000 thousand",
+      "evidence": "wholly-owned subsidiary of Huatai Securities Co., Ltd., a leading technology-driven securities group in China; funded by own proprietary resources",
+      "source_page": 265
+    },
+    {
+      "name": "CMBC International Investment (HK) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Minsheng Bank Corp., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,000 thousand",
+      "evidence": "wholly-owned by CMBC International Holdings Limited, which is in turn wholly-owned by China Minsheng Bank Corp., Ltd.",
+      "source_page": 265
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "China Orient EIF is a fund managed for its investors but ultimately controlled by Central Huijin (state); classified as asset manager since money is client assets. First Seafront subscribes via First Seafront Fund Series SPC segregated portfolios; fund strategy not described (could be hedge-fund style). HFM (Harvest parent) is owned 40%/30%/30% with no stated controller. Text refers to 'CBMC International' once, likely a typo for CMBC International. Amounts from table in US$ thousand."
+}

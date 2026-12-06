@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "wholly owned by Tencent Holdings Limited... principally engaged in the provision of communication, social, digital content, games, marketing, fintech and business services in the PRC",
+      "source_page": 382
+    },
+    {
+      "name": "GM Charm Yield (BVI) Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhijian Peng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "wholly owned by Genesis Capital III LP, whose general partner is Genesis Capital III Ltd... wholly-owned by Mr. Zhijian Peng",
+      "source_page": 382
+    },
+    {
+      "name": "LVC",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lijun Lin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes through Golden Valley Global Limited and Golden Valley Value Select Master Fund (US$7.5 million each)",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "LVC is a private equity firm that mainly focuses on consumer (media, entertainment and education), healthcare and advanced manufacturing",
+      "source_page": 382
+    },
+    {
+      "name": "Long-Z Fund I, LP",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Yonghua Zhu",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Long-Z Shareholders (Beijing Meiming and Beijing Meiyan), existing shareholders holding ~8.00%; subscribing under anti-dilution right",
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "investment fund that mainly focuses on investing in growth-stage companies in the consumer and technology industries",
+      "source_page": 383
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "only limited partner is Lionet Fund, L.P., a fund focusing on logistics, healthcare, telecommunication, media, technology and consumer industries investment",
+      "source_page": 383
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Tencent's strategic relationship with issuer not stated; classified as strategic corporate based on Tencent's business. Domiciles of fund investors not stated (Cayman/BVI incorporation only). LVC's high-end share count shows 11,755,200 vs sum 11,755,200 of sub-vehicles (table inconsistency with GM Charm 11,755,600)."
+}

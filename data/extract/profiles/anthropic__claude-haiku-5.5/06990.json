@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "RTW Master Fund, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "RTW Investments, LP",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party; not existing shareholder per chapter's general statement that cornerstone investors (other than Kelun International) are independent.",
+      "investment_amount_text": "US$15.0 million (RTW Funds in aggregate)",
+      "evidence": "RTW Funds are collective investment vehicles... managed by RTW Investments, LP, a healthcare and biotech investment management firm based in New York. Funds have agreed to acquire shares worth US$15.0 million.",
+      "source_page": 493
+    },
+    {
+      "name": "RTW Innovation Master Fund, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "RTW Investments, LP",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party; part of RTW Funds group subscribing US$15.0 million in aggregate.",
+      "investment_amount_text": "US$15.0 million (RTW Funds in aggregate)",
+      "evidence": "RTW Innovation Master Fund, Ltd. (RTW Innovation Fund), a private investment fund incorporated in the Cayman Islands; RTW Funds managed by RTW Investments, LP.",
+      "source_page": 493
+    },
+    {
+      "name": "RTW Venture Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "RTW Investments, LP",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party; part of RTW Funds group subscribing US$15.0 million in aggregate.",
+      "investment_amount_text": "US$15.0 million (RTW Funds in aggregate)",
+      "evidence": "RTW Venture Fund Limited, a publicly listed investment fund incorporated in Guernsey, is one of the RTW Funds managed by RTW Investments, LP.",
+      "source_page": 493
+    },
+    {
+      "name": "Laurion Capital Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Laurion Capital Management LP",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter's general statement.",
+      "investment_amount_text": "US$7.286 million",
+      "evidence": "Laurion Capital Master Fund... a private investment fund managed on a discretionary basis; global multi-disciplinary fund focusing on relative value, event driven, volatility and macro-style strategies.",
+      "source_page": 494
+    },
+    {
+      "name": "TruMed Healthcare Master Fund and TruMed Health Innovation Fund LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ting Wang",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter (Ms. Ting Wang stated to be an Independent Third Party).",
+      "investment_amount_text": "US$7.286 million",
+      "evidence": "TruMed Healthcare Master Fund... a healthcare focused pooled investment fund; TruMed Health Innovation Fund LP primarily investing in healthcare equities. Ms. Ting Wang is an Independent Third Party.",
+      "source_page": 494
+    },
+    {
+      "name": "China Universal Asset Management Co., Ltd (匯添富基金管理股份有限公司)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Orient Securities Co., Ltd (35.412%), Shanghai Jingjujin (24.656%), Shanghai United Media Asset Management (19.966%, ultimately controlled by Shanghai Municipal Committee Publicity Department), CES Finance (19.966%, ultimately controlled by SASAC of the State Council)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter's general statement; owned by listed and state-linked shareholders.",
+      "investment_amount_text": "RMB60.0 million (approx. US$8,380,356)",
+      "evidence": "CUAM is principally engaged in fund and asset management covering mutual funds, segregated accounts, international business and pension funds; managed 270 public funds including QDII funds.",
+      "source_page": 495
+    },
+    {
+      "name": "Kelun International",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Kelun Pharmaceutical (Shenzhen Stock Exchange listed; Controlling Shareholder of the issuer)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of Kelun Pharmaceutical, the Controlling Shareholder of the Company; existing shareholder; not counted toward public float.",
+      "investment_amount_text": "RMB210.0 million (approx. US$29,331,248)",
+      "evidence": "Kelun International, a limited company incorporated in Hong Kong and a wholly-owned subsidiary of Kelun Pharmaceutical, our Controlling Shareholder, has agreed to acquire shares worth RMB210.0 million.",
+      "source_page": 496
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Kelun International's parent Kelun Pharmaceutical is a pharmaceutical company; its domicile is inferred as mainland China from its Shenzhen listing and the chapter's references to PRC approvals, but domicile of Kelun Pharmaceutical is not explicitly stated. Investor-type labels for RTW, Laurion, TruMed and CUAM are based on chapter descriptions; the chapter does not state the business of TruMed's ultimate parent explicitly beyond the funds' description. RTW Venture Fund domicile recorded as Guernsey (other). Per-investor related_to_issuer for RTW, Laurion, TruMed and CUAM is taken from the chapter's general statement that these are independent. Source pages for RTW sub-funds are approximate (chapter section begins on page 493)."
+}

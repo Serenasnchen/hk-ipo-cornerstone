@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company or close associate thereof",
+      "investment_amount_text": "US$268.00 million",
+      "evidence": "As the manager of Singapore's foreign reserves, GIC takes a long-term, disciplined approach to investing",
+      "source_page": 430
+    },
+    {
+      "name": "Invesco Advisers, Inc.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Invesco Ltd.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$75.00 million",
+      "evidence": "Principal U.S. investment advisory subsidiary of Invesco, acting as discretionary investment adviser for Invesco Developing Markets Fund, an open-end management investment company",
+      "source_page": 430
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company or close associate thereof",
+      "investment_amount_text": "US$60.00 million",
+      "evidence": "Delegate of the investment manager for UBS (Lux) Equity Fund — Greater China and other funds; wholly owned subsidiary of UBS Asset Management AG",
+      "source_page": 431
+    },
+    {
+      "name": "Cordial Solar Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company or close associate thereof",
+      "investment_amount_text": "US$40.00 million",
+      "evidence": "Controlled subsidiary of Boyu Capital Opportunities Master Fund; Boyu provides growth and transformational capital for leading businesses",
+      "source_page": 431
+    },
+    {
+      "name": "HHLR CF, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40.00 million",
+      "evidence": "Cayman limited partnership managed by HHLR Advisors, Ltd., part of Hillhouse Group; HHLRA manages capital for global institutions",
+      "source_page": 432
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Millennium Group",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Millennium is a global, diversified alternative investment management firm pursuing a diverse range of investment strategies",
+      "source_page": 432
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Investment manager of Oaktree Emerging Markets Equity Fund, L.P.; a global alternative investment management firm",
+      "source_page": 432
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Hillhouse (HHLR) classified as hedge_fund given HHLR Advisors is Hillhouse's public-equity arm, though the chapter does not explicitly say so; domicile set to 'other' (Cayman) as manager location not stated. Oaktree is described as an alternative investment manager but invests via an Emerging Markets Equity strategy; classified long-only, ambiguous. Cordial Solar domicile based on Boyu's Singapore manager; ultimate controller Mr. Xiaomeng Tong. Amounts stated in USD millions in table."
+}

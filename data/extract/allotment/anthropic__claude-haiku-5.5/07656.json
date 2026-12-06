@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 21.66,
+  "offer_shares_total": 28087000,
+  "hk_public_offer_subscription_multiple": 3646.06,
+  "international_offer_subscription_multiple": 3.08,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 105,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Hong Kong BoYue International Investment Fund Co., Limited",
+      "shares_allocated": 5500000,
+      "pct_of_offer_shares": 19.58,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 24.39,
+  "top25_placees_pct_of_offer_shares": 79.9,
+  "notes": "No cornerstone investor section appears; the lock-up tables cover existing shareholders and key persons, not cornerstones. Top 1 and Top 25 placee percentages use the '% of total Offer Shares' column (the International Offering column shows 30.49% and 99.88%)."
+}

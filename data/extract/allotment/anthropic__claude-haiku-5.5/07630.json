@@ -1,0 +1,215 @@
+{
+  "offer_price_hkd": 20.1,
+  "offer_shares_total": 41977000,
+  "hk_public_offer_subscription_multiple": 2282.4,
+  "international_offer_subscription_multiple": 24.58,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 137,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Nanjing Biotech and Pharmaceutical Valley Construction and Development Co., Ltd. (“BPV”) and Huatai Capital Investment Limited (“HTCI”)",
+      "shares_allocated": 4775600,
+      "pct_of_offer_shares": 11.38,
+      "pct_of_total_issued_shares_after": 1.73,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 5
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 3117800,
+      "pct_of_offer_shares": 7.43,
+      "pct_of_total_issued_shares_after": 1.13,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 5
+    },
+    {
+      "name": "Prosper High Holding Limited",
+      "shares_allocated": 776000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 5
+    },
+    {
+      "name": "LAV Star Limited",
+      "shares_allocated": 974200,
+      "pct_of_offer_shares": 2.32,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 5
+    },
+    {
+      "name": "LAV Star Opportunities Limited",
+      "shares_allocated": 974200,
+      "pct_of_offer_shares": 2.32,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 5
+    },
+    {
+      "name": "Global Superior Choice Fund 1 SP",
+      "shares_allocated": 565000,
+      "pct_of_offer_shares": 1.35,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 5
+    },
+    {
+      "name": "Vision Fund 1 SP",
+      "shares_allocated": 993800,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 5
+    },
+    {
+      "name": "Horizon Fund 1 SP",
+      "shares_allocated": 194800,
+      "pct_of_offer_shares": 0.46,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 6
+    },
+    {
+      "name": "Horizon Next SP",
+      "shares_allocated": 194800,
+      "pct_of_offer_shares": 0.46,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 6
+    },
+    {
+      "name": "First Quarter Moon OFC – Phecda Fund",
+      "shares_allocated": 974200,
+      "pct_of_offer_shares": 2.32,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 6
+    },
+    {
+      "name": "Worldwide Healthcare Partners LLC (“WWHCP”)",
+      "shares_allocated": 389600,
+      "pct_of_offer_shares": 0.93,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 33.19,
+  "waiver_allottees": [
+    {
+      "name": "WWHCP",
+      "shares_allocated": 389600,
+      "pct_of_offer_shares": 0.93,
+      "relationship": "An Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "LAV Star",
+      "shares_allocated": 974200,
+      "pct_of_offer_shares": 2.32,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "LAV Opportunities",
+      "shares_allocated": 974200,
+      "pct_of_offer_shares": 2.32,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huang River",
+      "shares_allocated": 3117800,
+      "pct_of_offer_shares": 7.43,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Prosper High",
+      "shares_allocated": 776000,
+      "pct_of_offer_shares": 1.85,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CPIC Investment Management HK Limited (“CPIC IMHK”)",
+      "shares_allocated": 272800,
+      "pct_of_offer_shares": 0.65,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "PACIFIC ASSET MANAGEMENT CO., LTD. (“Pacific Asset”)",
+      "shares_allocated": 1091200,
+      "pct_of_offer_shares": 2.6,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Wealth Shine Asia Pacific Limited (“Wealth Shine”)",
+      "shares_allocated": 311800,
+      "pct_of_offer_shares": 0.74,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "STAR FOCUS GROUP LIMITED (“Star Focus”)",
+      "shares_allocated": 30600,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited (“CICC FT”)",
+      "shares_allocated": 5800,
+      "pct_of_offer_shares": 0.0138,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited (“China AMC”)",
+      "shares_allocated": 4200,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.38,
+  "top25_placees_pct_of_offer_shares": 100.92,
+  "notes": "Top 25 placee figure of 100.92% exceeds 100% as stated in the placee concentration table (assuming no over-allotment exercise); reported as printed. Cornerstone lock-up for all tranches is November 12, 2026, with existing shareholder lock-ups to May 12, 2027 not used for cornerstone fields."
+}

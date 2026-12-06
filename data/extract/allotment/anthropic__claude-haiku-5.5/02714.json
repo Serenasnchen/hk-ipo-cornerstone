@@ -1,0 +1,341 @@
+{
+  "offer_price_hkd": 39.0,
+  "offer_shares_total": 273951400,
+  "hk_public_offer_subscription_multiple": 5.88,
+  "international_offer_subscription_multiple": 8.62,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 160,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Charoen Pokphand Foods Public Company Limited",
+      "shares_allocated": 39992200,
+      "pct_of_offer_shares": 14.6,
+      "pct_of_total_issued_shares_after": 0.7,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "Wilmar – Wii Pte Ltd",
+      "shares_allocated": 9998000,
+      "pct_of_offer_shares": 3.65,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "HPRY Holdings Limited",
+      "shares_allocated": 3999200,
+      "pct_of_offer_shares": 1.46,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "Sinochem Hong Kong (Group) Company Limited",
+      "shares_allocated": 12997400,
+      "pct_of_offer_shares": 4.74,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "Hong Kong Henan Agri International Co., Limited",
+      "shares_allocated": 9998000,
+      "pct_of_offer_shares": 3.65,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "shares_allocated": 15996800,
+      "pct_of_offer_shares": 5.84,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "shares_allocated": 5998800,
+      "pct_of_offer_shares": 2.19,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "shares_allocated": 6518700,
+      "pct_of_offer_shares": 2.38,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Gaoyi Asset Management Partnership (Limited Partnership) and Huatai Capital Investment Limited",
+      "shares_allocated": 5478900,
+      "pct_of_offer_shares": 2.0,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "Ping An of China Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 5998800,
+      "pct_of_offer_shares": 2.19,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 7
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "shares_allocated": 5998800,
+      "pct_of_offer_shares": 2.19,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 7
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 3999200,
+      "pct_of_offer_shares": 1.46,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 7
+    },
+    {
+      "name": "Midea Development Holding (BVI) Limited",
+      "shares_allocated": 5998800,
+      "pct_of_offer_shares": 2.19,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 7
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 1999600,
+      "pct_of_offer_shares": 0.73,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 7
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "shares_allocated": 1999600,
+      "pct_of_offer_shares": 0.73,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 50.0,
+  "waiver_allottees": [
+    {
+      "name": "Sinochem HK",
+      "shares_allocated": 6998600,
+      "pct_of_offer_shares": 2.55,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "FIL Investment",
+      "shares_allocated": 7998000,
+      "pct_of_offer_shares": 2.92,
+      "relationship": "Same entity as the Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "RBC GAM",
+      "shares_allocated": 3000000,
+      "pct_of_offer_shares": 1.1,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 409400,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Same entity as the Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Shanghai Gaoyi and HTCI (in connection with Gaoyi OTC Swaps)",
+      "shares_allocated": 190300,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Same entity as the Cornerstone Investor and a close associate of certain existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Ping An Asset HK",
+      "shares_allocated": 3600000,
+      "pct_of_offer_shares": 1.31,
+      "relationship": "Same entity as the Cornerstone Investor and a close associate of certain existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Dajia Life",
+      "shares_allocated": 3999000,
+      "pct_of_offer_shares": 1.46,
+      "relationship": "Same entity as the Cornerstone Investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 3000000,
+      "pct_of_offer_shares": 1.1,
+      "relationship": "Same entity as the Cornerstone Investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Lu Deyan",
+      "shares_allocated": 3000000,
+      "pct_of_offer_shares": 1.1,
+      "relationship": "A close associate of a Cornerstone Investor, Midea Development Holding BVI",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Millennium ICSA",
+      "shares_allocated": 2000000,
+      "pct_of_offer_shares": 0.73,
+      "relationship": "Same entity as the Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Centerline Investment Management Limited",
+      "shares_allocated": 8000,
+      "pct_of_offer_shares": 0.0029,
+      "relationship": "A close associate of a Cornerstone Investor, Millennium ICSA",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Jane Street Financial Limited",
+      "shares_allocated": 2000000,
+      "pct_of_offer_shares": 0.73,
+      "relationship": "A close associate of a Cornerstone Investor, JSAT",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "HTCI",
+      "shares_allocated": 5478900,
+      "pct_of_offer_shares": 2.0,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "HTCI",
+      "shares_allocated": 190300,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 4471700,
+      "pct_of_offer_shares": 1.63,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 40000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 599700,
+      "pct_of_offer_shares": 0.22,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 569300,
+      "pct_of_offer_shares": 0.21,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 30400,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Value Partners Limited and Value Partners Hong Kong Limited",
+      "shares_allocated": 1598000,
+      "pct_of_offer_shares": 0.58,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 399000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.6,
+  "top25_placees_pct_of_offer_shares": 88.96,
+  "notes": "Cornerstone lock-up ends 2026-08-05 for all cornerstones per page 16. The waiver-allottee table has no existing-minority-shareholder placements (Nil); the cornerstone and placee rows for the same entities are listed separately, and some relationship categories are approximate."
+}

@@ -1,0 +1,161 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CPE Redwood Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Global Opportunities Fund II, L.P. (controlling entity; ultimate natural persons not named)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors and their ultimate beneficial owners are Independent Third Parties",
+      "investment_amount_text": "US$50,000,000",
+      "evidence": "CPE Redwood is controlled by CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership; its primary business is investment holding; investor base is corporate and entrepreneurial.",
+      "source_page": 204
+    },
+    {
+      "name": "VERTEXVEST HOLDING PTE. LTD.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhongji Innolight Co., Ltd. (Shenzhen Stock Exchange 300308; HK 3308)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no other relationship described",
+      "investment_amount_text": "US$50,000,000",
+      "evidence": "VERTEXVEST is ultimately wholly owned by Zhongji Innolight Co., Ltd., listed in Shenzhen and Hong Kong, through InnoLight Technology (Suzhou) Co., Ltd.",
+      "source_page": 205
+    },
+    {
+      "name": "HONG KONG MASON ELECTRONICS CO., LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen Han's CNC Technology Co., Ltd. (Shenzhen 301200; HK 3200)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no other relationship described",
+      "investment_amount_text": "US$50,000,000",
+      "evidence": "Hong Kong Mason is a wholly-owned subsidiary of Han's CNC, primarily engaged in sales of PCB inspection equipment; Han's CNC is the world's largest supplier of specialized PCB equipment.",
+      "source_page": 205
+    },
+    {
+      "name": "Cambridge Industries Group Telecommunication Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "CIG SHANGHAI CO., LTD. (Shanghai Stock Exchange 603083; HK 6166)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; no other relationship described",
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "Indirectly wholly-owned by CIG SHANGHAI CO., LTD., a China-based company engaged in R&D, production and sales of terminal equipment and high-speed optical module products.",
+      "source_page": 205
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide (jointly and fully control)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the controlling individuals and Cornerstone Investors are Independent Third Parties",
+      "investment_amount_text": "US$25,000,000",
+      "evidence": "CloudAlpha Capital is a global-leading hedge fund manager focused on technology investment, headquartered in Hong Kong, managing equity long or short hedge funds with about US$4 billion AUM.",
+      "source_page": 205
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing minority Shareholder of the Company, per chapter; Stock Exchange waiver referenced. Shareholders include Guangdong Finance Trust (ultimately owned by Guangdong provincial government), GF Securities and Infore Group",
+      "investment_amount_text": "US$25,000,000 (combined with E Fund Management (Hong Kong) Co., Ltd.: US$16,500,000 and US$8,500,000 per the table sub-rows)",
+      "evidence": "To the best knowledge of the Company, E Fund is a close associate of an existing minority Shareholder of the Company. E Fund Management is a QDII approved by the relevant PRC authority.",
+      "source_page": 205
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Owned 55% by Bosera Asset Management Co., Limited and 45% by China Merchants Fund Management Co., Limited; chapter states Independent Third Parties",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Bosera International has participated in the Cornerstone Placing in its capacity as the discretionary investment advisor or investment manager for and on behalf of certain funds.",
+      "source_page": 206
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Chris Fahy (controls 99% as managing member)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Seven Grand focuses on opportunistic and event-driven strategies across global public and private markets, managing capital through private funds and managed accounts.",
+      "source_page": 206
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Weiwei Wu",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Weiwei Wu, an Independent Third Party; procures 3W Global Fund, which subscribes",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth primarily through fundamental investment principle with value approach.",
+      "source_page": 206
+    },
+    {
+      "name": "Tianhong Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Ant Group Co., Ltd. (holds 51.0%; chapter states it has no actual controller)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Tianhong Fund, acting as fund manager for mutual funds under its management, is one of the national mutual fund management companies approved by the CSRC.",
+      "source_page": 206
+    },
+    {
+      "name": "Ninety One Asia Pte. Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are Independent Third Parties; discretionary manager for long-only funds",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Ninety One Asia serves as the discretionary investment manager for Enreal China Master Fund and Forreal China Value Fund, both Great China focused long-only funds.",
+      "source_page": 207
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co. (NYSE: JPM)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as investment advisor or manager for JPMorgan China Growth and Income PLC and other pooled funds and mandates",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "JPMAMAPL has entered into a cornerstone investment agreement as investment advisor or investment manager for JPMorgan China Growth and Income PLC and certain other pooled funds and mandates.",
+      "source_page": 207
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company (via Barings LLC)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager for Barings International Umbrella Fund - Barings Hong Kong China Fund, an SFC authorized fund; parent group is an insurance-owned asset manager",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Baring Asset Management (Asia) Limited, as investment manager for certain funds and discretionary accounts, participates in this cornerstone investment via Barings Hong Kong China Fund, an SFC authorized fund.",
+      "source_page": 207
+    },
+    {
+      "name": "Kingboard Investments Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Kingboard Holdings Limited (HK Main Board 148)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Subsidiary of Kingboard Holdings, which manufactures CCL and PCB products in the same value chain; chapter states Cornerstone Investors are Independent Third Parties",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "KHL has established a vertically integrated business model spanning the CCL and PCB value chains; Kingboard Investments Limited is a subsidiary of Kingboard Holdings Limited.",
+      "source_page": 208
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Table lists E Fund (US$25,000,000) as a combined line with E Fund Management (US$16,500,000) and E Fund HK (US$8,500,000) sub-rows; one entry used for E Fund. Table sub-rows and names differ slightly from the text (e.g., KHL is Kingboard Investments Limited, a subsidiary of KHL). Investor types for Bosera, Tianhong, Ninety One, JPMAMAPL, Barings and E Fund are asset managers classified as asset_manager_long_only; Barings' parent is an insurer. Seven Grand and 3W Fund classified as hedge_fund based on absolute-return/event-driven strategies. Ultimate parents for Bosera and E Fund are not identified as single controllers."
+}

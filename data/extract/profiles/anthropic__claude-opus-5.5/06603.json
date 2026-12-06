@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Delegate of the investment manager for and on behalf of UBS (Lux) Equity Fund — Greater China and other UBS funds and segregated accounts/mandates.",
+      "source_page": 324
+    },
+    {
+      "name": "Black Dragon AP SPV1",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Managed by Black Dragon Asset Management Limited, which is a financial adviser to the Company in relation to the Global Offering; the only >30% investor is an entity of Mr. Soopakij Chearavanont.",
+      "investment_amount_text": "US$3.5 million",
+      "evidence": "Black Dragon AP SPV1 is a multi-strategy investment fund formed in the Cayman Islands.",
+      "source_page": 324
+    },
+    {
+      "name": "Enreal China Master Fund and Forreal China Value Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.5 million",
+      "evidence": "Arc Avenue Asset Management Pte. Ltd., a MAS-licensed fund manager focused on equity investment funds, is investment manager to the two funds.",
+      "source_page": 324
+    },
+    {
+      "name": "HCEP Master Fund and HCEP Long Only Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "HCEP Management Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.5 million",
+      "evidence": "Cayman investment funds managed by HCEP Management Limited for China-related equity investments; one is a master fund, the other a long-only master fund.",
+      "source_page": 325
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Subscription will be made in its capacity as the manager of certain mutual funds under its discretionary management.",
+      "source_page": 325
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Subscribes as investment manager of a client account under its management; wholly-owned subsidiary of GF Fund Management, controlled by GF Securities.",
+      "source_page": 325
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Oriental SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "A Cayman segregated portfolio company fund whose management shares are held by Harvest Global Investments (subsidiary of Harvest Fund Management) and HGCI.",
+      "source_page": 326
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Subscribes as investment manager of certain wealth management products under its discretionary management; wholly-owned by ICBC.",
+      "source_page": 326
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Robert Jain",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Strategies: fundamental equities, rates and macro, equity arbitrage, credit, systematic and commodities; AUM ~US$4.47 billion.",
+      "source_page": 327
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Private company formed in Hong Kong that engages in securities investment and trading activities; controlled by Jane Street Group, LLC (Delaware).",
+      "source_page": 327
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and establishment or management of private equity funds.",
+      "source_page": 327
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Black Dragon's manager is a financial adviser to the Company in the Global Offering, though the investor is stated to be an Independent Third Party; marked related. Enreal/Forreal and HCEP fund types not explicitly stated (long-only vs hedge) — classified by judgment. Jane Street is a proprietary trading firm, classified as hedge_fund. Harvest Oriental SP's sole participating shareholder is Fortuna Capital Management (owned by Mr. Dehui Yang). China Southern AM's largest shareholder is Huatai Securities (41.16%), not stated as controller. GF International and ICBC Wealth are broker/bank-owned asset managers investing client money; classified as asset managers. GBAHIL has no controller holding 30% or more."
+}

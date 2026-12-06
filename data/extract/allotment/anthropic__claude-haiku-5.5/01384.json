@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 26.66,
+  "offer_shares_total": 26632000,
+  "hk_public_offer_subscription_multiple": 7569.83,
+  "international_offer_subscription_multiple": 16.61,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 159,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 3600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 186400,
+      "pct_of_offer_shares": 0.7,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 22.53,
+  "top25_placees_pct_of_offer_shares": 74.13,
+  "notes": "No cornerstone section is stated. Top 1 and top 25 percentages are taken from the placee concentration table's total Offer Shares column, not the International Offering column."
+}

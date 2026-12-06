@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 7.1,
+  "offer_shares_total": 24600000,
+  "hk_public_offer_subscription_multiple": 146.25,
+  "international_offer_subscription_multiple": 1.48,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 81,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Colorful Cloud Holdings Limited (彩雲控股有限公司)",
+      "shares_allocated": 2112600,
+      "pct_of_offer_shares": 8.59,
+      "pct_of_total_issued_shares_after": 1.75,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 4
+    },
+    {
+      "name": "Tiny Jade Holdings (HK) Co., Limited",
+      "shares_allocated": 1408200,
+      "pct_of_offer_shares": 5.72,
+      "pct_of_total_issued_shares_after": 1.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 4
+    },
+    {
+      "name": "Wu Xinghua (吳興華)",
+      "shares_allocated": 633600,
+      "pct_of_offer_shares": 2.58,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 4
+    },
+    {
+      "name": "Logic Selective Value Investment Funds SPC",
+      "shares_allocated": 3098400,
+      "pct_of_offer_shares": 12.6,
+      "pct_of_total_issued_shares_after": 2.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.48,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 12.6,
+  "top25_placees_pct_of_offer_shares": 87.46,
+  "notes": "Clawback marked N/A and final HK public offer shares equal the initial 2,460,000, so reallocation is treated as not triggered. No waiver allottees are explicitly listed in the document. Cornerstone lock-up end date is 2026-06-29 for all four cornerstones; the cornerstone table row page is taken as page 4."
+}

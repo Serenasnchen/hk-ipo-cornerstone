@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 26.6,
+  "offer_shares_total": 88235300,
+  "hk_public_offer_subscription_multiple": 3.89,
+  "international_offer_subscription_multiple": 1.67,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 169,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Glencore International AG",
+      "shares_allocated": 14601100,
+      "pct_of_offer_shares": 16.55,
+      "pct_of_total_issued_shares_after": 2.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-24",
+      "source_page": 6
+    },
+    {
+      "name": "Hongkong Topway Trading Co., Limited",
+      "shares_allocated": 14607700,
+      "pct_of_offer_shares": 16.56,
+      "pct_of_total_issued_shares_after": 2.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-24",
+      "source_page": 6
+    },
+    {
+      "name": "Reijong International Industrial Equipment (HK) Limited",
+      "shares_allocated": 3007500,
+      "pct_of_offer_shares": 3.41,
+      "pct_of_total_issued_shares_after": 0.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-24",
+      "source_page": 6
+    },
+    {
+      "name": "PT Indika Energy Tbk.",
+      "shares_allocated": 2920000,
+      "pct_of_offer_shares": 3.31,
+      "pct_of_total_issued_shares_after": 0.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-24",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.82,
+  "waiver_allottees": [
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 5843000,
+      "pct_of_offer_shares": 6.62,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.56,
+  "top25_placees_pct_of_offer_shares": 98.9,
+  "notes": "Percentages are based on assuming no exercise of the Over-allotment Option."
+}

@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 4.25,
+  "offer_shares_total": 126640000,
+  "hk_public_offer_subscription_multiple": 12.99,
+  "international_offer_subscription_multiple": 1.15,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 147,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Blink Field",
+      "shares_allocated": 20570000,
+      "pct_of_offer_shares": 16.2,
+      "pct_of_total_issued_shares_after": 2.6,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-07-12",
+      "source_page": 13
+    },
+    {
+      "name": "NetDragon",
+      "shares_allocated": 5491500,
+      "pct_of_offer_shares": 4.3,
+      "pct_of_total_issued_shares_after": 0.7,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-07-12",
+      "source_page": 13
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 16.2,
+  "top25_placees_pct_of_offer_shares": 82.5,
+  "notes": "Cornerstone table has no total row; the summary states cornerstones total 26,061,500 shares (20.6% of offer shares without over-allotment). Offer share total is the pre-over-allotment figure; the over-allotment option had not been exercised at announcement date."
+}

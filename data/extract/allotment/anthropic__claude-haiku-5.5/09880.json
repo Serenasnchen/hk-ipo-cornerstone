@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 90,
+  "offer_shares_total": 11282000,
+  "hk_public_offer_subscription_multiple": 5.16,
+  "international_offer_subscription_multiple": 2.16,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 118,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "E-Town International Holding (Hong Kong) Co., Limited / 亦莊國際控股(香港)有限公司",
+      "shares_allocated": 6025800,
+      "pct_of_offer_shares": 53.41,
+      "pct_of_total_issued_shares_after": 1.44,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-28",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 53.41,
+  "waiver_allottees": [
+    {
+      "name": "Guosen Securities Company Limited / 國信證券股份有限公司",
+      "shares_allocated": 3635000,
+      "pct_of_offer_shares": 32.22,
+      "relationship": "Connected client of Guosen Securities (HK) Capital Company Limited, an indirect wholly-owned subsidiary of Guosen Securities; discretionary holding for Liuzhou Government Investment Fund, an existing shareholder",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CSI Capital Management Limited / 中信建投資本管理有限公司",
+      "shares_allocated": 86000,
+      "pct_of_offer_shares": 0.76,
+      "relationship": "Connected client of CLSA Limited, an indirect wholly-owned subsidiary of CITIC Securities Co., Ltd.",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 53.41,
+  "top25_placees_pct_of_offer_shares": 104.95,
+  "notes": "Cornerstone lock-up date from the lock-up table on page 20; only one date is stated. The top-25 placee percentage exceeds 100% because the placee analysis aggregates pre-IPO and existing shares held by Liuzhou-related holders; the stated table figure is used as is."
+}

@@ -1,0 +1,314 @@
+{
+  "offer_price_hkd": 95.8,
+  "offer_shares_total": 50451800,
+  "hk_public_offer_subscription_multiple": 446.39,
+  "international_offer_subscription_multiple": 21.07,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 218,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hongxing International Technology Limited",
+      "shares_allocated": 4884200,
+      "pct_of_offer_shares": 9.68,
+      "pct_of_total_issued_shares_after": 1.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 7326300,
+      "pct_of_offer_shares": 14.52,
+      "pct_of_total_issued_shares_after": 1.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "Schroder Investment Management (Singapore) Ltd and Schroder Investment Management (Hong Kong) Limited",
+      "shares_allocated": 6105200,
+      "pct_of_offer_shares": 12.1,
+      "pct_of_total_issued_shares_after": 1.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 2035000,
+      "pct_of_offer_shares": 4.03,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 814000,
+      "pct_of_offer_shares": 1.61,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 244200,
+      "pct_of_offer_shares": 0.48,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 569800,
+      "pct_of_offer_shares": 1.13,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "Tibet Longrising Asset Management Co., Ltd. and CICC Financial Trading Limited (in connection with the Tibet Longrising OTC Swaps)",
+      "shares_allocated": 814000,
+      "pct_of_offer_shares": 1.61,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 814000,
+      "pct_of_offer_shares": 1.61,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "shares_allocated": 814000,
+      "pct_of_offer_shares": 1.61,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    },
+    {
+      "name": "WILL Semiconductor Limited",
+      "shares_allocated": 797700,
+      "pct_of_offer_shares": 1.58,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.99,
+  "waiver_allottees": [
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 975000,
+      "pct_of_offer_shares": 1.93,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Schroder Investment Management (Singapore) Ltd",
+      "shares_allocated": 814000,
+      "pct_of_offer_shares": 1.61,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Hillhouse Investment Management Limited",
+      "shares_allocated": 81400,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "A close associate of the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "MSIP",
+      "shares_allocated": 40800,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as the Cornerstone Investor and existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Morgan Stanley Investment Management Company",
+      "shares_allocated": 13800,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "A close associate of the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal HK",
+      "shares_allocated": 15200,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Fund",
+      "shares_allocated": 25600,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Tibet Longrising and CICC FT (in connection with the Tibet Longrising OTC Swaps)",
+      "shares_allocated": 30600,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Same entity as the Cornerstone Investor and existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Longrising Prosperous China Fund",
+      "shares_allocated": 10200,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A close associate of the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC Wealth",
+      "shares_allocated": 40800,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Wind Sabre Capital Limited",
+      "shares_allocated": 40800,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "A close associate of the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "OmniVision HK",
+      "shares_allocated": 40800,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CICC FT Ultimate Clients (Tibet Longrising)",
+      "shares_allocated": 814000,
+      "pct_of_offer_shares": 1.61,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CICC FT Ultimate Clients (Tibet Longrising)",
+      "shares_allocated": 30600,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Other CICC FT Ultimate Clients",
+      "shares_allocated": 9371200,
+      "pct_of_offer_shares": 18.57,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 40800,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 13800,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 24500,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities Asset Management Co., Ltd.",
+      "shares_allocated": 2500,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., Ltd.",
+      "shares_allocated": 40800,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Limited",
+      "shares_allocated": 81400,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 89300,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.57,
+  "top25_placees_pct_of_offer_shares": 95.09,
+  "notes": "Reallocation is set to false because the final Hong Kong offer equals the initial 5,045,200 and claw-back is shown as N/A. The Fullgoal (814,000) and Fullgoal-related combined rows were treated as headers, so Fullgoal HK and Fullgoal Fund are listed separately; the Tibet Longrising and CICC FT line is one combined entry."
+}

@@ -1,0 +1,61 @@
+{
+  "offer_price_hkd": 3.2,
+  "offer_shares_total": 40000000,
+  "hk_public_offer_subscription_multiple": 47.59,
+  "international_offer_subscription_multiple": 1.2,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 135,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "LENS TECHNOLOGY (HK) CO., LIMITED",
+      "shares_allocated": 5000000,
+      "pct_of_offer_shares": 12.5,
+      "pct_of_total_issued_shares_after": 3.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-16",
+      "source_page": 3
+    },
+    {
+      "name": "Leyard (HongKong) Co., Limited",
+      "shares_allocated": 5000000,
+      "pct_of_offer_shares": 12.5,
+      "pct_of_total_issued_shares_after": 3.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-16",
+      "source_page": 4
+    },
+    {
+      "name": "SANAN INTERNATIONAL HOLDING CO., LIMITED",
+      "shares_allocated": 4687000,
+      "pct_of_offer_shares": 11.72,
+      "pct_of_total_issued_shares_after": 2.93,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-16",
+      "source_page": 4
+    },
+    {
+      "name": "HONGKONG JIAGANG TRADING LIMITED",
+      "shares_allocated": 3125000,
+      "pct_of_offer_shares": 7.81,
+      "pct_of_total_issued_shares_after": 1.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-16",
+      "source_page": 4
+    },
+    {
+      "name": "XIANGZHENG CAPITAL LIMITED",
+      "shares_allocated": 3125000,
+      "pct_of_offer_shares": 7.81,
+      "pct_of_total_issued_shares_after": 1.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-16",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 52.34,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 12.5,
+  "top25_placees_pct_of_offer_shares": 69.73,
+  "notes": "Cornerstone lock-up ends 16 November 2024 per the cornerstone lock-up table. The H Shareholder and Shareholder concentration tables show figures that differ from the placee table, so placee table figures were used for top1 and top25."
+}

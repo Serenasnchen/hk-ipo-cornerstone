@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "LENS TECHNOLOGY (HK) CO., LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Chau Kwan Fei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter; its owner was actual controller of Lens Technology Co., Ltd. (Shenzhen-listed, 300433), which is not stated to be related to the issuer.",
+      "investment_amount_text": "HK$16,000,000",
+      "evidence": "Lens Hong Kong is a company incorporated in Hong Kong. It is an investment holding company directly and wholly owned by Ms. Chau Kwan Fei, an Independent Third Party.",
+      "source_page": 499
+    },
+    {
+      "name": "Leyard (HongKong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Leyard Optoelectronic Co., Ltd.; actual controller Mr. Li Jun",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Overseas platform wholly owned by Leyard (Shenzhen-listed, 300296), an LED display company; chapter states Independent Third Party with no connection to the issuer.",
+      "investment_amount_text": "HK$16,000,000",
+      "evidence": "Leyard Hong Kong, a company incorporated in Hong Kong, is an overseas platform of Leyard Optoelectronic Co., Ltd. ... principally engaged in the development and production of LED display products.",
+      "source_page": 499
+    },
+    {
+      "name": "Sanan International Holding Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Lin Xiucheng (actual controller of Sanan Optoelectronics via Fujian Sanan Group)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Fujian Sanan Group; Mr. Lin Xiucheng is actual controller of Sanan Optoelectronics (Shanghai-listed, 600703), an LED chip and semiconductor company; chapter states Independent Third Party.",
+      "investment_amount_text": "HK$15,000,000",
+      "evidence": "Sanan International is a company incorporated in Hong Kong... wholly owned by Fujian Sanan Group Co., Ltd. ... Mr. Lin Xiucheng was the actual controller of Sanan Optoelectronics Co., Ltd.",
+      "source_page": 500
+    },
+    {
+      "name": "Xiangzheng Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Liu Zhengming",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Liu Zhengming, an Independent Third Party; principally engaged in equity investment.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Xiangzheng Capital is a company incorporated in Hong Kong. It is an investment holding company directly and wholly owned by Mr. Liu Zhengming, an Independent Third Party... principally engaged in equity investment.",
+      "source_page": 500
+    },
+    {
+      "name": "HONGKONG JIAGANG TRADING LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xiao Guangjia",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Directly and wholly owned by Mr. Xiao Guangjia, an Independent Third Party; principally engaged in equity investments and import/export trading.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Jiagang Trading is a company incorporated in Hong Kong. It is directly and wholly owned by Mr. Xiao Guangjia, an Independent Third Party. Principally engaged in equity investments and import and export trading.",
+      "source_page": 501
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Classification of the three investment holding vehicles owned by individuals (Lens Hong Kong, Xiangzheng Capital, Jiagang Trading) as family_office_or_individual is a judgement based on individual ownership; the chapter does not state an investor type explicitly. Lens Hong Kong's ultimate parent domicile is not stated. Investment amounts are as stated in the table; the total percentage of Offer Shares at low-end is 52.35% in the table versus 52.34% in the text, and the mid-point total amount in the text (HK$67,000,400) differs from the table total (HK$67,000,000)."
+}

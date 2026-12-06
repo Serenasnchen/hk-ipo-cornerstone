@@ -1,0 +1,798 @@
+﻿item_id,part,set,shown_value,verdict,correction_or_comment,checked_at,review_method
+00600|scalar|offer_price_hkd,a,gold,28.2,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|offer_shares_total,a,gold,104915200,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|hk_public_offer_subscription_multiple,a,gold,104.82,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|international_offer_subscription_multiple,a,gold,6.8,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|number_of_international_placees,a,gold,138,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|cornerstone_total_pct_of_offer_shares,a,gold,48.76,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|top1_placee_pct_of_offer_shares,a,gold,15.81,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|scalar|top25_placees_pct_of_offer_shares,a,gold,89.95,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|0,a,gold,WILL semiconductor Limited | 9678300 | 9.22 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|1,a,gold,Xin Ma Apparel International Limited | 9678300 | 9.22 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|2,a,gold,JSC International Investment Fund SPC | 7466100 | 7.12 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|3,a,gold,NGS Super Pty Limited | 5530400 | 5.27 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|4,a,gold,Desay SV Automotive Singapore Pte. Ltd. | 2765200 | 2.64 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|5,a,gold,Factorial Master Fund | 1935600 | 1.84 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|6,a,gold,Hel Ved Master Fund | 1935600 | 1.84 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|7,a,gold,Valliance Asset Management Limited | 1935600 | 1.84 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|8,a,gold,Alphahill Capital Limited | 1382600 | 1.32 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|9,a,gold,Joyson Electronics Holdings Hong Kong Limited | 1382600 | 1.32 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|10,a,gold,Jupiter Global Master Fund Ltd. | 1382600 | 1.32 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|11,a,gold,GRANITE ASIA IX VCC (for the account of and on behalf of GX ACCESS) | 1382600 | 1.32 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|12,a,gold,Longhorn and CICC Financial Trading Limited (in connection with Longhorn OTC Swaps) | 1382600 | 1.32 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|13,a,gold,NonaVerse (Hong Kong) Limited | 1382600 | 1.32 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|14,a,gold,Qingdao Guanlan and Guotai Junan Investments (Hong Kong) Limited (in connection with Guanlan OTC Swaps) | 1382600 | 1.32 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|cs|15,a,gold,Jinyi Capital Multi-Strategy Fund SPC Ltd. | 553000 | 0.53 | 2026-08-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|0,a,gold,WILL semiconductor Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|1,a,gold,Xin Ma Apparel International Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|2,a,gold,Desay SV Automotive Singapore Pte. Ltd. | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|3,a,gold,Factorial Master Fund | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|4,a,gold,Hel Ved Master Fund | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|5,a,gold,Valliance Asset Management Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|6,a,gold,Alphahill Capital Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|7,a,gold,Jupiter Global Master Fund Ltd. | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|8,a,gold,GRANITE ASIA IX VCC (for the account of and on behalf of GX ACCESS) | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|9,a,gold,Longhorn and CICC Financial Trading Limited (in connection with CICC Longhorn OTC swaps) | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|10,a,gold,NonaVerse (Hong Kong) Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|11,a,gold,Qingdao Guanlan and GF Global Capital Limited (in connection with GF Guanlan OTC Swaps) | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|12,a,gold,CICC Financial Trading Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|13,a,gold,Guotai Junan Investments (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|14,a,gold,GF Global Capital Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|15,a,gold,Huatai Capital Investment Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+00600|wa|16,a,gold,"Fullgoal Fund Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|offer_price_hkd,a,gold,114,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|offer_shares_total,a,gold,13431500,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|hk_public_offer_subscription_multiple,a,gold,1296.89,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|international_offer_subscription_multiple,a,gold,15.51,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|number_of_international_placees,a,gold,116,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|cornerstone_total_pct_of_offer_shares,a,gold,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|top1_placee_pct_of_offer_shares,a,gold,16.38,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|scalar|top25_placees_pct_of_offer_shares,a,gold,95,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|cs|0,a,gold,JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP) | 2192950 | 16.33 | 2026-12-28,bad,"pct=(none); source table reports 2.45% of issued H-shares, not % of offer shares",2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|cs|1,a,gold,"Winwin Technology Investment Co., Limited | 1754350 | null | 2026-12-28",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|cs|2,a,gold,Kingsoft Cloud Network Corporation Limited | 343600 | null | 2026-12-28,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|cs|3,a,gold,UBS Asset Management (Singapore) Ltd. | 1374450 | null | 2026-12-28,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|cs|4,a,gold,Perseverance Asset Management International (Singapore) Pte. Ltd. | 687200 | null | 2026-12-28,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|cs|5,a,gold,"E Fund (E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Ltd.) | 343600 | null | 2026-12-28",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|0,a,gold,JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP) | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|1,a,gold,UBS Asset Management (Singapore) Ltd. | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|2,a,gold,Perseverance Asset Management International (Singapore) Pte. Ltd. | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|3,a,gold,CITIC Securities International Capital Management Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|4,a,gold,"E Fund Management Co., Ltd. | other",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|5,a,gold,"E Fund Management (Hong Kong) Co., Ltd. | other",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|6,a,gold,China Galaxy International Investment Company Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|7,a,gold,Guotai Junan Investments (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|8,a,gold,"Bosera Asset Management (International) Co., Ltd | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|9,a,gold,"Fullgoal Fund Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01191|wa|10,a,gold,Fullgoal Asset Management (HK) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|offer_price_hkd,a,gold,12,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|offer_shares_total,a,gold,326550400,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|hk_public_offer_subscription_multiple,a,gold,1.36,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|international_offer_subscription_multiple,a,gold,1.91,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|number_of_international_placees,a,gold,114,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|cornerstone_total_pct_of_offer_shares,a,gold,39.88,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|top1_placee_pct_of_offer_shares,a,gold,17.99,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|scalar|top25_placees_pct_of_offer_shares,a,gold,101.36,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|0,a,gold,Aspex Master Fund | 6527000 | 2 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|1,a,gold,Jallion Global Limited | 7179800 | 2.2 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|2,a,gold,Joyous Tempinis Limited | 10614000 | 3.25 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|3,a,gold,D1 SPV Jupiter (Hong Kong) Limited | 7027400 | 2.15 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|4,a,gold,D1 SPV Master Holdco I (Hong Kong) Limited | 19252400 | 5.9 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|5,a,gold,Hidden Hill SPV VIII | 3263400 | 1 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|6,a,gold,"SC GGF III Holdco, Ltd. | 3263400 | 1 | 2024-04-26",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|7,a,gold,CELESTIAL OCEAN INVESTMENTS LIMITED | 19581400 | 6 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|8,a,gold,Dahlia Investments Pte. Ltd. | 6527000 | 2 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|9,a,gold,Parallel Cluster Investment Limited | 7832600 | 2.4 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|10,a,gold,Eternal Earn Holding Limited | 9790600 | 3 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|11,a,gold,Huang River Investment Limited | 22845000 | 7 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|cs|12,a,gold,JNRY III HOLDINGS LIMITED | 6527000 | 2 | 2024-04-26,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|0,a,gold,Aspex Master Fund | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|1,a,gold,Jallion Global Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|2,a,gold,Joyous Tempinis Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|3,a,gold,D1 SPV Jupiter (Hong Kong) Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|4,a,gold,D1 SPV Master Holdco I (Hong Kong) Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|5,a,gold,Hidden Hill SPV VIII | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|6,a,gold,"SC GGF III Holdco, Ltd. | existing_shareholder_or_associate",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|7,a,gold,CELESTIAL OCEAN INVESTMENTS LIMITED | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|8,a,gold,Dahlia Investments Pte. Ltd. | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|9,a,gold,Parallel Cluster Investment Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|10,a,gold,Eternal Earn Holding Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|11,a,gold,Huang River Investment Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|12,a,gold,JNRY III HOLDINGS LIMITED | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|13,a,gold,Focustar Capital Investment Fund L.P | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|14,a,gold,Hidden Hill Investment 123 | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|15,a,gold,"Sai Growth Fund I, LLLP | existing_shareholder_or_associate",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|16,a,gold,Ultra Height Fund L.P. | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|17,a,gold,"GCM Grosvenor JT SPV, LLC | existing_shareholder_or_associate",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01519|wa|18,a,gold,"Galaxy Jinhui Securities Asset Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|offer_price_hkd,a,gold,0.68,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|offer_shares_total,a,gold,200000000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|hk_public_offer_subscription_multiple,a,gold,18.28,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|international_offer_subscription_multiple,a,gold,1.33,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|number_of_international_placees,a,gold,184,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|has_cornerstone_investors,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|cornerstone_total_pct_of_offer_shares,a,gold,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|top1_placee_pct_of_offer_shares,a,gold,6.6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02147|scalar|top25_placees_pct_of_offer_shares,a,gold,67.3,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|offer_price_hkd,a,gold,1.18,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|offer_shares_total,a,gold,126668000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|hk_public_offer_subscription_multiple,a,gold,1.84,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|international_offer_subscription_multiple,a,gold,1.63,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|number_of_international_placees,a,gold,130,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|cornerstone_total_pct_of_offer_shares,a,gold,13.8,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|top1_placee_pct_of_offer_shares,a,gold,25.82,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|scalar|top25_placees_pct_of_offer_shares,a,gold,99.46,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|cs|0,a,gold,Heyuan Trading (Hong Kong) Limited | 9144000 | 7.2 | 2024-01-17,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|cs|1,a,gold,Wu Mingwu | 8388000 | 6.6 | 2024-01-17,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02271|wa|0,a,gold,Guotai Junan Financial Products Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|offer_price_hkd,a,gold,19.32,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|offer_shares_total,a,gold,40536500,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|hk_public_offer_subscription_multiple,a,gold,22.12,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|international_offer_subscription_multiple,a,gold,4.7,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|number_of_international_placees,a,gold,104,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|cornerstone_total_pct_of_offer_shares,a,gold,53.52,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|top1_placee_pct_of_offer_shares,a,gold,19.9,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|scalar|top25_placees_pct_of_offer_shares,a,gold,83.7,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|cs|0,a,gold,TruMed | 6797500 | 16.77 | 2023-07-16,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|cs|1,a,gold,Botanee | 2818500 | 6.95 | 2023-07-16,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|cs|2,a,gold,Juzi Holding | 4027000 | 9.93 | 2023-07-16,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|cs|3,a,gold,Harvest | 8054000 | 19.87 | 2023-07-16,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02373|wa|0,a,gold,Huatai Capital Investment Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|offer_price_hkd,a,gold,17,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|offer_shares_total,a,gold,39190000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|hk_public_offer_subscription_multiple,a,gold,14.04,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|international_offer_subscription_multiple,a,gold,1.09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|number_of_international_placees,a,gold,115,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|cornerstone_total_pct_of_offer_shares,a,gold,81.09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|top1_placee_pct_of_offer_shares,a,gold,79.34,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|scalar|top25_placees_pct_of_offer_shares,a,gold,91.94,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|cs|0,a,gold,KCH International Investment Limited | 31092800 | 79.34 | 2025-06-27,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|cs|1,a,gold,Horizon Together Holding Ltd. | 685800 | 1.75 | 2025-06-27,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02431|wa|0,a,gold,KCH International Investment Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|offer_price_hkd,a,gold,3.8,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|offer_shares_total,a,gold,84568000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|hk_public_offer_subscription_multiple,a,gold,117.39,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|international_offer_subscription_multiple,a,gold,1.58,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|number_of_international_placees,a,gold,163,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|cornerstone_total_pct_of_offer_shares,a,gold,29.47,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|top1_placee_pct_of_offer_shares,a,gold,19.49,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|scalar|top25_placees_pct_of_offer_shares,a,gold,63.92,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|cs|0,a,gold,Nanjing Jingkai Juzhi Investment L.P. | 8441000 | 9.98 | 2024-10-23,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|cs|1,a,gold,ZGC International Limited | 16484000 | 19.49 | 2024-10-23,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02438|wa|0,a,gold,Qifei International Development Co. Limited | customer_or_supplier,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|offer_price_hkd,a,gold,14.5,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|offer_shares_total,a,gold,347826200,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|hk_public_offer_subscription_multiple,a,gold,234.49,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|international_offer_subscription_multiple,a,gold,24.47,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|number_of_international_placees,a,gold,129,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|cornerstone_total_pct_of_offer_shares,a,gold,47.72,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|top1_placee_pct_of_offer_shares,a,gold,28.17,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|scalar|top25_placees_pct_of_offer_shares,a,gold,70.92,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|0,a,gold,UBS Asset Management (Singapore) Ltd. | 58900800 | 16.93 | 2025-04-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|1,a,gold,China Travel Service (Holdings) Hong Kong Limited | 37482200 | 10.78 | 2025-04-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|2,a,gold,Wildlife Willow Limited | 16063800 | 4.62 | 2025-04-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|3,a,gold,China Post Life Insurance Company Limited | 16063800 | 4.62 | 2025-04-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|4,a,gold,"Oaktree Capital Management, L.P. | 16063800 | 4.62 | 2025-04-22",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|5,a,gold,PT Indadi Juver | 5354600 | 1.54 | 2025-04-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|6,a,gold,Athos Capital Limited | 5354600 | 1.54 | 2025-04-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|7,a,gold,Ghisallo Master Fund LP | 5354600 | 1.54 | 2025-04-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|cs|8,a,gold,Pamalican Fund Ltd. | 5354600 | 1.54 | 2025-04-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|0,a,gold,UBS Asset Management (Singapore) Ltd. | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|1,a,gold,UBS Asset Management (Singapore) Ltd. | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|2,a,gold,CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|3,a,gold,"China Southern Asset Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|4,a,gold,HSBC Global Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|5,a,gold,China Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|6,a,gold,CICC Financial Trading Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|7,a,gold,Boyu Capital Opportunities Master Fund | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|8,a,gold,China Post Life Insurance Company Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|9,a,gold,Athos Capital Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|10,a,gold,Ghisallo Master Fund LP | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02460|wa|11,a,gold,Pamalican Fund Ltd. | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|offer_price_hkd,a,gold,19.8,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|offer_shares_total,a,gold,12046400,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|hk_public_offer_subscription_multiple,a,gold,163.15,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|international_offer_subscription_multiple,a,gold,0.9965,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|number_of_international_placees,a,gold,109,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|cornerstone_total_pct_of_offer_shares,a,gold,82.05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|top1_placee_pct_of_offer_shares,a,gold,49.23,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|scalar|top25_placees_pct_of_offer_shares,a,gold,82.09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|cs|0,a,gold,Huadong Medicine Investment Holding (Hong Kong) Limited | 1976800 | 16.41 | 2024-09-19,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|cs|1,a,gold,Beevest Capital Limited | 1976800 | 16.41 | 2024-09-19,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|cs|2,a,gold,JianXin Medical Technology Limited | 5930400 | 49.23 | 2024-09-19,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|wa|0,a,gold,Huadong Medicine Investment Holding (Hong Kong) Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02509|wa|1,a,gold,JianXin Medical Technology Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|offer_price_hkd,a,gold,15.6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|offer_shares_total,a,gold,29894700,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|hk_public_offer_subscription_multiple,a,gold,17.74,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|international_offer_subscription_multiple,a,gold,2.45,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|number_of_international_placees,a,gold,120,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|cornerstone_total_pct_of_offer_shares,a,gold,23.46,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|top1_placee_pct_of_offer_shares,a,gold,19.52,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|scalar|top25_placees_pct_of_offer_shares,a,gold,83.94,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|cs|0,a,gold,Hongkong Valsun Technology Limited | 3487500 | 11.67 | 2025-05-07,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|cs|1,a,gold,"LC Logistics, Inc. | 1602300 | 5.36 | 2025-05-07",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|cs|2,a,gold,"Ms. Wong, Ka Wai Vivian | 1923000 | 6.43 | 2025-05-07",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|wa|0,a,gold,Hongkong Valsun Technology Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|wa|1,a,gold,"LC Logistics, Inc. | existing_shareholder_or_associate",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|wa|2,a,gold,Ms. Yao Huiqiong | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|wa|3,a,gold,Huatai Capital Investment Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02519|wa|4,a,gold,CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|offer_price_hkd,a,gold,3,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|offer_shares_total,a,gold,144974000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|hk_public_offer_subscription_multiple,a,gold,25.83,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|international_offer_subscription_multiple,a,gold,1.04,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|number_of_international_placees,a,gold,116,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|cornerstone_total_pct_of_offer_shares,a,gold,69.92,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|top1_placee_pct_of_offer_shares,a,gold,16.1,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|scalar|top25_placees_pct_of_offer_shares,a,gold,69.94,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|cs|0,a,gold,"Gotion High-tech Co., Ltd. | 17543000 | 12.1 | 2025-07-08",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|cs|1,a,gold,"Anhui Shengchang Chemical Co., Ltd. | 23342000 | 16.1 | 2025-07-08",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|cs|2,a,gold,"Wuhu Artec Biotechnology Co., Ltd. | 17675000 | 12.19 | 2025-07-08",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|cs|3,a,gold,SCGC Capital Holding Company Limited | 15703000 | 10.83 | 2025-07-08,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|cs|4,a,gold,"Guangdong Zongxing Technology Co., Ltd | 6756000 | 4.66 | 2025-07-08",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02560|cs|5,a,gold,"Shenzhen Gaodeng Computer Technology Co., Ltd. | 20351000 | 14.04 | 2025-07-08",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|offer_price_hkd,a,gold,26.6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|offer_shares_total,a,gold,88235300,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|hk_public_offer_subscription_multiple,a,gold,3.89,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|international_offer_subscription_multiple,a,gold,1.67,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|number_of_international_placees,a,gold,169,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|cornerstone_total_pct_of_offer_shares,a,gold,39.82,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|top1_placee_pct_of_offer_shares,a,gold,16.56,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|scalar|top25_placees_pct_of_offer_shares,a,gold,98.9,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|cs|0,a,gold,Glencore International AG | 14601100 | 16.55 | 2025-09-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|cs|1,a,gold,"Hongkong Topway Trading Co., Limited | 14607700 | 16.56 | 2025-09-24",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|cs|2,a,gold,Reijong International Industrial Equipment (HK) Limited | 3007500 | 3.41 | 2025-09-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|cs|3,a,gold,PT Indika Energy Tbk. | 2920000 | 3.31 | 2025-09-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02610|wa|0,a,gold,CICC Financial Trading Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|offer_price_hkd,a,gold,31.8,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|offer_shares_total,a,gold,10000000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|hk_public_offer_subscription_multiple,a,gold,55.33,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|international_offer_subscription_multiple,a,gold,0.95,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|number_of_international_placees,a,gold,118,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|cornerstone_total_pct_of_offer_shares,a,gold,24.43,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|top1_placee_pct_of_offer_shares,a,gold,24.43,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|scalar|top25_placees_pct_of_offer_shares,a,gold,80.96,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02613|cs|0,a,gold,Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Oriental SP | 2443000 | 24.43 | 2025-07-08,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|offer_price_hkd,a,gold,41.94,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|offer_shares_total,a,gold,44178600,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|hk_public_offer_subscription_multiple,a,gold,21.14,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|international_offer_subscription_multiple,a,gold,2.78,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|number_of_international_placees,a,gold,120,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|cornerstone_total_pct_of_offer_shares,a,gold,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|top1_placee_pct_of_offer_shares,a,gold,14.72,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|scalar|top25_placees_pct_of_offer_shares,a,gold,81.34,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|cs|0,a,gold,Mercedes-Benz Mobility Services GmbH | 2927500 | null | 2025-12-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|cs|1,a,gold,Mirae Asset Securities (HK) Ltd. | 6501800 | null | 2025-12-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|cs|2,a,gold,Infini Global Master Fund | 5987400 | null | 2025-12-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|cs|3,a,gold,GOTION HIGH-TECH (HK) LIMITED | 3905900 | null | 2025-12-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|cs|4,a,gold,"EVE Asia Co., Limited | 2384300 | null | 2025-12-24",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|cs|5,a,gold,RoboSense HongKong Limited | 935500 | null | 2025-12-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|wa|0,a,gold,Huatai Capital Investment Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|wa|1,a,gold,"GF Securities Asset Management (Guangdong) Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02643|wa|2,a,gold,Shenzhen Victory Investment Fund Management Company Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|offer_price_hkd,a,gold,30,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|offer_shares_total,a,gold,36765600,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|hk_public_offer_subscription_multiple,a,gold,143.46,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|international_offer_subscription_multiple,a,gold,12.78,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|number_of_international_placees,a,gold,96,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|cornerstone_total_pct_of_offer_shares,a,gold,42.5,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|top1_placee_pct_of_offer_shares,a,gold,21.16,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|scalar|top25_placees_pct_of_offer_shares,a,gold,99.98,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|cs|0,a,gold,Glencore International AG | 7780800 | 21.16 | 2026-07-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|cs|1,a,gold,Stoneylake Global Alpha Fund | 2593600 | 7.05 | 2026-07-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|cs|2,a,gold,NR 1 SP | 2074800 | 5.64 | 2026-07-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|cs|3,a,gold,China Asset Management (Hong Kong) Limited | 778000 | 2.12 | 2026-07-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|cs|4,a,gold,New Asia Ferrell Asset Management Limited | 778000 | 2.12 | 2026-07-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|cs|5,a,gold,Bridge Zone Group Limited | 770200 | 2.09 | 2026-07-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|cs|6,a,gold,Zhengxin Group Investment Limited | 518600 | 1.41 | 2026-07-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|cs|7,a,gold,Sunwoda Treasury (Hong Kong) Limited | 333200 | 0.91 | 2026-07-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|0,a,gold,Stoneylake Global Alpha Fund | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|1,a,gold,NR 1 SP | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|2,a,gold,China Asset Management (Hong Kong) Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|3,a,gold,New Asia Ferrell Asset Management Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|4,a,gold,Bridge Zone Group Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|5,a,gold,Sunwoda Treasury (Hong Kong) Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|6,a,gold,Huatai Capital Investment Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|7,a,gold,CSOP Asset Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|8,a,gold,CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|9,a,gold,CITIC Securities Asset Management Company Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|10,a,gold,China Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03636|wa|11,a,gold,ABCI Asset Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|offer_price_hkd,a,gold,58.85,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|offer_shares_total,a,gold,11588800,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|hk_public_offer_subscription_multiple,a,gold,3546.91,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|international_offer_subscription_multiple,a,gold,5.53,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|number_of_international_placees,a,gold,130,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|cornerstone_total_pct_of_offer_shares,a,gold,16.13,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|top1_placee_pct_of_offer_shares,a,gold,29.32,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|scalar|top25_placees_pct_of_offer_shares,a,gold,90.77,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|cs|0,a,gold,Golden Link | 1699200 | 14.66 | 2027-03-29,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|cs|1,a,gold,Taiwan ZMAX | 170000 | 1.47 | 2027-03-29,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|wa|0,a,gold,Mr. Liang Jianhong | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|wa|1,a,gold,"GF Securities Asset Management (Guangdong) Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|wa|2,a,gold,China International Capital Corporation Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|wa|3,a,gold,Value Partners Hong Kong Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06802|wa|4,a,gold,Value Partners Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|offer_price_hkd,a,gold,2.88,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|offer_shares_total,a,gold,333400000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|hk_public_offer_subscription_multiple,a,gold,35.84,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|international_offer_subscription_multiple,a,gold,3.5,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|reallocation_or_clawback_triggered,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|number_of_international_placees,a,gold,210,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|has_cornerstone_investors,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|cornerstone_total_pct_of_offer_shares,a,gold,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|top1_placee_pct_of_offer_shares,a,gold,9.81,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|scalar|top25_placees_pct_of_offer_shares,a,gold,73.9,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|wa|0,a,gold,INTERPARFUMS | customer_or_supplier,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|wa|1,a,gold,CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06883|wa|2,a,gold,China Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|offer_price_hkd,a,gold,12.32,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|offer_shares_total,a,gold,33192500,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|hk_public_offer_subscription_multiple,a,gold,1.06,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|international_offer_subscription_multiple,a,gold,1.8,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|number_of_international_placees,a,gold,108,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|cornerstone_total_pct_of_offer_shares,a,gold,71.24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|top1_placee_pct_of_offer_shares,a,gold,28.75,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|scalar|top25_placees_pct_of_offer_shares,a,gold,104.82,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|cs|0,a,gold,MR Global | 9542500 | 28.75 | 2023-12-30,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|cs|1,a,gold,Snibe Hong Kong | 6361500 | 19.17 | 2023-12-30,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|cs|2,a,gold,Fosun Diagnostics | 3180500 | 9.58 | 2023-12-30,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|cs|3,a,gold,Timestar Elite | 2410500 | 7.26 | 2023-12-30,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|cs|4,a,gold,Corelink Group Limited | 2152000 | 6.48 | 2023-12-30,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|wa|0,a,gold,Corelink Group Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|wa|1,a,gold,BlackRock Health Sciences Term Trust | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09860|wa|2,a,gold,Reach Sight Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|offer_price_hkd,a,gold,231,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|offer_shares_total,a,gold,6125000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|hk_public_offer_subscription_multiple,a,gold,2.11,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|international_offer_subscription_multiple,a,gold,1.34,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|reallocation_or_clawback_triggered,a,gold,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|number_of_international_placees,a,gold,37,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|has_cornerstone_investors,a,gold,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|cornerstone_total_pct_of_offer_shares,a,gold,45.68,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|top1_placee_pct_of_offer_shares,a,gold,27.2,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|scalar|top25_placees_pct_of_offer_shares,a,gold,104.2,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|cs|0,a,gold,Hua Yuan International Limited | 1516450 | 24.76 | 2027-05-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|cs|1,a,gold,Sky Giant Investment Limited | 1000875 | 16.34 | 2027-05-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|cs|2,a,gold,"Suzhou Chinese Consortium Holding Co., Ltd. | 151625 | 2.48 | 2027-05-09",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|cs|3,a,gold,ZGD Capital Investments Pte. Ltd. | 67925 | 1.11 | 2027-05-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|cs|4,a,gold,"Everbright Wealth Management Co., Ltd. | 61150 | 1 | 2027-05-09",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|wa|0,a,gold,Hua Yuan International Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|wa|1,a,gold,"Suzhou Chinese Consortium Holding Co., Ltd. | existing_shareholder_or_associate",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|wa|2,a,gold,"Bank of Communications International Trust Co., Ltd | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|wa|3,a,gold,CITIC Securities Asset Management Company Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|wa|4,a,gold,JA Investment SPC-JA Fund SP II | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|wa|5,a,gold,Orient Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|wa|6,a,gold,Victory Securities Company Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09917|wa|7,a,gold,"Zheshang International Financial Holdings Co., Limited | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|offer_price_hkd,a,extra,29.7,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|offer_shares_total,a,extra,8044000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|hk_public_offer_subscription_multiple,a,extra,16.57,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|international_offer_subscription_multiple,a,extra,1.51,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|reallocation_or_clawback_triggered,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|number_of_international_placees,a,extra,108,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|has_cornerstone_investors,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|cornerstone_total_pct_of_offer_shares,a,extra,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|top1_placee_pct_of_offer_shares,a,extra,82.0487,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09669|scalar|top25_placees_pct_of_offer_shares,a,extra,84.7563,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|offer_price_hkd,a,extra,4.52,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|offer_shares_total,a,extra,364694000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|hk_public_offer_subscription_multiple,a,extra,0.12,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|international_offer_subscription_multiple,a,extra,1.47,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|reallocation_or_clawback_triggered,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|number_of_international_placees,a,extra,122,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|cornerstone_total_pct_of_offer_shares,a,extra,66.84,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|top1_placee_pct_of_offer_shares,a,extra,23.42,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|scalar|top25_placees_pct_of_offer_shares,a,extra,98.56,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|cs|0,a,extra,HK Dongbin | 85398000 | 23.42 | 2023-11-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|cs|1,a,extra,"Zoomlion International Trading (H.K.) Co., Limited | 51580000 | 14.14 | 2023-11-25",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|cs|2,a,extra,"Zhejiang Dingli Machinery Co., Ltd. | 42983000 | 11.79 | 2023-11-25",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|cs|3,a,extra,LGMG International Limited | 26050000 | 7.14 | 2023-11-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|cs|4,a,extra,Xinheng | 26050000 | 7.14 | 2023-11-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|cs|5,a,extra,Putuo Investment | 6950000 | 1.91 | 2023-11-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|cs|6,a,extra,Gold Ring | 4734000 | 1.3 | 2023-11-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|wa|0,a,extra,"Zhejiang Dingli Machinery Co., Ltd. | existing_shareholder_or_associate",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|wa|1,a,extra,LGMG International Limited | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09930|wa|2,a,extra,"Zoomlion International Trading (H.K.) Co., Limited | existing_shareholder_or_associate",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|offer_price_hkd,a,extra,20,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|offer_shares_total,a,extra,15808800,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|hk_public_offer_subscription_multiple,a,extra,5.6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|international_offer_subscription_multiple,a,extra,2.08,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|number_of_international_placees,a,extra,126,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|cornerstone_total_pct_of_offer_shares,a,extra,31.72,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|top1_placee_pct_of_offer_shares,a,extra,38.15,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|scalar|top25_placees_pct_of_offer_shares,a,extra,104.72,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09885|cs|0,a,extra,ZGC International Limited | 5014400 | 31.72 | 2023-12-28,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|offer_price_hkd,a,extra,7.37,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|offer_shares_total,a,extra,106667000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|hk_public_offer_subscription_multiple,a,extra,7.66,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|international_offer_subscription_multiple,a,extra,1.13,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|number_of_international_placees,a,extra,134,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|cornerstone_total_pct_of_offer_shares,a,extra,56.43,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|top1_placee_pct_of_offer_shares,a,extra,27.95,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|scalar|top25_placees_pct_of_offer_shares,a,extra,89.95,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|cs|0,a,extra,"Jinhua Jinkai State Owned Capital Investments Co., Ltd. | 18367000 | 17.22 | 2024-04-11",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|cs|1,a,extra,"Chongqing Dazuhuaiyuan Construction Investment Co., Ltd | 11565500 | 10.84 | 2024-04-11",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|cs|2,a,extra,"Hainan Dongfang Runze Private Equity Fund Management Co., Ltd. | 11533000 | 10.81 | 2024-04-11",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|cs|3,a,extra,"Jinhua Industrial Fund Co., Ltd. | 11448500 | 10.73 | 2024-04-11",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|cs|4,a,extra,"Phylion Battery Co., Ltd. | 7282500 | 6.83 | 2024-04-11",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02451|wa|0,a,extra,"Galaxy Jinhui Securities Asset Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|offer_price_hkd,a,extra,6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|offer_shares_total,a,extra,39091000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|hk_public_offer_subscription_multiple,a,extra,112.9,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|international_offer_subscription_multiple,a,extra,1.28,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|reallocation_or_clawback_triggered,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|number_of_international_placees,a,extra,143,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|has_cornerstone_investors,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|cornerstone_total_pct_of_offer_shares,a,extra,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|top1_placee_pct_of_offer_shares,a,extra,20.95,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|scalar|top25_placees_pct_of_offer_shares,a,extra,64.85,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|wa|0,a,extra,Golden Future LPF | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02559|wa|1,a,extra,MS GLOBAL INVESTMENT LPF | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|offer_price_hkd,a,extra,147,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|offer_shares_total,a,extra,4827920,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|hk_public_offer_subscription_multiple,a,extra,1.55,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|international_offer_subscription_multiple,a,extra,1.33,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|number_of_international_placees,a,extra,175,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|cornerstone_total_pct_of_offer_shares,a,extra,45.18,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|top1_placee_pct_of_offer_shares,a,extra,45.18,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|scalar|top25_placees_pct_of_offer_shares,a,extra,99.94,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02570|cs|0,a,extra,DINGCHUANG HONGKONG INVESTMENT LIMITED / 鼎創(香港)基石投資有限公司 | 2181280 | 45.18 | 2025-06-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|offer_price_hkd,a,extra,29.8,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|offer_shares_total,a,extra,78423400,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|hk_public_offer_subscription_multiple,a,extra,919.18,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|international_offer_subscription_multiple,a,extra,30.34,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|reallocation_or_clawback_triggered,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|number_of_international_placees,a,extra,167,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|cornerstone_total_pct_of_offer_shares,a,extra,33.3,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|top1_placee_pct_of_offer_shares,a,extra,11.66,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|scalar|top25_placees_pct_of_offer_shares,a,extra,48.84,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|cs|0,a,extra,CPE Investment XV Limited | 9140600 | 11.66 | 2025-06-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|cs|1,a,extra,Loyal Valley Capital | 5223200 | 6.66 | 2025-06-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|cs|2,a,extra,Seraphim Advantage Inc. | 3917400 | 5 | 2025-06-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|cs|3,a,extra,IvyRock Asset Management (HK) Limited | 2611600 | 3.33 | 2025-06-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|cs|4,a,extra,Brilliant Partners Fund LP and China Core Fund | 2611600 | 3.33 | 2025-06-09,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|cs|5,a,extra,Mega Prime Development Limited | 2611600 | 3.33 | 2025-06-09,bad,source_page=6; shown p.5 is one page early,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|wa|0,a,extra,CICC Financial Trading Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|wa|1,a,extra,Huatai Capital Investment Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|wa|2,a,extra,"China Southern Asset Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+01318|wa|3,a,extra,Guotai Junan Investments (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|offer_price_hkd,a,extra,3.75,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|offer_shares_total,a,extra,33333600,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|hk_public_offer_subscription_multiple,a,extra,6083.63,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|international_offer_subscription_multiple,a,extra,1.79,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|reallocation_or_clawback_triggered,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|number_of_international_placees,a,extra,206,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|cornerstone_total_pct_of_offer_shares,a,extra,22.4,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|top1_placee_pct_of_offer_shares,a,extra,16,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|scalar|top25_placees_pct_of_offer_shares,a,extra,49.38,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|cs|0,a,extra,Water Live Wealth Limited | 5332800 | 16 | 2025-06-18,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|cs|1,a,extra,Vital Message Medical Health Care Centre Limited | 1332800 | 4 | 2025-06-18,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02593|cs|2,a,extra,Mr. Yuen Tsz Ho Ronald | 800000 | 2.4 | 2025-06-18,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|offer_price_hkd,a,extra,3.22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|offer_shares_total,a,extra,181112000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|hk_public_offer_subscription_multiple,a,extra,11.39,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|international_offer_subscription_multiple,a,extra,1.01,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|number_of_international_placees,a,extra,114,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|cornerstone_total_pct_of_offer_shares,a,extra,64.27,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|top1_placee_pct_of_offer_shares,a,extra,38.94,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|scalar|top25_placees_pct_of_offer_shares,a,extra,89.95,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|cs|0,a,extra,Tasly (Hong Kong) Pharmaceutical Investment Limited | 12074000 | 6.67 | 2025-07-07,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|cs|1,a,extra,Tasly (International) Healthcare Investment & Development Company Limited | 24148000 | 13.33 | 2025-07-07,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|cs|2,a,extra,Suzhou Ceyuan Fuhai Enterprise Management Partnership (Limited Partnership) | 70525000 | 38.94 | 2025-07-07,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|cs|3,a,extra,Huang Guangwei | 9659000 | 5.33 | 2025-07-07,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06681|wa|0,a,extra,Huang Guangwei | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|offer_price_hkd,a,extra,30.75,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|offer_shares_total,a,extra,297397000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|hk_public_offer_subscription_multiple,a,extra,308.18,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|international_offer_subscription_multiple,a,extra,11.61,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|number_of_international_placees,a,extra,251,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|cornerstone_total_pct_of_offer_shares,a,extra,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|top1_placee_pct_of_offer_shares,a,extra,17.03,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|scalar|top25_placees_pct_of_offer_shares,a,extra,90.13,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|0,a,extra,JSC International Investment Fund SPC (acting for and on behalf of ShanRui SP) | 48130000 | null | 2026-03-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|1,a,extra,"HHLR Advisors, Ltd. | 15199300 | null | 2026-03-24",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|2,a,extra,"Shanghai Greenwoods Asset Management Co., Ltd and CICC Financial Trading Limited (in connection with Greenwoods OTC Swaps) | 13932700 | null | 2026-03-24",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|3,a,extra,Greenwoods Asset Management Hong Kong Limited | 1266600 | null | 2026-03-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|4,a,extra,Huangshan Construction Investment (Hong Kong) International Limited | 10386200 | null | 2026-03-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|5,a,extra,Jinghui Ruiying (Hong Kong) Limited | 10386200 | null | 2026-03-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|6,a,extra,Horizon Together Holding Ltd. | 10132800 | null | 2026-03-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|7,a,extra,"Dajia Life Insurance Co., Ltd. | 8359600 | null | 2026-03-24",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|8,a,extra,"Martis Fund, L.P. | 8359600 | null | 2026-03-24",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|9,a,extra,GOTION HIGH-TECH (HK) LIMITED | 7346300 | null | 2026-03-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|10,a,extra,Hefei Jianhui Zhanxin Cornerstone Investment Company Limited | 5066400 | null | 2026-03-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|11,a,extra,"PSBC Wealth Management Co., Ltd | 5066400 | null | 2026-03-24",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|cs|12,a,extra,Xingyu Automotive Lighting (Hong Kong) Company Limited | 5066400 | null | 2026-03-24,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|0,a,extra,Gotion HK | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|1,a,extra,China Chengtong Investment Company Ltd | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|2,a,extra,HHLRA | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|3,a,extra,Shanghai Greenwoods and CICC FT (in connection with Greenwoods OTC Swaps) | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|4,a,extra,HK Greenwoods | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|5,a,extra,Horizon Together | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|6,a,extra,Dajia Life | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|7,a,extra,Martis Fund | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|8,a,extra,"Tulip Fund, L.P. | existing_shareholder_or_associate",bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|9,a,extra,PSBC Wealth | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|10,a,extra,CICC FT | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|11,a,extra,Huatai Capital Investment Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|12,a,extra,"E Fund Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|13,a,extra,"E Fund Management (Hong Kong) Co., Limited | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|14,a,extra,GF International Investment Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|15,a,extra,Value Partners Hong Kong Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|16,a,extra,GF Global Capital Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|17,a,extra,CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|18,a,extra,China Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|19,a,extra,"China Asset Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|20,a,extra,CMB International Asset Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|wa|21,a,extra,"Bosera Asset Management (International) Co., Ltd | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|offer_price_hkd,a,extra,38.2,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|offer_shares_total,a,extra,17648800,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|hk_public_offer_subscription_multiple,a,extra,791.95,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|international_offer_subscription_multiple,a,extra,6.05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|number_of_international_placees,a,extra,73,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|has_cornerstone_investors,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|cornerstone_total_pct_of_offer_shares,a,extra,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|top1_placee_pct_of_offer_shares,a,extra,9.77,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|scalar|top25_placees_pct_of_offer_shares,a,extra,70.98,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|wa|0,a,extra,"Shanhai Technology Industry Investment Co., Limited | existing_shareholder_or_associate",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|wa|1,a,extra,Huatai Capital Investment Limited (For onshore) | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|wa|2,a,extra,Huatai Capital Investment Limited (For offshore) | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|wa|3,a,extra,CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02396|wa|4,a,extra,China Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|offer_price_hkd,a,extra,7.1,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|offer_shares_total,a,extra,24600000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|hk_public_offer_subscription_multiple,a,extra,146.25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|international_offer_subscription_multiple,a,extra,1.48,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|number_of_international_placees,a,extra,81,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|cornerstone_total_pct_of_offer_shares,a,extra,29.48,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|top1_placee_pct_of_offer_shares,a,extra,12.6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|scalar|top25_placees_pct_of_offer_shares,a,extra,87.46,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|cs|0,a,extra,Colorful Cloud Holdings Limited (彩雲控股有限公司) | 2112600 | 8.59 | 2026-06-29,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|cs|1,a,extra,"Tiny Jade Holdings (HK) Co., Limited | 1408200 | 5.72 | 2026-06-29",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|cs|2,a,extra,Wu Xinghua (吳興華) | 633600 | 2.58 | 2026-06-29,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02671|cs|3,a,extra,Logic Selective Value Investment Funds SPC | 3098400 | 12.6 | 2026-06-29,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|offer_price_hkd,a,extra,39,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|offer_shares_total,a,extra,273951400,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|hk_public_offer_subscription_multiple,a,extra,5.88,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|international_offer_subscription_multiple,a,extra,8.62,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|number_of_international_placees,a,extra,160,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|cornerstone_total_pct_of_offer_shares,a,extra,50,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|top1_placee_pct_of_offer_shares,a,extra,14.6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|scalar|top25_placees_pct_of_offer_shares,a,extra,88.96,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|0,a,extra,Charoen Pokphand Foods Public Company Limited | 39992200 | 14.6 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|1,a,extra,Wilmar – Wii Pte Ltd | 9998000 | 3.65 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|2,a,extra,HPRY Holdings Limited | 3999200 | 1.46 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|3,a,extra,Sinochem Hong Kong (Group) Company Limited | 12997400 | 4.74 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|4,a,extra,"Hong Kong Henan Agri International Co., Limited | 9998000 | 3.65 | 2026-08-05",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|5,a,extra,FIL Investment Management (Hong Kong) Limited | 15996800 | 5.84 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|6,a,extra,RBC Global Asset Management (Asia) Limited | 5998800 | 2.19 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|7,a,extra,Perseverance Asset Management International (Singapore) Pte. Ltd. | 6518700 | 2.38 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|8,a,extra,Shanghai Gaoyi Asset Management Partnership (Limited Partnership) and Huatai Capital Investment Limited | 5478900 | 2 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|9,a,extra,Ping An of China Asset Management (Hong Kong) Company Limited | 5998800 | 2.19 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|10,a,extra,"Dajia Life Insurance Co., Ltd. | 5998800 | 2.19 | 2026-08-05",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|11,a,extra,UBS Asset Management (Singapore) Ltd. | 3999200 | 1.46 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|12,a,extra,Midea Development Holding (BVI) Limited | 5998800 | 2.19 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|13,a,extra,Integrated Core Strategies (Asia) Pte. Ltd. | 1999600 | 0.73 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|cs|14,a,extra,Jane Street Asia Trading Limited | 1999600 | 0.73 | 2026-08-05,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|0,a,extra,Sinochem HK | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|1,a,extra,FIL Investment | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|2,a,extra,RBC GAM | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|3,a,extra,Perseverance Asset Management | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|4,a,extra,Shanghai Gaoyi and HTCI (in connection with Gaoyi OTC Swaps) | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|5,a,extra,Ping An Asset HK | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|6,a,extra,Dajia Life | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|7,a,extra,UBS AM Singapore | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|8,a,extra,Lu Deyan | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|9,a,extra,Millennium ICSA | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|10,a,extra,Centerline Investment Management Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|11,a,extra,Jane Street Financial Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|12,a,extra,HTCI | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|13,a,extra,HTCI | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|14,a,extra,CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|15,a,extra,CITIC Securities Asset Management Company Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|16,a,extra,GF International Investment Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|17,a,extra,"E Fund Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|18,a,extra,"E Fund Management (Hong Kong) Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|19,a,extra,Value Partners Limited and Value Partners Hong Kong Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+02714|wa|20,a,extra,"Bosera Asset Management (International) Co., Limited | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|offer_price_hkd,a,extra,41.6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|offer_shares_total,a,extra,40000000,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|hk_public_offer_subscription_multiple,a,extra,1579.71,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|international_offer_subscription_multiple,a,extra,10.92,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|number_of_international_placees,a,extra,140,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|cornerstone_total_pct_of_offer_shares,a,extra,,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|top1_placee_pct_of_offer_shares,a,extra,16.9,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|scalar|top25_placees_pct_of_offer_shares,a,extra,94.82,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|0,a,extra,Hao Great China Focus Fund | 3751900 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|1,a,extra,Great Holding Development Limited | 2713900 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|2,a,extra,WT Asset Management Limited | 1875900 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|3,a,extra,Caitong Funds SPC - Strategic Equity Fund III SP | 1802800 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|4,a,extra,Shanghai Intewise Capital Investment Limited | 1346100 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|5,a,extra,Foresight Capital Steady Growth LPF | 1201900 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|6,a,extra,SCGC Capital Holding Company Limited | 1201900 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|7,a,extra,Aether Wave Fund L.P. | 1125500 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|8,a,extra,GF International Investment Management Limited | 937900 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|9,a,extra,"Shenzhen Kaifeng Investment Management Co., Ltd. and Changdu Kaifeng Investment Management Co., Ltd. | 721000 | null | 2026-09-22",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|cs|10,a,extra,Wider Huge Group Limited | 244100 | null | 2026-09-22,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|0,a,extra,Hao Fund | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|1,a,extra,WT Asset Management Limited | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|2,a,extra,Caitong SEIII | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|3,a,extra,SCGC Capital | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|4,a,extra,Aether Wave Fund L.P. | existing_shareholder_or_associate,bad,category=other,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|5,a,extra,Shanghai Intewise ultimate clients and CICC FT (in connection with Shanghai Intewise OTC Swaps) | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|6,a,extra,"Shenzhen Kaifeng, Changdu Kaifeng and CICC FT (in connection with the Kaifeng OTC Swaps) | other",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|7,a,extra,Longrising Ultimate Clients and CICC FT (in connection with the Longrising OTC Swaps) | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|8,a,extra,Wider Huge | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|9,a,extra,Foresight | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|10,a,extra,GF Fund HK | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|11,a,extra,"GF Securities Asset Management (Guangdong) Co., Ltd. (acting as QDII for PSBC Wealth Management Co., Ltd.) | other",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|12,a,extra,GF Securities AM acting as a qualified domestic institutional investor for CIB-GFAM WANXIANG NO.1 | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|13,a,extra,Shanghai Intewise ultimate clients and CICC FT (in connection with Shanghai Intewise OTC Swaps) - connected client | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|14,a,extra,Shenzhen Kaifeng and CICC FT (in connection with the Kaifeng OTC Swaps) | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|15,a,extra,Changdu Kaifeng and CICC FT (in connection with the Changdu Kaifeng OTC Swaps) | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|16,a,extra,Longrising Ultimate Clients and CICC FT (in connection with the Longrising OTC Swaps) - connected client | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|17,a,extra,"Bosera Asset Management (International) Co., Ltd | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|18,a,extra,China Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|19,a,extra,CSI Panjing Ultimate Clients and CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|20,a,extra,CITIC Securities Asset Management Company Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|21,a,extra,CSI HY Capital Ultimate Client and CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|22,a,extra,Haitong Global Investment SPC IV - Haitong Opportunity Fund II S.P. | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|23,a,extra,Guotai Junan Investments (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+03355|wa|24,a,extra,Valuable Investment Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|offer_price_hkd,a,extra,26.6,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|offer_shares_total,a,extra,89668600,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|hk_public_offer_subscription_multiple,a,extra,4.42,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|international_offer_subscription_multiple,a,extra,7.67,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|reallocation_or_clawback_triggered,a,extra,false,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|number_of_international_placees,a,extra,98,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|has_cornerstone_investors,a,extra,true,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|cornerstone_total_pct_of_offer_shares,a,extra,49.94,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|top1_placee_pct_of_offer_shares,a,extra,9.87,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|scalar|top25_placees_pct_of_offer_shares,a,extra,90.54,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|0,a,extra,Ping An of China Asset Management (Hong Kong) Company Limited | 8838200 | 9.86 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|1,a,extra,Wanguo Gold Group Limited | 5892100 | 6.57 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|2,a,extra,Glencore International AG | 5892100 | 6.57 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|3,a,extra,Mercuria Holdings (Singapore) Pte. Ltd. | 5892100 | 6.57 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|4,a,extra,Trafigura Pte. Ltd. | 5892100 | 6.57 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|5,a,extra,Intera Mining Investment Limited | 2946000 | 3.29 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|6,a,extra,"GF Fund Management Co., Ltd. and GF International Investment Management Limited | 2946000 | 3.29 | 2026-12-25",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|7,a,extra,"CNGR Hong Kong Material Science & Technology Co., Limited | 2062200 | 2.3 | 2026-12-25",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|8,a,extra,Eurus Holdings SPC | 1473000 | 1.64 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|9,a,extra,Wind Sabre Fund SPC | 1473000 | 1.64 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|cs|10,a,extra,Dymon Asia Multi-Strategy Investment Master Fund | 1473000 | 1.64 | 2026-12-25,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|0,a,extra,CNGR | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|1,a,extra,CNGR | existing_shareholder_or_associate,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|2,a,extra,GF Fund | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|3,a,extra,Wind Sabre | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|4,a,extra,Orix | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|5,a,extra,DAMSIMF | other,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|6,a,extra,CITIC Securities International Capital Management Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|7,a,extra,CITIC Securities Asset Management Company Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|8,a,extra,CITIC Securities Asset Management (HK) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|9,a,extra,"Bosera Asset Management (International) Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|10,a,extra,China Asset Management (Hong Kong) Limited | connected_client_of_underwriter,ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+06228|wa|11,a,extra,"AEGON-Industrial Fund Management Co., Ltd. | connected_client_of_underwriter",ok,,2026-12-06T05:09:09.870389Z,source_document_individual_review
+09973|note,a,extra,,note,"Source PDF total is internally inconsistent: listed cornerstone rows sum to 148,698,500 shares, while the printed Total row says 148,498,500. Each displayed investor row matches the PDF.",2026-12-06T05:09:09.870389Z,source_document_individual_review
+01354|type|0,b,types,"Xi'an Tianbo Diagnostics Co., Ltd.",other_or_unclear,,2026-12-05T04:58:42.442Z,quote_based_individual_label
+01354|type|1,b,types,"Xi'an Dingzhun Education and Technology Co., Ltd.",other_or_unclear,,2026-12-05T04:59:27.718Z,quote_based_individual_label
+01354|type|2,b,types,The Reynold Lemkins Group (Asia) Limited,family_office_or_individual,,2026-12-05T05:00:21.883Z,quote_based_individual_label
+01377|type|0,b,types,VICTORY GIANT TECHNOLOGY HOLDINGS (HONG KONG) LIMITED,strategic_industry_corporate,,2026-12-05T05:01:32.246Z,quote_based_individual_label
+01377|type|1,b,types,"HHLR ADVISORS, LTD.",asset_manager_long_only,,2026-12-05T05:01:53.735Z,quote_based_individual_label
+01377|type|2,b,types,ASPEX MASTER FUND,hedge_fund,,2026-12-05T05:02:00.939Z,quote_based_individual_label
+01377|type|3,b,types,KINGBOARD INVESTMENTS LIMITED,strategic_industry_corporate,,2026-12-05T05:02:11.811Z,quote_based_individual_label
+01377|type|4,b,types,CPE INVESTMENT XV LIMITED,private_equity_or_vc,,2026-12-05T05:02:19.091Z,quote_based_individual_label
+01377|type|5,b,types,CloudAlpha Capital Management Limited,hedge_fund,,2026-12-05T05:02:26.385Z,quote_based_individual_label
+01377|type|6,b,types,"E FUND MANAGEMENT CO., LTD.",asset_manager_long_only,,2026-12-05T05:02:33.694Z,quote_based_individual_label
+01377|type|7,b,types,"E FUND MANAGEMENT (HONG KONG) CO., LTD.",asset_manager_long_only,,2026-12-05T05:02:41.034Z,quote_based_individual_label
+01377|type|8,b,types,VERITION MULTI-STRATEGY MASTER FUND LTD.,hedge_fund,,2026-12-05T05:02:48.310Z,quote_based_individual_label
+01377|type|9,b,types,"TAIKANG LIFE INSURANCE CO., LTD",insurance,,2026-12-05T05:03:05.179Z,quote_based_individual_label
+01377|type|10,b,types,ATHOS CAPITAL LIMITED,hedge_fund,,2026-12-05T05:03:12.607Z,quote_based_individual_label
+01377|type|11,b,types,HEL VED MASTER FUND,hedge_fund,,2026-12-05T05:03:19.618Z,quote_based_individual_label
+01377|type|12,b,types,Integrated Core Strategies (Asia) Pte. Ltd.,hedge_fund,,2026-12-05T05:03:26.922Z,quote_based_individual_label
+01377|type|13,b,types,IFUND SPC — Vision IX SP,other_or_unclear,,2026-12-05T05:03:34.049Z,quote_based_individual_label
+01377|type|14,b,types,BARING ASSET MANAGEMENT (ASIA) LIMITED,asset_manager_long_only,,2026-12-05T05:03:42.182Z,quote_based_individual_label
+01377|type|15,b,types,"Martis Fund, L.P.",private_equity_or_vc,,2026-12-05T05:03:50.624Z,quote_based_individual_label
+01377|type|16,b,types,"DYNAMIC HOLDING CO., LTD.",strategic_industry_corporate,,2026-12-05T05:03:59.967Z,quote_based_individual_label
+02416|type|0,b,types,Chengdu High-tech Orinno Youchan Equity Investment Fund Partnership (Limited Partnership),local_government_or_soe_platform,,2026-12-05T05:04:23.085Z,quote_based_individual_label
+02479|type|0,b,types,Reynold Lemkins Group (Asia) Limited,family_office_or_individual,,2026-12-05T05:04:34.970Z,quote_based_individual_label
+02479|type|1,b,types,"Suzhou Harvest International Co., Limited",local_government_or_soe_platform,,2026-12-05T05:04:42.170Z,quote_based_individual_label
+02479|type|2,b,types,"Xuzhou Economic and Technology Development Zone (HK) Investment Co., Limited",local_government_or_soe_platform,,2026-12-05T05:04:49.423Z,quote_based_individual_label
+02479|type|3,b,types,Gold Wings Holdings Limited,family_office_or_individual,,2026-12-05T05:04:56.766Z,quote_based_individual_label
+02726|type|0,b,types,Xiamen Advanced Intelligent Manufacturing Industry Investment Limited,local_government_or_soe_platform,,2026-12-05T05:05:07.969Z,quote_based_individual_label
+03317|type|0,b,types,SinoMedia Holding Limited,strategic_industry_corporate,,2026-12-05T05:05:21.359Z,quote_based_individual_label
+03317|type|1,b,types,"Alphahill Future Fund, Manifold Master Fund and York House Investment Limited (Alphahill Funds)",hedge_fund,,2026-12-05T05:05:28.611Z,quote_based_individual_label
+03317|type|2,b,types,New Golden Future Limited,private_equity_or_vc,,2026-12-05T05:05:48.619Z,quote_based_individual_label
+03317|type|3,b,types,Wealth Strategy Holdings Limited,family_office_or_individual,,2026-12-05T05:05:55.953Z,quote_based_individual_label
+03317|type|4,b,types,Infini Global Master Fund,hedge_fund,,2026-12-05T05:06:03.053Z,quote_based_individual_label
+03317|type|5,b,types,Vered Holdings (Hong Kong) Limited,private_equity_or_vc,,2026-12-05T05:06:10.210Z,quote_based_individual_label
+03317|type|6,b,types,Cithara Global Multi-Strategy SPC – Bosideng Industry Investment Fund SP,hedge_fund,,2026-12-05T05:06:19.416Z,quote_based_individual_label
+03317|type|7,b,types,Factorial Master Fund,hedge_fund,,2026-12-05T05:06:26.661Z,quote_based_individual_label
+03317|type|8,b,types,Joy Mobile Network Pte. Ltd.,strategic_industry_corporate,,2026-12-05T05:06:35.779Z,quote_based_individual_label
+06090|type|0,b,types,Cithara Global Multi-Strategy SPC — Bosideng Industry Investment Fund SP,hedge_fund,,2026-12-05T05:06:46.873Z,quote_based_individual_label
+06090|type|1,b,types,"Shanghai Tongyi Investment Management Co., Ltd and Huatai Capital Investment Limited (in connection with the Tongyi OTC Swaps)",hedge_fund,,2026-12-05T05:07:11.138Z,quote_based_individual_label
+06090|type|2,b,types,Great Praise Investment SPC— Selected AI Fund SP,family_office_or_individual,,2026-12-05T05:07:18.297Z,quote_based_individual_label
+06675|type|0,b,types,Sunwoda Treasury (Hong Kong) Limited,strategic_industry_corporate,,2026-12-05T05:07:31.540Z,quote_based_individual_label
+06675|type|1,b,types,Longwei Hong Kong Company Limited,strategic_industry_corporate,,2026-12-05T05:07:40.835Z,quote_based_individual_label
+06675|type|2,b,types,Oakwise Growth Fund SPC - Greater China Fund SP,strategic_industry_corporate,,2026-12-05T05:07:50.006Z,quote_based_individual_label
+06675|type|3,b,types,Tembusu Limited,family_office_or_individual,,2026-12-05T05:07:58.963Z,quote_based_individual_label
+06675|type|4,b,types,Andrew Y Yan,family_office_or_individual,,2026-12-05T05:08:07.740Z,quote_based_individual_label
+06675|type|5,b,types,RIME Capital Limited,other_or_unclear,,2026-12-05T05:08:14.777Z,quote_based_individual_label
+06675|type|6,b,types,Thalassa Capital Dynamics SPC (acting for and on behalf of Thalassa Horizon SP),family_office_or_individual,,2026-12-05T05:08:32.820Z,quote_based_individual_label
+06675|type|7,b,types,Chample International Limited,family_office_or_individual,,2026-12-05T05:08:40.643Z,quote_based_individual_label
+06675|type|8,b,types,Libra Stable Value and Fixed Income Segregated Portfolio Company acting for and on behalf of Libra Fixed Income One SP,hedge_fund,,2026-12-05T05:08:48.195Z,quote_based_individual_label
+06880|type|0,b,types,GIC Private Limited,sovereign_or_national_state_fund,,2026-12-05T05:09:00.826Z,quote_based_individual_label
+06880|type|1,b,types,FIL Investment Management (Hong Kong) Limited,asset_manager_long_only,,2026-12-05T05:09:08.443Z,quote_based_individual_label
+06880|type|2,b,types,"BlackRock Funds (investment management subsidiaries of BlackRock, Inc.)",asset_manager_long_only,,2026-12-05T05:09:15.800Z,quote_based_individual_label
+06880|type|3,b,types,Mercedes-Benz AG,strategic_industry_corporate,,2026-12-05T05:09:25.894Z,quote_based_individual_label
+06880|type|4,b,types,"Oaktree Capital Management, L.P.",asset_manager_long_only,,2026-12-05T05:09:33.365Z,quote_based_individual_label
+06880|type|5,b,types,Golden Link Worldwide Limited,strategic_industry_corporate,,2026-12-05T05:09:55.386Z,quote_based_individual_label
+06880|type|6,b,types,Templeton Asset Management Ltd,asset_manager_long_only,,2026-12-05T05:10:04.283Z,quote_based_individual_label
+06880|type|7,b,types,Arcane Nexus Limited,private_equity_or_vc,,2026-12-05T05:10:11.775Z,quote_based_individual_label
+06880|type|8,b,types,Perseverance Asset Management International (Singapore) Pte. Ltd.,hedge_fund,,2026-12-05T05:10:19.456Z,quote_based_individual_label
+06880|type|9,b,types,CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps),hedge_fund,,2026-12-05T05:10:27.111Z,quote_based_individual_label
+06880|type|10,b,types,CPIC Investment Management (H.K.) Company Limited,insurance,,2026-12-05T05:10:34.546Z,quote_based_individual_label
+06880|type|11,b,types,"GF Fund Management Co., Ltd.",asset_manager_long_only,,2026-12-05T05:10:42.128Z,quote_based_individual_label
+06880|type|12,b,types,GF International Investment Management Limited,asset_manager_long_only,,2026-12-05T05:10:49.617Z,quote_based_individual_label
+06880|type|13,b,types,China Asset Management (Hong Kong) Limited,asset_manager_long_only,,2026-12-05T05:11:11.811Z,quote_based_individual_label
+06880|type|14,b,types,"Suzhou Mosu Technology Co., Ltd.",local_government_or_soe_platform,,2026-12-05T05:11:19.422Z,quote_based_individual_label
+06880|type|15,b,types,GigaDevice Semiconductor (HK) Limited,strategic_industry_corporate,,2026-12-05T05:11:29.035Z,quote_based_individual_label
+09890|type|0,b,types,"Shangrao High-speed Rail Economy Experimental Zone Industrial Investment Development Co., Ltd.",local_government_or_soe_platform,,2026-12-05T05:11:40.982Z,quote_based_individual_label
+09890|type|1,b,types,4399 Net Limited,strategic_industry_corporate,,2026-12-05T05:11:50.582Z,quote_based_individual_label
+09890|type|2,b,types,"Hong Kong Longsin Co., Limited",strategic_industry_corporate,,2026-12-05T05:12:00.404Z,quote_based_individual_label
+09890|type|3,b,types,Aofei Data International Company Limited,strategic_industry_corporate,,2026-12-05T05:12:10.328Z,quote_based_individual_label

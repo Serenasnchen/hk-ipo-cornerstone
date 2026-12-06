@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "Central Huijin Investment Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party introduced by the Underwriters; the chapter says each cornerstone investor other than Orchid Asia CIL is an Independent Third Party.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "New China is the offshore asset allocation and investment platform of NCL (New China Life Insurance), controlled by Central Huijin Investment Ltd.; acts as investment manager for discretionary account(s).",
+      "source_page": 362
+    },
+    {
+      "name": "Garland Glory Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Leng Youbin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; ultimately wholly owned by Mr. Leng Youbin, chairman and CEO of China Feihe Limited (stock code 6186), which it controls.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Garland Glory is ultimately wholly owned by Mr. Leng Youbin (冷友斌), the chairman and chief executive officer of China Feihe, and an Independent Third Party.",
+      "source_page": 362
+    },
+    {
+      "name": "Orchid Asia V Co-Investment, Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Lam Lai Ming",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder of the Company; controlled by Mr. Gabriel Li by virtue of directorship; Ms. Lam Lai Ming is spouse of Mr. Gabriel Li.",
+      "investment_amount_text": "US$4 million",
+      "evidence": "Orchid Asia CIL is an existing Shareholder... a Cayman Islands company ultimately beneficially controlled by Ms. Lam Lai Ming, and controlled by Mr. Gabriel Li by virtue of his directorship.",
+      "source_page": 363
+    },
+    {
+      "name": "Duke King Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Family trust with beneficiaries Mr. Ma Jie and immediate family members",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; ultimately wholly owned by a family trust whose beneficiaries are Mr. Ma Jie and his immediate family.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Duke King is ultimately wholly owned by a family trust with the beneficiaries being Mr. Ma Jie (馬杰), and his immediate family members, each of whom is an Independent Third Party.",
+      "source_page": 363
+    },
+    {
+      "name": "Sichuan Hebang Investment Group Co., Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. He Zhenggang (99% direct holder); Mr. He Zhengqun holds 1%",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; subscribes through Orient Fund Management Co., Ltd (a QDII asset manager, also an Independent Third Party) acting on its behalf.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Hebang Group operates in a diverse range of industries, including chemistry, agriculture and energy; holds listed companies on the Shanghai Stock Exchange. Directly held 99% by Mr. He Zhenggang, chairman.",
+      "source_page": 363
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "New China classified as insurance because it is the offshore platform of New China Life Insurance (an insurer controlled by Central Huijin); domicile set to Hong Kong as the investor entity is HK-based. Hebang Group's business is diversified and the chapter does not link it to the issuer's industry, so classified other_or_unclear. The issuer's industry is not stated in this excerpt. Garland Glory and Duke King were classified as individual/family vehicles based on their stated ownership. Hebang's subscription is made through Orient Fund Management as agent; the chapter does not state a separate investor classification for it."
+}

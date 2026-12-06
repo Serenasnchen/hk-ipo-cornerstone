@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Flourish Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Chen Li-Shun",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Company stated to be an Independent Third Party; ultimate beneficial owner is Mr. Chen Li-Shun, who is a director at MagiCapital, a PE firm.",
+      "investment_amount_text": "HK$126.74 million",
+      "evidence": "Flourish is a company incorporated under the laws of the British Virgin Islands and primarily engaged in investment. Ultimate beneficial owner is Mr. Chen Li-Shun, an Independent Third Party.",
+      "source_page": 270
+    },
+    {
+      "name": "Pine Vigor Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "WEI, Chun-chieh",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder Future Pafi (about 7.60% pre-Global Offering), via common control by W&W Capital Limited.",
+      "investment_amount_text": "HK$78.50 million",
+      "evidence": "Pine Vigor is a company incorporated under the laws of Hong Kong... primarily engaged in investment. Indirectly wholly owned by W&W Capital Limited, wholly owned by WEI, Chun-chieh.",
+      "source_page": 270
+    },
+    {
+      "name": "Transsion International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Zhu Zhaojiang",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Affiliate of Transsion is an existing customer of the Group; Shenzhen Transsion is an existing customer.",
+      "investment_amount_text": "HK$78.48 million",
+      "evidence": "Shenzhen Transsion is an existing customer of the Group. Shenzhen Transsion is primarily engaged in design, R&D, production, sale and brand operation of smartphones.",
+      "source_page": 271
+    },
+    {
+      "name": "Longsys Investment Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen Longsys Electronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Shenzhen Longsys, a listed storage products company; the Group has strategic cooperation arrangements with Shenzhen Longsys and Shenzhen MTL over a patent-licensing dispute.",
+      "investment_amount_text": "HK$62.78 million",
+      "evidence": "Longsys Investment... wholly owned by Shenzhen Longsys Electronics Co., Ltd., listed on the Stock Exchange (stock code: 9976). Principally engaged in design and sale of storage products.",
+      "source_page": 271
+    },
+    {
+      "name": "Gottfried (HK) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Liu Ling",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; acquainted with Ms. Liu through introduction by a management member.",
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "Gottfried is a company incorporated under the laws of Hong Kong... engaged in trading and processing of integrated circuits and electronic components. Ultimately wholly owned by Ms. Liu Ling, an Independent Third Party.",
+      "source_page": 272
+    },
+    {
+      "name": "STRONG LION LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yeh, Pei-Chen",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; acquainted through introduction by a mutual acquaintance.",
+      "investment_amount_text": "HK$35.32 million",
+      "evidence": "Strong Lion is a company incorporated in the Republic of Seychelles, primarily engaged in investment. Wholly owned by Mr. Yeh, Pei-Chen, an Independent Third Party.",
+      "source_page": 272
+    },
+    {
+      "name": "Mr. Chen Chun-Cheng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an individual Independent Third Party; acquainted through introduction by a mutual acquaintance.",
+      "investment_amount_text": "HK$23.50 million",
+      "evidence": "Mr. Chen Chun-Cheng is an individual Cornerstone Investor and an Independent Third Party. Previously served as deputy general manager and director of various listed companies.",
+      "source_page": 272
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription amounts are from the table at the offer price range (HK$455.32 million total). Flourish and Strong Lion domicile is inferred from place of incorporation and not stated; Gottfried was classified as other_or_unclear because the chapter does not state a strategic relationship. Page numbers are PDF page numbers."
+}

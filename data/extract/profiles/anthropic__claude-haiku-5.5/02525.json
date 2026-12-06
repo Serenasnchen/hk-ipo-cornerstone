@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter states that a close associate of HHLRA is an existing minority Shareholder of the Company; the chapter does not state HHLRA's own shareholding.",
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "HHLR Advisors, Ltd. (\"HHLRA\"), part of the Hillhouse Group, is an exempted company incorporated in the Cayman Islands that acts as the investment manager of investment funds",
+      "source_page": 457
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$28.0 million",
+      "evidence": "Taikang Life Insurance Co., Ltd (\"Taikang Life\"), a company incorporated in China, is a wholly owned subsidiary of Taikang Insurance Group Inc. Provides life insurance and wealth management products.",
+      "source_page": 457
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang (王通書)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "WT Asset Management is beneficially owned as to 100% by Mr. Tongshu Wang, an Independent Third Party. Funds pursue absolute return and long-term capital appreciation by investing in listed securities.",
+      "source_page": 458
+    },
+    {
+      "name": "Grab Inc.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Grab Holdings Limited",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Grab Holdings Limited is Southeast Asia's leading superapp... Grab Inc. is a Cayman Islands limited liability company and a wholly owned subsidiary of Grab.",
+      "source_page": 458
+    },
+    {
+      "name": "Hongda Group (Hong Kong) Co., Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Sherman Tai (戴子烽)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Hongda Group ... primarily engages in medium- and long-term investments in sectors such as finance and emerging technology. Solely owned by Mr. Sherman Tai, an Independent Third Party.",
+      "source_page": 459
+    },
+    {
+      "name": "Commando Global Fund",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Ding Ying (丁楹), ultimate beneficial owner of Commando Capital Management Company",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Commando Global Fund is a private equity investment fund managed on a discretionary basis by Commando Capital Management Company. Focuses on technology industries, particularly artificial intelligence.",
+      "source_page": 459
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "HHLRA's related_to_issuer is set true because the chapter says a close associate of HHLRA is an existing Shareholder; the direction of this link is not fully explicit. Grab's domicile is inferred as other_asia since the chapter gives operating regions but no headquarters. Commando Global Fund's domicile is not stated. Hongda Group's classification as private equity or VC is inferred from its stated investment activity."
+}

@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Emerald Prime Group Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Zeng Yu'e (ultimately controls Shanghai Chuangke Tiandi Yihao Enterprise Development Center (LP) via its general partner)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. Shanghai state-owned authorities hold over 30% in the parent partnership collectively.",
+      "investment_amount_text": "US$60.00 million",
+      "evidence": "Wholly owned by Shanghai Chuangke Tiandi Yihao Enterprise Development Center (LP), a PRC limited liability partnership with focus on equity investment; ultimately controlled by Zeng Yu'e.",
+      "source_page": 264
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter); subscribes as discretionary investment manager of funds.",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "GF Fund... assets under management exceeded RMB2 trillion... controlling shareholder GF Securities holds 54.53%. Subscribes as discretionary investment manager of certain funds.",
+      "source_page": 264
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Perseverance Asset Management International (wholly owns the investor; ultimate beneficial owner not stated)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; an affiliate of Shanghai Gaoyi, which is a separate cornerstone investor.",
+      "investment_amount_text": "US$9.65 million",
+      "evidence": "Acts as investment advisor or investment manager on a discretionary basis of certain investment funds and/or separate managed accounts; Singapore private limited company holding a CMS licence for fund management.",
+      "source_page": 264
+    },
+    {
+      "name": "Shanghai Gaoyi and HTCI (in connection with the Huatai Back-to-back TRS and the Huatai Client TRS)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI is an indirect wholly-owned subsidiary of Huatai Securities and a connected client of Huatai; ultimate clients (investment schemes managed by Shanghai Gaoyi) are stated to be independent third parties.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "HTCI will hold the Offer Shares on a non-discretionary basis to hedge the Huatai Back-to-back TRS; economic return passes to Ultimate Clients (Gaoyi), investment schemes managed by Shanghai Gaoyi.",
+      "source_page": 265
+    },
+    {
+      "name": "HQ TELECOM SINGAPORE PTE. LTD.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huaqin Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; wholly owned by Huaqin Co., Ltd., a Shanghai and Hong Kong listed smart product ODM platform company.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Incorporated in Singapore in 2019, engaged in electronic product sales and equity investment; wholly owned by Huaqin Co., Ltd., a globally leading full-stack ODM platform for smart products.",
+      "source_page": 266
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter); subscribes via Shanghai GTHT, a connected client of the Sponsor-Overall Coordinator.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Wholly-owned subsidiary of Industrial and Commercial Bank of China Limited; subscribes as investment manager of certain wealth management products under discretionary management.",
+      "source_page": 266
+    },
+    {
+      "name": "Arrow Target Investment L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Wu Ping",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. Mr. Wu Ping is a founding partner of SummitView, which focuses on investment in and M&A of high-technology enterprises.",
+      "investment_amount_text": "US$13.00 million",
+      "evidence": "BVI limited partnership whose general partner Digital View GP II Limited is wholly owned by Mr. Wu Ping, a founding partner of SummitView, focusing on investment in and M&A of high-technology enterprises.",
+      "source_page": 267
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter); wholly owned by CUAM, which is 35.412% owned by Orient Securities.",
+      "investment_amount_text": "US$12.00 million",
+      "evidence": "Wholly owned subsidiary of China Universal Asset Management Co., Ltd., principally engaged in fund and asset management; invests as discretionary investment manager for funds and accounts.",
+      "source_page": 267
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide (jointly fully control)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party.",
+      "investment_amount_text": "US$12.00 million",
+      "evidence": "A global-leading hedge fund manager focusing on technology investment, headquartered in Hong Kong; manages equity long or short hedge funds with about US$4 billion AUM.",
+      "source_page": 267
+    },
+    {
+      "name": "Heading Pioneer 10 Fund LPF",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Tsinghua University Education Foundation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. Investment manager is Heading Capital International Limited, owned by Mr. Wang Jue and Mr. Yu Yan.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Limited partnership fund registered in Hong Kong with Heading Capital International Limited as investment manager; ultimate beneficial owner is Tsinghua University Education Foundation.",
+      "source_page": 268
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party. H&T Intelligent Control International Co., Limited holds over 30% of the participating sub-fund; it is wholly owned by Shenzhen H&T Intelligent Control Co., Ltd.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Private open-ended fund company incorporated in Hong Kong in August 2025, primarily engaged in cornerstone investment; investment manager Dream'ee (Hong Kong) Capital Limited wholly owned by Lan Kun.",
+      "source_page": 268
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type classifications for Emerald Prime, Perseverance, Shanghai Gaoyi/HTCI, Arrow Target, Heading Pioneer 10 and Dream'ee are judgement calls because the chapter does not state the business type explicitly. Related-party status for GF Fund, ICBC Wealth and China Universal (HK) follows the chapter's statement that they are existing minority Shareholders or close associates. Domicile uses the ultimate parent where stated. Arrow Target domicile is set to other as its BVI registration is the only location given. Page numbers are where each investor's description starts."
+}

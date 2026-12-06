@@ -1,0 +1,197 @@
+{
+  "offer_price_hkd": 22.0,
+  "offer_shares_total": 155100000,
+  "hk_public_offer_subscription_multiple": 147.67,
+  "international_offer_subscription_multiple": 9.78,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 129,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Jun Sheng SP",
+      "shares_allocated": 14865500,
+      "pct_of_offer_shares": 9.58,
+      "pct_of_total_issued_shares_after": 0.96,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 6
+    },
+    {
+      "name": "Ningbo Xinzhi Industrial Investment Co., Ltd.",
+      "shares_allocated": 7062000,
+      "pct_of_offer_shares": 4.55,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 6
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 3531000,
+      "pct_of_offer_shares": 2.28,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 6
+    },
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited",
+      "shares_allocated": 3531000,
+      "pct_of_offer_shares": 2.28,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 6
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "shares_allocated": 3531000,
+      "pct_of_offer_shares": 2.28,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 6
+    },
+    {
+      "name": "Vandi Investments Limited",
+      "shares_allocated": 3531000,
+      "pct_of_offer_shares": 2.28,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 6
+    },
+    {
+      "name": "Fidelidade – Companhia de Seguros, S.A.",
+      "shares_allocated": 1765500,
+      "pct_of_offer_shares": 1.14,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 24.38,
+  "waiver_allottees": [
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 3531000,
+      "pct_of_offer_shares": 2.28,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "shares_allocated": 706000,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Vandi Investments Limited",
+      "shares_allocated": 988500,
+      "pct_of_offer_shares": 0.64,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Fidelidade – Companhia de Seguros, S.A.",
+      "shares_allocated": 1059000,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Limited",
+      "shares_allocated": 5659000,
+      "pct_of_offer_shares": 3.65,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 1236000,
+      "pct_of_offer_shares": 0.8,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 1059000,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 3177500,
+      "pct_of_offer_shares": 2.05,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 706000,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Connected client holding on behalf of PSBC Wealth",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 4237500,
+      "pct_of_offer_shares": 2.73,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 706000,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Haitong International Asset Management (HK) Limited",
+      "shares_allocated": 111500,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 3531000,
+      "pct_of_offer_shares": 2.28,
+      "relationship": "Connected client holding on behalf of PSBC Wealth",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 9.58,
+  "top25_placees_pct_of_offer_shares": 75.59,
+  "notes": "Cornerstone total 24.38% and percentages are from the cornerstone table on page 6; claw-back is shown as N/A so reallocation is recorded as false. GF Global Capital Limited appears twice in the waiver table with different relationship descriptions; the cornerstone lock-up ends 2026-05-05 while controlling shareholder lock-ups are tranched, but those are not cornerstone investors."
+}

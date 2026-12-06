@@ -1,0 +1,233 @@
+{
+  "offer_price_hkd": 94.6,
+  "offer_shares_total": 17332300,
+  "hk_public_offer_subscription_multiple": 115.14,
+  "international_offer_subscription_multiple": 13.52,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 125,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "BioNTech SE",
+      "shares_allocated": 410900,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 5
+    },
+    {
+      "name": "LAV Star Opportunities Limited",
+      "shares_allocated": 410900,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 5
+    },
+    {
+      "name": "Lake Bleu Prime Healthcare Master Fund Limited",
+      "shares_allocated": 263000,
+      "pct_of_offer_shares": 1.52,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 5
+    },
+    {
+      "name": "Lake Bleu Innovation Healthcare Master Fund Limited",
+      "shares_allocated": 147900,
+      "pct_of_offer_shares": 0.85,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 5
+    },
+    {
+      "name": "TruMed Healthcare Master Fund, ABS Direct Equity Fund LLC Asia Series 11 and TruMed Health Innovation Fund LP (together TruMed)",
+      "shares_allocated": 821900,
+      "pct_of_offer_shares": 4.74,
+      "pct_of_total_issued_shares_after": 0.96,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 392800,
+      "pct_of_offer_shares": 2.27,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 429100,
+      "pct_of_offer_shares": 2.48,
+      "pct_of_total_issued_shares_after": 0.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 604900,
+      "pct_of_offer_shares": 3.49,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 52600,
+      "pct_of_offer_shares": 0.3,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "China Universal Asset Management Co., Ltd.",
+      "shares_allocated": 493100,
+      "pct_of_offer_shares": 2.84,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "shares_allocated": 410900,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "shares_allocated": 410900,
+      "pct_of_offer_shares": 2.37,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "Emerging Markets Healthcare Partners LLC",
+      "shares_allocated": 205400,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "Worldwide Healthcare Partners LLC",
+      "shares_allocated": 123200,
+      "pct_of_offer_shares": 0.71,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 6
+    },
+    {
+      "name": "Suzhou Suchuang Biomedical Health Venture Capital Fund Partnership (Limited Partnership)",
+      "shares_allocated": 164300,
+      "pct_of_offer_shares": 0.95,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-10-14",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 30.82,
+  "waiver_allottees": [
+    {
+      "name": "LAV Star Opportunities Limited",
+      "shares_allocated": 410900,
+      "pct_of_offer_shares": 2.37,
+      "relationship": "A close associate of a core connected person and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Suzhou Suchuang Biomedical Health Venture Capital Fund Partnership (Limited Partnership)",
+      "shares_allocated": 164300,
+      "pct_of_offer_shares": 0.95,
+      "relationship": "A close associate of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Yunion Investment Holdings Limited",
+      "shares_allocated": 78000,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "A close associate of an existing Shareholder and a placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund Mangement",
+      "shares_allocated": 604900,
+      "pct_of_offer_shares": 3.49,
+      "relationship": "A connected client and a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 52600,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "A connected client and a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 154000,
+      "pct_of_offer_shares": 0.89,
+      "relationship": "A connected client and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 78000,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "A connected client and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 78000,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "A connected client and a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "BioNTech SE",
+      "shares_allocated": 410900,
+      "pct_of_offer_shares": 2.37,
+      "relationship": "Customer of the Company and a Cornerstone Investor",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.86,
+  "top25_placees_pct_of_offer_shares": 61.4,
+  "notes": "Cornerstone lock-up dates are all October 14, 2025 (six months from listing). Placee concentration percentages used are as % of total Offer Shares assuming no over-allotment exercise; the name 'E Fund Mangement' is spelled as in the document (waiver/consent table)."
+}

@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Sunwoda Electronics, which is a customer of the Company",
+      "investment_amount_text": "HK$40,000,000.00",
+      "evidence": "Sunwoda HK is wholly owned by Sunwoda Electronic Co., Ltd., a Shenzhen-listed company focused on lithium-ion batteries. Sunwoda Electronics is a customer of our Company and an Independent Third Party.",
+      "source_page": 207
+    },
+    {
+      "name": "Longwei Hong Kong Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shanghai Baolong Automotive Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing minority Shareholder Baolong Automotive; its affiliate is a major customer of the Company",
+      "investment_amount_text": "HK$23,509,645.23",
+      "evidence": "Longwei HK is wholly owned by Shanghai Baolong Gongmao, ultimately controlled by Baolong Automative (603197.SH), an existing shareholder whose affiliate is also a major customer of our Company.",
+      "source_page": 207
+    },
+    {
+      "name": "Oakwise Growth Fund SPC - Greater China Fund SP",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Gotion High-tech Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor other than Longwei HK is an Independent Third Party; no specific relationship with the Company described",
+      "investment_amount_text": "HK$73,580,000.00",
+      "evidence": "Oakwise is managed by Oakwise Capital Management Limited. The ultimate beneficial owner of Oakwise is Gotion High-tech Co., Ltd., a company listed on the Shenzhen Stock Exchange.",
+      "source_page": 207
+    },
+    {
+      "name": "Tembusu Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "David Su Tuong Sing",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$15,673,096.82",
+      "evidence": "Tembusu is wholly owned and controlled by David Su Tuong Sing, an Independent Third Party and individual investor.",
+      "source_page": 207
+    },
+    {
+      "name": "Andrew Y Yan",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Managing partner of SAIF Partners, a private equity firm; chapter states he is an Independent Third Party",
+      "investment_amount_text": "HK$15,673,096.82",
+      "evidence": "Andrew Y Yan is the managing partner of SAIF Partners, a leading Asian private equity firm, and an individual investor. Mr. Yan is an Independent Third Party.",
+      "source_page": 208
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Zhuo Ying (controls Sino Opulence SPC); Leo Group Co., Ltd. is sole ultimate beneficial owner of Sino Opulence Fund",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Discretionary investment manager subscribing through Sino Opulence Multi-Value Strategy Fund SPC - Stable Growth Fund SP; chapter states Independent Third Party",
+      "investment_amount_text": "HK$15,673,096.82",
+      "evidence": "RIME is a discretionary investment manager of Sino Opulence Multi-Value Strategy Fund SPC. Sino Opulence Fund's sole ultimate beneficial owner is Leo Group Co., Ltd., listed in Shenzhen.",
+      "source_page": 208
+    },
+    {
+      "name": "Thalassa Capital Dynamics SPC (acting for and on behalf of Thalassa Horizon SP)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ma Lin and Zhu Hangjun",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states both controlling individuals are Independent Third Parties",
+      "investment_amount_text": "HK$49,300,000.00",
+      "evidence": "Thalassa Capital was incorporated under the laws of Cayman Islands and is ultimately wholly owned and controlled by Mr. Ma Lin and Mr. Zhu Hangjun. It is an investment entity primarily engaged in equity investment.",
+      "source_page": 208
+    },
+    {
+      "name": "Chample International Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Li Feng",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$30,000,000.00",
+      "evidence": "Chample was incorporated under the laws of British Virgin Islands and is an investment holding company. Chample is wholly-owned and controlled by Mr. Li Feng, an Independent Third Party.",
+      "source_page": 208
+    },
+    {
+      "name": "Libra Stable Value and Fixed Income Segregated Portfolio Company acting for and on behalf of Libra Fixed Income One SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Tjeng Ka Wing",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states controlling owner is an Independent Third Party",
+      "investment_amount_text": "HK$20,000,000.00",
+      "evidence": "Libra Fixed Income One SP is an open-ended investment company organised as an exempted segregated portfolio company in the Cayman Islands, principally engaged in investment activities. Ultimately controlled by Mr. Tjeng Ka Wing.",
+      "source_page": 208
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for RIME, Thalassa Capital, Libra Fixed Income One SP and Oakwise are inferred from business descriptions because the chapter does not state a specific fund type; RIME's ultimate parent is shown as both Ms. Zhuo Ying and Leo Group. Individual domicile for Tembusu, Chample and Andrew Y Yan is not stated."
+}

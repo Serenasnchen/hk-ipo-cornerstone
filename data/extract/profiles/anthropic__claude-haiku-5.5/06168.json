@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Luohu Investment Holding Co., Ltd. (深圳市羅湖投資控股有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Shenzhen Luohu District State-owned Assets Supervision and Administration Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB200 million",
+      "evidence": "Investment holding platform wholly-owned by the Shenzhen Luohu District State-owned Assets Supervision and Administration Bureau; responsible for district development and investment in emerging industries.",
+      "source_page": 429
+    },
+    {
+      "name": "Yongcheng No. 2 Hong Kong Limited (永誠貳號香港有限公司)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Wu Yongping (ultimately controls Shenzhen Yongxin No. 2 Investment Partnership, which holds about 65.79% of Yongcheng No. 2)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Yongcheng No. 15, an existing Shareholder; Yongcheng No. 2 was a shareholder of the Company between August 2018 and January 2024.",
+      "investment_amount_text": "HKD110 million",
+      "evidence": "General partner Shenzhen Yongcheng Capital Management is an asset management company focused on industrial and equity investment, long-term and strategic investment, in consumer goods and new energy.",
+      "source_page": 429
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Jump Trading Group, controlled by two revocable trusts (not named in the chapter)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Member of Jump Trading Group, a leading global financial trading group headquartered in Chicago; its capital markets investment team makes strategic investments through equity raisings.",
+      "source_page": 429
+    },
+    {
+      "name": "Pimlico Family Office Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "To Wan Lei (85%) and Lam Man Yui (15%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6 million",
+      "evidence": "Pimlico FO, established in Hong Kong in 2024, is wholly owned by To Wan Lei as to 85% and Lam Man Yui as to 15%, each an Independent Third Party.",
+      "source_page": 430
+    },
+    {
+      "name": "Seraphim Advantage Inc.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Dr. Jun Wang (via JW New Energy Limited, which owns 90% of ACCF Capital)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Wholly-owned subsidiary of Advantage China Consumer Fund (ACCF Capital), an experienced PE investor in Asian consumer investment; ACCF Capital invests primarily in the consumer sector.",
+      "source_page": 430
+    },
+    {
+      "name": "Dream'ee Shenzhen and CICC Financial Trading Limited (in connection with Dream'ee Shenzhen OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited (CICCL)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICC Hong Kong Securities Limited (a CICCL group member), holding shares non-discretionary for ultimate clients; ultimate clients (Dream'ee Yongxin fund) are independent third parties.",
+      "investment_amount_text": "RMB30 million",
+      "evidence": "CICC FT, a wholly-owned subsidiary of CICCL, will hold the Offer Shares on a non-discretionary basis to hedge OTC swaps with ultimate clients of Dream'ee Yongxin fund managed by Dream'ee Shenzhen.",
+      "source_page": 430
+    },
+    {
+      "name": "Lingbao Gold International Company Limited (靈寶黃金國際有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Wang Guanran (controls about 39.25% of Lingbao Gold; wholly owned by Lingbao Gold Group Company Ltd., HKEX stock code 03330)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HKD30 million",
+      "evidence": "Incorporated in Hong Kong and wholly owned by Lingbao Gold Group (listed, stock code 03330); a Shanghai Gold Exchange member with mining, smelting and refining operations in gold.",
+      "source_page": 431
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. (廣發基金管理有限公司)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Company Limited (holds 54.53% of GF Fund)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HKD20 million",
+      "evidence": "Established in the PRC in 2003 with public fund management and social security/pension asset management qualifications; subscribing via discretionary asset management accounts.",
+      "source_page": 432
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor names for Dream'ee and CICC FT taken from the cornerstone table. Seraphim Advantage domicile not stated. Lingbao Gold's industry relationship to the issuer is not stated in the chapter, so strategic classification is uncertain. Jump Trading's controlling trusts are not named. Yongcheng No. 2 HK classified as private equity based on its asset-management general partner; chapter does not state a fund type. Lock-up of six months from the Listing Date per page 433."
+}

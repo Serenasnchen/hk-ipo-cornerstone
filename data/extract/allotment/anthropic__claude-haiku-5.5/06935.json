@@ -1,0 +1,80 @@
+{
+  "offer_price_hkd": 24.9,
+  "offer_shares_total": 30121000,
+  "hk_public_offer_subscription_multiple": 3.43,
+  "international_offer_subscription_multiple": 1.79,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 60,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "JinkoSolar Investment",
+      "shares_allocated": 200800,
+      "pct_of_offer_shares": 0.67,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-05-12",
+      "source_page": 6
+    },
+    {
+      "name": "Kamshin",
+      "shares_allocated": 2208800,
+      "pct_of_offer_shares": 7.33,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-12",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 8.0,
+  "waiver_allottees": [
+    {
+      "name": "CMBI Asset Management",
+      "shares_allocated": 160600,
+      "pct_of_offer_shares": 0.53,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "HTCI",
+      "shares_allocated": 441800,
+      "pct_of_offer_shares": 1.47,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "JinkoSolar Investment",
+      "shares_allocated": 200800,
+      "pct_of_offer_shares": 0.67,
+      "relationship": "A cornerstone investor and a close associate of two existing Shareholders, Jiaxing Jinmu and Jinko Technology",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Ye Guofu",
+      "shares_allocated": 7088400,
+      "pct_of_offer_shares": 23.53,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Jin Jun",
+      "shares_allocated": 1004000,
+      "pct_of_offer_shares": 3.33,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 23.53,
+  "top25_placees_pct_of_offer_shares": 89.52,
+  "notes": "Cornerstone lock-up end date taken from the cornerstone lock-up table on page 9 (May 12, 2027). Hong Kong and international reallocation both stated as 0, so no clawback."
+}

@@ -1,0 +1,9 @@
+code,field,gold,pred
+00600,document_extracted,,
+01191,waiver_allottee_found (recall),"Bosera Asset Management (International) Co., Ltd",
+01191,waiver_allottee_not_invented (precision),,UBS AM Singapore
+01191,waiver_allottee.category,UBS Asset Management (Singapore) Ltd.: other,connected_client_of_underwriter
+02519,waiver_allottee_found (recall),CITIC Securities International Capital Management Limited,
+02519,waiver_allottee_not_invented (precision),,CSI
+09917,waiver_allottee_found (recall),"Suzhou Chinese Consortium Holding Co., Ltd.",
+09917,waiver_allottee_not_invented (precision),,Chinese Consortium

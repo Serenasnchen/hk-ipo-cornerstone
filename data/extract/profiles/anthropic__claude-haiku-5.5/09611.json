@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Qualcomm Ventures LLC",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "QUALCOMM Incorporated",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "QUALCOMM was a supplier and a customer of the Group during the Track Record Period.",
+      "investment_amount_text": "US$8.0 million (HK$62.3 million)",
+      "evidence": "Qualcomm Ventures LLC is a wholly owned subsidiary of Qualcomm Technologies, Inc., ultimately controlled by QUALCOMM Incorporated (NASDAQ: QCOM). QUALCOMM was a supplier and a customer of our Group.",
+      "source_page": 385
+    },
+    {
+      "name": "Guokong Xinzhi Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Jiangxi Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.5 million (HK$120.8 million)",
+      "evidence": "Guokong Xinzhi is an investment holding platform wholly owned by Nanchang Zhirui, controlled by Jiangxi Guokong Private Equity Fund Management, ultimately wholly controlled by the Jiangxi SASAC.",
+      "source_page": 385
+    },
+    {
+      "name": "WILL semiconductor Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "OmniVision Integrated Circuits Group, Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "OmniVision was a supplier of the Group during the Track Record Period.",
+      "investment_amount_text": "US$10.0 million (HK$77.9 million)",
+      "evidence": "WILL semiconductor Limited (OmniVision HK) is principally engaged in semiconductor design and sales and is a wholly-owned subsidiary of OmniVision Integrated Circuits Group, Inc. OmniVision was a supplier of our Group.",
+      "source_page": 385
+    },
+    {
+      "name": "Hong Kong Yuto Printing Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen Yuto Packaging Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "A subsidiary of Yuto Tech was a supplier and a customer of the Group during the Track Record Period.",
+      "investment_amount_text": "US$10.0 million (HK$77.9 million)",
+      "evidence": "Hong Kong Yuto is a wholly-owned subsidiary of Shenzhen Yuto Packaging Technology Co., Ltd. (Yuto Tech), listed on the Shenzhen Stock Exchange. A subsidiary of Yuto Tech was a supplier and a customer of our Group.",
+      "source_page": 386
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million (HK$62.3 million)",
+      "evidence": "GTJA Investment's principal business is trading and investment; it is indirectly wholly owned by Guotai Haitong Securities Co., Ltd., a leading PRC securities company. It holds the shares on a non-discretionary basis to hedge OTC swaps.",
+      "source_page": 376
+    },
+    {
+      "name": "Endless Growth NH Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "ZHANG Feilian",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Endless Growth has another shareholder, Ms. JIANG Xiaoyu, an existing minority Shareholder holding less than 5%; Mr. ZHANG Feilian is a close associate of Ms. JIANG.",
+      "investment_amount_text": "US$5.0 million (HK$39.0 million)",
+      "evidence": "Endless Growth NH Limited, a BVI company, is controlled and managed by Nanhai Asset Management Company Limited (Hong Kong, Type 9), wholly owned by Mr. ZHANG Feilian. It primarily engages in equity investments.",
+      "source_page": 377
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Guanlan cornerstone is listed as Qingdao Guanlan and Guotai Junan Investments (Hong Kong) Limited in connection with Guanlan OTC Swaps; the investor entity is GTJA Investment and the ultimate client is a private securities fund managed by Qingdao Guanlan, not a state client. Endless Growth classified as private_equity_or_vc based on its stated equity investment focus; it is wholly owned by an individual through a Hong Kong asset manager. Domicile of Shenzhen-listed and Shanghai-listed parents taken as mainland_china from listing venues; the chapter does not state their office locations explicitly. Related-to-issuer for the Guanlan vehicle and Qualcomm/OmniVision/Yuto follows business relationships; the chapter states all cornerstone investors are Independent Third Parties except Endless Growth's shareholders."
+}

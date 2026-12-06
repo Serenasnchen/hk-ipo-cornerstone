@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 0.7,
+  "offer_shares_total": 200000000,
+  "hk_public_offer_subscription_multiple": 13.47,
+  "international_offer_subscription_multiple": 1.45,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 125,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 5.7,
+  "top25_placees_pct_of_offer_shares": 71.55,
+  "notes": "No cornerstone investor section appears in the document. The top-25 placee table shows 143,092,000 in one column and 143,192,000 in another for total shares upon listing, which is inconsistent."
+}

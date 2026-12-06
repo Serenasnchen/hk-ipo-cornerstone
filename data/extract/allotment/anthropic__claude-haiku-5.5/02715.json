@@ -1,0 +1,134 @@
+{
+  "offer_price_hkd": 15.36,
+  "offer_shares_total": 96780000,
+  "hk_public_offer_subscription_multiple": 19.67,
+  "international_offer_subscription_multiple": 3.34,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 87,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "shares_allocated": 10177200,
+      "pct_of_offer_shares": 10.52,
+      "pct_of_total_issued_shares_after": 1.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-08",
+      "source_page": 6
+    },
+    {
+      "name": "Hengtong Optic-electric International Co., Limited",
+      "shares_allocated": 7633000,
+      "pct_of_offer_shares": 7.89,
+      "pct_of_total_issued_shares_after": 0.79,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-08",
+      "source_page": 6
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "shares_allocated": 5208200,
+      "pct_of_offer_shares": 5.38,
+      "pct_of_total_issued_shares_after": 0.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-08",
+      "source_page": 6
+    },
+    {
+      "name": "Deep Source Holdings Limited",
+      "shares_allocated": 5088600,
+      "pct_of_offer_shares": 5.26,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-08",
+      "source_page": 6
+    },
+    {
+      "name": "Haitian Huayuan (Singapore) Pte. Ltd.",
+      "shares_allocated": 2481400,
+      "pct_of_offer_shares": 2.56,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-08",
+      "source_page": 6
+    },
+    {
+      "name": "New Fortune Holdings Group Limited",
+      "shares_allocated": 1933600,
+      "pct_of_offer_shares": 2.0,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-08",
+      "source_page": 6
+    },
+    {
+      "name": "Qianhai Hezhong Investment Holding Limited",
+      "shares_allocated": 1526600,
+      "pct_of_offer_shares": 1.58,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 35.18,
+  "waiver_allottees": [
+    {
+      "name": "Dream'ee HK Fund",
+      "shares_allocated": 3515600,
+      "pct_of_offer_shares": 3.63,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Qianhai Hezhong Investment",
+      "shares_allocated": 1025800,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Mr. Sang Kangqiao",
+      "shares_allocated": 1442800,
+      "pct_of_offer_shares": 1.49,
+      "relationship": "A close associate of New Fortune, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Harvest Global Capital Investment Limited",
+      "shares_allocated": 10684600,
+      "pct_of_offer_shares": 11.04,
+      "relationship": "A close associate of Harvest Oriental, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 1780000,
+      "pct_of_offer_shares": 1.84,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 1272000,
+      "pct_of_offer_shares": 1.31,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.6,
+  "top25_placees_pct_of_offer_shares": 85.1,
+  "notes": "Claw-back is shown as N/A with HK public offer unchanged at 9,678,000, so recorded as no reallocation. All cornerstone lock-ups end on the same date; controlling shareholder lock-ups are excluded from the cornerstone list."
+}

@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Successful Lotus Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Dr. Lee Ka-Kit",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$40.0 million",
+      "evidence": "Investment holding company incorporated in the BVI, wholly-owned by Dr. Lee Ka-Kit, chairman and managing director of Henderson Land Development.",
+      "source_page": 524
+    },
+    {
+      "name": "IntelliMed One Investment Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.491 million",
+      "evidence": "BVI company managed by its investment manager, TruMed Investment Management Limited, SFC-licensed for type 4 and type 9 (asset management); no shareholder holds more than 25%.",
+      "source_page": 524
+    },
+    {
+      "name": "Mammoth Medical Solutions",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mrs. Namirah Khairunnisa Yussof",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Sole proprietorship established in Brunei, wholly owned and managed by Mrs. Yussof, principally engaged in business activities in medical and pharmaceutical industry.",
+      "source_page": 525
+    },
+    {
+      "name": "Begonia No. 1 LPF",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Wong Cheng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12.0 million",
+      "evidence": "A private equity fund managed by Ocean Cedar Asset Management as GP; sole LP (99.99%) CW LYL Capital, wholly-owned by Ms. Wong Cheng.",
+      "source_page": 525
+    },
+    {
+      "name": "Prof. Bradley Lether Pentelute",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Prof. Bradley Lether Pentelute",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by the Co-founders through MIT fellows networking; stated to be an Independent Third Party",
+      "investment_amount_text": "US$1.0 million",
+      "evidence": "An individual investor with extensive experience in chemistry industry; professor of Chemistry at MIT.",
+      "source_page": 526
+    },
+    {
+      "name": "Ginkgo Capital Global Fund SPC—Ginkgo Capital Global Fund I SP",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Kung Hung Ka",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "All participating shares of the SP issued to Wealth Strategy Holding Limited, wholly owned by Mr. Kung Hung Ka; manager serves ultra-high-net-worth clients.",
+      "source_page": 526
+    },
+    {
+      "name": "Biocytogen Pharmaceuticals (Beijing) Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Dr. Shen Yuelei and Dr. Ni Jian",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Supplier: Biocytogen supplied biological test kits to the Company in 2024",
+      "investment_amount_text": "RMB10.0 million",
+      "evidence": "A global biotechnology company that drives R&D of novel antibody-based drugs; listed on HKEX (02315); supplied biological test kits to the Company.",
+      "source_page": 527
+    },
+    {
+      "name": "FaaS Capital Longevity Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xu Weifeng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$20.0 million",
+      "evidence": "BVI company wholly owned by Mr. Xu Weifeng, principally engaged in investment businesses.",
+      "source_page": 527
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "IntelliMed is a manager-run vehicle with dispersed shareholders; classified as asset manager but type is uncertain. Mammoth is an individual's sole proprietorship engaged in medical/pharma business; could arguably be strategic. Ginkgo Fund I is a fund SP wholly attributable to one individual (Mr. Kung), so classified as individual vehicle. Begonia No. 1's manager Ocean Cedar is 53% owned by Shanghai Guosheng Capital (state-owned-related), but the sole LP is an individual. All investors stated to be Independent Third Parties; Biocytogen marked related due to being a supplier. FaaS Capital domicile not stated beyond BVI incorporation."
+}

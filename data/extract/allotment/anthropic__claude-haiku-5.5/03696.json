@@ -1,0 +1,404 @@
+{
+  "offer_price_hkd": 24.05,
+  "offer_shares_total": 94690500,
+  "hk_public_offer_subscription_multiple": 1427.37,
+  "international_offer_subscription_multiple": 26.27,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 216,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Lilly",
+      "shares_allocated": 1617500,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Tencent",
+      "shares_allocated": 1617500,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Oaktree",
+      "shares_allocated": 4853000,
+      "pct_of_offer_shares": 5.13,
+      "pct_of_total_issued_shares_after": 0.87,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Schroders",
+      "shares_allocated": 4853000,
+      "pct_of_offer_shares": 5.13,
+      "pct_of_total_issued_shares_after": 0.87,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "TAIBAI INVESTMENTS PTE. LTD.",
+      "shares_allocated": 4853000,
+      "pct_of_offer_shares": 5.13,
+      "pct_of_total_issued_shares_after": 0.87,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 4853000,
+      "pct_of_offer_shares": 5.13,
+      "pct_of_total_issued_shares_after": 0.87,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "China AMC",
+      "shares_allocated": 1617500,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "Pacific Asset Management Co., Ltd.",
+      "shares_allocated": 1617500,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 1294000,
+      "pct_of_offer_shares": 1.37,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal HK",
+      "shares_allocated": 757000,
+      "pct_of_offer_shares": 0.8,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Fund",
+      "shares_allocated": 860500,
+      "pct_of_offer_shares": 0.91,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "Harvest",
+      "shares_allocated": 1617500,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 1617500,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "RTW",
+      "shares_allocated": 1294000,
+      "pct_of_offer_shares": 1.37,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "Emerging Markets Healthcare Partners LLC",
+      "shares_allocated": 647000,
+      "pct_of_offer_shares": 0.68,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    },
+    {
+      "name": "Infini",
+      "shares_allocated": 3235000,
+      "pct_of_offer_shares": 3.42,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.29,
+  "waiver_allottees": [
+    {
+      "name": "TAIBAI INVESTMENTS PTE. LTD.",
+      "shares_allocated": 4853000,
+      "pct_of_offer_shares": 5.13,
+      "relationship": "A Cornerstone Investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Tencent",
+      "shares_allocated": 800000,
+      "pct_of_offer_shares": 0.84,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Schroders",
+      "shares_allocated": 2425000,
+      "pct_of_offer_shares": 2.56,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Taibai Investments",
+      "shares_allocated": 2425000,
+      "pct_of_offer_shares": 2.56,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 2445000,
+      "pct_of_offer_shares": 2.58,
+      "relationship": "A Cornerstone Investor; connected client of UBS AG Singapore Branch",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "China AMC",
+      "shares_allocated": 800000,
+      "pct_of_offer_shares": 0.84,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Pacific Asset Management",
+      "shares_allocated": 575000,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CPIC Investment Management HK Limited",
+      "shares_allocated": 225000,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Close associate of Pacific Asset Management, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 645000,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A Cornerstone Investor; connected client of GF Securities (Hong Kong) Brokerage",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Fullgoal HK",
+      "shares_allocated": 375500,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Fullgoal Fund",
+      "shares_allocated": 424500,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Harvest",
+      "shares_allocated": 800000,
+      "pct_of_offer_shares": 0.84,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 800000,
+      "pct_of_offer_shares": 0.84,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "RTW",
+      "shares_allocated": 645000,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Worldwide Healthcare Partners LLC",
+      "shares_allocated": 320000,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "Close associate of EMHCP, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Infini",
+      "shares_allocated": 1600000,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "SMALLCAP World Fund, Inc.",
+      "shares_allocated": 3269500,
+      "pct_of_offer_shares": 3.45,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Capital Group Asian Horizon Fund (LUX) and related Capital Group funds",
+      "shares_allocated": 275500,
+      "pct_of_offer_shares": 0.29,
+      "relationship": "Close associates of SMALLCAP, an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Drug Development",
+      "shares_allocated": 971000,
+      "pct_of_offer_shares": 1.03,
+      "relationship": "A close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "MIRAE ASSET SECURITIES CO., LTD",
+      "shares_allocated": 160000,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "A close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "OrbiMed Asia Partners IV, L.P.",
+      "shares_allocated": 65000,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 4853000,
+      "pct_of_offer_shares": 5.13,
+      "relationship": "Connected client as Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 2445000,
+      "pct_of_offer_shares": 2.58,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., (International) Ltd.",
+      "shares_allocated": 388000,
+      "pct_of_offer_shares": 0.41,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 1294000,
+      "pct_of_offer_shares": 1.37,
+      "relationship": "Connected client as Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 645000,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "Connected client as placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 3000,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 7.71,
+  "top25_placees_pct_of_offer_shares": 80.15,
+  "notes": "Clawback shown as N/A and international tranche unchanged at 85,221,000, so treated as no reallocation. All cornerstone lock-ups end 2026-06-29; Lilly also appears in the customer/supplier allottee table on page 14 and is excluded from waiver_allottees because that is a separate section."
+}

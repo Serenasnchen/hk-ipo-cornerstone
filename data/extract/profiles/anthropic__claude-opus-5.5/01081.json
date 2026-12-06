@@ -1,0 +1,172 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate) holding less than 1%",
+      "investment_amount_text": "US$80.00 million",
+      "evidence": "As the manager of Singapore's foreign reserves, it takes a long-term, disciplined approach to investing.",
+      "source_page": 205
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Cayman investment manager of HHLRA Funds (limited partnerships); manages capital for global institutions incl. foundations, endowments and pensions; holding via HACF, L.P.",
+      "source_page": 205
+    },
+    {
+      "name": "Hillhouse Investment Management, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Offers strategies spanning public equity, private equity (including buyout, venture capital and growth strategies) and real assets.",
+      "source_page": 205
+    },
+    {
+      "name": "CPE Juniper Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Global Opportunities Fund II, L.P.",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$39.99 million",
+      "evidence": "Investment holding subsidiary of CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership with corporate and entrepreneurial investors.",
+      "source_page": 206
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Investment manager for UBS (Lux) Equity Fund — Greater China, China Opportunity and other funds and mandates.",
+      "source_page": 206
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate) holding less than 1%",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate.",
+      "source_page": 206
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate) holding less than 1%",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Discretionary investment manager for open-end mutual fund and segregated mandate; managed US$278 billion.",
+      "source_page": 207
+    },
+    {
+      "name": "Eastspring Investments (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate) holding less than 1%",
+      "investment_amount_text": "US$6.00 million",
+      "evidence": "Manages four funds incl. Eastspring Investments — China Equity Fund and Greater China Equity Fund (open-end mutual funds).",
+      "source_page": 207
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Qiang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate) holding less than 1%",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Investment advisor of Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund, discretionary investment funds.",
+      "source_page": 207
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Wholly-owned subsidiary of ICBC; subscribing as investment manager of wealth management products under its discretionary management.",
+      "source_page": 208
+    },
+    {
+      "name": "Marshall Wace Asia Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder; existing interest held through OTC swaps, less than 1%",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Manages MWIS Market Neutral TOPS Fund and TOPS Emerging Markets Absolute Return Fund; global alternative investment management firm.",
+      "source_page": 208
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder; existing interest held through OTC swaps, less than 1%",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Millennium is a global, diversified alternative investment management firm; Millennium Capital is principal investment manager of Millennium ICSA.",
+      "source_page": 209
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12.00 million",
+      "evidence": "100% held by Postal Savings Bank of China; issues wealth management products and manages entrusted assets for investors.",
+      "source_page": 209
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate) holding less than 1%",
+      "investment_amount_text": "US$3.80 million",
+      "evidence": "SFC Type 9 licensed asset manager subscribing on full discretion basis on behalf of its clients.",
+      "source_page": 209
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder (or close associate) holding less than 1%",
+      "investment_amount_text": "US$6.20 million",
+      "evidence": "PRC fund management company and QDII; subscribing via open-ended publicly raised securities investment funds registered with the CSRC.",
+      "source_page": 209
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Grouped investors (HHLRA and HIM; Eastspring Singapore and HK; Fullgoal HK and Fund) listed separately per subscription table. Amounts in US$ per table at max Offer Price, actual investment denominated in HK$. Hillhouse entities classified as PE although they also run public equity strategies. Millennium cornerstone entity is Millennium ICSA, managed by Millennium Capital Management (Singapore). MWAL is 39.9% indirectly held by a KKR subsidiary; no ultimate controller stated. Fullgoal Fund has no controlling shareholder (largest holders 27.775% each)."
+}

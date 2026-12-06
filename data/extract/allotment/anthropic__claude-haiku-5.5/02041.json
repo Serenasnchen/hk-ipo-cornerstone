@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 15.42,
+  "offer_shares_total": 38910600,
+  "hk_public_offer_subscription_multiple": 436.37,
+  "international_offer_subscription_multiple": 2.35,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 95,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Wang On Asset Management Limited",
+      "shares_allocated": 503300,
+      "pct_of_offer_shares": 1.29,
+      "relationship": "A connected client of Wang On Securities Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.45,
+  "top25_placees_pct_of_offer_shares": 72.32,
+  "notes": "No cornerstone investor section appears in the document. Claw-back and reallocation are shown as N/A, treated as no reallocation."
+}

@@ -1,0 +1,206 @@
+{
+  "offer_price_hkd": 14.5,
+  "offer_shares_total": 347826200,
+  "hk_public_offer_subscription_multiple": 234.49,
+  "international_offer_subscription_multiple": 24.47,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 129,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 58900800,
+      "pct_of_offer_shares": 16.93,
+      "pct_of_total_issued_shares_after": 2.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "China Travel Service (Holdings) Hong Kong Limited",
+      "shares_allocated": 37482200,
+      "pct_of_offer_shares": 10.78,
+      "pct_of_total_issued_shares_after": 1.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Wildlife Willow Limited",
+      "shares_allocated": 16063800,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "China Post Life Insurance Company Limited",
+      "shares_allocated": 16063800,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "shares_allocated": 16063800,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "PT Indadi Juver",
+      "shares_allocated": 5354600,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Athos Capital Limited",
+      "shares_allocated": 5354600,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Ghisallo Master Fund LP",
+      "shares_allocated": 5354600,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    },
+    {
+      "name": "Pamalican Fund Ltd.",
+      "shares_allocated": 5354600,
+      "pct_of_offer_shares": 1.54,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-22",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 47.72,
+  "waiver_allottees": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 58900800,
+      "pct_of_offer_shares": 16.93,
+      "relationship": "Connected client (same group as distributor UBS AG Hong Kong Branch) as a Cornerstone Investor; para 5(1) consent",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 39090000,
+      "pct_of_offer_shares": 11.24,
+      "relationship": "Connected client (same group as UBS AG Hong Kong Branch) as a placee; also further allocation to a Cornerstone Investor under Chapter 4.15 consent",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 1109600,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "Connected client; member of the same group as CLSA Limited (non-discretionary, TRS)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 537000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Connected client; member of the same group as Huatai Financial Holdings (Hong Kong) Limited (discretionary)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 537000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Connected client; fellow subsidiary of The Hongkong and Shanghai Banking Corporation Limited (discretionary)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 43000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client; member of the same group as CLSA Limited (discretionary)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 41400,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client; member of the same group as China International Capital Corporation Hong Kong Securities Limited (non-discretionary, OTC swaps)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Boyu Capital Opportunities Master Fund",
+      "shares_allocated": 537000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Close associate of Wildlife Willow Limited, a Cornerstone Investor; Chapter 4.15 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Post Life Insurance Company Limited",
+      "shares_allocated": 10710000,
+      "pct_of_offer_shares": 3.08,
+      "relationship": "Cornerstone Investor allocated further shares as a placee; Chapter 4.15 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Athos Capital Limited",
+      "shares_allocated": 214600,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Cornerstone Investor allocated further shares as a placee; Chapter 4.15 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Ghisallo Master Fund LP",
+      "shares_allocated": 214600,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Cornerstone Investor allocated further shares as a placee; Chapter 4.15 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Pamalican Fund Ltd.",
+      "shares_allocated": 214600,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Cornerstone Investor allocated further shares as a placee; Chapter 4.15 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 28.17,
+  "top25_placees_pct_of_offer_shares": 70.92,
+  "notes": "The waiver table lists UBS AM Singapore's 39,090,000-share placee allocation twice (para 5(1) connected-client consent and Chapter 4.15 cornerstone top-up consent); it is recorded once here, so 12 entries instead of 13 table rows. Boyu Capital Opportunities Master Fund is a close associate of cornerstone Wildlife Willow Limited, not itself a cornerstone. Cornerstone % rows sum to 47.73 vs stated total 47.72 (rounding)."
+}

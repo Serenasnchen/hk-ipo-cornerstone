@@ -1,0 +1,332 @@
+{
+  "offer_price_hkd": 30.75,
+  "offer_shares_total": 297397000,
+  "hk_public_offer_subscription_multiple": 308.18,
+  "international_offer_subscription_multiple": 11.61,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 251,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of ShanRui SP)",
+      "shares_allocated": 48130000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.8,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 5
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 15199300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd and CICC Financial Trading Limited (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 13932700,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 5
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 1266600,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "Huangshan Construction Investment (Hong Kong) International Limited",
+      "shares_allocated": 10386200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "Jinghui Ruiying (Hong Kong) Limited",
+      "shares_allocated": 10386200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "Horizon Together Holding Ltd.",
+      "shares_allocated": 10132800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "shares_allocated": 8359600,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "shares_allocated": 8359600,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "GOTION HIGH-TECH (HK) LIMITED",
+      "shares_allocated": 7346300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "Hefei Jianhui Zhanxin Cornerstone Investment Company Limited",
+      "shares_allocated": 5066400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd",
+      "shares_allocated": 5066400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    },
+    {
+      "name": "Xingyu Automotive Lighting (Hong Kong) Company Limited",
+      "shares_allocated": 5066400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-24",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Gotion HK",
+      "shares_allocated": 5066400,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "China Chengtong Investment Company Ltd",
+      "shares_allocated": 2530000,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "HHLRA",
+      "shares_allocated": 760000,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Greenwoods and CICC FT (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 3442500,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HK Greenwoods",
+      "shares_allocated": 2887500,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Horizon Together",
+      "shares_allocated": 10132800,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Dajia Life",
+      "shares_allocated": 3800000,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Martis Fund",
+      "shares_allocated": 6586000,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Tulip Fund, L.P.",
+      "shares_allocated": 253000,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "PSBC Wealth",
+      "shares_allocated": 763800,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CICC FT",
+      "shares_allocated": 3473700,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 2881300,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 1426200,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 93700,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 101500,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 505000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 7600,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 4207200,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 166500,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 338500,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CMB International Asset Management Limited",
+      "shares_allocated": 3800,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 50500,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 17.03,
+  "top25_placees_pct_of_offer_shares": 90.13,
+  "notes": "Cornerstone table gives only percentages of total issued H shares and total issued share capital, so pct_of_offer_shares is null; the stated cornerstone total of 148,498,500 differs from the sum of listed rows (148,698,500) and its 6.4 and 2.6 percentages are not of offer shares. Claw-back shown as N/A with final public shares equal to initial, so reallocation is recorded as false."
+}

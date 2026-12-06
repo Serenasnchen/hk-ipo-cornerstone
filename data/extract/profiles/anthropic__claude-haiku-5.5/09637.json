@@ -1,0 +1,150 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Cliff Investment Pte. Ltd., an existing Shareholder holding 4.48% as of the Latest Practicable Date",
+      "investment_amount_text": "US$22,000,000",
+      "evidence": "GIC is a leading global investment firm established in 1981 to manage Singapore's foreign reserves. It is headquartered in Singapore.",
+      "source_page": 248
+    },
+    {
+      "name": "Loomis, Sayles & Company, L.P. and Loomis Sayles Trust Company, LLC",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "BPCE (through Natixis Investment Managers)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investors are independent third parties",
+      "investment_amount_text": "US$12,500,000 (subtotal of LSLP US$9,420,410.14 and LSTC US$3,079,372.28)",
+      "evidence": "Loomis Sayles is an investment manager acting on behalf of Natixis International Funds and NHIT: Global Emerging Markets Equity Trust, providing advisory services to institutional clients and funds.",
+      "source_page": 248
+    },
+    {
+      "name": "RTW Master Fund, Ltd., RTW Innovation Master Fund, Ltd. and RTW Biotech Opportunities Ltd. (RTW Funds)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Rod Wong (sole member of RTW Investments GP, LLC)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the RTW Funds are independent third parties",
+      "investment_amount_text": "US$8,000,000 (subtotal of RTW Master Fund US$4,163,036.73, RTW Innovation Fund US$3,456,650.19 and RTW Biotech US$380,163.30)",
+      "evidence": "RTW Funds are collective investment vehicles consisting of hundreds of underlying investors, managed by RTW Investments, LP, a healthcare and biotech investment management firm based in New York.",
+      "source_page": 249
+    },
+    {
+      "name": "SymBiosis II, LLC",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Thomas Layton Walton (through 801 Investments, LLC)",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder of the Company holding 0.40% as of the Latest Practicable Date",
+      "investment_amount_text": "US$7,500,000",
+      "evidence": "SymBiosis II is an investment fund majority-owned by 801 Investments, LLC. Its manager's principal business is to invest in public and private biotechnology companies.",
+      "source_page": 249
+    },
+    {
+      "name": "Huang River Investment Limited and Perfect Ten Holding Limited (Tencent)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited (listed on the Stock Exchange, stock code 0700)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Huang River is a close associate of Perfect Ten and Guangxi Tencent, existing Shareholders holding an aggregate 11.73%; Perfect Ten is an existing Shareholder holding 0.79%",
+      "investment_amount_text": "US$5,000,000 (Huang River US$4,000,000; Perfect Ten US$1,000,000)",
+      "evidence": "Huang River Investment Limited is wholly owned by Tencent Holdings Limited. Perfect Ten Holding Limited is wholly owned by TPP Fund II, L.P., a subsidiary of Tencent Holdings Limited.",
+      "source_page": 249
+    },
+    {
+      "name": "Cormorant Global Healthcare Master Fund, LP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Bihua Chen",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors are independent from the Company",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Cormorant Global Healthcare Master Fund, LP is a privately offered investment fund organized in the Cayman Islands. Its general partner is a Delaware LLC wholly owned and controlled by Ms. Bihua Chen.",
+      "source_page": 250
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund (DAMSIMF)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Dymon Asia Capital Ltd (controlled by Mr. Danny Yong); an Australian sovereign wealth fund holds over 30% of DAMSIMF",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "No relationship with the Company stated; chapter states Cornerstone Investors are independent",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "DAMSIMF is a multi-manager, multi-asset class fund which seeks to generate absolute consistent uncorrelated returns with minimal volatility. It is managed by Dymon Asia Capital (Singapore) Pte. Ltd.",
+      "source_page": 250
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (54.53% shareholder)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes as discretionary investment manager for funds it manages, which are stated to be independent third parties",
+      "investment_amount_text": "US$2,500,000",
+      "evidence": "GF Fund Management was established on August 5, 2003, with assets under management exceeding RMB2 trillion, covering active equity, bonds, money market, overseas investments and FOF among others.",
+      "source_page": 250
+    },
+    {
+      "name": "GF International Investment Management Limited (GF Fund HK)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Fund Management Co., Ltd. (wholly-owned subsidiary), ultimately GF Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of GF Fund Management; subscribes as discretionary investment manager for funds it manages",
+      "investment_amount_text": "US$2,500,000",
+      "evidence": "GF Fund HK is a wholly-owned subsidiary of GF Fund Management, licensed by the SFC for Type 1, Type 4 and Type 9 regulated activities, serving as the global investment platform for its parent.",
+      "source_page": 250
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd. (35.412% owned by Orient Securities Co., Ltd, listed in Shanghai and Hong Kong)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes as investment manager for LC Logistics, Inc, Seraphim Advantage Inc. and China Universal Special Situation Fund SPC; no stated relationship with the Company",
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "China Universal (HK) is a wholly-owned subsidiary of China Universal Asset Management Co., Ltd. and manages investment funds, advisory services and discretionary accounts.",
+      "source_page": 251
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Shareholders include Guangdong Finance Trust (ultimately owned by Guangdong Provincial Government), GF Securities and Infore Group (ultimately owned by He Jianfeng), each about 22.65%; described as an Independent Third Party",
+      "investment_amount_text": "US$3,200,000",
+      "evidence": "E Fund Management Co., Ltd. is a leading comprehensive asset management company in the PRC and a QDII approved by the relevant PRC authority, managing assets on behalf of its underlying clients.",
+      "source_page": 251
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "E Fund Management Co., Ltd. (wholly-owned parent)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of E Fund Management; subscribes as discretionary investment manager for funds it manages",
+      "investment_amount_text": "US$800,000",
+      "evidence": "E Fund HK is a wholly-owned subsidiary of E Fund Management, licensed by the SFC for Type 1, Type 4 and Type 9 regulated activities, serving as the global investment platform for its parent.",
+      "source_page": 251
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund, Golden Valley Global Limited and Loyal Valley Capital Advantage Fund III LP (LVC vehicles)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Lin Lijun (林利軍)",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associates of Loyal Valley Capital Advantage Fund III LP, Shanghai Tanying Investment Partnership and Shanghai Jishi Lemei PE Fund, existing Shareholders; these hold 6.40% and 4.36% respectively",
+      "investment_amount_text": "US$3,500,000 (Golden Valley Master US$1,166,732.61; Golden Valley Global US$1,166,444.17; Loyal Valley Fund III US$1,166,732.61)",
+      "evidence": "Loyal Valley Capital (LVC) is a private equity firm founded and ultimately controlled by Mr. Lin Lijun. LVC will subscribe through Golden Valley Global, Golden Valley Master and Loyal Valley Fund III.",
+      "source_page": 252
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Grouped entries by the chapter's section headings where a section covers several entities (RTW Funds, Loomis Sayles, Tencent, GF Fund and E Fund are split or combined as noted). Investor type for RTW Funds, SymBiosis II, Cormorant and LVC vehicles is inferred from business description and may be ambiguous; Golden Valley Master is described as a mutual fund but is grouped with LVC. LVC domicile is not stated in the chapter. Tencent domicile reflects PRC headquarters, not stated explicitly."
+}

@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$85.0 million (US$75.0 million at low-end; US$100.0 million at high-end)",
+      "evidence": "part of the Hillhouse Group... acts as the investment manager of investment funds... manages capital for global institutions, including non-profit foundations, endowments, and pensions",
+      "source_page": 428
+    },
+    {
+      "name": "China Hongqiao Group Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "listed on the Main Board (1378.HK)... primarily engaged in the manufacturing and sales of aluminum products",
+      "source_page": 428
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 428
+    },
+    {
+      "name": "Glencore International AG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Glencore plc",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "one of the world's largest global diversified natural resource companies and a major producer and marketer of more than 60 commodities",
+      "source_page": 429
+    },
+    {
+      "name": "Mercuria Holdings (Singapore) Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mercuria Energy Group (UBOs Mr. Marco Dunand and Mr. Daniel Jaeggi)",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "wholly-owned subsidiary of Mercuria Energy Group, one of the world's leading independent energy and commodity trading companies... metals and minerals trading",
+      "source_page": 429
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.8 million",
+      "evidence": "private fund management company... one of the largest and earliest China-focused asset managers... investment manager of Golden China Master Fund",
+      "source_page": 429
+    },
+    {
+      "name": "Shanghai Greenwoods and CICC Financial Trading Limited (in connection with Greenwoods OTC Swaps)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICCHKS (an underwriter); holds shares on non-discretionary basis via OTC swaps for Shanghai Greenwoods funds",
+      "investment_amount_text": "US$6.2 million",
+      "evidence": "CICC FT Ultimate Clients are domestic private funds managed by Shanghai Greenwoods, a private fund management company... value investments",
+      "source_page": 430
+    },
+    {
+      "name": "TURQUOISE HIME, L.P.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "ORIX Corporation",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "private fund; GP ultimately owned by ORIX Corporation; managed by ORIX Asia Asset Management, ORIX's investment platform (financing, banking, asset management)",
+      "source_page": 431
+    },
+    {
+      "name": "Investcorp Verdant Holdings Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Investcorp Golden Horizon Cooperation Fund (Investcorp (Abu Dhabi) Limited 80%)",
+      "domicile": "middle_east",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "global investment manager headquartered in Bahrain specializing in alternative investments across private equity... Golden Horizon Fund invests in high growth companies",
+      "source_page": 431
+    },
+    {
+      "name": "CPIC Investment Management (H.K.) Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "wholly-owned subsidiary of China Pacific Insurance (Group); asset management, investment manager of CPIC SV Equity Opportunities Fund SP",
+      "source_page": 432
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "large Fund management company... Qualified Investment Manager of Public Fund, QDII; discretionary investment manager of funds",
+      "source_page": 432
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited and Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "fund management company... open-ended publicly raised securities investment funds registered with the CSRC",
+      "source_page": 433
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Millennium Group Management LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Millennium is a global, diversified alternative investment management firm... diverse range of investment strategies",
+      "source_page": 434
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "engages in securities investment and trading activities; ultimate controlling shareholder Jane Street Group, LLC",
+      "source_page": 434
+    },
+    {
+      "name": "Polymer Capital Management (HK) Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "investment manager for Polymer Asia Fund LP; registered commodity pool operator and NFA SWAP Firm",
+      "source_page": 434
+    },
+    {
+      "name": "Pointer Investment (H.K.) Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Xiamen ITG Group Corp., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "engaged in commodities trading, investment, ship leasing; wholly-owned by Xiamen ITG Group, supply chain management",
+      "source_page": 435
+    },
+    {
+      "name": "Brilliant Partners Fund LP and China Core Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Lin Shi",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "pooled investment funds with many external investors... invest primarily in China A, Hong Kong and US",
+      "source_page": 435
+    },
+    {
+      "name": "Cephei Capital Management (Hong Kong) Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Li Gang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "discretionary investment manager of Cephei QFII China Total Return Fund and Cephei China Equity Relative Return Fund (private investment funds)",
+      "source_page": 435
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts vary by offer price only for HHLRA (US$75m/85m/100m); mid-point figures used. Pointer Investment's parent Xiamen ITG is listed; state ownership not stated in chapter, so classification as SOE platform is uncertain (could be strategic_industry_corporate as commodities/supply chain trader). Turquoise Hime classification uncertain (ORIX financial group). Hedge fund vs long-only classification for Polymer, Cephei, Brilliant Partners is inferred. Domicile for Hillhouse (Cayman) and Brilliant Partners (Cayman) set to other."
+}

@@ -1,0 +1,116 @@
+{
+  "offer_price_hkd": 17.42,
+  "offer_shares_total": 238235200,
+  "hk_public_offer_subscription_multiple": 557.2,
+  "international_offer_subscription_multiple": 8.3,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 135,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "China Post Life Insurance Company Limited",
+      "shares_allocated": 22498000,
+      "pct_of_offer_shares": 9.44,
+      "pct_of_total_issued_shares_after": 1.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-01",
+      "source_page": 5
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "shares_allocated": 6749400,
+      "pct_of_offer_shares": 2.83,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-01",
+      "source_page": 5
+    },
+    {
+      "name": "Valin Group Hongkong International Trade Co., Limited",
+      "shares_allocated": 11934400,
+      "pct_of_offer_shares": 5.01,
+      "pct_of_total_issued_shares_after": 0.75,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-01",
+      "source_page": 5
+    },
+    {
+      "name": "Tibet Longrising Asset Management Co., Ltd.",
+      "shares_allocated": 8999200,
+      "pct_of_offer_shares": 3.78,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-01",
+      "source_page": 5
+    },
+    {
+      "name": "Shenzhen Yongxin Industrial Investment Partnership Enterprise (Limited Partnership)",
+      "shares_allocated": 5740400,
+      "pct_of_offer_shares": 2.41,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-01",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 23.47,
+  "waiver_allottees": [
+    {
+      "name": "China Post Insurance",
+      "shares_allocated": 4481000,
+      "pct_of_offer_shares": 1.88,
+      "relationship": "The investor is a Cornerstone Investor.",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "PSBC Wealth",
+      "shares_allocated": 4499600,
+      "pct_of_offer_shares": 1.89,
+      "relationship": "The investor is a Cornerstone Investor.",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Tibet Longrising",
+      "shares_allocated": 8999200,
+      "pct_of_offer_shares": 3.78,
+      "relationship": "The investor is a Cornerstone Investor.",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Yong He Assets Pte. Ltd.",
+      "shares_allocated": 3694000,
+      "pct_of_offer_shares": 1.55,
+      "relationship": "Company 100% owned by Mr. Wu Yongping, actual controller of GTHT Ultimate Client (Shenzhen Yongxin); close associate of a Cornerstone Investor.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 89800,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 539800,
+      "pct_of_offer_shares": 0.23,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.05,
+  "top25_placees_pct_of_offer_shares": 70.85,
+  "notes": "Subscription multiples and placee percentages are as stated before the Offer Size Adjustment Option, and the concentration table assumes no Over-allotment Option exercise. All cornerstone lock-ups end March 1, 2026 (first six-month period); the Controlling Shareholders' lock-ups are excluded from the cornerstone table."
+}

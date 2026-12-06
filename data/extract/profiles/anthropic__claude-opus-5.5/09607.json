@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CNCB (Hong Kong) Investment Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Group Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$18.0 million",
+      "evidence": "wholly-owned subsidiary of China CITIC Bank Corporation Limited... principal business scope encompasses lending operations and various investment activities",
+      "source_page": 201
+    },
+    {
+      "name": "Full Truck Alliance Co. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Zhang Hui",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "one of the leading digital freight platforms in the PRC providing a range of freight matching services",
+      "source_page": 201
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Lin Lijun",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "investment vehicle of Loyal Valley Capital, a private equity firm... Golden Valley Master is a mutual fund established by LVC in 2022",
+      "source_page": 201
+    },
+    {
+      "name": "Goldshore Company Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Wang Xuning",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$45.0 million",
+      "evidence": "one of the investment vehicles under the CJ Wang Family Office — the family office of Mr. Wang Xuning",
+      "source_page": 201
+    },
+    {
+      "name": "Happy Wisdom Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Tan Qing",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Ms. Tan Qing; she and her spouse are existing Shareholders holding less than 1%",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "investment holding company... directly and wholly owned by Ms. Tan Qing",
+      "source_page": 201
+    },
+    {
+      "name": "Prinx Chengshan (Hong Kong) Tire Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Prinx Chengshan",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Prinx Chengshan is a customer of the Group; the Company holds ~5.12% of Prinx Chengshan; shared independent non-executive director",
+      "investment_amount_text": "1,000,000 Offer Shares (approx. HK$41.5 million at mid-point)",
+      "evidence": "principally engaged in investment holding and trading of tire products... Prinx Chengshan is a customer of the Group",
+      "source_page": 201
+    },
+    {
+      "name": "Yang Quanhai",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yang Quanhai",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Former initial shareholder and former chairman of Sino Legend (resigned 2016); not an existing Shareholder",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Mr. Yang Quanhai is an individual Cornerstone Investor and an Independent Third Party",
+      "source_page": 202
+    },
+    {
+      "name": "Zhou Bo",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Zhou Bo",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding less than 1%",
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Ms. Zhou Bo is an individual Cornerstone Investor... existing Shareholder holds less than 1%",
+      "source_page": 202
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Golden Valley Master described both as investment vehicle of a private equity firm and as a mutual fund; fund manager is Singapore-based LVC SG Management PTE Ltd. Prinx Chengshan HK subscribes a fixed 1,000,000 shares (US$5.0-5.6m depending on price). Yang Quanhai is a former shareholder and former chairman of Sino Legend but stated independent. Domiciles of individuals/BVI vehicles not stated."
+}

@@ -1,0 +1,143 @@
+{
+  "offer_price_hkd": 5.28,
+  "offer_shares_total": 187373000,
+  "hk_public_offer_subscription_multiple": 103.35,
+  "international_offer_subscription_multiple": 2.13,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 154,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Successful Lotus Limited",
+      "shares_allocated": 7575000,
+      "pct_of_offer_shares": 4.04,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-12",
+      "source_page": 5
+    },
+    {
+      "name": "IntelliMed One Investment Limited",
+      "shares_allocated": 5163000,
+      "pct_of_offer_shares": 2.76,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-12",
+      "source_page": 5
+    },
+    {
+      "name": "Mammoth Medical Solutions",
+      "shares_allocated": 11700000,
+      "pct_of_offer_shares": 6.24,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-12",
+      "source_page": 5
+    },
+    {
+      "name": "Begonia No. 1 LPF (海棠壹號有限合夥基金)",
+      "shares_allocated": 17573000,
+      "pct_of_offer_shares": 9.38,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-12",
+      "source_page": 5
+    },
+    {
+      "name": "Prof. Bradley Lether Pentelute",
+      "shares_allocated": 1464000,
+      "pct_of_offer_shares": 0.78,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-12",
+      "source_page": 5
+    },
+    {
+      "name": "Ginkgo Capital Global Fund SPC—Ginkgo Capital Global Fund I SP",
+      "shares_allocated": 14644000,
+      "pct_of_offer_shares": 7.82,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-12",
+      "source_page": 5
+    },
+    {
+      "name": "Biocytogen Pharmaceuticals (Beijing) Co., Ltd. (百奧賽圖(北京)醫藥科技股份有限公司)",
+      "shares_allocated": 2017000,
+      "pct_of_offer_shares": 1.08,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-12",
+      "source_page": 5
+    },
+    {
+      "name": "FaaS Capital Longevity Limited",
+      "shares_allocated": 3787000,
+      "pct_of_offer_shares": 2.02,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-12",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 34.12,
+  "waiver_allottees": [
+    {
+      "name": "Liu Chong / 劉翀",
+      "shares_allocated": 1800000,
+      "pct_of_offer_shares": 0.96,
+      "relationship": "Close associate of an existing shareholder (Yael Capital Partners I L.P.)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Hermitage Global Limited",
+      "shares_allocated": 1500000,
+      "pct_of_offer_shares": 0.8,
+      "relationship": "Close associate of an existing shareholder (Hermitage Galaxy Fund SPC for Hermitage Fund Two SP)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited (and its close associate)",
+      "shares_allocated": 1680000,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "Close associate of an existing shareholder (Mirae Asset New Economy Fund L.P.)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "IntelliMed One Investment Limited",
+      "shares_allocated": 13800000,
+      "pct_of_offer_shares": 7.36,
+      "relationship": "Cornerstone investor of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "TruMed Healthcare Master Fund",
+      "shares_allocated": 1450000,
+      "pct_of_offer_shares": 0.77,
+      "relationship": "Close associate of IntelliMed, a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Ginkgo Capital Global Fund SPC—Ginkgo Capital Global Fund II SP",
+      "shares_allocated": 8600000,
+      "pct_of_offer_shares": 4.59,
+      "relationship": "Close associate of cornerstone investor Ginkgo Capital Global Fund SPC—Ginkgo Capital Global Fund I SP",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 28.97,
+  "top25_placees_pct_of_offer_shares": 93.13,
+  "notes": "Cornerstone lock-up dates are December 12, 2024 per the cornerstone lock-up table; the table's total row states 34.12% of offer shares. Placee concentration figures are taken from the table column assuming no Over-allotment Option exercise; the waiver table total is 28,830,000 shares (15.39%)."
+}

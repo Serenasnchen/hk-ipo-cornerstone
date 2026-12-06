@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 2.5,
+  "offer_shares_total": 53562000,
+  "hk_public_offer_subscription_multiple": 46.96,
+  "international_offer_subscription_multiple": 0.93,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 130,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Top Legend SPC for and on behalf of Ocean One SP",
+      "shares_allocated": 15444000,
+      "pct_of_offer_shares": 28.83,
+      "pct_of_total_issued_shares_after": 7.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-30",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 28.83,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 28.83,
+  "top25_placees_pct_of_offer_shares": 82.25,
+  "notes": "Reallocation from the International Offering to the Hong Kong Public Offering was applied (HK offer shares rose from 5,357,000 to 8,892,000), although the HK table states Claw-back triggered as No. Cornerstone lock-up end date taken from the page 6 table (30 September 2025); the controlling shareholder lock-up runs to 30 March 2026."
+}

@@ -1,0 +1,139 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Schroder Investment Management (Singapore) Ltd and Schroder Investment Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate holding less than 5% of voting rights, per the chapter's statement on existing minority shareholders.",
+      "investment_amount_text": "US$70 million",
+      "evidence": "Each acting as discretionary investment manager for funds with a focus on Asian equities; each ultimately wholly owned by Schroders plc. Among cornerstones, Schroders is an existing minority Shareholder.",
+      "source_page": 211
+    },
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50 million",
+      "evidence": "Aspex is incorporated and registered as a mutual fund in the Cayman Islands, managed by Aspex Management (HK) Limited; Mr. Li Ho Kei is ultimate beneficial owner of Aspex Management.",
+      "source_page": 211
+    },
+    {
+      "name": "Principal Asset Management Company (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Principal Financial Group",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40 million",
+      "evidence": "PAMAL acts as investment advisor or manager on a discretionary basis for Principal funds and pooled funds; PAMAL is ultimately wholly owned by Principal Financial Group, a Delaware company listed on NASDAQ.",
+      "source_page": 211
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Jiang Jinzhi (蔣錦志)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.04 million",
+      "evidence": "HK Greenwoods is a private fund management company in Hong Kong, investment manager of Golden China Master Fund and Greenwoods Value Income Fund; Mr. Jiang Jinzhi is chairman and ultimate beneficial owner.",
+      "source_page": 211
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (on behalf of Shanghai Greenwoods Asset Management Co., Ltd. ultimate clients)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "GTINV is indirectly wholly owned by GTHT and is among existing minority Shareholders or close associates per the chapter; the ultimate clients are independent third parties.",
+      "investment_amount_text": "US$9.96 million",
+      "evidence": "GTINV holds Offer Shares via cross-border OTC swaps with GTHT and Shanghai Greenwoods for Greenwoods funds; GTINV is indirectly wholly owned by Guotai Haitong Securities Co., Ltd.",
+      "source_page": 212
+    },
+    {
+      "name": "HACF, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "HACF, L.P. is a Cayman Islands limited partnership managed by HHLR Advisors, Ltd., part of the Hillhouse Group, which collaborates with industry-defining enterprises across consumer, industrial and healthcare sectors.",
+      "source_page": 212
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "UBS AM Singapore, investment manager for UBS China and Greater China equity funds; wholly owned subsidiary of UBS Asset Management AG, wholly ultimately owned by UBS Group AG (SIX and NYSE listed).",
+      "source_page": 213
+    },
+    {
+      "name": "Franklin Templeton Sealand Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Sealand Securities Co., Ltd. (51%) and Templeton International Inc. (49%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate holding less than 5% of voting rights, per the chapter's statement on existing minority shareholders.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "FT Sealand is an investment manager on a discretionary basis for Franklin Sealand Global Technology Interconnection Fund (QDII); held 51% by Sealand Securities and 49% by Templeton International.",
+      "source_page": 213
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Jane Street Asia Trading Limited, a Hong Kong private company engaged in securities investment and trading; ultimate controlling shareholder is Jane Street Group, LLC, a Delaware LLC.",
+      "source_page": 213
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate holding less than 5% of voting rights, per the chapter's statement on existing minority shareholders.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Taikang Life Insurance Co., Ltd, a company incorporated in China, is a wholly owned subsidiary of Taikang Insurance Group Inc.; provides personal security and investment products.",
+      "source_page": 213
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang (王通書)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "WT Asset Management, licensed for type 9 activities, manages WT China Fund, WT China Focus Fund and WT Growth Fund which pursue absolute return and long-term capital appreciation; 100% owned by Mr. Tongshu Wang.",
+      "source_page": 214
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Value Partners Hong Kong Limited and Value Partners Limited are wholly-owned subsidiaries of Value Partners Group Limited (HKEX: 0806), an Asian independent asset management firm acting as investment manager for funds.",
+      "source_page": 214
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter's table shows a Greenwoods subtotal of US$25.00 million, split into HK Greenwoods (US$15.04 million) and Shanghai Greenwoods and GTHT (US$9.96 million); these are listed separately here. Aspex is described as a mutual fund, so asset_manager_long_only is used, but this is based only on that wording. HK Greenwoods and Jane Street are classified as other_or_unclear because the chapter does not state their business as one of the listed types. PAMAL's fund list skips item (iv) and goes from (iii) to (vi). The ultimate parent of FT Sealand is not controlled by a single party. Total investment is US$295 million."
+}

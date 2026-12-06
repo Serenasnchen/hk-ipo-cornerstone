@@ -1,0 +1,107 @@
+{
+  "offer_price_hkd": 139.0,
+  "offer_shares_total": 48249000,
+  "hk_public_offer_subscription_multiple": 15.88,
+  "international_offer_subscription_multiple": 7.72,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 122,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "shares_allocated": 1117800,
+      "pct_of_offer_shares": 2.32,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 8
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "shares_allocated": 2794600,
+      "pct_of_offer_shares": 5.79,
+      "pct_of_total_issued_shares_after": 0.64,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 8
+    },
+    {
+      "name": "Athos Capital Limited",
+      "shares_allocated": 1397300,
+      "pct_of_offer_shares": 2.9,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 8
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "shares_allocated": 838400,
+      "pct_of_offer_shares": 1.74,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 8
+    },
+    {
+      "name": "Ocean Arete Limited",
+      "shares_allocated": 558900,
+      "pct_of_offer_shares": 1.16,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-05",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "shares_allocated": 1125000,
+      "pct_of_offer_shares": 2.33,
+      "relationship": "Cornerstone investor (consent under paragraph 18 of Chapter 4.15)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Athos Capital Limited",
+      "shares_allocated": 1000000,
+      "pct_of_offer_shares": 2.07,
+      "relationship": "Cornerstone investor (consent under paragraph 18 of Chapter 4.15)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "shares_allocated": 450000,
+      "pct_of_offer_shares": 0.93,
+      "relationship": "Cornerstone investor (consent under paragraph 18 of Chapter 4.15)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Ocean Arete Limited",
+      "shares_allocated": 280000,
+      "pct_of_offer_shares": 0.58,
+      "relationship": "Cornerstone investor (consent under paragraph 18 of Chapter 4.15)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 165000,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.75,
+  "top25_placees_pct_of_offer_shares": 88.08,
+  "notes": "Cornerstone table has no total row of offer-share percentage (page 11 total 6707000 shares is stated only as percent of issued Class A shares). Athos and Ocean Arete are recorded as not existing shareholders, so categorised as other; Ghisallo and Hel Ved are existing shareholders. Cornerstone lock-up is a single date of 2026-05-05 for all cornerstones."
+}

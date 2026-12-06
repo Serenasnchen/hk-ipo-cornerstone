@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "AnkeBio (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Anhui Anke Biotechnology (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned subsidiary of ANKE BIO, which entered an exclusive sales agency agreement with the issuer in July 2025 to commercialize SJ02 in Mainland China, Hong Kong, Macau and Taiwan.",
+      "investment_amount_text": "HK$112.00 million",
+      "evidence": "AnkeBio HK is a wholly owned subsidiary of Anhui Anke Biotechnology (Group) Co., Ltd. (ANKE BIO), an A-share listed biopharmaceutical company; in July 2025 the issuer entered an exclusive sales agency agreement with ANKE BIO.",
+      "source_page": 503
+    },
+    {
+      "name": "Derivatives China Alpha Fund SPC (acting for and on behalf of Derivatives China Fundamental Fund SP)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang You (章友)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "All investors of DC Alpha SPC are stated to be Independent Third Parties; the chapter describes it as independent of the issuer.",
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "Cayman fund managed by Derivatives China (Hong Kong) Limited, a quantitative investment firm ultimately controlled by Zhang You; pursues long-term capital appreciation via flexible global asset allocation in listed and unlisted instruments.",
+      "source_page": 503
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (in connection with the Zhonghe OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "GTINV is a close associate of Haitong Innovation Securities, an existing minority shareholder of the issuer. It holds the shares non-discretionarily to hedge OTC swaps for Cultivation No. 811 (GTHT Ultimate Client).",
+      "investment_amount_text": "HK$38.60 million",
+      "evidence": "GTINV is a Hong Kong company, indirectly wholly owned by GTHT, a leading Chinese securities firm; it holds Offer Shares on a non-discretionary basis to hedge Zhonghe OTC Swaps for GTHT Ultimate Client (Zhonghe).",
+      "source_page": 504
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Ultimate controlling entity of AnkeBio HK is not stated; the listed parent ANKE BIO is given. DC Alpha SPC is classified as hedge_fund based on its quantitative, flexible global allocation strategy; the chapter does not use the term hedge fund. GTINV holds shares for Cultivation No. 811 (managed by Zhonghe Investment, ultimately owned by Zhonghe Capital shareholders), a private securities fund; it is classified as broker affiliate because GTINV is the holding entity, with the economic beneficiary being that fund. GTHT's ultimate controlling shareholder is not stated."
+}

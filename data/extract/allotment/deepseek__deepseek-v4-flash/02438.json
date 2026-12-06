@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 3.8,
+  "offer_shares_total": 84568000,
+  "hk_public_offer_subscription_multiple": 117.39,
+  "international_offer_subscription_multiple": 1.58,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 163,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "NANJING JINGKAI JUZHI INVESTMENT L.P.",
+      "shares_allocated": 8441000,
+      "pct_of_offer_shares": 9.98,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-10-23",
+      "source_page": 5
+    },
+    {
+      "name": "ZGC INTERNATIONAL LIMITED",
+      "shares_allocated": 16484000,
+      "pct_of_offer_shares": 19.49,
+      "pct_of_total_issued_shares_after": 1.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-10-23",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.47,
+  "waiver_allottees": [
+    {
+      "name": "Qifei International Development Co. Limited",
+      "shares_allocated": 3091000,
+      "pct_of_offer_shares": 3.66,
+      "relationship": "Customer or client of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.49,
+  "top25_placees_pct_of_offer_shares": 63.92,
+  "notes": ""
+}

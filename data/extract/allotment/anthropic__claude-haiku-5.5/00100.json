@@ -1,0 +1,359 @@
+{
+  "offer_price_hkd": 165.0,
+  "offer_shares_total": 29197600,
+  "hk_public_offer_subscription_multiple": 1837.17,
+  "international_offer_subscription_multiple": 36.76,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 376,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Abu Dhabi Investment Authority",
+      "shares_allocated": 3065040,
+      "pct_of_offer_shares": 10.5,
+      "pct_of_total_issued_shares_after": 0.99,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Alisoft China Holding Limited",
+      "shares_allocated": 1414640,
+      "pct_of_offer_shares": 4.85,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Aspex Master Fund",
+      "shares_allocated": 1650400,
+      "pct_of_offer_shares": 5.65,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "Abstract Enigma Limited",
+      "shares_allocated": 1650400,
+      "pct_of_offer_shares": 5.65,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 5
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 707320,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "shares_allocated": 707320,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 471540,
+      "pct_of_offer_shares": 1.61,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "IDG Breyer Capital Fund L.P.",
+      "shares_allocated": 707320,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Janchor Partners Pan-Asian Master Fund and Janchor Partners Opportunities Master Fund III",
+      "shares_allocated": 1650400,
+      "pct_of_offer_shares": 5.65,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "shares_allocated": 707320,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "shares_allocated": 943080,
+      "pct_of_offer_shares": 3.23,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "MPC VII Pte. Ltd.",
+      "shares_allocated": 707320,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "shares_allocated": 1178860,
+      "pct_of_offer_shares": 4.04,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 943080,
+      "pct_of_offer_shares": 3.23,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-08",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 56.53,
+  "waiver_allottees": [
+    {
+      "name": "Alisoft China Holding Limited",
+      "shares_allocated": 1414640,
+      "pct_of_offer_shares": 4.85,
+      "relationship": "Cornerstone investor and existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Aspex Master Fund",
+      "shares_allocated": 1650400,
+      "pct_of_offer_shares": 5.65,
+      "relationship": "Cornerstone investor and close associate of existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Abstract Enigma Limited",
+      "shares_allocated": 1650400,
+      "pct_of_offer_shares": 5.65,
+      "relationship": "Cornerstone investor and close associate of existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "IDG Breyer Capital Fund L.P.",
+      "shares_allocated": 707320,
+      "pct_of_offer_shares": 2.42,
+      "relationship": "Cornerstone investor and close associate of existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Janchor Partners Pan-Asian Master Fund and Janchor Partners Opportunities Master Fund III",
+      "shares_allocated": 1650400,
+      "pct_of_offer_shares": 5.65,
+      "relationship": "Cornerstone investor and existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "MPC VII Pte. Ltd.",
+      "shares_allocated": 707320,
+      "pct_of_offer_shares": 2.42,
+      "relationship": "Cornerstone investor and existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Planetree Partners III, L.P.",
+      "shares_allocated": 120,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Placee and existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Planetree Partners III-A, L.P.",
+      "shares_allocated": 20,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Placee and existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Farseer L.P.",
+      "shares_allocated": 120,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Placee and close associate of Planetree entities",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Orient Enhanced Income Fund",
+      "shares_allocated": 8500,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Placee and existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Orient Multi-Strategy Master Fund",
+      "shares_allocated": 7100,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Placee and close associate of existing minority shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Hillhouse Investment Management Limited",
+      "shares_allocated": 238160,
+      "pct_of_offer_shares": 0.82,
+      "relationship": "Placee and close associate of existing minority shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 238140,
+      "pct_of_offer_shares": 0.82,
+      "relationship": "Placee and close associate of existing minority shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "VitalFamily II Limited",
+      "shares_allocated": 2360,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Placee and close associate of existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HCEP Management Limited",
+      "shares_allocated": 23560,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Placee and close associate of existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 24760,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Placee and connected client, close associate of existing minority shareholders",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 18100,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Placee and connected client, close associate of existing minority shareholder",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 940,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 10040,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 9400,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 23560,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 71000,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 480,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "ICBC UBS Asset Management (International) Company Limited",
+      "shares_allocated": 1400,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.14,
+  "top25_placees_pct_of_offer_shares": 82.81,
+  "notes": "Placee concentration percentages use the 'total Offer Shares, no Over-allotment exercise' column. Cornerstone lock-up ends July 8, 2026 for all cornerstones; waiver table shows CICC FT and Guotai Junan each as both placee and connected client, combined here, and the placee list is abridged to the waiver section."
+}

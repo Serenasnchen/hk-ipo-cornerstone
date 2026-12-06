@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Excellent Investment Enterprise Management (Hong Kong) Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiangxi Provincial State-owned Assets Supervision and Administration Commission (90%) and Jiangxi Provincial Department of Finance (10%), via Jiangxi Province Investment Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of two existing Shareholders, Ganjiang New Area Development and Investment Group and Jiangxi Provincial State-owned Enterprise Asset Management (Holding), which held about 4.30% and 0.63%.",
+      "investment_amount_text": "HK$97,000,000 (inclusive of brokerage, SFC, AFRC and Stock Exchange fees)",
+      "evidence": "Excellent Investment Management is controlled by Jiangxi Province Investment Group Co., Ltd., ultimately owned 90% by Jiangxi Provincial SASAC and 10% by Jiangxi Provincial Department of Finance. Ganjiang Zhuotou is principally engaged in corporate management.",
+      "source_page": 397
+    },
+    {
+      "name": "United Imaging Healthcare Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shanghai United Imaging Healthcare Co., Ltd. (listed on Shanghai Stock Exchange, stock code 688271)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors and their ultimate beneficial owners are Independent Third Parties; no specific business relationship with the issuer is described.",
+      "investment_amount_text": "HK$12,000,000 (exclusive of brokerage and fees)",
+      "evidence": "UIH HK is wholly owned by Shanghai United Imaging Healthcare Co., Ltd. United Imaging Healthcare is dedicated to providing advanced medical imaging, radiotherapy equipment, life science instruments and digital solutions.",
+      "source_page": 397
+    },
+    {
+      "name": "China New Rich Medicine Holding Co. Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "New Ray Medicine International Holding Limited (Bermuda-incorporated, listed on the Stock Exchange, stock code 6108)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors and their ultimate beneficial owners are Independent Third Parties; no specific business relationship with the issuer is described.",
+      "investment_amount_text": "HK$12,000,000 (exclusive of brokerage and fees)",
+      "evidence": "China New Rich is a wholly-owned subsidiary of New Ray Medicine International Holding Limited, an investment company whose principal subsidiaries distribute pharmaceutical products and provide marketing services in the PRC.",
+      "source_page": 397
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Lock-up is 6 months for Excellent Investment Management but 12 months for UIH HK and China New Rich; the single lockup_months field records the 6-month figure only. Investor type for China New Rich and UIH HK is an inference from healthcare/pharma business descriptions, and the chapter does not explicitly describe them as industry customers or suppliers. The HK$121,000,000 total in the opening paragraph has an unbalanced parenthesis. Ultimate parents for UIH HK and China New Rich are the stated direct parents; no further controlling entity is stated."
+}

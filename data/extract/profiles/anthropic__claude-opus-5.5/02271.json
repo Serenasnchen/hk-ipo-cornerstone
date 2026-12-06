@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Heyuan Trading (Hong Kong) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Sun Yonggen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "RMB10,000,000 (equivalent to HK$10,989,000)",
+      "evidence": "Incorporated in Hong Kong in 2015; wholly owned by Sun Yonggen, an Independent Third Party; principally engaged in trading of bulk raw materials, including mono ethylene glycol.",
+      "source_page": 465
+    },
+    {
+      "name": "Wu Mingwu",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wu Mingwu",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Wu Mingwu, an Independent Third Party, is the chairman and president of Shanying International Holdings Co., Ltd., listed on the Shanghai Stock Exchange.",
+      "source_page": 466
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Heyuan Trading is an operating trading company (bulk raw materials) wholly owned by an individual; classified as individual holding vehicle since no strategic link to issuer's industry is stated. Wu Mingwu is an individual investor; domicile inferred from his role at a Shanghai-listed company. Investors were introduced via directors/senior management of the Company and/or Zhong An Group."
+}

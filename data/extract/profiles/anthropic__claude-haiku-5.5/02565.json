@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Yizekangrui Medical (HK) Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Gongshu District of Hangzhou (杭州市拱墅區財政局)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party and not a connected person; the Company became acquainted with it at a commercial event arranged by a third-party industry networking platform.",
+      "investment_amount_text": "HK$198 million",
+      "evidence": "Yizekangrui is an investment holding company incorporated in Hong Kong, wholly owned by Hangzhou Gongshu Guotou Innovation Development Co., Ltd., which is wholly owned via Gongshu Investment and Gongshu State-owned Capital Holding Group to the Finance Bureau of Gongshu District of Hangzhou.",
+      "source_page": 433
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Single cornerstone investor. The investment amount excludes brokerage, SFC transaction levy, AFRC transaction levy and Stock Exchange trading fee. Investor is HK-incorporated but its ultimate parent is a PRC district government finance bureau, so domicile is recorded as mainland_china. Investment amount and share count are based on an assumed Offer Price of HK$15.60."
+}

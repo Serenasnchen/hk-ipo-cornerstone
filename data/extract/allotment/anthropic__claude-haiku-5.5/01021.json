@@ -1,0 +1,179 @@
+{
+  "offer_price_hkd": 17.0,
+  "offer_shares_total": 92902600,
+  "hk_public_offer_subscription_multiple": 5059.38,
+  "international_offer_subscription_multiple": 16.65,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 151,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 13802400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 2.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 13802200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 2.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 4600800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.85,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    },
+    {
+      "name": "Samson Group Limited/晟信集團有限公司",
+      "shares_allocated": 2941000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    },
+    {
+      "name": "Haojun Investment and HTCI (in connection with Haojun Investment OTC Swaps)",
+      "shares_allocated": 2667800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    },
+    {
+      "name": "Eternal Summer Consulting Company Ltd.",
+      "shares_allocated": 2300400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    },
+    {
+      "name": "Shrewd Pioneer Limited",
+      "shares_allocated": 2300400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    },
+    {
+      "name": "Richfirm (Hong Kong) Development Limited/全順(香港)發展有限公司",
+      "shares_allocated": 1470400,
+      "pct_of_offer_shares": 1.58,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    },
+    {
+      "name": "VVC Technology Fund Ltd.",
+      "shares_allocated": 1380200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-29",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Richfirm (Hong Kong) Development Limited/全順(香港)發展有限公司",
+      "shares_allocated": 1470400,
+      "pct_of_offer_shares": 1.58,
+      "relationship": "A cornerstone investor and close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Yihe No. 22 Private Securities Investment Fund/頤和 22 期私募證券投資基金",
+      "shares_allocated": 4236200,
+      "pct_of_offer_shares": 4.56,
+      "relationship": "A placee and close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 8668600,
+      "pct_of_offer_shares": 9.33,
+      "relationship": "Connected client and a close associate of existing minority shareholder",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 35200,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., (International) Ltd.",
+      "shares_allocated": 311000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC International Fund Management Limited",
+      "shares_allocated": 13800,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC UBS Asset Management (International) Company Limited",
+      "shares_allocated": 100600,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 411600,
+      "pct_of_offer_shares": 0.44,
+      "relationship": "connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 345000,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.86,
+  "top25_placees_pct_of_offer_shares": 69.65,
+  "notes": "Cornerstone table gives percentages of total issued H shares and total issued share capital, not of offer shares; only Richfirm's offer share percentage (1.58%) is stated, from the waiver table. Cornerstone lock-up date 29 September 2026 is from page 18; the GF Fund allocation differs from the prospectus due to rounding."
+}

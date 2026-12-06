@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest High Yield SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party. Management shares held 91% by Harvest Global Investments Limited, a wholly-owned subsidiary of Harvest Fund Management Co., Ltd, and 9% by Harvest Global Capital Investments Limited. Introduced by certain Underwriters.",
+      "investment_amount_text": null,
+      "evidence": "Harvest International Premium Value (Secondary Market) Fund SPC is a segregated portfolio company established in the Cayman Islands and is an Independent Third Party. HFM is one of the first ten public fund management companies.",
+      "source_page": 471
+    },
+    {
+      "name": "GF Global Capital Limited (廣發全球資本有限公司)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "GF Securities Co., Ltd (廣發証券股份有限公司)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by certain Underwriters; the chapter describes the investor as acquainted through Underwriters and does not state a business relationship with the issuer.",
+      "investment_amount_text": null,
+      "evidence": "GF Global ... incorporated under the laws of Hong Kong in 2015, is principally engaged in equities investment. GF Global is ultimately owned as to 100% by GF Securities Co., Ltd.",
+      "source_page": 472
+    },
+    {
+      "name": "Anji Guorong Construction Co., Ltd. (安吉國融建設有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Anji County (安吉縣財政局)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; the chapter notes potential cooperation opportunities with the issuer but no existing relationship.",
+      "investment_amount_text": null,
+      "evidence": "Anji Guorong ... is directly wholly-owned by Anji Rongfa ... which is in turn directly wholly-owned by the Finance Bureau of Anji County. principally engaged in investment and financing business.",
+      "source_page": 472
+    },
+    {
+      "name": "Anji Jiaotou Industrial Development Co., Ltd. (安吉交投實業發展有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Anji County (安吉縣財政局)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Directly wholly-owned by the Finance Bureau of Anji County; the chapter notes potential cooperation opportunities but no existing relationship.",
+      "investment_amount_text": null,
+      "evidence": "Anji Jiaotou ... is directly wholly-owned by the Finance Bureau of Anji County. principally engaged in road transportation and investment business.",
+      "source_page": 473
+    },
+    {
+      "name": "Anji Guorong Venture Capital Co., Ltd. (安吉國融創業投資有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Anji County (安吉縣財政局)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately owned through Anji Industrial Development Group, Anji Industrial Holding and Anji Liangshan by the Finance Bureau of Anji County; described as an Independent Third Party.",
+      "investment_amount_text": null,
+      "evidence": "Anji VC is directly wholly-owned by Anji Industrial Development Group Co., Ltd. ... ultimately controlled by the Finance Bureau of Anji County. principally engaged in venture capital business.",
+      "source_page": 473
+    },
+    {
+      "name": "Anji Qicai Lingfeng Rural Tourism Investment Co., Ltd. (安吉七彩靈峰鄉村旅遊投資有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Anji County (安吉縣財政局)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately controlled by the Finance Bureau of Anji County via Anji Industrial Holding and Anji Liangshan; 10% held by Zhejiang Finance, wholly owned by Zhejiang Province Department of Finance. Described as an Independent Third Party.",
+      "investment_amount_text": null,
+      "evidence": "Qicai Lingfeng is directly wholly-owned by Anji Industrial Investment Development Group Co., Ltd. ... Anji Industrial Holding is directly wholly-owned by Anji Liangshan, which is in turn directly wholly-owned by the Finance Bureau of Anji County.",
+      "source_page": 473
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Aggregate subscription is US$40 million (about HK$313.996 million) for all cornerstone investors combined; per-investor US$ amounts are not stated in the chapter (the table's amount column is blank), so investment_amount_text is null for each. Harvest's ultimate parent and domicile are not clearly stated; the fund is a Cayman SPC, so domicile is recorded as other. GF Global domicile is recorded as Hong Kong, the place of incorporation; its ultimate parent is in mainland China. Page numbers are PDF pages, where each printed page number is one lower than its PDF page. The chapter describes the Anji investors as Independent Third Parties, though they are state-controlled."
+}

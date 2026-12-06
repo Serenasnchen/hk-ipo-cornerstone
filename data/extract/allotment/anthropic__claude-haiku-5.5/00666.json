@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 18.3,
+  "offer_shares_total": 116070200,
+  "hk_public_offer_subscription_multiple": 1.27,
+  "international_offer_subscription_multiple": 1.21,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 123,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "GaoTeng Overseas Private Fund Management (Hainan) Ltd.",
+      "shares_allocated": 2900000,
+      "pct_of_offer_shares": 2.5,
+      "relationship": "Supplier of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.18,
+  "top25_placees_pct_of_offer_shares": 89.98,
+  "notes": "No cornerstone section appears in the announcement. The Gaoteng allotment is listed under customers/suppliers of the issuer, but the document does not explicitly state a waiver or consent; it is included on that basis."
+}

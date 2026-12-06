@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Allianz Global Investors Asia Pacific Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Allianz SE",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an independent third party; no existing relationship with the issuer stated.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "AllianzGI AP, a Hong Kong company, subscribes as discretionary investment manager of two funds (Allianz Little Dragons and Allianz Asia Small Cap Equity) and/or independent segregated accounts; AllianzGI is an asset manager with USD606 billion AUM.",
+      "source_page": 303
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited for and on behalf of the Managed Account of Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (GBAHIL), jointly owned by several institutions, none holding 15% or more",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an independent third party by the Company's acquaintance process; no existing relationship with the issuer stated.",
+      "investment_amount_text": "US$2,400,000",
+      "evidence": "GBAHIL business encompasses investment and the establishment or management of private equity funds; Mega Prime subscribes through account managed by GPAD Fund Management, wholly owned by GBAHIL.",
+      "source_page": 303
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd (HFM), which owns Harvest Global Investments Limited; HGCI beneficial owner Chen Di",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; no existing relationship with the issuer stated.",
+      "investment_amount_text": "US$2,800,000",
+      "evidence": "Harvest Oriental SP is a fund launched in October 2024; HGCI is principally engaged in asset management and investment advisory business; Independent Third Party.",
+      "source_page": 304
+    },
+    {
+      "name": "VEKEN (HONGKONG) ECONOMIC AND TRADE CO., LIMITED",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "He Chengming (holds 43.77% of Veken Holdings Group Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subsidiary of Veken Holdings, described as an independent third party; no relationship with the issuer stated.",
+      "investment_amount_text": "HK$20,000,000 (approximately US$2,559,836)",
+      "evidence": "Veken HK is a subsidiary of Veken Holdings, a diversified investment-driven comprehensive high-tech group spanning new energy, new materials, intelligent manufacturing, textiles, trade and logistics and financial investment.",
+      "source_page": 304
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Domicile for Harvest is unknown because the chapter does not state where HFM or the Harvest fund is based. Veken HK classification is uncertain: the chapter describes a diversified group with no stated link to the issuer's industry, so it is marked other_or_unclear. The GPAD vehicle is classified private_equity_or_vc from the chapter's description of GBAHIL's business; no government ownership is stated. AllianzGI domicile reflects the Hong Kong incorporated investor; its ultimate parent Allianz SE is German. Harvest and Veken ultimate parent and domicile entries are inferred from ownership percentages given in the chapter."
+}

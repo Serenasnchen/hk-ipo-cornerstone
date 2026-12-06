@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Nice First Investments Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Qingdao Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Wholly-owned subsidiary of China Qingdao Development, under Qingdao City Construction Investment, wholly owned by Qingdao SASAC",
+      "source_page": 269
+    },
+    {
+      "name": "SLD International Enterprises Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Shen Zhenyu",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$80.00 million",
+      "evidence": "Owned as to 90% by Shen Zhenyu, Chairwoman of Harbin Gloria Pharmaceuticals Co., Ltd.",
+      "source_page": 269
+    },
+    {
+      "name": "Cheng A International Co., Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Yu Xinwei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.30 million",
+      "evidence": "Engaged in investment and consulting; owned 51% by Yu Xinwei and 49% by Dong Hua, individuals",
+      "source_page": 269
+    },
+    {
+      "name": "Shenwan Hongyuan Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Shenwan Hongyuan Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Not independent from Fullgoal HK (holds 27.775% of Fullgoal Fund)",
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "Securities company; investment made on a proprietary basis through QDII program via GF Asset Management",
+      "source_page": 270
+    },
+    {
+      "name": "First Seafront Fund Series SPC",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "First Seafront Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$110.00 million",
+      "evidence": "Cayman SPC fund controlled by First Seafront Asset Management Limited as discretionary investment manager, SFC Type 9 licensed",
+      "source_page": 270
+    },
+    {
+      "name": "New Harvest Wealth Securities Company Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$15.00 million",
+      "evidence": "SFC-licensed securities firm acting as investment manager on behalf of seven high-net-worth individual investors",
+      "source_page": 271
+    },
+    {
+      "name": "Luminous Horizon Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Fosun International Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$40.00 million",
+      "evidence": "SPV for investment, wholly owned by Fosun Wealth International Holdings, ultimately owned by Fosun International",
+      "source_page": 271
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Not independent from Shenwan Hongyuan Securities, a 27.775% shareholder of Fullgoal Fund",
+      "investment_amount_text": "HK$10.00 million",
+      "evidence": "Investment by Fullgoal China Circle Fund managed by Fullgoal HK, subsidiary of PRC fund manager Fullgoal Fund",
+      "source_page": 271
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Shenwan Hongyuan Securities and Fullgoal HK are related to each other (Shenwan holds 27.775% of Fullgoal Fund). Luminous Horizon is a Fosun SPV under Fosun Wealth; business type not specified. New Harvest is a licensed securities firm managing money for HNW individuals; could alternatively be classed as family_office_or_individual. Nice First amount includes brokerage and levies."
+}

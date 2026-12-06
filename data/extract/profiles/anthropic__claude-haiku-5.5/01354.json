@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Tianbo Diagnostics (Xi'an Tianbo Diagnostics Co., Ltd.)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Meng Wujun (approx. 64.1% beneficial owner)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; introduced to the Company through Xi'an ETDZ MC; subscribes through QDII Chang'an Trust.",
+      "investment_amount_text": "RMB30.0 million",
+      "evidence": "Tianbo Diagnostics is a comprehensive overall solutions provider for the testing and diagnosis industry, primarily engaged in sales of in vitro diagnostic products. Chapter does not state the issuer's industry for a strategic link.",
+      "source_page": 324
+    },
+    {
+      "name": "Xi'an Dingzhun Education and Technology Co., Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Ding Huaming (approx. 66.0% beneficial owner)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; acquainted through the Company's business network; subscribes through QDII Chang'an Trust.",
+      "investment_amount_text": "RMB10.0 million",
+      "evidence": "Xi'an Dingzhun focuses on educational and tutoring services for high school and college entrance examinations. Chapter does not state a strategic or investment-business link to the issuer.",
+      "source_page": 325
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; acquainted through the introduction by Chang'an Trust.",
+      "investment_amount_text": "HK$9.9 million",
+      "evidence": "Reynold Lemkins is an investment holding company incorporated in Hong Kong in 2020, principally engaged in investment activities in capital markets, providing long-term value to invested companies through equity and strategic investments.",
+      "source_page": 325
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Lock-up periods differ by investor: the chapter says Tianbo Diagnostics and Xi'an Dingzhun are subject to twelve months and Reynold Lemkins to six months from the Listing Date, so a single lockup_months value is not given. Investor types for Tianbo Diagnostics and Xi'an Dingzhun are other_or_unclear because the chapter does not state the issuer's industry or a strategic link. Ultimate parents are based on stated beneficial ownership percentages. Investment amounts are as stated in the table at HK$7.5 low-end price."
+}

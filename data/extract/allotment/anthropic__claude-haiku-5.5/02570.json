@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 147.0,
+  "offer_shares_total": 4827920,
+  "hk_public_offer_subscription_multiple": 1.55,
+  "international_offer_subscription_multiple": 1.33,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 175,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "DINGCHUANG HONGKONG INVESTMENT LIMITED / 鼎創(香港)基石投資有限公司",
+      "shares_allocated": 2181280,
+      "pct_of_offer_shares": 45.18,
+      "pct_of_total_issued_shares_after": 2.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-05",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 45.18,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 45.18,
+  "top25_placees_pct_of_offer_shares": 99.94,
+  "notes": "The cornerstone's 5.37% figure is a percentage of total issued H Shares, while 2.53% is of total issued Shares; the latter is used for pct_of_total_issued_shares_after. The document does not identify any allottees under a Stock Exchange waiver, so that list is empty."
+}

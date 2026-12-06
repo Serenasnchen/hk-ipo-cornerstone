@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "MPC VII Pte. Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "David Su",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000 (HK$156,590,000)",
+      "evidence": "Singapore company owned by MPC VII L.P. and MPC VII-A L.P., Cayman limited partnerships whose general partner is MPC Management VII L.P.; David Su controls MPC GPGP VII Ltd.",
+      "source_page": 335
+    },
+    {
+      "name": "YSC Go (BVI) Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhijian Peng",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced to the Company by CMB International Capital Limited",
+      "investment_amount_text": "US$20,000,000 (HK$156,590,000)",
+      "evidence": "BVI company wholly owned by Genesis Capital III LP, whose general partner Genesis Capital III Ltd is ultimately wholly owned by Mr. Zhijian Peng; a global institutional investor is a ≥30% LP",
+      "source_page": 335
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not explicitly describe either investor's business; both are classified as private equity/VC based on their fund GP/LP structures. YSC Go is incorporated in the BVI; its ultimate controller's location is not stated."
+}

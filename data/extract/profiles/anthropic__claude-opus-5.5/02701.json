@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Guohua Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Mr. Liu Yiqian (via Tianmao Industrial Group Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$50,000,000",
+      "evidence": "It is a nationwide joint-stock life insurance company approved by the former China Insurance Regulatory Commission.",
+      "source_page": 271
+    },
+    {
+      "name": "Harvest Oriental II SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$40,000,000",
+      "evidence": "Segregated portfolio of Harvest International Capital (Secondary Market) Fund SPC; managed on a discretionary basis by HGCI, a Hong Kong SFC-licensed asset manager.",
+      "source_page": 271
+    },
+    {
+      "name": "Ms. Christine Tai",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "CEO of Ningbo Gangde (controlled by her aunt), which became the issuer's chip products distributor in September 2025 (<1% of 2025 revenue); chapter still describes her as an Independent Third Party.",
+      "investment_amount_text": "HK$30,000,000",
+      "evidence": "Ms. Tai is an individual Cornerstone Investor with over decade of experience in the semiconductor industry.",
+      "source_page": 272
+    },
+    {
+      "name": "Mr. An Jiangbo",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Mr. An is an individual Cornerstone Investor with extensive experience working in listed companies and securities investments.",
+      "source_page": 272
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Wholly owned by Sunwoda Electronic, a Shenzhen-listed global leading lithium-ion battery enterprise; Sunwoda Treasury engages in investment and financing services.",
+      "source_page": 272
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Ms. Tai is stated to be an Independent Third Party, but the company she runs (Ningbo Gangde) is a distributor of the issuer's chip products; marked related_to_issuer true for that business link. Domicile of Ms. Tai and Mr. An inferred from PRC business ties, not explicitly stated. Sunwoda classified as strategic corporate (electronics/battery maker's investment arm), though the chapter does not state a strategic relationship with the issuer. Harvest Oriental II is a Cayman SPC portfolio managed by Hong Kong-based HGCI (largest beneficial owner Chen Di)."
+}

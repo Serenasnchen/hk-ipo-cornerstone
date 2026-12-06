@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hao Great China Focus Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Hao Great China Focus Fund (\"Hao Fund\") is a Cayman Islands fund managed by Hao Capital Management Limited and Hao Advisors Management Limited; Hao Capital and Hao Advisors are ultimately wholly owned by Mr. Zhang Hao.",
+      "source_page": 325
+    },
+    {
+      "name": "Great Holding Development Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yuan Yonggang",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$14.47 million",
+      "evidence": "Great Holding Development Limited is a BVI company principally engaged in investment, wholly owned by Mr. Yuan Yonggang, its sole director and ultimate beneficial owner; an Independent Third Party.",
+      "source_page": 325
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "WT Asset Management is a Hong Kong asset manager, 100% beneficially owned by Mr. Tongshu Wang; its Funds pursue absolute return and long-term capital appreciation by investing in listed PRC-exposed securities.",
+      "source_page": 325
+    },
+    {
+      "name": "Caitong Funds SPC - Strategic Equity Fund III SP",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Caitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$9.61 million",
+      "evidence": "Caitong SEIII is managed by Caitong International Asset Management, a wholly-owned subsidiary of Caitong Securities (Hong Kong), itself wholly owned by Caitong Securities Co., Ltd., a Shanghai-listed securities company.",
+      "source_page": 326
+    },
+    {
+      "name": "Intewise Ultimate Clients and CICC FT (in connection with the Intewise OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICCHKS, one of the Overall Coordinators; Intewise Ultimate Clients are stated to be independent third parties of CICC FT and CICC.",
+      "investment_amount_text": "US$7.18 million",
+      "evidence": "CICC FT, a wholly-owned subsidiary of CICC, will hold the Offer Shares on a non-discretionary basis to hedge OTC swaps with Intewise Ultimate Clients, who bear all economic returns and losses.",
+      "source_page": 326
+    },
+    {
+      "name": "Foresight Capital Steady Growth LPF",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.41 million",
+      "evidence": "Foresight is registered in Hong Kong and managed by Kam Luen Securities Limited as investment manager, an SFC-licensed firm wholly owned by Profit Maxim Enterprises Limited; provides services to high-net-worth individuals.",
+      "source_page": 327
+    },
+    {
+      "name": "SCGC Capital Holding Company Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of Shenzhen Capital Group Co., Ltd. (SCGC), an existing Shareholder; SCGC and controlled entities held 3.79% of issued share capital as of the Latest Practicable Date.",
+      "investment_amount_text": "US$6.41 million",
+      "evidence": "SCGC Capital is a BVI company and wholly-owned subsidiary of Shenzhen Capital Group Co., Ltd. (SCGC), which is an existing Shareholder of the Company.",
+      "source_page": 328
+    },
+    {
+      "name": "Aether Wave Fund L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. HO CHUN YU",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Ultimately controlled by Mr. Ho Chun Yu, a close associate of existing Shareholder Hainan Orcas Private Equity Investment Fund Partnership (Limited Partnership), which held 1.26%.",
+      "investment_amount_text": "US$6.00 million",
+      "evidence": "Aether is a Cayman exempted LP principally engaged in investment with a focus on equity and securities investment in Chinese enterprises going overseas; 66.7% owned by Sacrocapital General Partner Limited.",
+      "source_page": 328
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "GF Fund HK is a wholly owned subsidiary of GF Fund Management, a fund manager whose controlling shareholder GF Securities (54.53%) is listed in Hong Kong and Shenzhen; subscribes as discretionary manager for funds.",
+      "source_page": 328
+    },
+    {
+      "name": "Kaifeng Ultimate Clients and CICC FT (in connection with the Kaifeng OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICCHKS, one of the Overall Coordinators; Kaifeng Ultimate Clients are stated to be independent third parties of CICC FT and CICC.",
+      "investment_amount_text": "US$3.84 million",
+      "evidence": "CICC FT, a wholly-owned subsidiary of CICC, will hold the Offer Shares on a non-discretionary basis to hedge Kaifeng OTC Swaps with Kaifeng Ultimate Clients, who bear all economic returns and losses.",
+      "source_page": 329
+    },
+    {
+      "name": "Wider Huge Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Laurena Wu",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.30 million",
+      "evidence": "Wider Huge Group Limited is a company registered in the British Virgin Islands, wholly owned by Ms. Laurena Wu, an Independent Third Party.",
+      "source_page": 331
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor name spelled 'Wider Huge' in table and 'Wide Huge' in text. Investment types for Hao Fund, Foresight, SCGC Capital, and Aether are not explicitly stated in the chapter and are inferred or left unclear. Kaifeng and Intewise clients are private funds managed by Chinese asset managers; the CICC FT entries are classified by the broker affiliate. Table amounts are in US$ millions at the low-end offer price."
+}

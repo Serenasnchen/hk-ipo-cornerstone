@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each cornerstone investor and its ultimate beneficial owners is an Independent Third Party.",
+      "investment_amount_text": "US$13 million",
+      "evidence": "Taikang Life Insurance Co., Ltd, a company incorporated in China, is a wholly owned subsidiary of Taikang Insurance Group Inc. Taikang Life provides a full range of personal security and investment products.",
+      "source_page": 225
+    },
+    {
+      "name": "Sunshine Life Insurance Corporation Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "Sunshine Insurance Group Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes through QDIIs. Chapter states it is an Independent Third Party.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Sunshine Life is a joint stock company incorporated in the PRC, mainly engaged in life insurance, health insurance and accident insurance business. Owned as to 99.9999% by Sunshine Insurance Group.",
+      "source_page": 225
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited (together, GF Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes as discretionary investment manager of certain funds and/or segregated accounts; chapter states each is an Independent Third Party.",
+      "investment_amount_text": "US$8 million",
+      "evidence": "GF Fund Management is a large fund management company licensed as Qualified Investment Manager of Public Fund, NSSF manager, QDII and others. Controlling shareholder is GF Securities (54.53%).",
+      "source_page": 225
+    },
+    {
+      "name": "REDWOOD ELITE LIMITED",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhao John Huan",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Investment holding subsidiary of Goldstream Investment Limited (HK Main Board 1328), in which Hony Capital is controlling shareholder; chapter states Independent Third Party.",
+      "investment_amount_text": "US$8 million",
+      "evidence": "Hony Capital was founded in the early 2000s as a private equity platform and has become one of the most successful Chinese private equity firms. Redwood invests on behalf of GIL.",
+      "source_page": 226
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Independent Third Party.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Mirae Asset Securities is one of the largest investment banks in the Republic of Korea, providing brokerage, wealth management, investment banking, sales & trading, and principal investments.",
+      "source_page": 226
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Ms. Zhuo Ying",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Discretionary investment manager of Sino Opulence Multi-Value Strategy Fund SPC; procures subscription by Sino Opulence Fund. Chapter states Independent Third Party.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "RIME Capital Limited is incorporated in Hong Kong and licensed by the SFC for Type 1, 4, 9 regulated activities, ultimately owned by Ms. Zhuo Ying (64%). It is a discretionary investment manager.",
+      "source_page": 226
+    },
+    {
+      "name": "Hesai Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Hesai Group (Nasdaq: HSAI; HKEX: 2525), ultimately controlled by Dr. Li Yifan, Dr. Sun Kai and Mr. Xiang Shaoqing",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Hesai Group is a supplier of the Group.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Hesai HK is wholly owned by Hesai Group, a global leader in lidar solutions. Hesai Group is a supplier of our Group.",
+      "source_page": 227
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shandong Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Shandong Development Investment Holding Group, owned approx. 97.88% by Shandong SASAC. Chapter states Independent Third Party.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Guohui HK, principally engaged in investment and trade business, is wholly owned by Shandong Development Investment Holding Group Co., Ltd., owned as to approximately 97.88% by the SASAC of Shandong Province.",
+      "source_page": 227
+    },
+    {
+      "name": "CR Construction Group Holdings Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Zhejiang Construction Investment Group Co Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Main contractor in construction; no relationship to the issuer stated. Chapter states Independent Third Party.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "CR Construction is a long-established main contractor principally engaged in building construction services in Hong Kong, Malaysia and the United Kingdom. Ultimate controlling shareholder is Zhejiang Construction Investment Group.",
+      "source_page": 227
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter collectively states all cornerstone investors are Independent Third Parties, but Hesai HK is described as a supplier of the Group, so related_to_issuer set true for it. Redwood domicile inferred from HK-listed GIL and Cayman incorporation; ultimate parent location not stated. RIME fund strategy is not described, so classified as asset manager. CR Construction SOE status and industry relevance are not stated, so classified other_or_unclear. Amounts are US$ as stated in the table."
+}

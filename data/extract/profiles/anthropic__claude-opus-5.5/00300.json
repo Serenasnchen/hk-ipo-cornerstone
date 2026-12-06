@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "COSCO SHIPPING Holdings (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the State Council",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$281.20 million (denominated in HK$)",
+      "evidence": "Wholly-owned subsidiary of COSCO SHIPPING Holdings, a global digital supply chain operation and investment platform with container shipping as the core",
+      "source_page": 382
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company or its close associate",
+      "investment_amount_text": "US$100.00 million",
+      "evidence": "Delegate of the investment manager on behalf of UBS (LUX) Equity Fund and other funds; UBS Asset Management is a global large-scale diversified asset manager",
+      "source_page": 382
+    },
+    {
+      "name": "China Structural Reform Fund II Corporation Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the State Council",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$96.19 million (denominated in HK$)",
+      "evidence": "Indirectly and ultimately controlled by SASAC; managed by CCT Fund Management; engaged in equity investment with registered capital of RMB62.7 billion",
+      "source_page": 383
+    },
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "BYD and Midea Group have business cooperation: Midea supplies central air conditioners and KUKA robots to BYD; BYD supplies IGBT to Midea",
+      "investment_amount_text": "US$99.00 million",
+      "evidence": "Wholly-owned by BYD (H.K.), subsidiary of BYD, engaged in automotive, batteries etc.; established business cooperation with Midea Group",
+      "source_page": 383
+    },
+    {
+      "name": "Splendor Achieve Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yang Shaopeng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "15,000,000 H Shares (approx. US$100.04 million to US$105.43 million depending on Offer Price)",
+      "evidence": "Indirectly wholly-owned by Mr. Yang Shaopeng, controlling shareholder and honorary life chairman of SITC",
+      "source_page": 383
+    },
+    {
+      "name": "Supercluster Universe Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Capital Opportunities Master Fund",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$100.00 million",
+      "evidence": "Controlled subsidiary of Boyu Capital Opportunities Master Fund; Boyu provides growth and transformational capital for leading businesses",
+      "source_page": 384
+    },
+    {
+      "name": "HCEP Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "HCEP Management Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Investment fund whose primary purpose is to make China-related equity investments; managed by HCEP Management Limited (HK)",
+      "source_page": 384
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Global Superior Choice Series Fund 1 SP and Foresight Global Superior Choice SPC — Vision Fund 1 SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Foresight Fund Management Company",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company or its close associate",
+      "investment_amount_text": "US$50.02 million (denominated in HK$)",
+      "evidence": "Sub funds managed in full discretion by Foresight HK; Foresight Fund Management Company is a Shanghai-based asset management company",
+      "source_page": 384
+    },
+    {
+      "name": "CPE Investment XVI Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Management International II Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Wholly owned by CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership with corporate and entrepreneurial investors",
+      "source_page": 384
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company or its close associate",
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Professional life insurance company, subsidiary of Dajia Insurance Group",
+      "source_page": 385
+    },
+    {
+      "name": "Metazone Link (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Li Dongsheng",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Wholly owned subsidiary of TCL Industries Holdings, a major home appliance and consumer electronics conglomerate",
+      "source_page": 385
+    },
+    {
+      "name": "Enreal Asset Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company or its close associate",
+      "investment_amount_text": "US$35.00 million",
+      "evidence": "Type 9 licensed corporation, investment manager to Enreal China Master Fund and Forreal China Value Fund investing in HK/China equities",
+      "source_page": 385
+    },
+    {
+      "name": "Vanguard Focus Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "A senior executive of IDG Capital",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Investment holding company of IDG Capital, a pioneer in introducing foreign venture capital into China; wholly-owned by an IDG senior executive",
+      "source_page": 385
+    },
+    {
+      "name": "PSBC Wealth Management",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$28.5 million",
+      "evidence": "100% owned by Postal Savings Bank of China; issues wealth management products and manages entrusted assets; invests via QDII",
+      "source_page": 386
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jump Trading Group",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company or its close associate",
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "Member of Jump Trading Group, one of the largest global financial trading groups, headquartered in Chicago",
+      "source_page": 386
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$38.00 million",
+      "evidence": "Catalyst-driven fundamental value fund seeking risk-adjusted returns relatively independent of the overall market; managed by MY.Alpha (HK)",
+      "source_page": 386
+    },
+    {
+      "name": "Athos Capital Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Matthew Love Moskey and Mr. Friedrich Bela Schulte-Hillen",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Investment manager of Athos Asia Event Driven Master Fund and others, pursuing a variety of investment strategies",
+      "source_page": 387
+    },
+    {
+      "name": "Pamalican Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Managed by Pamalican Asset Management (SFC licensed, SEC exempt reporting advisor), pursuing a variety of investment strategies",
+      "source_page": 387
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "HCEP's strategy is not described beyond China-related equity investments, so its type is unclear. Enreal AM is classified as long-only, though its master-fund structure could indicate a hedge fund. COSCO SHIPPING is classified as a strategic logistics corporate (central SOE), but no business relationship with the issuer is stated. Splendor Achieve's amount is fixed by share count rather than by value. Domiciles for Splendor Achieve, CPE, Vanguard Focus and Athos are not clearly stated."
+}

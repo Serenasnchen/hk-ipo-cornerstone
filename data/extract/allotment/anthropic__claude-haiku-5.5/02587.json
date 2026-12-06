@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 7.8,
+  "offer_shares_total": 25000000,
+  "hk_public_offer_subscription_multiple": 34.42,
+  "international_offer_subscription_multiple": 0.98,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 108,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hengqin Guangdong Macao Deep Cooperation Zone Industrial Investment Fund (Limited Partnership)",
+      "shares_allocated": 12807000,
+      "pct_of_offer_shares": 51.23,
+      "pct_of_total_issued_shares_after": 1.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-30",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 51.23,
+  "waiver_allottees": [
+    {
+      "name": "Hengqin Guangdong Macao Deep Cooperation Zone Industrial Investment Fund (Limited Partnership)",
+      "shares_allocated": 12807000,
+      "pct_of_offer_shares": 51.23,
+      "relationship": "Connected client; consent under paragraph 5(1) of the Placing Guidelines and Chapter 4.15 of the Guide for New Listing Applicants",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 51.23,
+  "top25_placees_pct_of_offer_shares": 86.63,
+  "notes": "The hong kong public offering shows claw-back triggered as No, but 800,000 shares were reallocated from the international offering, so reallocation is marked true. The cornerstone lock-up table gives a single date of 30 June 2025."
+}

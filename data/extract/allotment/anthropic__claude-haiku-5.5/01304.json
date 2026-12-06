@@ -1,0 +1,215 @@
+{
+  "offer_price_hkd": 120.5,
+  "offer_shares_total": 18744400,
+  "hk_public_offer_subscription_multiple": 138.26,
+  "international_offer_subscription_multiple": 8.61,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 103,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 1628600,
+      "pct_of_offer_shares": 8.69,
+      "pct_of_total_issued_shares_after": 1.47,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Pinpoint",
+      "shares_allocated": 977100,
+      "pct_of_offer_shares": 5.21,
+      "pct_of_total_issued_shares_after": 0.88,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 651400,
+      "pct_of_offer_shares": 3.48,
+      "pct_of_total_issued_shares_after": 0.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Wind Sabre",
+      "shares_allocated": 651400,
+      "pct_of_offer_shares": 3.48,
+      "pct_of_total_issued_shares_after": 0.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "ChinaAMC (HK)",
+      "shares_allocated": 651400,
+      "pct_of_offer_shares": 3.48,
+      "pct_of_total_issued_shares_after": 0.59,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Mega Prime",
+      "shares_allocated": 651400,
+      "pct_of_offer_shares": 3.48,
+      "pct_of_total_issued_shares_after": 0.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Sanhua International Singapore",
+      "shares_allocated": 521100,
+      "pct_of_offer_shares": 2.78,
+      "pct_of_total_issued_shares_after": 0.47,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Fourier Capital",
+      "shares_allocated": 521100,
+      "pct_of_offer_shares": 2.78,
+      "pct_of_total_issued_shares_after": 0.47,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Torus",
+      "shares_allocated": 521100,
+      "pct_of_offer_shares": 2.78,
+      "pct_of_total_issued_shares_after": 0.47,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Intac",
+      "shares_allocated": 521100,
+      "pct_of_offer_shares": 2.78,
+      "pct_of_total_issued_shares_after": 0.47,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 1628600,
+      "pct_of_offer_shares": 8.69,
+      "relationship": "Existing Minority Shareholders and/or their close associates",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Fund Management Company Limited",
+      "shares_allocated": 17700,
+      "pct_of_offer_shares": 0.09,
+      "relationship": "Existing Minority Shareholders and/or their close associates",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 52000,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "A close associate of ChinaAMC (HK), a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "ChinaAMC (HK)",
+      "shares_allocated": 260000,
+      "pct_of_offer_shares": 1.4,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Pinpoint",
+      "shares_allocated": 162500,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 260000,
+      "pct_of_offer_shares": 1.4,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Wind Sabre Capital Limited",
+      "shares_allocated": 32500,
+      "pct_of_offer_shares": 0.2,
+      "relationship": "A close associate of Wind Sabre, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Sanhua International Singapore",
+      "shares_allocated": 65000,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Mega Prime",
+      "shares_allocated": 32500,
+      "pct_of_offer_shares": 0.2,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "QRT Master Fund SPC for and on behalf of its segregated portfolio Torus Fund SP",
+      "shares_allocated": 32500,
+      "pct_of_offer_shares": 0.2,
+      "relationship": "A close associate of Torus, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with the OTC Swaps)",
+      "shares_allocated": 5200,
+      "pct_of_offer_shares": 0.028,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (in connection with the GTHT Back-to-back TRS)",
+      "shares_allocated": 30700,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 8.69,
+  "top25_placees_pct_of_offer_shares": 68.92,
+  "notes": "Cornerstone lock-up end is January 8, 2026 for all cornerstones per page 12. Cornerstone allocation percentages are on a full Offer Size Adjustment basis and before any Over-allotment Option exercise; no cornerstone total row is stated for offer shares."
+}

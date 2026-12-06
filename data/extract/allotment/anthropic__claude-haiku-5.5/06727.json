@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 49.0,
+  "offer_shares_total": 14010800,
+  "hk_public_offer_subscription_multiple": 73.86,
+  "international_offer_subscription_multiple": 1.42,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 50,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Electronic Channel Limited",
+      "shares_allocated": 714200,
+      "pct_of_offer_shares": 5.1,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-20",
+      "source_page": 5
+    },
+    {
+      "name": "Luoyang Science Technology Innovate Group, Ltd. (LUOYANG Sci-Tech Inv.)",
+      "shares_allocated": 792300,
+      "pct_of_offer_shares": 5.65,
+      "pct_of_total_issued_shares_after": 0.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-20",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 10.75,
+  "waiver_allottees": [
+    {
+      "name": "Sheng Yuan Asset Management Limited (Sheng Yuan AM)",
+      "shares_allocated": 102000,
+      "pct_of_offer_shares": 0.73,
+      "relationship": "Same group as Sheng Yuan Securities Limited, a distributor of the Global Offering",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Long Trends Select LPF (Long Trends LPF)",
+      "shares_allocated": 346900,
+      "pct_of_offer_shares": 2.48,
+      "relationship": "Close associate of a substantial shareholder of Long Trends Securities Limited, a distributor of the Global Offering",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.35,
+  "top25_placees_pct_of_offer_shares": 79.67,
+  "notes": "Cornerstone total of 10.75% is taken from the lock-up table total row on page 8, as the allotment table has no total row. Lock-up end date 2027-03-20 applies to both cornerstones; no tranche split is stated."
+}

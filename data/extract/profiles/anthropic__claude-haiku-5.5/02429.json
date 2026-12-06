@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Nayuki Holdings Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Zhao Lin and Ms. Peng Xin (spouses, together controlling approx. 58.73%)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$61.91 million",
+      "evidence": "Nayuki is a Cayman company listed on the Stock Exchange (2150) principally engaged in sales of freshly-made tea products, baked goods and other tea products in the PRC. The chapter does not state a strategic link to the issuer.",
+      "source_page": 379
+    },
+    {
+      "name": "SensePower Management Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Dr. Tang Xiao'ou (ultimate beneficial owner); indirect parent SenseTime Group Inc. (listed, stock code 0020)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$27.22 million",
+      "evidence": "SensePower, a BVI company, is an indirect wholly-owned subsidiary of SenseTime Group Inc., primarily engaged in developing innovative AI technologies including face recognition and deep learning platforms.",
+      "source_page": 380
+    },
+    {
+      "name": "Mr. Wei Jinbing",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$15.63 million",
+      "evidence": "Mr. Wei Jinbing has over 10 years of experience in agency services for medical electric equipment and over 20 years of equity investment experience; he is a director of DigCom Equipment Company Limited.",
+      "source_page": 380
+    },
+    {
+      "name": "Shenzhen Maliujia Network Technology Co., Ltd. (MLJ)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes through Caitong Fund Management Co., Ltd., a QDII asset manager engaged on its behalf; owned by Shenzhen Maxiaoqi Network Technology and individuals.",
+      "investment_amount_text": "HK$10.78 million",
+      "evidence": "MLJ is a PRC company established February 10, 2017, principally engaged in information technology and e-commerce marketing services. It engaged Caitong, a QDII asset manager, to subscribe on its behalf.",
+      "source_page": 380
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Investor type for Nayuki and MLJ is other_or_unclear because the chapter does not state their link to the issuer's industry. Mr. Wei's domicile is not stated. Amounts are at the low-end price table as first stated; the chapter also gives mid-point and high-end scenarios. Independence statements apply collectively to all cornerstone investors."
+}

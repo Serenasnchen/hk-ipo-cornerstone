@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 14.51,
+  "offer_shares_total": 58557000,
+  "hk_public_offer_subscription_multiple": 3876.25,
+  "international_offer_subscription_multiple": 18.75,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 137,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Sanshui Venture Capital Co., Limited",
+      "shares_allocated": 16453500,
+      "pct_of_offer_shares": 28.1,
+      "pct_of_total_issued_shares_after": 3.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-25",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 28.1,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 2182000,
+      "pct_of_offer_shares": 3.73,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 810000,
+      "pct_of_offer_shares": 1.38,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd.",
+      "shares_allocated": 270000,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CSOP Asset Management Limited",
+      "shares_allocated": 53000,
+      "pct_of_offer_shares": 0.09,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 28.1,
+  "top25_placees_pct_of_offer_shares": 91.33,
+  "notes": "Hong Kong public offering final shares equal initial allocation (10%), so no clawback is indicated. Top 1 placee is the cornerstone Sanshui Venture Capital; cornerstone lock-up is a single date of 25 August 2026."
+}

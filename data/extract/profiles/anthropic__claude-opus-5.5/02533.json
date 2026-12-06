@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Gardex Development Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Guangzhou Automobile Group Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$53,715,000 (equivalent to approximately US$6.9 million)",
+      "evidence": "Gardex Development is an indirect wholly-owned subsidiary of Guangzhou Automobile Group Co., Ltd. (GAC Group), listed on HKEX (2238) and SSE (601238); principally engaged in investment.",
+      "source_page": 347
+    },
+    {
+      "name": "Joyson Electronic USA LLC",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ningbo Joyson Electronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "Wholly-owned subsidiary of Ningbo Joyson Electronics, a major supplier of components for automobile manufacturers listed on the Shanghai Stock Exchange.",
+      "source_page": 347
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Both investors are stated to be Independent Third Parties. Gardex Development is incorporated in Hong Kong but its parent GAC Group is a mainland Chinese automaker (state-owned status not stated in chapter); classified as strategic corporate. Joyson Electronic USA is incorporated in California; domicile given by parent in Ningbo, China. Chapter does not describe the issuer's business, so the strategic classification is based on the investors' automotive industry businesses."
+}

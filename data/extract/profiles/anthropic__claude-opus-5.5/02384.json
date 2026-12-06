@@ -1,0 +1,227 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Aurora SF",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Jiangsu Yonggang Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimate client Yonggang Group is an Independent Third Party; Yonggang Group ~33.68% owned by Everrising Holdings, which also owns Yonglian Investment",
+      "investment_amount_text": "US$150.0 million",
+      "evidence": "Sub-fund of EasternGate Investments VCC managed by Fairshore; TRS with OCBC; Ultimate Client is Yonggang Group, principally engaged in iron and steel smelting, processing and sales",
+      "source_page": 290
+    },
+    {
+      "name": "HK Yonglian Investment Development Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Everrising Holdings Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Same group (Everrising Holdings) as Aurora SF Ultimate Client",
+      "investment_amount_text": "US$87,999,000",
+      "evidence": "Owned by Everrising Holdings, a large diversified enterprise group with industrial manufacturing as its core business",
+      "source_page": 290
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (<1%)",
+      "investment_amount_text": "US$75.0 million",
+      "evidence": "Investment advisor or investment manager for and on behalf of JPMorgan China funds and other pooled funds",
+      "source_page": 291
+    },
+    {
+      "name": "Alibaba Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Alibaba Group Holding Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$45.0 million",
+      "evidence": "Alibaba Investment is a holding company for Alibaba's strategic investments",
+      "source_page": 291
+    },
+    {
+      "name": "CPE Bodhi Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Global Opportunities Fund II, L.P.",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$38.0 million",
+      "evidence": "Investment holding company controlled by CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership",
+      "source_page": 291
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "LMR Partners LLP",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Managed by LMR Partners, a global multi-strategy investment firm specializing in liquid, market-neutral trading strategies",
+      "source_page": 291
+    },
+    {
+      "name": "Foresight Funds",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Foresight Fund Management Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (<1%)",
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Sub funds of Foresight Global Superior Choice SPC managed by Foresight HK, subsidiary of Shanghai-based asset manager Foresight Fund Management",
+      "source_page": 292
+    },
+    {
+      "name": "Montage Hong Kong Holdings Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Montage Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Overseas investment arm of Montage Technology, a fabless IC design company providing interconnect solutions for cloud computing and AI",
+      "source_page": 292
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "DFZQ (Orient Securities Company Limited)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (<1%)",
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Wholly-owned subsidiary of DFZQ (securities firm), subscribing on behalf of discretionary accounts for clients",
+      "source_page": 292
+    },
+    {
+      "name": "Spring River Greater China Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. LUO Pengwei",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Cayman fund whose principal business is investment in the technology sector",
+      "source_page": 293
+    },
+    {
+      "name": "Jane Street Singapore Pte. Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Engages in securities investment and trading activities",
+      "source_page": 293
+    },
+    {
+      "name": "Nexchip Semiconductor Hong Kong Corporation Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Nexchip Semiconductor Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$19.0 million",
+      "evidence": "Wholly-owned subsidiary of Nexchip, a leading 12-inch wafer foundry service provider",
+      "source_page": 293
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Qiang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Investment advisor of Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund",
+      "source_page": 293
+    },
+    {
+      "name": "FS.COM HK LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "FS.COM Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Subsidiary of FS.COM, a comprehensive network solutions provider serving global enterprises",
+      "source_page": 293
+    },
+    {
+      "name": "Tianhong Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Ant Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "National mutual fund management company; fund manager on behalf of mutual funds under its management",
+      "source_page": 293
+    },
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "New China Life Insurance Company Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "99.4% held by New China Life Insurance; UBO of discretionary accounts is New China Life Insurance",
+      "source_page": 294
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Michael Germino",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Pooled investment fund domiciled in the Cayman Islands with discretionary investment manager Ghisallo Capital Management (HK)",
+      "source_page": 294
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jump Trading Group",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Part of Jump Trading Group, one of the largest global financial trading groups, headquartered in Chicago",
+      "source_page": 294
+    },
+    {
+      "name": "V-Capital International Holding Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Wuxi Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "V-Capital ultimately controlled by the SASAC of Wuxi Municipal People's Government",
+      "source_page": 295
+    },
+    {
+      "name": "Mr. LUO Zhongli",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. LUO Zhongli",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "An individual investor and an Independent Third Party; founder of Portever Shipping Ltd",
+      "source_page": 295
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Aurora SF is a Singapore VCC sub-fund (Fairshore) holding shares via OCBC total return swap for Yonggang Group; classified by ultimate client (steel company), which may not be in issuer's value chain. Aurora SF and Yonglian Investment linked via Everrising Holdings. Spring River, Pinpoint, Jane Street, Jump Trading classified as hedge funds based on trading/multi-strategy descriptions; Spring River's type is less clear. Mr. LUO Zhongli domicile not stated."
+}

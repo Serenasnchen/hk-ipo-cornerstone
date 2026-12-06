@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 40.0,
+  "offer_shares_total": 5555600,
+  "hk_public_offer_subscription_multiple": 7324.29,
+  "international_offer_subscription_multiple": 6.78,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 131,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 19.08,
+  "top25_placees_pct_of_offer_shares": 88.6,
+  "notes": "No cornerstone section exists; the lock-up tables cover controlling, pre-IPO and other existing shareholders, not cornerstones. Claw-back is shown as N/A on page 4, which was read as no reallocation."
+}

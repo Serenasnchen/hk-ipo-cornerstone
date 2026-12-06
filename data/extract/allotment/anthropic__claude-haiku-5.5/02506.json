@@ -1,0 +1,80 @@
+{
+  "offer_price_hkd": 82.8,
+  "offer_shares_total": 7035550,
+  "hk_public_offer_subscription_multiple": 3.66,
+  "international_offer_subscription_multiple": 1.1,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 116,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Guangdong-Macao In-Depth Cooperation Zone in Hengqin Industrial Investment Fund (Limited Partnership)",
+      "shares_allocated": 751700,
+      "pct_of_offer_shares": 10.68,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 4
+    },
+    {
+      "name": "Star Group Limited",
+      "shares_allocated": 338150,
+      "pct_of_offer_shares": 4.81,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Costone China Growth Capital I L.P.",
+      "shares_allocated": 751700,
+      "pct_of_offer_shares": 10.68,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Xunyi Limited",
+      "shares_allocated": 748750,
+      "pct_of_offer_shares": 10.64,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Honour Goal Investments Limited",
+      "shares_allocated": 751700,
+      "pct_of_offer_shares": 10.68,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-29",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 47.5,
+  "waiver_allottees": [
+    {
+      "name": "Guangdong-Macao In-Depth Cooperation Zone in Hengqin Industrial Investment Fund (Limited Partnership)",
+      "shares_allocated": 751700,
+      "pct_of_offer_shares": 10.68,
+      "relationship": "A connected client of GF Securities Brokerage (Hong Kong) Limited, the Overall Coordinator",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Star Group Limited",
+      "shares_allocated": 338150,
+      "pct_of_offer_shares": 4.81,
+      "relationship": "A close associate of Tianzheng Investment, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.68,
+  "top25_placees_pct_of_offer_shares": 89.93,
+  "notes": "Lock-up end date June 29, 2025 is stated for all cornerstone investors. Cornerstone pct_of_total_issued_shares_after uses the total issued share capital column."
+}

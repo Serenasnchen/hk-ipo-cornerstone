@@ -1,0 +1,194 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Taibai Investments Pte. Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Temasek Holdings (Private) Limited",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Temasek is an existing minority Shareholder or close associate of one (holding less than 1%)",
+      "investment_amount_text": "US$45.0 million",
+      "evidence": "Indirect wholly owned subsidiary of Temasek, a global investment company headquartered in Singapore with net portfolio value of S$518 billion",
+      "source_page": 259
+    },
+    {
+      "name": "Sunpeak Asset Holdings (Hong Kong) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Sun Mutian",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40.0 million",
+      "evidence": "Wholly-owned by Mr. Sun Mutian; principally engaged in bulk commodity raw material trading, as well as equity investments",
+      "source_page": 260
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "SFC type 9 licensed discretionary investment manager of commingled funds and institutional separate managed accounts",
+      "source_page": 260
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "E Fund is an existing minority Shareholder or close associate of one (holding less than 1%)",
+      "investment_amount_text": "US$9.65 million",
+      "evidence": "Leading comprehensive asset management company in the PRC; a QDII and fund manager managing assets on behalf of its underlying clients",
+      "source_page": 260
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "E Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "E Fund is an existing minority Shareholder or close associate of one (holding less than 1%)",
+      "investment_amount_text": "US$0.35 million",
+      "evidence": "Wholly-owned subsidiary of E Fund Management; SFC licensed fund manager managing assets on behalf of its underlying clients",
+      "source_page": 260
+    },
+    {
+      "name": "Cambridge Industries Group Telecommunication Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "CIG SHANGHAI CO., LTD.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "CIG is a customer of the Company's SiPh Assembly and Testing Equipment",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "CIG engaged in R&D, production and sales of terminal equipment and high-speed optical modules; a customer of our SiPh Assembly and Testing Equipment",
+      "source_page": 260
+    },
+    {
+      "name": "Victory Privilege Fund OFC — Winner Global Fund",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Victory Securities (Holdings) Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Sub-fund managed on a discretionary basis by Victory Securities Company Limited, subsidiary of listed broker Victory Securities",
+      "source_page": 261
+    },
+    {
+      "name": "Wind Sabre Fund SPC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tsang On Yip Patrick",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Cayman segregated portfolio company holding securities on a discretionary basis for clients; may obtain financing from a prime broker",
+      "source_page": 261
+    },
+    {
+      "name": "Vestide Lumir International Group Co., Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Zhang Xiaochun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Investment holding company wholly owned by Kindle of Good Limited, ultimately controlled by Ms. Zhang Xiaochun",
+      "source_page": 261
+    },
+    {
+      "name": "Arrowpoint Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Jonathan Hua Jun Xiong",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.5 million",
+      "evidence": "Arrowpoint Group is a multi-strategy alternative investment management firm with close to US$2 billion AUM",
+      "source_page": 262
+    },
+    {
+      "name": "Sino Opulence Multi-Value Strategy Fund SPC (acting for and on behalf of Stable Growth Fund SP)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Ms. Zhuo Ying",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Open ended exempted segregated portfolio company in Cayman engaged in capital market investment; sole beneficial owner Leo Group Co., Ltd.",
+      "source_page": 262
+    },
+    {
+      "name": "Roofer Asset Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Ms. Liu Karen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.1 million",
+      "evidence": "HK SFC Type 9 licensed asset manager subscribing as discretionary investment manager for managed accounts",
+      "source_page": 262
+    },
+    {
+      "name": "Bloom Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wu Zonghao",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Hong Kong-based investment platform for a local family office",
+      "source_page": 262
+    },
+    {
+      "name": "Mr. Lai Pak Lam",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Lai Pak Lam",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Individual investor with years of experience in the finance and investment industry",
+      "source_page": 262
+    },
+    {
+      "name": "Mr. Xia Shengli",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xia Shengli",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate; controls Changzhou Puhua, former shareholder of Feikong Taike and an Onshore Seller in the ficonTEC acquisition",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Individual investor with investment record in semiconductor and advanced manufacturing sectors",
+      "source_page": 263
+    },
+    {
+      "name": "Mr. Zhu Guodong",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhu Guodong",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Individual investor; co-founder and former director of Suzhou TFC Optical Communication",
+      "source_page": 263
+    },
+    {
+      "name": "Mr. Zheng Xiaofeng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zheng Xiaofeng",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (holding less than 1%)",
+      "investment_amount_text": "US$2.8 million",
+      "evidence": "Individual investor with experience in secondary market trading",
+      "source_page": 263
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "E Fund (US$10.0 million total) is listed as two entities: E Fund Management and E Fund HK. Temasek, Xia Shengli, Zheng Xiaofeng and E Fund are described as existing minority Shareholders or close associates while also called Independent Third Parties for some individuals. CIG is a customer though also stated to be an Independent Third Party. IvyRock, Wind Sabre and Sino Opulence classification between long-only and hedge fund is a judgement; Wind Sabre may use prime broker financing. Winner Global Fund is broker-managed (Victory Securities) but its >30% holders are individuals Jin Peilin and Yang Yongxing. Arrowpoint Master Fund has a North American pension fund holding >30%."
+}

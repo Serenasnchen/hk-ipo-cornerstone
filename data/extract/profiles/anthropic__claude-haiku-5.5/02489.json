@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Dongfang Gold Industry (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shandong Zhaojin Group Corporation Limited (indirectly ultimately wholly-owned by PRC government authorities)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Shandong Zhaojin Gold Smelting, which is the major shareholder of the issuer's principal customer Shandong Guoda; chapter states the investor is an Independent Third Party.",
+      "investment_amount_text": "HK$148.5 million (at HK$0.75 high-end offer price); HK$128.7 million at mid-point; HK$108.9 million at low-end",
+      "evidence": "Parent companies of Cornerstone Investor are dominant players in both upstream and downstream gold industry in PRC. Shandong Zhaojin Gold Smelting is major shareholder of principal customer Shandong Guoda.",
+      "source_page": 434
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Only one cornerstone investor (198,000,000 Shares). Classification as strategic corporate is based on the chapter's statement that parents are gold industry players; the PRC state ownership could alternatively suggest local_government_or_soe_platform. Relationship to issuer is indirect (via customer's shareholder); the chapter describes the investor as an Independent Third Party. Domicile set to mainland China based on ultimate parent; the investor itself is Hong Kong-incorporated. Lock-up is 12 months from Listing Date."
+}

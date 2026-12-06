@@ -1,0 +1,341 @@
+{
+  "offer_price_hkd": 236.0,
+  "offer_shares_total": 29989450,
+  "hk_public_offer_subscription_multiple": 40.32,
+  "international_offer_subscription_multiple": 3.88,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 227,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Transsion International Limited",
+      "shares_allocated": 830800,
+      "pct_of_offer_shares": 2.77,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "YuFeng Financial Group Limited",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "YuFeng Project 1 Limited Partnership Fund",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 635550,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "Admiralty Harbour Growth Opportunities SPC SP1",
+      "shares_allocated": 423700,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "Lenovo Group Limited",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "Lens Technology (HK) Co., Limited",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "Ingenic Semiconductor (Hong Kong) Group Limited",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "Ju Yuen (Hong Kong) International Limited",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "Colorful Technology Company Limited",
+      "shares_allocated": 317750,
+      "pct_of_offer_shares": 1.06,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 7
+    },
+    {
+      "name": "HOSIN Global (HK) Electronics Co., Limited",
+      "shares_allocated": 237250,
+      "pct_of_offer_shares": 0.79,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 8
+    },
+    {
+      "name": "Huadeng Tech Bright Investment Ltd",
+      "shares_allocated": 166150,
+      "pct_of_offer_shares": 0.55,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 8
+    },
+    {
+      "name": "Wind Sabre Fund SPC",
+      "shares_allocated": 166150,
+      "pct_of_offer_shares": 0.55,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 8
+    },
+    {
+      "name": "CQTech Limited",
+      "shares_allocated": 166150,
+      "pct_of_offer_shares": 0.55,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 8
+    },
+    {
+      "name": "SDMC Technology (Hong Kong) Limited",
+      "shares_allocated": 84700,
+      "pct_of_offer_shares": 0.28,
+      "pct_of_total_issued_shares_after": 0.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-07",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC AM HK",
+      "shares_allocated": 435100,
+      "pct_of_offer_shares": 1.45,
+      "relationship": "Same entity as cornerstone investor and close associate of existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Admiralty Harbour Capital Limited",
+      "shares_allocated": 381350,
+      "pct_of_offer_shares": 1.27,
+      "relationship": "Close associate of a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "YuFeng LPF",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "YuFeng",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Lenovo",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Lens Technology HK",
+      "shares_allocated": 332300,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Colorful Technology",
+      "shares_allocated": 317750,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Huadeng",
+      "shares_allocated": 166150,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "WIND SABRE CAPITAL LIMITED",
+      "shares_allocated": 166150,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Close associate of a cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Ju Yuen International",
+      "shares_allocated": 118600,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "Same entity as cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 14400,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Close associate of a cornerstone investor and an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC AM HK",
+      "shares_allocated": 635550,
+      "pct_of_offer_shares": 2.12,
+      "relationship": "Cornerstone investor; close associate of a 2025 A Share placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC AM HK",
+      "shares_allocated": 435100,
+      "pct_of_offer_shares": 1.45,
+      "relationship": "Placee; close associate of a 2025 A Share placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 830800,
+      "pct_of_offer_shares": 2.77,
+      "relationship": "Close associate of a 2025 A Share placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC AM",
+      "shares_allocated": 14400,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Close associate of a 2025 A Share placee",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC AM HK",
+      "shares_allocated": 635550,
+      "pct_of_offer_shares": 2.12,
+      "relationship": "Connected client as a cornerstone investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC AM HK",
+      "shares_allocated": 435100,
+      "pct_of_offer_shares": 1.45,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "CSI",
+      "shares_allocated": 830800,
+      "pct_of_offer_shares": 2.77,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC AM",
+      "shares_allocated": 14400,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 598200,
+      "pct_of_offer_shares": 1.99,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "SDIC Securities Asset Management (Hong Kong) Limited",
+      "shares_allocated": 33200,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 5.32,
+  "top25_placees_pct_of_offer_shares": 60.46,
+  "notes": "International multiple 3.88 is before the Offer Size Adjustment Option; the allottees with waivers table lists nil allocations for existing minority shareholders, so no rows were added for them. Cornerstone pct figures are the table's share of total H shares, equal to share of offer shares per note 1; no cornerstone total row is stated and lock-up dates are all March 7, 2027."
+}

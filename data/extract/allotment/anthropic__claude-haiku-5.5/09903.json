@@ -1,0 +1,314 @@
+{
+  "offer_price_hkd": 144.6,
+  "offer_shares_total": 25431800,
+  "hk_public_offer_subscription_multiple": 414.24,
+  "international_offer_subscription_multiple": 10.68,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 121,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "ZTE (H.K.) LIMITED",
+      "shares_allocated": 151000,
+      "pct_of_offer_shares": 0.59,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "XN Mountain International Limited",
+      "shares_allocated": 914700,
+      "pct_of_offer_shares": 3.6,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Wind Sabre Fund SPC acting on behalf and for the account of Wind Sabre Opportunities Fund SP",
+      "shares_allocated": 1076100,
+      "pct_of_offer_shares": 4.23,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 538000,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Teamsun Technology (HK) Limited",
+      "shares_allocated": 228200,
+      "pct_of_offer_shares": 0.9,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Qin Wan Investment Limited",
+      "shares_allocated": 762600,
+      "pct_of_offer_shares": 3.0,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "OCM Limited",
+      "shares_allocated": 532700,
+      "pct_of_offer_shares": 2.09,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "shares_allocated": 537100,
+      "pct_of_offer_shares": 2.11,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Huatai Capital Investment Limited (in connection with OTC swaps for Jiujiu Hengxin (Xiamen) Private Fund Management Co., Ltd.)",
+      "shares_allocated": 1129900,
+      "pct_of_offer_shares": 4.44,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Fourth Paradigm International Limited",
+      "shares_allocated": 691500,
+      "pct_of_offer_shares": 2.72,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Engine International Technology Co., Limited",
+      "shares_allocated": 228800,
+      "pct_of_offer_shares": 0.9,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "shares_allocated": 1076100,
+      "pct_of_offer_shares": 4.23,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "DeepRoot Alpha Ltd",
+      "shares_allocated": 215200,
+      "pct_of_offer_shares": 0.85,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 1076100,
+      "pct_of_offer_shares": 4.23,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "China Orient International Asset Management Limited — China Orient Enhanced Income Fund",
+      "shares_allocated": 376600,
+      "pct_of_offer_shares": 1.48,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "China Orient International Asset Management Limited — China Orient Multi-Strategy Master Fund",
+      "shares_allocated": 161400,
+      "pct_of_offer_shares": 0.63,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 322800,
+      "pct_of_offer_shares": 1.27,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "CFIG Holdings Limited",
+      "shares_allocated": 114400,
+      "pct_of_offer_shares": 0.45,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    },
+    {
+      "name": "Alphahill Capital Limited",
+      "shares_allocated": 807100,
+      "pct_of_offer_shares": 3.17,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.02,
+  "waiver_allottees": [
+    {
+      "name": "XN Mountain International Limited",
+      "shares_allocated": 914700,
+      "pct_of_offer_shares": 3.6,
+      "relationship": "Close associate of Focustar entities (existing Shareholders); also a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Ms. Lin Naihui (林乃慧)",
+      "shares_allocated": 107000,
+      "pct_of_offer_shares": 0.42,
+      "relationship": "Close associate of Shanghai Yunzhixin, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "shares_allocated": 26000,
+      "pct_of_offer_shares": 0.1,
+      "relationship": "Close associate of Zhuhai Yueteng, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "ZTE (H.K.) LIMITED",
+      "shares_allocated": 225000,
+      "pct_of_offer_shares": 0.88,
+      "relationship": "Cornerstone Investor; further allocation under Chapter 4.15 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 269000,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "Cornerstone Investor; further allocation under Chapter 4.15 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CFIG Holdings Limited",
+      "shares_allocated": 266000,
+      "pct_of_offer_shares": 1.05,
+      "relationship": "Cornerstone Investor; further allocation under Chapter 4.15 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Hua Hong International, Inc.",
+      "shares_allocated": 269000,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "Close associate of Shanghai Linke Zhixin, Princeville Global Processing IC Investments (Hong Kong) Limited and other existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Lingang Wings Inc",
+      "shares_allocated": 107000,
+      "pct_of_offer_shares": 0.42,
+      "relationship": "Close associate of Shanghai Linke Zhixin, Princeville Global Processing IC Investments (Hong Kong) Limited and other existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited (in connection with OTC swaps for Jiujiu Hengxin (Xiamen) Private Fund Management Co., Ltd.)",
+      "shares_allocated": 1129900,
+      "pct_of_offer_shares": 4.44,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited (for onshore investors)",
+      "shares_allocated": 149600,
+      "pct_of_offer_shares": 0.59,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Bosera Asset Management Co., Limited",
+      "shares_allocated": 53000,
+      "pct_of_offer_shares": 0.21,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 34500,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 18500,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Financial Products Limited",
+      "shares_allocated": 764000,
+      "pct_of_offer_shares": 3.0,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 5.12,
+  "top25_placees_pct_of_offer_shares": 71.78,
+  "notes": "All cornerstone lock-ups end 2026-07-07 per page 16; cornerstone table pct columns on page 4 use the last column for total issued Shares after the Global Offering. Cornerstone percentages are shown in the announcement against the 25,431,800 offer shares; the 10.68x international multiple and top placee figures are taken from the stated tables."
+}

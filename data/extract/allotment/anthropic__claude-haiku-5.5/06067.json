@@ -1,0 +1,314 @@
+{
+  "offer_price_hkd": 8.98,
+  "offer_shares_total": 149523500,
+  "hk_public_offer_subscription_multiple": 1563.16,
+  "international_offer_subscription_multiple": 14.34,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 104,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 6720500,
+      "pct_of_offer_shares": 4.49,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "shares_allocated": 5673000,
+      "pct_of_offer_shares": 3.79,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "TAIKANG LIFE INSURANCE CO., LTD",
+      "shares_allocated": 5673000,
+      "pct_of_offer_shares": 3.79,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "HARVEST INTERNATIONAL PREMIUM VALUE (SECONDARY MARKET) FUND SPC acting on behalf of and for HARVEST SYNERGY SP",
+      "shares_allocated": 4922500,
+      "pct_of_offer_shares": 3.29,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "SPRINGS CAPITAL (HONG KONG) LIMITED",
+      "shares_allocated": 5567500,
+      "pct_of_offer_shares": 3.72,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "Gaoteng Enterprise Management Co., Ltd. and CICC FINANCIAL TRADING LIMITED",
+      "shares_allocated": 2618000,
+      "pct_of_offer_shares": 1.75,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "shares_allocated": 2560000,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "JINKOSOLAR INVESTMENT LIMITED",
+      "shares_allocated": 4454000,
+      "pct_of_offer_shares": 2.98,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "Mondeomax Limited",
+      "shares_allocated": 11024500,
+      "pct_of_offer_shares": 7.37,
+      "pct_of_total_issued_shares_after": 0.74,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "Bona Star Consultant Limited",
+      "shares_allocated": 8351500,
+      "pct_of_offer_shares": 5.59,
+      "pct_of_total_issued_shares_after": 0.56,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "SINSANWA HOLDINGS (H.K.) CO., LIMITED",
+      "shares_allocated": 5567500,
+      "pct_of_offer_shares": 3.72,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "SHEEN NATION HOLDINGS LIMITED",
+      "shares_allocated": 2618000,
+      "pct_of_offer_shares": 1.75,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "Chen Feng",
+      "shares_allocated": 1745500,
+      "pct_of_offer_shares": 1.17,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-22",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 45.14,
+  "waiver_allottees": [
+    {
+      "name": "Fullgoal",
+      "shares_allocated": 7349000,
+      "pct_of_offer_shares": 4.91,
+      "relationship": "Fullgoal also manages other fund products each below 1% but aggregate above 1% of issued share capital; also a cornerstone investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 206500,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Wholly-owned by Fullgoal",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 1112000,
+      "pct_of_offer_shares": 0.74,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 724000,
+      "pct_of_offer_shares": 0.48,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Harvest Global Capital Investments Limited",
+      "shares_allocated": 1782000,
+      "pct_of_offer_shares": 1.19,
+      "relationship": "Fund manager of a Cornerstone Investor, namely Harvest Synergy SP",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bona Star",
+      "shares_allocated": 4409000,
+      "pct_of_offer_shares": 2.95,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "SEA2SEA International Pte Ltd",
+      "shares_allocated": 3087000,
+      "pct_of_offer_shares": 2.06,
+      "relationship": "Wholly-owned by spouse of sole shareholder of Bona Star, a close associate of a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Yuemintou New Opportunity No. 1 Private Securities Investment Fund and SHENWAN HONGYUAN (INTERNATIONAL) HOLDINGS LIMITED (in connection with OTC Swaps)",
+      "shares_allocated": 110000,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Fund managed by Yuemin Investment, GP of Yuemintou Private Securities Management which shares controlling shareholder with Cornerstone Investor Gaoteng Enterprise Management",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal",
+      "shares_allocated": 628500,
+      "pct_of_offer_shares": 0.42,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 206500,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Wholly-owned by a Cornerstone Investor, namely Fullgoal",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Chen Feng",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "ICBCUBSI",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Shares same ultimate beneficial owner as cornerstone investor Sheen Nation",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC FT (in connection with the OTC swaps)",
+      "shares_allocated": 25500,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Member of same group as CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CICC FT (in connection the OTC swaps)",
+      "shares_allocated": 2618000,
+      "pct_of_offer_shares": 1.75,
+      "relationship": "Member of same group as CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 11024000,
+      "pct_of_offer_shares": 7.37,
+      "relationship": "Member of same group as Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 25500,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Member of same group as CITIC Securities Brokerage (HK) Limited, a distributor of the Global Offering",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., (International) Ltd.",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Member of same group as ICBC International Securities Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC International Fund Management Limited",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Member of same group as ICBC International Securities Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "AEGON-Industrial Fund Management Co., Ltd.",
+      "shares_allocated": 9000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Controlling shareholder is China Industrial Securities International Capital Limited, a distributor of the Global Offering",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Red South OFC-Red South Mining Technology Fund",
+      "shares_allocated": 4652000,
+      "pct_of_offer_shares": 3.11,
+      "relationship": "VHS wholly-owned by Vast Harbour Financial International Holding Limited, which holds 25% of Red South",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.6,
+  "top25_placees_pct_of_offer_shares": 86.79,
+  "notes": "Claw-back shown as N/A with 0 shares reallocated, so reallocation set to false. All cornerstone lock-ups end 22 December 2026 per the lock-up table; the Fullgoal Asset Management (HK) row appears under both waiver and consent sections and is listed in both. The Gaoteng/CICC FT cornerstone row is combined and the separate CICC FT 2,618,000 connected-client row is marked as also cornerstone."
+}

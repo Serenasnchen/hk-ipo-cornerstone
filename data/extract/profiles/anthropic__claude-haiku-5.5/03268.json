@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Baoyue Lake Shenchantou Win-Win Enterprise Management Limited (寶月湖深產投共贏企業管理有限公司) (Baoyue Win-Win)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Office of the People's Government of Chongchuan District, Nantong",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no other relationship described.",
+      "investment_amount_text": "HK$223,000,000",
+      "evidence": "Baoyue Win-Win is wholly-owned by Nantong Baoyue Lake Shenchantou... Both Nantong Kechuang Management and Nantong Kechuang Group are ultimately controlled by the State-owned Assets Supervision and Administration Office of Chongchuan District, Nantong.",
+      "source_page": 384
+    },
+    {
+      "name": "Meiko Elec. Hong Kong Co., Limited (Meiko HK)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Meiko Electronics Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Company has procured PCB from a Meiko Elec subsidiary since 2019 and formed a joint venture, MeiLink Co., Ltd., with Meiko Elec in 2020.",
+      "investment_amount_text": "HK$39,081,000",
+      "evidence": "Meiko HK is wholly owned by Meiko Electronics Co., Ltd., a Japan-based company primarily engaging in the electronics field, with a core of printed circuit board design and manufacturing technology.",
+      "source_page": 385
+    },
+    {
+      "name": "Streamax Electronics Limited (銳明電子有限公司) (Streamax Electronics)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen Streamax Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Customer of the Company for data transmission modules and smart modules, with long-term collaboration since 2018.",
+      "investment_amount_text": "HK$31,264,800",
+      "evidence": "Streamax Electronics is a wholly-owned subsidiary of Shenzhen Streamax Technology Co., Ltd... Streamax Electronics is one of our customers of data transmission modules and smart modules.",
+      "source_page": 385
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Oriental SP (Harvest)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Harvest is an Independent Third Party; fund manager HGCI is a Hong Kong asset manager, parent HFM is owned by several shareholders with none over 30%.",
+      "investment_amount_text": "HK$50,000,000",
+      "evidence": "Harvest Oriental is a fund launched in October 2024... segregated portfolio... HGCI, the investment manager of Harvest Oriental on a discretionary basis, is licensed for type 9 (asset management) activities.",
+      "source_page": 386
+    },
+    {
+      "name": "Jinyi Capital Multi-Strategy Fund SPC Ltd. (JinYi Capital)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Fan Xiang",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter; investment manager JinYi (Tianjin) Asset Management is ultimately controlled by Fan Xiang, who holds 65% of partnership interests.",
+      "investment_amount_text": "HK$11,724,300",
+      "evidence": "JinYi Capital is an exempted company incorporated in the Cayman Islands. JinYi (Tianjin) Asset Management Co., Ltd. is the investment manager... ultimately controlled by Fan Xiang.",
+      "source_page": 387
+    },
+    {
+      "name": "Open Wealth Management Limited (開盤財富管理有限公司) (Open Wealth)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "You Yiyang and Bai Bin",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Owned 75% by You Yiyang and 25% by BD Capital Investment Limited (wholly owned by Bai Bin); both Independent Third Parties.",
+      "investment_amount_text": "HK$30,000,000",
+      "evidence": "Open Wealth is an exempted company with limited liability incorporated in the Cayman Islands, primarily engaging in investment. It is owned by You Yiyang and BD Capital Investment Limited as to 75% and 25%.",
+      "source_page": 387
+    },
+    {
+      "name": "China Winning Limited (China Winning)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Huang Rongyao and Liu Lingling",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Fok Kuong Investment Company Limited, owned by Huang Rongyao (98%) and Liu Lingling (2%); both Independent Third Parties.",
+      "investment_amount_text": "HK$23,448,600",
+      "evidence": "China Wining was incorporated in the British Virgin Islands... primarily engaging in investment. It is wholly owned by Fok Kuong Investment Company Limited... Huang Rongyao and Liu Lingling as to 98% and 2%.",
+      "source_page": 387
+    },
+    {
+      "name": "Chau Tsang Cheong (周增昌) (Mr. Chau)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter; sole shareholder and executive director of Eurostone Engineering Co Limited.",
+      "investment_amount_text": "HK$50,000,000",
+      "evidence": "Mr. Chau is an individual investor with over 20 years of experience in construction industry... Mr. Chau is an Independent Third Party.",
+      "source_page": 388
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Harvest and JinYi Capital investor types are inferred from fund descriptions; Harvest's domicile is inferred from its Hong Kong manager since the fund is a Cayman SPC. Mr. Chau's domicile is not stated. Open Wealth and China Winning ultimate owners are individuals, classified as holding vehicles. Source pages use the PDF page markers."
+}

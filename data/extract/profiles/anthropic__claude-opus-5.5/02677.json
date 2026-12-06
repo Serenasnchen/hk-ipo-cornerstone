@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Health Vision Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Tencent, holding company of substantial Shareholder Image Frame, is indirectly interested (~51.4% of Guangzhou Kuro, which owns Kuro Technology holding 29.55% of Health Vision)",
+      "investment_amount_text": "HK$44,000,000",
+      "evidence": "principally engaged in investment holding and exploring investment opportunities in the broader healthcare-related industries, including AI in healthcare; owned by Weimob Global, StarSpark and Kuro Technology",
+      "source_page": 436
+    },
+    {
+      "name": "KingMed Diagnostics (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Guangzhou Kingmed Diagnostics Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Kingmed Diagnostics is one of the issuer's five largest suppliers during the Track Record Period (diagnostic services)",
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Kingmed Diagnostics is principally engaged in third-party medical laboratory testing and pathological diagnostic services ... one of our five largest suppliers",
+      "source_page": 437
+    },
+    {
+      "name": "Mininglamp Technology",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "One of the issuer's suppliers in AI applications",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "a leading data intelligence application software company ... listed on the Stock Exchange (stock code: 2718) ... one of the suppliers in AI applications of our Group",
+      "source_page": 437
+    },
+    {
+      "name": "Galaxy Dynasty Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xiaopeng He",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1,000,000",
+      "evidence": "BVI company principally engaged in investment, wholly owned by Mr. Xiaopeng He, co-founder, chairman and CEO of XPeng Inc.",
+      "source_page": 437
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Health Vision is jointly owned by Weimob Global (35.23%), StarSpark/Shouhui Group (35.23%) and Kuro Technology (29.55%, ultimately ~51.4% Tencent); no single ultimate parent, so null. Mininglamp Technology's legal name and domicile not specified in chapter (listed in HK). Galaxy Dynasty domicile inferred from owner being CEO of PRC-based XPeng; vehicle itself is BVI. Health Vision shares may be subject to delayed delivery."
+}

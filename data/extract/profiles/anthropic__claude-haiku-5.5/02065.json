@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Digital Horizon GD Investment LP",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing shareholder Guangdong SummitView Integrated Circuit Equity Investment Partnership (Limited Partnership), which holds 17.68% of the issuer; that vehicle is the 99.99999% limited partner of Digital Horizon.",
+      "investment_amount_text": "HK$87.0 million",
+      "evidence": "Digital Horizon GD Investment LP is a limited partnership established in the British Virgin Islands and is principally engaged in equity investment activities. Managed by SummitView Capital, a long-term equity investment institution.",
+      "source_page": 247
+    },
+    {
+      "name": "Compro Lighting Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiamen Guangpu Electronics Co., Ltd (Shenzhen Stock Exchange: 300632.SZ)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Gopro, an operating company in semiconductor lighting and optoelectronics; the chapter states it is independent of the Company and not an existing shareholder or close associate, but does not state any customer, supplier or business relationship with the issuer.",
+      "investment_amount_text": "HK$12.0 million",
+      "evidence": "Compro Lighting is a wholly owned subsidiary of Xiamen Guangpu Electronics Co., Ltd, listed on Shenzhen Stock Exchange. As overseas operations center of Gopro, it is principally engaged in overseas market expansion and investment and M&A.",
+      "source_page": 248
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Classification of Compro Lighting as strategic is inferred: the parent is an operating semiconductor/optoelectronics company, but the chapter does not state the issuer's industry or a direct business link. Digital Horizon's ultimate parent is not explicitly identified; the SummitView Capital management team and two individuals are described as owners/managers. Investment amounts are the total investment amounts stated at the mid-point price of HK$10.43 and the tables show HK$87.0m and HK$12.0m per investor as at the low, mid and high prices."
+}

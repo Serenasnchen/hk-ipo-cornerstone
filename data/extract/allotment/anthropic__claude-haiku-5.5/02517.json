@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 5.98,
+  "offer_shares_total": 68802800,
+  "hk_public_offer_subscription_multiple": 4.34,
+  "international_offer_subscription_multiple": 1.33,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 119,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hengshun Vinegar",
+      "shares_allocated": 8498800,
+      "pct_of_offer_shares": 12.35,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-01",
+      "source_page": 11
+    },
+    {
+      "name": "Profit Joy",
+      "shares_allocated": 4576400,
+      "pct_of_offer_shares": 6.65,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-01",
+      "source_page": 11
+    },
+    {
+      "name": "Jinding Capital",
+      "shares_allocated": 13075200,
+      "pct_of_offer_shares": 19.0,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-01",
+      "source_page": 11
+    },
+    {
+      "name": "COFCO Capital Fund",
+      "shares_allocated": 10852400,
+      "pct_of_offer_shares": 15.77,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-01",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 53.78,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 19.0,
+  "top25_placees_pct_of_offer_shares": 104.83,
+  "notes": "Cornerstone table is headed by Hengshun Group, with Hengshun Vinegar and Profit Joy listed as separate investors; full legal names are not given beyond these short names. Top 25 placee percentages in the concentration table exceed 100%, which appears inconsistent; the figure reported is the total-offer-shares, over-allotment-not-exercised value."
+}

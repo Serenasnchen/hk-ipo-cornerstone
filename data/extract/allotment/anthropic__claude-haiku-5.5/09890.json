@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 14.0,
+  "offer_shares_total": 18976000,
+  "hk_public_offer_subscription_multiple": 104.0,
+  "international_offer_subscription_multiple": 1.67,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 138,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Shangrao High-speed Rail Economy Experimental Zone Industrial Investment Development Co., Ltd.",
+      "shares_allocated": 2284800,
+      "pct_of_offer_shares": 12.04,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-09-27",
+      "source_page": 12
+    },
+    {
+      "name": "4399 Net Limited",
+      "shares_allocated": 2239000,
+      "pct_of_offer_shares": 11.8,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-09-27",
+      "source_page": 12
+    },
+    {
+      "name": "Hong Kong Longsin Co., Limited",
+      "shares_allocated": 1119400,
+      "pct_of_offer_shares": 5.9,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-09-27",
+      "source_page": 12
+    },
+    {
+      "name": "Aofei Data International Company Limited",
+      "shares_allocated": 664600,
+      "pct_of_offer_shares": 3.5,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-09-27",
+      "source_page": 12
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 33.24,
+  "waiver_allottees": [
+    {
+      "name": "CSI Capital Management Limited (CSICM)",
+      "shares_allocated": 557000,
+      "pct_of_offer_shares": 2.94,
+      "relationship": "Connected client of CLSA; same group as CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.04,
+  "top25_placees_pct_of_offer_shares": 64.09,
+  "notes": "Offer shares total 18,976,000 is before over-allotment; HK public offer final 9,488,000 after 7,590,400 reallocated from international. Top 1 and Top 25 placee percentages use the total offer shares basis (over-allotment not exercised); the international-offering basis would be 24.08% and 128.19%. Cornerstone lock-up is 12 months, with a single end date of 2024-09-27."
+}

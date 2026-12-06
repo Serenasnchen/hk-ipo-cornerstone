@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Nice First Investments Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Qingdao Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million (inclusive of brokerage and fees; HK$38.99 million)",
+      "evidence": "Nice First is a wholly-owned subsidiary of China Qingdao Development (Holdings) Group, which is wholly owned by Qingdao City Construction Investment (Group), wholly owned by Qingdao SASAC.",
+      "source_page": 269
+    },
+    {
+      "name": "SLD International Enterprises Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Shen Zhenyu",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.26 million (HK$80.00 million)",
+      "evidence": "Incorporated in the British Virgin Islands in 2025. Owned as to 90% by Shen Zhenyu, an Independent Third Party, who is Chairwoman of Harbin Gloria Pharmaceuticals Co., Ltd.",
+      "source_page": 269
+    },
+    {
+      "name": "Cheng A International Co., Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Yu Xinwei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.30 million (exclusive of fees; HK$17.93 million)",
+      "evidence": "Established in Hong Kong in 2023. Owned as to 51% and 49% by Yu Xinwei and Dong Hua, respectively, who are Independent Third Parties. Primarily engaged in investment and consulting.",
+      "source_page": 269
+    },
+    {
+      "name": "Shenwan Hongyuan Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Shenwan Hongyuan Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Shenwan Hongyuan Group; also a 27.775% shareholder of Fullgoal Fund, parent of Fullgoal HK",
+      "investment_amount_text": "US$1.00 million (exclusive of fees; HK$7.80 million)",
+      "evidence": "A securities company incorporated in the PRC and wholly-owned subsidiary of Shenwan Hongyuan Group Co., Ltd. Investment made on a proprietary basis through QDII program with GF Asset Management.",
+      "source_page": 270
+    },
+    {
+      "name": "First Seafront Fund Series SPC on behalf of First Seafront Capital Ascent Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "First Seafront Holding Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$14.11 million (HK$110.00 million)",
+      "evidence": "Fund established in the Cayman Islands, an Independent Third Party, controlled by First Seafront Asset Management Limited as discretionary investment manager. Fund strategy type not stated.",
+      "source_page": 270
+    },
+    {
+      "name": "New Harvest Wealth Securities Company Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.92 million (exclusive of fees; HK$15.00 million)",
+      "evidence": "Incorporated in Hong Kong in 2015, licensed by SFC in dealing in securities, advising on securities and asset management. Acts as investment manager for and on behalf of seven high-net-worth individual investors.",
+      "source_page": 271
+    },
+    {
+      "name": "Luminous Horizon Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Fosun International Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.13 million (exclusive of fees; HK$40.00 million)",
+      "evidence": "Established in Hong Kong in 2024 as a special purpose vehicle for investment. Wholly owned by Fosun Wealth International Holdings, ultimately owned by Fosun International Limited (stock code: 656).",
+      "source_page": 271
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Fullgoal Fund Management Co., Ltd.; Fullgoal Fund shareholders include Shenwan Hongyuan Securities (27.775%), Guotai Haitong (27.775%), Bank of Montreal (27.775%), Shandong Financial Asset Management (16.675%)",
+      "investment_amount_text": "US$1.28 million (exclusive of fees; HK$10.00 million)",
+      "evidence": "Investment made by Fullgoal China Circle Fund, controlled by Fullgoal HK as investment manager. Fullgoal HK is a wholly-owned subsidiary of Fullgoal Fund Management Co., Ltd., a PRC fund management company.",
+      "source_page": 271
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription amounts in US$ are as stated in the table; Nice First amount includes brokerage and fees, others exclude them. Related_to_issuer set false from the chapter's general independence statement for all investors. Shenwan Hongyuan Securities and Fullgoal HK are related through Fullgoal Fund shareholding; chapter says they are otherwise independent of each other. First Seafront and Luminous Horizon investment types are not explicitly stated and were classified as other_or_unclear. Lock-up period stated as six months from Listing Date."
+}

@@ -1,0 +1,194 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "VICTORY GIANT TECHNOLOGY HOLDINGS (HONG KONG) LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Chen Tao",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Substantial shareholder of Victory Giant Technology, which is a customer of the Company during the Track Record Period",
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "substantial shareholder of Victory Giant Technology... a leading PCB manufacturer in the PRC... Victory Giant Technology is a customer of the Company",
+      "source_page": 256
+    },
+    {
+      "name": "HHLR ADVISORS, LTD.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "acts as the investment manager of investment funds... manages capital for global institutions, including non-profit foundations, endowments, and pensions",
+      "source_page": 256
+    },
+    {
+      "name": "ASPEX MASTER FUND",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "registered as a mutual fund in the Cayman Islands... managed by Aspex Management (HK) Limited... Type 9 (asset management)",
+      "source_page": 257
+    },
+    {
+      "name": "KINGBOARD INVESTMENTS LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Kingboard Holdings Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "wholly-owned subsidiary of Kingboard Holdings Limited... world's largest CCL manufacturer... vertically integrated along the CCL/PCB value chain",
+      "source_page": 257
+    },
+    {
+      "name": "CPE INVESTMENT XV LIMITED",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Global Opportunities Fund II, L.P.",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "subsidiary of CPE Global Opportunities Fund II, L.P.... investor base comprises both corporate and entrepreneurial investors",
+      "source_page": 257
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "global-leading hedge fund manager that focuses on investment in technologies... manages equity long or short hedge funds",
+      "source_page": 257
+    },
+    {
+      "name": "E FUND MANAGEMENT CO., LTD.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "E Fund is an existing minority Shareholder or close associate thereof; connected client of GF Securities",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "leading comprehensive asset management company in the PRC... QDII... discretionary fund manager managing assets on behalf of its underlying clients",
+      "source_page": 258
+    },
+    {
+      "name": "E FUND MANAGEMENT (HONG KONG) CO., LTD.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "E Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "E Fund is an existing minority Shareholder or close associate thereof; connected client of GF Securities",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "wholly-owned subsidiary of E Fund Management... discretionary fund manager managing assets on behalf of its underlying clients",
+      "source_page": 258
+    },
+    {
+      "name": "VERITION MULTI-STRATEGY MASTER FUND LTD.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Nicholas Maounis",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Verition manages a multi-strategy, multi-manager hedge fund focused on global investment strategies",
+      "source_page": 259
+    },
+    {
+      "name": "TAIKANG LIFE INSURANCE CO., LTD",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group Inc.... insurance and financial service conglomerate",
+      "source_page": 259
+    },
+    {
+      "name": "ATHOS CAPITAL LIMITED",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Matthew Love Moskey and Mr. Friedrich Bela Schulte-Hillen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "discretionary investment manager of Athos Asia Event Driven Master Fund, New Holland Tactical Alpha Fund LP and BlueHarbour MAP I LP",
+      "source_page": 259
+    },
+    {
+      "name": "HEL VED MASTER FUND",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Yunmin Chai",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "investment objective is to preserve capital and seek risk adjusted absolute returns",
+      "source_page": 260
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Israel Englander",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Millennium is a global, diversified alternative investment management firm... diverse range of investment strategies",
+      "source_page": 260
+    },
+    {
+      "name": "IFUND SPC — Vision IX SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Zhu Xuejun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "segregated portfolio company registered under Cayman Islands laws, which is primarily engaged in investment holding",
+      "source_page": 260
+    },
+    {
+      "name": "BARING ASSET MANAGEMENT (ASIA) LIMITED",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "discretionary investment manager, participates... on behalf of a fund (Barings Hong Kong China Fund) and one investment account",
+      "source_page": 260
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "exempted limited partnership... focusing on healthcare, telecommunication, media, technology and consumer industries investment",
+      "source_page": 261
+    },
+    {
+      "name": "DYNAMIC HOLDING CO., LTD.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$63,000,000",
+      "evidence": "listed on the Taiwan Stock Exchange... manufacturing, processing, and trading of various circuit boards",
+      "source_page": 261
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Millennium cornerstone is listed as 'MILLENNIUM' in table; actual cornerstone investor is Integrated Core Strategies (Asia) Pte. Ltd. managed by Millennium Capital Management (Singapore) Pte. Ltd. HHLR, Martis and IFUND type classifications are inferred (chapter does not explicitly label strategy). CPE Investment XV domicile listed as BVI/Cayman (other). Athos BlueHarbour fund has a UAE government-owned institution holding 30%+."
+}

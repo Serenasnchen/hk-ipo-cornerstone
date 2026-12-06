@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiaxing Xinyang and HTCI (in connection with Huatai Back-to-back TRS and Huatai Client TRS)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Chen Xian",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$13.0 million",
+      "evidence": "Ultimate Client is Xinyang Tianyi Private Securities Investment Fund managed by Jiaxing Xinyang, engaged in private equity investment fund management services (AUM RMB98.0 million)",
+      "source_page": 436
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Single cornerstone structured via TRS: HTCI (indirect wholly-owned subsidiary of Huatai Securities) subscribes as non-discretionary holder for the Ultimate Client, Xinyang Tianyi Private Securities Investment Fund, a private securities investment scheme managed by Jiaxing Xinyang (controlled by Chen Xian). Classified by the ultimate client (private fund manager); it could alternatively be viewed as broker_or_bank_affiliate (HTCI) or a hedge-fund-like private securities fund."
+}

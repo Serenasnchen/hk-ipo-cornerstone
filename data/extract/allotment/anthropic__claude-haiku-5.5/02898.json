@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 13.5,
+  "offer_shares_total": 34151800,
+  "hk_public_offer_subscription_multiple": 10.08,
+  "international_offer_subscription_multiple": 1.27,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 110,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Nanjing Jingkai Weilai Technology Industrial Investment Partnership (Limited Partnership) / 南京經開未來科技產業投資合夥企業(有限合夥)",
+      "shares_allocated": 3096200,
+      "pct_of_offer_shares": 9.07,
+      "pct_of_total_issued_shares_after": 1.98,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-23",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 9.07,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 16.62,
+  "top25_placees_pct_of_offer_shares": 89.95,
+  "notes": "The top 1 and top 25 placee figures are the 'Allocation as % of total Offer Shares' column of the placee concentration table, not the international-tranche percentages. The document does not identify any allottees under a Stock Exchange waiver or consent."
+}

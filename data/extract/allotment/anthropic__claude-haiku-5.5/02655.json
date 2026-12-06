@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 20.1,
+  "offer_shares_total": 38930800,
+  "hk_public_offer_subscription_multiple": 1890.73,
+  "international_offer_subscription_multiple": 3.63,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 157,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huikai Hong Kong Economic Development Co., Ltd.",
+      "shares_allocated": 2699000,
+      "pct_of_offer_shares": 6.93,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-15",
+      "source_page": 7
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "shares_allocated": 497500,
+      "pct_of_offer_shares": 1.28,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-15",
+      "source_page": 7
+    },
+    {
+      "name": "RIME Capital Limited",
+      "shares_allocated": 497500,
+      "pct_of_offer_shares": 1.28,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-15",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 8.85,
+  "top25_placees_pct_of_offer_shares": 79.78,
+  "notes": "Offer share total and placee concentration figures take the full Offer Size Adjustment Option into account and assume no Over-allotment Option exercise. No cornerstone total row or waiver/consent allottee list is stated; the cornerstone lock-up table gives a single date of 15 June 2026 for all three."
+}

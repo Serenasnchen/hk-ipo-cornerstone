@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Guanggu Health",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "East Lake Management Committee (state-owned)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding 5,600,000 Domestic Shares (approx. 3.08% of issued share capital immediately prior to the Global Offering).",
+      "investment_amount_text": "RMB40.0 million (HK$43.72 million)",
+      "evidence": "Guanggu Health is wholly owned by Hubei Science & Technology Investment, which is wholly owned by the state-owned East Lake Management Committee. Guanggu Health is an existing Shareholder of the Company.",
+      "source_page": 579
+    },
+    {
+      "name": "Chuxing Yourui",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent third parties; general partner Wuhan Yunzhong is 39% owned by Wuhan Shiyuan Lianchuan, whose GP is Wu Jian.",
+      "investment_amount_text": "RMB37.0 million (HK$40.44 million)",
+      "evidence": "Wuhan Chuxing Yourui General Health Industry Investment Fund Partnership (Limited Partnership) is a fund mainly investing in the general health industry, supporting growth and maturity stage projects; managed by general partner Wuhan Yunzhong Private Equity Fund Management.",
+      "source_page": 580
+    },
+    {
+      "name": "Puhua Kaizhi",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Yuan Qian (indirectly 50%) and Dr. Zhou Hongfeng (30%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Yuan Qian and Dr. Zhou Hongfeng, non-executive Directors and AIC Parties; therefore a core connected person of the Company.",
+      "investment_amount_text": "RMB20.0 million (HK$21.86 million)",
+      "evidence": "Puhua Kaizhi is indirectly 50% owned by Yuan Qian through YZY Industrial Group and 30% owned by Dr. Zhou Hongfeng, both non-executive Directors and AIC Parties; business scope includes biotechnology development.",
+      "source_page": 580
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Puhua Kaizhi is inferred from its ownership by two individuals (holding vehicle) and its biotechnology business scope; the chapter does not state its primary investment activity. Chuxing Yourui's ultimate controlling party is not stated. All three subscribe through Dongxing Securities QDII plans, which are not separate cornerstone investors."
+}

@@ -1,0 +1,206 @@
+{
+  "offer_price_hkd": 21.5,
+  "offer_shares_total": 135080200,
+  "hk_public_offer_subscription_multiple": 550.99,
+  "international_offer_subscription_multiple": 9.16,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 118,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Qindao Gantong",
+      "shares_allocated": 25065800,
+      "pct_of_offer_shares": 18.56,
+      "pct_of_total_issued_shares_after": 2.78,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "Pacific Asset Management",
+      "shares_allocated": 5791800,
+      "pct_of_offer_shares": 4.29,
+      "pct_of_total_issued_shares_after": 0.64,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "CPIC (HK)",
+      "shares_allocated": 1447800,
+      "pct_of_offer_shares": 1.07,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "GF Fund Management",
+      "shares_allocated": 4633400,
+      "pct_of_offer_shares": 3.43,
+      "pct_of_total_issued_shares_after": 0.51,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "GF International",
+      "shares_allocated": 2606200,
+      "pct_of_offer_shares": 1.93,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "Ruihua Investment",
+      "shares_allocated": 4658800,
+      "pct_of_offer_shares": 3.45,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "Genimous Investment",
+      "shares_allocated": 3581400,
+      "pct_of_offer_shares": 2.65,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "Mr. Zhang Xiaolei",
+      "shares_allocated": 5429800,
+      "pct_of_offer_shares": 4.02,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "GTINV",
+      "shares_allocated": 3056600,
+      "pct_of_offer_shares": 2.26,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    },
+    {
+      "name": "Dream'ee HK Fund",
+      "shares_allocated": 1860400,
+      "pct_of_offer_shares": 1.38,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-21",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.04,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited (CSI)",
+      "shares_allocated": 6443400,
+      "pct_of_offer_shares": 4.77,
+      "relationship": "To subscribe and hold the Offer Shares for a close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Pacific Asset Management",
+      "shares_allocated": 289400,
+      "pct_of_offer_shares": 0.21,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CPIC (HK)",
+      "shares_allocated": 108400,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GF Fund Management",
+      "shares_allocated": 1614000,
+      "pct_of_offer_shares": 1.19,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GF International",
+      "shares_allocated": 5625600,
+      "pct_of_offer_shares": 4.16,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Ruihua Investment",
+      "shares_allocated": 2503400,
+      "pct_of_offer_shares": 1.85,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GTINV",
+      "shares_allocated": 4615400,
+      "pct_of_offer_shares": 3.42,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited (CITIC Asset Management)",
+      "shares_allocated": 58400,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited (Bosera)",
+      "shares_allocated": 1085800,
+      "pct_of_offer_shares": 0.8,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CSI",
+      "shares_allocated": 10524800,
+      "pct_of_offer_shares": 7.79,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited (HTCI)",
+      "shares_allocated": 976600,
+      "pct_of_offer_shares": 0.72,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 23.33,
+  "top25_placees_pct_of_offer_shares": 89.49,
+  "notes": "Claw-back row states N/A and final HK shares equal initial 13,508,200, so reallocation is recorded as false. Cornerstone lock-up is a single date (2026-04-21); CSI appears in both the 4.15 consent and connected-client tables as separate rows."
+}

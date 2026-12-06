@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 6.5,
+  "offer_shares_total": 12420000,
+  "hk_public_offer_subscription_multiple": 3.4,
+  "international_offer_subscription_multiple": 1.7,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 132,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Mr. Ding Cheng (丁承)",
+      "shares_allocated": 550000,
+      "pct_of_offer_shares": 4.4,
+      "relationship": "Controller of Nantong Renshun, GP of Suzhou Youshun (Onshore Pre-IPO Investor); limited partner of Yashang Mobeier (Onshore Pre-IPO Investor)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.78,
+  "top25_placees_pct_of_offer_shares": 69.29,
+  "notes": "The document contains no cornerstone investor section; the lock-up table covers existing shareholders and Garena Ventures, not cornerstones. The waiver allottee percentage is from the 4.4% figure stated in the text, and top placee percentages are from the concentration table assuming no over-allotment exercise."
+}

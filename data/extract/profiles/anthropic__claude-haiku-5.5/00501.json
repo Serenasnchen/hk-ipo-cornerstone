@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Wildlife Willow Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Group, LLC (ultimately controlled by Mr. Xiaomeng Tong, an Independent Third Party)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter describes Wildlife Willow as an independent third party; ultimate parent's place of establishment is not stated, domicile reflects the manager Boyu Capital Management (Singapore) Pte. Ltd.",
+      "investment_amount_text": "US$70.00 million",
+      "evidence": "controlled subsidiary of Boyu Capital Offshore Fund, an investment fund managed by Boyu Capital Management (Singapore) Pte. Ltd.; Boyu provides catalytic capital and strategic support for leading companies",
+      "source_page": 293
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter); connected client of UBS Securities and UBS HK.",
+      "investment_amount_text": "US$40.00 million",
+      "evidence": "UBS AM Singapore ... acts as investment manager for and on behalf of the underlying clients of UBS (Lux) Equity funds and other segregated accounts and mandates; wholly owned by UBS Group AG",
+      "source_page": 293
+    },
+    {
+      "name": "Formosa Opportunity Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter). No single ultimate beneficial owner holds 30% or more; UG Investment Advisers Ltd. (non-discretionary adviser) is ultimately owned by Mr. Ming C. Wang.",
+      "investment_amount_text": "US$33.68 million",
+      "evidence": "FOL ... has been registered as a mutual fund pursuant to the Mutual Funds Act (As Revised) of the Cayman Islands since 1999",
+      "source_page": 293
+    },
+    {
+      "name": "Huaqin Telecom Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huaqin Technology Co., Ltd. (stock code 603296.SH)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter describes the investor as independent of the Group; no business relationship with the issuer is stated.",
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Huaqin Telecom ... is a wholly-owned subsidiary of Huaqin Technology Co., Ltd., a globally leading intelligent product company listed on the Shanghai Stock Exchange",
+      "source_page": 294
+    },
+    {
+      "name": "SKY ROYAL TRADING LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Chen Ming Yong (Independent Third Party); intermediate parent Guangdong OPlus Holdings Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter describes the investor as independent of the Group; no business relationship with the issuer is stated.",
+      "investment_amount_text": "US$25.71 million (HK$200.0 million)",
+      "evidence": "Sky Royal is a wholly owned subsidiary of Guangdong OPlus, a technology company with significant influence in the consumer electronics field that owns OPPO brands",
+      "source_page": 294
+    },
+    {
+      "name": "Pudong Science and Technology (Cayman) Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Pudong New Area",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter describes the investor as an Independent Third Party.",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "PST is principally engaged in overseas investments and is an Independent Third Party. PST is principally owned by the State-owned Assets Supervision and Administration Commission of Pudong New Area",
+      "source_page": 294
+    },
+    {
+      "name": "JSC International Investment Fund SPC",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Ningbo Municipal People's Government (mainly); State-owned Assets Supervision and Administration Commission of Beijing Municipal People's Government (via general partner)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acting for Yongxin I SP, held through JSC Yongxin I (Beijing) Equity Investment Fund; chapter does not describe a relationship with the issuer.",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Held through JSC Yongxin I, a PRC limited partnership: 66.25% by a Ningbo Yongxin fund ultimately held mainly by Ningbo SASAC; general partner wholly owned by Beijing SASAC",
+      "source_page": 294
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Michael Germino (controls Ghisallo and Ghisallo Master through ultimate control of the Ghisallo GP entities; Independent Third Party)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter describes the investor as independent of the Group; no business relationship with the issuer is stated.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Ghisallo is wholly owned by Ghisallo Master Fund LP, a pooled investment fund domiciled in the Cayman Islands with notional AUM of approximately US$5.9 billion; Michael Germino controls Ghisallo",
+      "source_page": 294
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited (wholly owned by the Ministry of Finance of the PRC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter).",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Dajia Life is a professional life insurance company which is a subsidiary of Dajia Insurance Group, which is ultimately controlled by China Insurance Security Fund Company Limited",
+      "source_page": 295
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter describes the investor as independent of the Group; no business relationship with the issuer is stated.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "PSBC Wealth ... in which Postal Savings Bank of China Co., Ltd. (stock code 1658) holds a 100% stake and is ultimately controlled by China Post Group Corporation Limited",
+      "source_page": 295
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types are based on chapter descriptions. Ghisallo classified as other_or_unclear because the chapter does not say it is a hedge fund. Sky Royal and Huaqin Telecom are classified as strategic corporates based on their parent's business, not explicit strategic intent. Related-to-issuer values of false for investors without a stated relationship rely on the chapter's general independence statement. The chapter's allocation table is on pages 284 (PDF 290 to 292 are text), with investor descriptions starting on PDF pages 293 to 295. Dajia Life and PSBC Wealth are on PDF page 295. Lock-up is six months from the Listing Date."
+}

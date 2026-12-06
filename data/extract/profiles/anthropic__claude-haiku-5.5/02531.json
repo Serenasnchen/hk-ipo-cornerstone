@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huizhou Guohuilian Equity Investment Fund Partnership Enterprise (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "SASAC of Huizhou Municipal People's Government and SASAC of Huicheng District Municipal People's Government of Huizhou city",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; not a connected person, not an existing Shareholder or close associate, and no other relationship with the Company.",
+      "investment_amount_text": "HK$88.0 million",
+      "evidence": "Private equity fund managed by Yuecai; LPs Huizhou Industrial Investment Development Master Fund and Huizhou Huicheng District State-owned Capital Investment and Operation, ultimately owned by Huizhou and Huicheng district SASAC.",
+      "source_page": 397
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Guohuilian is a PRC private equity fund, but its ultimate owners are municipal SASAC bodies, so classified as local government/SOE platform. The chapter describes it as a private equity fund; the investor_type reflects the state ownership per the ultimate-beneficial-owner rule. Ultimate parent is given as two SASAC bodies per the chapter."
+}

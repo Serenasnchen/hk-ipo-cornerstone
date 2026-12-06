@@ -1,0 +1,161 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "RBC",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Royal Bank of Canada",
+      "domicile": "north_america",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$22,013,000",
+      "evidence": "Discretionary funds sub-advised by RBC Global Asset Management (Asia) Limited, member of RBC GAM, the asset management division of Royal Bank of Canada; ~US$560 billion AUM",
+      "source_page": 225
+    },
+    {
+      "name": "3W",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "Boyu",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "HHLRA",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "UBS AM Singapore",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "CDH",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "Cithara Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "Fullgoal Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,100,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "Fullgoal HK",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$900,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "China AMC",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "Shanghai Minhang",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "TT International",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "Mirae Asset",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    },
+    {
+      "name": "GSAM",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Listed in cornerstone table only; description not in provided text",
+      "source_page": 225
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Provided text covers only page 225 (truncated). Only RBC has a description; the other 13 investors appear only in the summary table by short name, so type/domicile/relationship left unclear. RBC invests via three funds (RBC Asia Pacific ex-Japan Equity Fund, RBC China Equity Fund, RP – Fonds Institutionnel – Actions marchés émergents) sub-advised by RBC Global Asset Management (Asia) Limited; domicile set to North America based on parent Royal Bank of Canada. Lock-up period and independence statements not included in provided text. Total cornerstone subscription US$110,013,000 (50.0% of Offer Shares before over-allotment)."
+}

@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 10.7,
+  "offer_shares_total": 21000000,
+  "hk_public_offer_subscription_multiple": 13.23,
+  "international_offer_subscription_multiple": 1.32,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 142,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest",
+      "shares_allocated": 2190800,
+      "pct_of_offer_shares": 10.17,
+      "pct_of_total_issued_shares_after": 2.61,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-21",
+      "source_page": 3
+    },
+    {
+      "name": "ROSY DAY INVESTMENTS LIMITED",
+      "shares_allocated": 934400,
+      "pct_of_offer_shares": 4.34,
+      "pct_of_total_issued_shares_after": 1.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-21",
+      "source_page": 3
+    },
+    {
+      "name": "Wang Chunyu",
+      "shares_allocated": 1869000,
+      "pct_of_offer_shares": 8.68,
+      "pct_of_total_issued_shares_after": 2.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-21",
+      "source_page": 3
+    },
+    {
+      "name": "Lancang Green Resource Investment Co., Ltd.",
+      "shares_allocated": 3651400,
+      "pct_of_offer_shares": 16.95,
+      "pct_of_total_issued_shares_after": 4.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-21",
+      "source_page": 3
+    },
+    {
+      "name": "China Ocean View Group Limited",
+      "shares_allocated": 2190800,
+      "pct_of_offer_shares": 10.17,
+      "pct_of_total_issued_shares_after": 2.61,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-21",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 50.31,
+  "waiver_allottees": [
+    {
+      "name": "ROSY DAY INVESTMENTS LIMITED",
+      "shares_allocated": 934400,
+      "pct_of_offer_shares": 4.34,
+      "relationship": "An affiliate of a supplier of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.96,
+  "top25_placees_pct_of_offer_shares": 92.46,
+  "notes": "Cornerstone lock-up dates are from the page 6 table (21 June 2024); the page 3 cornerstone percentages are of offer shares including over-allocated shares. The H shareholder concentration table on page 8 shows a different Top 25 figure (95.63%), so the placee concentration table on page 7 was used."
+}

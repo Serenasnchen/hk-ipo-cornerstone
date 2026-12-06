@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Green Better Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Wholly-owned subsidiary of Xiaomi Corporation, engaged in R&D and sales of smartphones, IoT and lifestyle products, smart EVs",
+      "source_page": 282
+    },
+    {
+      "name": "Olympic Country Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Bureau of Shunde District, Foshan City",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Parent Olympic Circuit specializes in R&D, production and sales of PCBs; one of the leading enterprises in China's PCB industry",
+      "source_page": 282
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50 million",
+      "evidence": "Delegate of the investment manager on behalf of UBS (Lux) Equity Fund — Greater China and other UBS equity funds and mandates",
+      "source_page": 282
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Brookfield Corporation",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25 million",
+      "evidence": "Investment manager of Oaktree Emerging Markets Equity Fund, L.P. and separately managed accounts within its Emerging Markets Equity strategy",
+      "source_page": 282
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "LMR Partners LLP",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Managed by LMR Partners, a global multi-strategy investment firm specializing in liquid, market-neutral trading strategies",
+      "source_page": 283
+    },
+    {
+      "name": "Redwood Elite Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Hony Capital Group, L.P. (ultimate controlling shareholder Mr. Zhao John Huan)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6 million",
+      "evidence": "Wholly-owned by Goldstream Investment Limited, controlled by Hony Capital, one of the most successful Chinese private equity firms",
+      "source_page": 283
+    },
+    {
+      "name": "QRT Master Fund SPC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Torus Fund SP managed by Qube Research & Technologies, deploying diverse strategies combining data, research, technology and trading",
+      "source_page": 284
+    },
+    {
+      "name": "Poly Platinum Enterprise Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Development Fund LP",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Wholly controlled by GBA Fund, a private fund whose business encompasses private equity investment in the Greater Bay Area",
+      "source_page": 284
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Tony Chin",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Master fund managed by Infini Capital Management Limited, SFC and ADGM FSRA licensed, HQ in Hong Kong and Abu Dhabi",
+      "source_page": 284
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Verition Fund Management NY, Inc.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Verition manages a multi-strategy, multi-manager hedge fund focused on global investment strategies",
+      "source_page": 285
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Table lists 'Poly Platinum Enterprise Limited' while description says 'Poly Platinum Enterprises Limited'. QRT subscribes via Torus Fund SP, a segregated portfolio of QRT Master Fund SPC. Olympic Country is an industry corporate (PCB maker) but ultimately controlled by Shunde District SASAC. Infini's strategy is not described in the chapter; classified as hedge fund based on master-fund structure. Chapter states all cornerstone investors are independent and not existing shareholders; no customer/supplier relationship disclosed. UBS AM Singapore domicile given as Singapore though ultimate parent UBS Group AG is Swiss."
+}

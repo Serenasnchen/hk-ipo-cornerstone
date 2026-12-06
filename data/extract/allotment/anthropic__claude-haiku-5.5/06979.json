@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 10.82,
+  "offer_shares_total": 490699800,
+  "hk_public_offer_subscription_multiple": 1.94,
+  "international_offer_subscription_multiple": 3.9,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 109,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 70000,
+      "pct_of_offer_shares": 0.014,
+      "relationship": "CICC FT is a member of the same group of CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.32,
+  "top25_placees_pct_of_offer_shares": 83.91,
+  "notes": "No cornerstone investor section exists in the document. Top 1 and Top 25 placee percentages use the 'subscription as % of total Offer Shares' column assuming no Over-allotment Option exercise; the Hong Kong and international subscription multiples are as stated in the summary."
+}

@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "MPC VII Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "David Su",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states MPC VII is an Independent Third Party and became acquainted with the Company after learning of the Proposed Listing from public sources; David Su is controlling shareholder of MPC GPGP VII Ltd.",
+      "investment_amount_text": "US$20,000,000 (HK$156,590,000)",
+      "evidence": "MPC VII Pte. Ltd. is a limited company incorporated and domiciled in Singapore, owned 93.97% and 6.03% by MPC VII L.P. and MPC VII-A L.P. (Cayman exempted LPs). The chapter does not state the business of the investor.",
+      "source_page": 335
+    },
+    {
+      "name": "YSC Go (BVI) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Zhijian Peng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Genesis Capital III Ltd, Yuan Capital III Ltd and Mr. Zhijian Peng are Independent Third Parties; introduced to the Company by CMB International Capital Limited.",
+      "investment_amount_text": "US$20,000,000 (HK$156,590,000)",
+      "evidence": "YSC Go (BVI) Limited is incorporated in the British Virgin Islands, wholly owned by Genesis Capital III LP, whose GP is Genesis Capital III Ltd, wholly owned by Yuan Capital III Ltd, wholly owned by Mr. Zhijian Peng.",
+      "source_page": 335
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not state the business or investor type of either cornerstone investor, so both are classified as other_or_unclear. Domicile of YSC Go's ultimate parent is not stated, so it is unknown. The ultimate beneficial owner of Genesis Capital III LP holding 30% or more is described only as a global institutional investor (unnamed). Investment amounts per investor are taken from the table on page 334 (US$20,000,000 each, HK$156,590,000 each at HK$5.72 indicative price)."
+}

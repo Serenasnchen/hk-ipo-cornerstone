@@ -1,0 +1,143 @@
+{
+  "offer_price_hkd": 72.83,
+  "offer_shares_total": 14717200,
+  "hk_public_offer_subscription_multiple": 2.37,
+  "international_offer_subscription_multiple": 1.45,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 63,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Flourish",
+      "shares_allocated": 1719200,
+      "pct_of_offer_shares": 11.68,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 7
+    },
+    {
+      "name": "Pine Vigor",
+      "shares_allocated": 1077800,
+      "pct_of_offer_shares": 7.32,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 7
+    },
+    {
+      "name": "Transsion International",
+      "shares_allocated": 1066100,
+      "pct_of_offer_shares": 7.24,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 7
+    },
+    {
+      "name": "Longsys Investment",
+      "shares_allocated": 851600,
+      "pct_of_offer_shares": 5.79,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 7
+    },
+    {
+      "name": "Gottfried",
+      "shares_allocated": 679600,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 7
+    },
+    {
+      "name": "Strong Lion",
+      "shares_allocated": 479000,
+      "pct_of_offer_shares": 3.25,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 7
+    },
+    {
+      "name": "Mr. Chen Chun-Cheng (陳俊成)",
+      "shares_allocated": 319400,
+      "pct_of_offer_shares": 2.17,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-11",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 42.08,
+  "waiver_allottees": [
+    {
+      "name": "Pine Vigor",
+      "shares_allocated": 1077800,
+      "pct_of_offer_shares": 7.32,
+      "relationship": "Close associate of an existing Shareholder (cornerstone allocation under Chapter 4.15 consent)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Pine Vigor",
+      "shares_allocated": 1184900,
+      "pct_of_offer_shares": 8.05,
+      "relationship": "A Cornerstone Investor and a close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Flourish",
+      "shares_allocated": 1719200,
+      "pct_of_offer_shares": 11.68,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Gottfried",
+      "shares_allocated": 815600,
+      "pct_of_offer_shares": 5.54,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Strong Lion",
+      "shares_allocated": 479000,
+      "pct_of_offer_shares": 3.25,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Mr. Chen Chun-Cheng (陳俊成)",
+      "shares_allocated": 319400,
+      "pct_of_offer_shares": 2.17,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Science Mega Core Co., Limited",
+      "shares_allocated": 1359300,
+      "pct_of_offer_shares": 9.24,
+      "relationship": "A close associate of existing Shareholders (existing minority Shareholders)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 23.36,
+  "top25_placees_pct_of_offer_shares": 104.96,
+  "notes": "Cornerstone lock-up is six months to May 11, 2027 per page 12; the 'Last day subject to lock-up' date is used. The top 25 placee figure exceeds 100% as stated in the document, likely because cornerstone and waiver allocations overlap in the placee ranking."
+}

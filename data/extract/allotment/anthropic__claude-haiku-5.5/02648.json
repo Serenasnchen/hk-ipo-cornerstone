@@ -1,0 +1,152 @@
+{
+  "offer_price_hkd": 60.0,
+  "offer_shares_total": 39994700,
+  "hk_public_offer_subscription_multiple": 44.2,
+  "international_offer_subscription_multiple": 5.85,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 131,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd.",
+      "shares_allocated": 2616400,
+      "pct_of_offer_shares": 6.54,
+      "pct_of_total_issued_shares_after": 0.79,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-03",
+      "source_page": 5
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 2616400,
+      "pct_of_offer_shares": 6.54,
+      "pct_of_total_issued_shares_after": 0.79,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-03",
+      "source_page": 5
+    },
+    {
+      "name": "HT Investment Limited",
+      "shares_allocated": 2616400,
+      "pct_of_offer_shares": 6.54,
+      "pct_of_total_issued_shares_after": 0.79,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-03",
+      "source_page": 5
+    },
+    {
+      "name": "QRT Master Fund SPC and its segregated portfolio Torus Fund SP",
+      "shares_allocated": 1308200,
+      "pct_of_offer_shares": 3.27,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-03",
+      "source_page": 5
+    },
+    {
+      "name": "FCP Domains Co., Ltd.",
+      "shares_allocated": 1308200,
+      "pct_of_offer_shares": 3.27,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-03",
+      "source_page": 6
+    },
+    {
+      "name": "NonaVerse (Hong Kong) Limited",
+      "shares_allocated": 1308200,
+      "pct_of_offer_shares": 3.27,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-03",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.44,
+  "waiver_allottees": [
+    {
+      "name": "Schroders Investment Management Singapore Ltd",
+      "shares_allocated": 1900000,
+      "pct_of_offer_shares": 4.75,
+      "relationship": "Existing Shareholder of the Company, waiver under Rule 10.04 and paragraph 5(2) of Placing Guidelines",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "HTCI",
+      "shares_allocated": 904600,
+      "pct_of_offer_shares": 2.26,
+      "relationship": "Cornerstone Investor (in connection with Greenwoods OTC Swaps), consent under Chapter 4.15",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Hosen Capital (HT Investment Limited)",
+      "shares_allocated": 650000,
+      "pct_of_offer_shares": 1.63,
+      "relationship": "Cornerstone Investor, consent under Chapter 4.15",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "QRT",
+      "shares_allocated": 650000,
+      "pct_of_offer_shares": 1.63,
+      "relationship": "Cornerstone Investor, consent under Chapter 4.15",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "FCP Domains",
+      "shares_allocated": 393000,
+      "pct_of_offer_shares": 0.98,
+      "relationship": "Cornerstone Investor, consent under Chapter 4.15",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HTCI (in connection with the Greenwoods OTC Swaps)",
+      "shares_allocated": 2616400,
+      "pct_of_offer_shares": 6.54,
+      "relationship": "Connected client as a Cornerstone Investor, consent under paragraph 5(1)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HTCI",
+      "shares_allocated": 904600,
+      "pct_of_offer_shares": 2.26,
+      "relationship": "Connected client as a placee, consent under paragraph 5(1)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 92000,
+      "pct_of_offer_shares": 0.23,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF global Capital limited",
+      "shares_allocated": 13500,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.1,
+  "top25_placees_pct_of_offer_shares": 72.8,
+  "notes": "Cornerstone lock-up ends on a single date, January 3, 2026, for all six cornerstones. HTCI appears in several rows (cornerstone, Chapter 4.15 consent, and connected client placee), and the Shanghai Greenwoods row jointly covers HTCI for the Greenwoods OTC Swaps."
+}

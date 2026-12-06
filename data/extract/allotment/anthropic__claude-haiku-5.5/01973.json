@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 6.5,
+  "offer_shares_total": 173258000,
+  "hk_public_offer_subscription_multiple": 0.26,
+  "international_offer_subscription_multiple": 1.28,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 180,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Futian Guiding Fund",
+      "shares_allocated": 37260000,
+      "pct_of_offer_shares": 21.51,
+      "pct_of_total_issued_shares_after": 5.38,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-04-06",
+      "source_page": 11
+    },
+    {
+      "name": "Qingdao Haiming",
+      "shares_allocated": 11000000,
+      "pct_of_offer_shares": 6.35,
+      "pct_of_total_issued_shares_after": 1.59,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-04-06",
+      "source_page": 11
+    },
+    {
+      "name": "Qingdao Hainuo",
+      "shares_allocated": 11300000,
+      "pct_of_offer_shares": 6.52,
+      "pct_of_total_issued_shares_after": 1.63,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-04-06",
+      "source_page": 11
+    },
+    {
+      "name": "Qingdao Financial",
+      "shares_allocated": 15000000,
+      "pct_of_offer_shares": 8.66,
+      "pct_of_total_issued_shares_after": 2.16,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-04-06",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.03,
+  "waiver_allottees": [
+    {
+      "name": "Galaxy Asset Management Plan",
+      "shares_allocated": 11300000,
+      "pct_of_offer_shares": 6.52,
+      "relationship": "Holds shares on behalf of Qingdao Hainuo; asset manager Galaxy Jinhui is a connected client of Galaxy Securities",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 13
+    },
+    {
+      "name": "Marvel Horizon Limited",
+      "shares_allocated": 10710000,
+      "pct_of_offer_shares": 6.18,
+      "relationship": "Close associate of Mr. Cao Minghui, an existing holder of NEEQ-quoted shares",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.53,
+  "top25_placees_pct_of_offer_shares": 97.32,
+  "notes": "Cornerstone lock-up is 6 months to 2024-04-06 for all four investors. Top placee percentages use the subscription as % of total Offer Shares column, since the international-offering column (22.11 and 99.94 for top 25) was not chosen."
+}

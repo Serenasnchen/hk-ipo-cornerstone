@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "HHLRA, part of the Hillhouse Group... will subscribe in its capacity as an investment manager and on behalf of the investment funds... manages capital for global institutions",
+      "source_page": 238
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "subscription... made by GF Fund Management and GF Fund HK in their capacity as the discretionary investment manager of a total of nine funds under their management",
+      "source_page": 238
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Morgan Stanley is a global financial services firm... Financial services include investment banking, sales and trading",
+      "source_page": 239
+    },
+    {
+      "name": "Samson Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "CHEN En",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.4 million",
+      "evidence": "diversified investment group... wholly owned by CHEN En (陳恩), an Independent Third Party",
+      "source_page": 239
+    },
+    {
+      "name": "Ningbo Meishan Free Trade Port Zone Haojun Investment Management Co., Ltd. and Huatai Capital Investment Limited (in connection with Haojun Investment OTC Swaps)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Shi Yu (60%) and Chen Chen (40%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.8 million",
+      "evidence": "Haojun Investment, a private fund management company registered under AMAC... investment on a proprietary basis; HTCI holds shares via OTC swaps",
+      "source_page": 239
+    },
+    {
+      "name": "Eternal Summer Consulting Company Ltd.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Summer Trust (established by XIA Zuoquan)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "wholly owned by Pure Lotus Investment, wholly owned by Summer Trust... established by XIA Zuoquan with beneficiaries including his family members",
+      "source_page": 240
+    },
+    {
+      "name": "Shrewd Pioneer Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "FONG, Siu Wan",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "BVI company wholly owned by FONG, Siu Wan, an Independent Third Party... institutional investor dedicated to secondary-market investments",
+      "source_page": 240
+    },
+    {
+      "name": "Richfirm (Hong Kong) Development Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shunde District, Foshan City",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Considered a close associate of existing Shareholders ultimately controlled by Guangdong government/state-owned authorities; waiver under Rule 10.04 granted",
+      "investment_amount_text": "US$3.2 million",
+      "evidence": "investment holding company... ultimately controlled by Shunde SASAC",
+      "source_page": 241
+    },
+    {
+      "name": "VVC Technology Fund Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "registered with CIMA as a mutual fund... owned over 80% by Vertex China TM Ltd., which is backed by a sovereign fund from Singapore",
+      "source_page": 241
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "HHLRA domicile set to other (Cayman Islands); Hillhouse classified as hedge fund though it also does PE. VVC Technology classified as sovereign since its parent is backed by a Singapore sovereign fund (unnamed); it is itself registered as a mutual fund. Haojun Investment is a private fund manager investing via HTCI OTC swaps; HTCI is a Huatai Securities subsidiary. Shrewd Pioneer domicile BVI, owner's location not stated."
+}

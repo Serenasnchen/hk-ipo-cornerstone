@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest High Yield SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd (HFM), which wholly owns Harvest Global Investments Limited (HGI), a 91% holder of the fund's management shares",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; introduced by the Sole Representative. Participating shareholder is APIWMCL, whose ultimate beneficial owner is XU Xiaodong, also stated as an Independent Third Party.",
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Fund established March 2022 with Harvest Global Capital Investments Limited as investment manager; HFM is one of the first ten public fund management companies approved in China; Independent Third Party.",
+      "source_page": 421
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type is inferred: the chapter describes a fund run by a public fund manager (HFM group) but does not state its strategy or that it invests client money long-only, so the asset_manager_long_only classification is a judgement. Ultimate parent is not explicitly stated; HFM is the top entity named in the chapter. Domicile is inferred from HFM's description as a China-approved public fund manager, while the fund itself is Cayman Islands-incorporated."
+}

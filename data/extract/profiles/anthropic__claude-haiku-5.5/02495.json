@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiangsu Jiangkong Investment Co., Ltd. (江蘇江控投資有限公司)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Indirectly linked: Ganzhou Zhongchuan (99.99% parent) has Jiuli Group (~14.29% LP) as a limited partner; Jiuli Group holds Zhejiang Jiuli Investment (existing shareholder, ~1.49%). Shanghai Qiuteng, an LP, is also an LP of existing shareholder Jiaxing Chengshun Phase II. Chapter says Jiangkong is not a close associate of Zhejiang Jiuli Investment.",
+      "investment_amount_text": "RMB50.0 million (approximately HK$54.8 million)",
+      "evidence": "Jiangkong is 99.99% owned by Ganzhou Zhongchuan, a PRC limited partnership focusing on equity investments, managed by CCMG PE as general partner; chapter describes each cornerstone investor as an independent third party.",
+      "source_page": 493
+    },
+    {
+      "name": "Wuhan Guangtong Gongying Enterprise Management Partnership (Limited Partnership) (武漢光通共贏企業管理合夥企業(有限合夥))",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Wuhan Donghu New Technology Development Zone Management Committee (武漢東湖新技術開發區管理委員會)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "No relationship with the issuer or existing shareholders is described; chapter states the investor is an independent third party.",
+      "investment_amount_text": "RMB200.0 million (HK$219.3 million)",
+      "evidence": "Optics Valley Financial Holding is ultimately controlled by Wuhan Donghu New Technology Development Zone Management Committee; Hubei Science and Technology Investment and other entities are state-owned holdings.",
+      "source_page": 494
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Guangtong Gongying's investor_type is inferred from its ultimate control by a government development zone management committee via state-owned holding groups. Jiangkong's ultimate controlling party is not stated; CCMG (wholly owned by the State Council) holds only about 19.59% of its manager CCMG PE, so no state control is established. Related_to_issuer for Jiangkong is left null because of the indirect Jiuli Group link. Guangtong Gongying's subscription is capped at the lower of RMB200.0 million or 33.3% of Offer Shares. Lock-up is six months from the Listing Date."
+}

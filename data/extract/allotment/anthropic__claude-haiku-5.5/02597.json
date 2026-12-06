@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 13.55,
+  "offer_shares_total": 30440000,
+  "hk_public_offer_subscription_multiple": 12.79,
+  "international_offer_subscription_multiple": 1.01,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 110,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Tongzhou International Development Limited",
+      "shares_allocated": 9556500,
+      "pct_of_offer_shares": 31.39,
+      "pct_of_total_issued_shares_after": 7.85,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.39,
+  "waiver_allottees": [
+    {
+      "name": "Hong Kong Zhihan Investment Limited",
+      "shares_allocated": 2568000,
+      "pct_of_offer_shares": 8.44,
+      "relationship": "A close associate of certain existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Tongzhou International Development Limited",
+      "shares_allocated": 9556500,
+      "pct_of_offer_shares": 31.39,
+      "relationship": "A close associate of the existing minority Shareholders and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 31.39,
+  "top25_placees_pct_of_offer_shares": 89.86,
+  "notes": "The waiver table shows 9.95% of total issued share capital for Tongzhou International, while the cornerstone table shows 7.85%; the cornerstone table figure is used. The lock-up table gives one date for Tongzhou International only. The placee name Hong Kong Zhizhan in one note appears to be the same entity as Hong Kong Zhihan."
+}

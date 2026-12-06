@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 1.18,
+  "offer_shares_total": 126668000,
+  "hk_public_offer_subscription_multiple": 1.84,
+  "international_offer_subscription_multiple": 1.63,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 130,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Heyuan Trading (Hong Kong) Limited",
+      "shares_allocated": 9144000,
+      "pct_of_offer_shares": 7.2,
+      "pct_of_total_issued_shares_after": 1.8,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-01-17",
+      "source_page": 18
+    },
+    {
+      "name": "Wu Mingwu",
+      "shares_allocated": 8388000,
+      "pct_of_offer_shares": 6.6,
+      "pct_of_total_issued_shares_after": 1.7,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-01-17",
+      "source_page": 18
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 13.8,
+  "waiver_allottees": [
+    {
+      "name": "Guotai Junan Financial Products Limited",
+      "shares_allocated": 17100000,
+      "pct_of_offer_shares": 13.5,
+      "relationship": "Connected client of Guotai Junan Securities (Hong Kong) Limited, a Joint Bookrunner and Joint Lead Manager",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 16
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 25.82,
+  "top25_placees_pct_of_offer_shares": 99.46,
+  "notes": "Offer shares total excludes the over-allotment option (19,000,000 shares, not exercised). Placee concentration percentages are the assuming-no-over-allotment figures; the cornerstone lock-up dates are the earliest stated (2024-01-17)."
+}

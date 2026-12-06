@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HongKong Frontier Tanzhonghe Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of Lingang Frontier Capital, an existing Shareholder of the Company; described as a close associate of Lingang Frontier Capital.",
+      "investment_amount_text": "HK$108,766,586.0",
+      "evidence": "Investment holding company wholly owned by Lingang Frontier Capital, a limited partnership principally engaged in equity investment in advanced manufacturing and emerging growth companies; a wholly-owned SPV set up to invest in the Company.",
+      "source_page": 405
+    },
+    {
+      "name": "Yuechuang New Energy HK Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Zhangjiagang State-owned Assets Management Center (indirect owner of Zhangjiagang Industrial Capital and Zhangjiagang Industrial Investment Management Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced through the Underwriters and the Group's business network; chapter describes it as an Independent Third Party.",
+      "investment_amount_text": "HK$100,000,000.0",
+      "evidence": "Wholly owned by Zhangjiagang Yuechuang New Energy Partnership; its LPs are Zhangjiagang Industrial Capital (indirectly owned by Zhangjiagang State-owned Assets Management Center) and Zhangjiagang Yuexiang New Energy Technology (wholly owned by Zhangjiagang Economic Development Zone Holding Group).",
+      "source_page": 406
+    },
+    {
+      "name": "Jiaxing Zhixin Hydrogen Equipment Equity Investment Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "SASAC of Jiaxing",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter describes it as an Independent Third Party; introduced through the Underwriters and the Group's business network.",
+      "investment_amount_text": "HK$109,200,000.0",
+      "evidence": "Limited partners Jiaxing Science and Technology City Industrial Investment Fund (59.4%) and Zhejiang Xunnan Equity Investment (39.6%) are either majority-owned or wholly-owned by the SASAC of Jiaxing; focuses on equity investments.",
+      "source_page": 407
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter states the Cornerstone Investors are independent third parties except HongKong Frontier Tanzhonghe. Ultimate parent of Tanzhonghe is ambiguous: the GP of Lingang Frontier Capital is ultimately controlled by Ms. Shan Xiuhong, while its main LP is owned by Zhangjiagang and Shanghai state-owned entities; left as null. Zhixin Qingzhuang is named in the chapter as a partnership with general partner Jian Xin Tian Ran Investment Management, controlled by Mr. Yuan Shengyao, but its LPs are the state-linked investors. Classified as local government/SOE platform based on LP ownership. Investment amounts are the total investment amount as stated in the tables, based on the low-end price. The chapter says the same total for each investor at all three price points."
+}

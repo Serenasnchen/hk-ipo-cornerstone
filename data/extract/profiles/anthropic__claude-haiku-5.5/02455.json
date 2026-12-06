@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jinan Huaiyin Urban Construction Investment Group Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Development and Reform Bureau of Huaiyin District, Jinan City",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party, not a connected person and not an existing Shareholder. Management has known Mr. Luan through business acquaintance for many years; both are located in Huaiyin district, Jinan.",
+      "investment_amount_text": "RMB40.0 million (approximately HK$44.55 million)",
+      "evidence": "Jinan Huaiyin is ultimately wholly-owned by Development and Reform Bureau of Huaiyin District, Jinan City; a state-owned entity engaged in capital investment and municipal facilities management.",
+      "source_page": 293
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Only one cornerstone investor. Subscription may be made through a QDII as nominee of the Cornerstone Investor, which is noted but the QDII is not named. Investor described as a state-owned entity. Investment amount is RMB40 million; HK$ figure is approximate per prospectus."
+}

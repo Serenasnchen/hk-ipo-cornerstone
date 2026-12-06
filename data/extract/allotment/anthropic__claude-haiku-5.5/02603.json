@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 7.68,
+  "offer_shares_total": 67910000,
+  "hk_public_offer_subscription_multiple": 49.39,
+  "international_offer_subscription_multiple": 1.62,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 132,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Timber Kangaroo Capital Limited",
+      "shares_allocated": 3036000,
+      "pct_of_offer_shares": 4.47,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-26",
+      "source_page": 5
+    },
+    {
+      "name": "Yulong International Capital Limited",
+      "shares_allocated": 7084000,
+      "pct_of_offer_shares": 10.43,
+      "pct_of_total_issued_shares_after": 1.56,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-26",
+      "source_page": 5
+    },
+    {
+      "name": "Ms. Shen Zhenyu",
+      "shares_allocated": 10120000,
+      "pct_of_offer_shares": 14.9,
+      "pct_of_total_issued_shares_after": 2.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-26",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.8,
+  "waiver_allottees": [
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 10000,
+      "pct_of_offer_shares": 0.015,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.59,
+  "top25_placees_pct_of_offer_shares": 69.88,
+  "notes": "Cornerstone lock-up ends November 26, 2025 for all three investors. Top 1 and Top 25 percentages are the 'allotment as % of total Offer Shares' figures from the placee concentration table."
+}

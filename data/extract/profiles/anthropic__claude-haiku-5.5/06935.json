@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JinkoSolar Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Jinko Holdings Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing minority Shareholder: Jinko Holdings' subsidiary is GP of Jiaxing Jinmu, an existing Shareholder (2.23%), and Jinko Technology is also an existing Shareholder (0.56%).",
+      "investment_amount_text": "HK$5.00 million",
+      "evidence": "JinkoSolar Investment Limited is a private company incorporated in Hong Kong, principally engaged in investment holding, directly wholly owned by Jinko Holdings Limited (NYSE: JKS). Close associate of existing minority Shareholders.",
+      "source_page": 276
+    },
+    {
+      "name": "Kamshin Oriental (HK) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Jiang Yueqing (蔣躍慶)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; wholly owned by Zhejiang Jinshuo Trading Co., Ltd. (90% Jiang Yueqing, 10% Lu Tao).",
+      "investment_amount_text": "HK$55.00 million",
+      "evidence": "Kamshin Oriental (HK) Limited, incorporated in Hong Kong on April 18, 2024, principal business is wholesale distribution of electronic components and trading of bulk chemical commodities. Wholly owned by Zhejiang Jinshuo Trading.",
+      "source_page": 276
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not state the issuer's industry, so JinkoSolar Investment's strategic classification rests on its parent being a listed corporate (not an explicit statement of industry relevance). Kamshin is a trading company with no stated strategic link to the issuer, so it is classed other_or_unclear. Ultimate control of Jinko Holdings is not stated in the chapter."
+}

@@ -1,0 +1,139 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Schroder Investment Management (Singapore) Ltd and Schroder Investment Management (Hong Kong) Limited (Schroders)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate holding less than 5% of voting rights",
+      "investment_amount_text": "US$70.00 million",
+      "evidence": "each acting as a discretionary investment manager for and on behalf of certain funds and/or segregated accounts with a focus on Asian equities",
+      "source_page": 211
+    },
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.00 million",
+      "evidence": "incorporated and registered as a mutual fund in the Cayman Islands; managed by Aspex Management (HK) Limited, licensed for type 9 asset management",
+      "source_page": 211
+    },
+    {
+      "name": "Principal Asset Management Company (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Principal Financial Group",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40.00 million",
+      "evidence": "investment advisor or investment manager on a discretionary basis for and on behalf of Principal Life Style Fund ... and other pooled funds",
+      "source_page": 211
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.04 million",
+      "evidence": "one of the largest and earliest China-focused asset managers; subscribes as investment manager of Golden China Master Fund and Greenwoods Value Income Fund",
+      "source_page": 211
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (for Shanghai Greenwoods Asset Management Co., Ltd. via OTC swaps with GTHT)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "GTINV named as existing minority Shareholder or close associate holding less than 5% of voting rights",
+      "investment_amount_text": "US$9.96 million",
+      "evidence": "GTINV will hold the Offer Shares on a non-discretionary basis to hedge the Greenwoods OTC Swaps; economic returns passed to funds managed by Shanghai Greenwoods",
+      "source_page": 212
+    },
+    {
+      "name": "HACF, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Cayman limited partnership managed by HHLR Advisors, part of Hillhouse Group; manages capital for global institutions including endowments and pensions",
+      "source_page": 212
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "investment manager for and on behalf of UBS (Lux) Equity Fund - Greater China and other funds",
+      "source_page": 213
+    },
+    {
+      "name": "Franklin Templeton Sealand Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Sealand Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate holding less than 5% of voting rights",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "mainly engages in management of mutual funds; invests on behalf of Franklin Sealand Global Technology Interconnection Fund (QDII)",
+      "source_page": 213
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "private company formed in Hong Kong and engages in securities investment and trading activities",
+      "source_page": 213
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate holding less than 5% of voting rights",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 213
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "The Funds pursue to achieve absolute return and long-term capital appreciation by investing primarily in listed securities",
+      "source_page": 214
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited (Value Partners)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "one of Asia's largest independent asset management firms; procure investment funds it manages to subscribe",
+      "source_page": 214
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Greenwoods (US$25m total) split into HK Greenwoods (US$15.04m) and Shanghai Greenwoods/GTHT via GTINV OTC swaps (US$9.96m). Schroders, GTINV, FT Sealand and Taikang Life are existing minority shareholders or close associates; others are Independent Third Parties. Aspex and HACF/HHLR classification is uncertain: text describes Aspex as a Cayman 'mutual fund' and HHLR as a manager of institutional capital, without stating strategy. Schroders domicile set to Singapore (SIMSL), with HK co-manager and UK parent."
+}

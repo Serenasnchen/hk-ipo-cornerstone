@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "LENS TECHNOLOGY (HK) CO., LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Chau Kwan Fei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$16,000,000",
+      "evidence": "Investment holding company directly and wholly owned by Ms. Chau Kwan Fei; holds ~56.28% of Lens Technology, a Shenzhen-listed electronic components manufacturer",
+      "source_page": 499
+    },
+    {
+      "name": "Leyard (HongKong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Leyard Optoelectronic Co., Ltd. (actual controller Mr. Li Jun)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$16,000,000",
+      "evidence": "Overseas platform of Leyard Optoelectronic, wholly-owned; Leyard develops and produces LED display products",
+      "source_page": 499
+    },
+    {
+      "name": "Sanan International Holding Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Fujian Sanan Group Co., Ltd. (Mr. Lin Xiucheng, ~59.68%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$15,000,000",
+      "evidence": "Wholly owned by Fujian Sanan Group; Mr. Lin Xiucheng is actual controller of Sanan Optoelectronics, maker of LED epitaxial wafers and chips",
+      "source_page": 500
+    },
+    {
+      "name": "Xiangzheng Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Liu Zhengming",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Investment holding company directly and wholly owned by Mr. Liu Zhengming; principally engaged in equity investment",
+      "source_page": 500
+    },
+    {
+      "name": "HONGKONG JIAGANG TRADING LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xiao Guangjia",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Directly and wholly owned by Mr. Xiao Guangjia; principally engaged in equity investments and import and export trading",
+      "source_page": 501
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Lens Hong Kong is an individual's holding vehicle that controls Lens Technology (electronic components manufacturer); could alternatively be viewed as strategic_industry_corporate. Sanan International's parent Fujian Sanan Group has minority state-linked shareholders (Changjiang Anxin, China Development Fund) but is controlled by Mr. Lin Xiucheng. Domicile for individual-owned HK vehicles set to Hong Kong based on incorporation; individuals' residence not stated. Cornerstones became acquainted via business networks of the Group and CSUD Group."
+}

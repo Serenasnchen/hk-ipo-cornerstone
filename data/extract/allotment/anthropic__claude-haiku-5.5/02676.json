@@ -1,0 +1,170 @@
+{
+  "offer_price_hkd": 116.0,
+  "offer_shares_total": 19068400,
+  "hk_public_offer_subscription_multiple": 25.33,
+  "international_offer_subscription_multiple": 2.65,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 70,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Oriza Naxin",
+      "shares_allocated": 6040700,
+      "pct_of_offer_shares": 31.68,
+      "pct_of_total_issued_shares_after": 3.74,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-07",
+      "source_page": 7
+    },
+    {
+      "name": "Golden Link",
+      "shares_allocated": 663200,
+      "pct_of_offer_shares": 3.48,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-07",
+      "source_page": 7
+    },
+    {
+      "name": "Hield International",
+      "shares_allocated": 671100,
+      "pct_of_offer_shares": 3.52,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-07",
+      "source_page": 7
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 671100,
+      "pct_of_offer_shares": 3.52,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-07",
+      "source_page": 7
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 671100,
+      "pct_of_offer_shares": 3.52,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-07",
+      "source_page": 7
+    },
+    {
+      "name": "Green Better",
+      "shares_allocated": 335500,
+      "pct_of_offer_shares": 1.76,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-07",
+      "source_page": 7
+    },
+    {
+      "name": "Dream'ee HK Fund",
+      "shares_allocated": 335500,
+      "pct_of_offer_shares": 1.76,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-07",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.23,
+  "waiver_allottees": [
+    {
+      "name": "AEGON-INDUSTRIAL Fund Management Company Limited",
+      "shares_allocated": 67000,
+      "pct_of_offer_shares": 0.35,
+      "relationship": "Existing Minority A Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Oriza Naxin",
+      "shares_allocated": 1342000,
+      "pct_of_offer_shares": 7.04,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Hield International",
+      "shares_allocated": 335500,
+      "pct_of_offer_shares": 1.76,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 235000,
+      "pct_of_offer_shares": 1.23,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 268000,
+      "pct_of_offer_shares": 1.41,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Green Better",
+      "shares_allocated": 335500,
+      "pct_of_offer_shares": 1.76,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited for Dream'ee Jingyi Private Equity Securities Investment Fund",
+      "shares_allocated": 134000,
+      "pct_of_offer_shares": 0.7,
+      "relationship": "A close associate of Dream'ee HK Fund, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 167500,
+      "pct_of_offer_shares": 0.88,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 214600,
+      "pct_of_offer_shares": 1.13,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 6700,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 38.72,
+  "top25_placees_pct_of_offer_shares": 98.76,
+  "notes": "All cornerstone lock-ups end 2026-06-07 per page 12; percentages of offer shares and placee concentration figures assume no exercise of the over-allotment option. Cornerstone allocations in the placee tables are shown separately from the cornerstone table, and the Top 25 figure as stated exceeds 100% on the international basis."
+}

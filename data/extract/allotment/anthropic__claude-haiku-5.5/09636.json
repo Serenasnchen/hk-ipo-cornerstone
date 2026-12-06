@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 17.0,
+  "offer_shares_total": 59618500,
+  "hk_public_offer_subscription_multiple": 2.59,
+  "international_offer_subscription_multiple": 1.85,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 160,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 4617500,
+      "pct_of_offer_shares": 7.75,
+      "pct_of_total_issued_shares_after": 0.99,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-09-09",
+      "source_page": 13
+    },
+    {
+      "name": "Garland Glory Holdings Limited",
+      "shares_allocated": 4617500,
+      "pct_of_offer_shares": 7.75,
+      "pct_of_total_issued_shares_after": 0.99,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-09-09",
+      "source_page": 13
+    },
+    {
+      "name": "Orchid Asia V Co-Investment, Limited",
+      "shares_allocated": 1847000,
+      "pct_of_offer_shares": 3.1,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2023-09-09",
+      "source_page": 13
+    },
+    {
+      "name": "Duke King Holdings Limited",
+      "shares_allocated": 4617500,
+      "pct_of_offer_shares": 7.75,
+      "pct_of_total_issued_shares_after": 0.99,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-09-09",
+      "source_page": 13
+    },
+    {
+      "name": "Sichuan Hebang Investment Group Co., Ltd.",
+      "shares_allocated": 4617500,
+      "pct_of_offer_shares": 7.75,
+      "pct_of_total_issued_shares_after": 0.99,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-09-09",
+      "source_page": 13
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 34.1,
+  "waiver_allottees": [
+    {
+      "name": "Orchid Asia V Co-Investment, Limited",
+      "shares_allocated": 1847000,
+      "pct_of_offer_shares": 3.1,
+      "relationship": "Existing Shareholder (holds 370,000 Shares) participating as Cornerstone Investor under waiver and consent under paragraph 5(2) of Appendix 6",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 14
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.53,
+  "top25_placees_pct_of_offer_shares": 95.35,
+  "notes": "Offer shares total is HK 5,962,000 plus International 53,656,500 before over-allotment; cornerstone lock-up of six months ends 2023-09-09 for all cornerstones. Top 1 and top 25 percentages use subscription as % of total Offer Shares assuming no over-allotment exercise."
+}

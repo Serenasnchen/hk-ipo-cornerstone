@@ -1,0 +1,89 @@
+{
+  "offer_price_hkd": 7.04,
+  "offer_shares_total": 97364500,
+  "hk_public_offer_subscription_multiple": 425.97,
+  "international_offer_subscription_multiple": 4.99,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 108,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 5521000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.78,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (in connection with the Dream’ee OTC Swaps)",
+      "shares_allocated": 2838000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    },
+    {
+      "name": "Dream’ee (Hong Kong) Open-ended Fund Company",
+      "shares_allocated": 2683000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    },
+    {
+      "name": "Hong Kong Shengying Investment Limited",
+      "shares_allocated": 5521000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.78,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    },
+    {
+      "name": "Zeta Wisdom OFC",
+      "shares_allocated": 5521000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.78,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    },
+    {
+      "name": "Hai Di Lao Holdings Pte. Ltd.",
+      "shares_allocated": 2208500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-04",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CMF Pusheng Global Allocation Fund (QDII) (“Pusheng Fund”)",
+      "shares_allocated": 2200000,
+      "pct_of_offer_shares": 2.26,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Galaxy International Investment Company Limited (“CGII”)",
+      "shares_allocated": 16500000,
+      "pct_of_offer_shares": 16.95,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.9,
+  "top25_placees_pct_of_offer_shares": 83.5,
+  "notes": "Cornerstone table's 3.42% total is stated as a percentage of total issued H Shares, not offer shares, so the offer-share total is null; cornerstone offer-share percentages were not stated. Cornerstone lock-up of 2026-06-04 is from page 9; the table on page 5 has no lock-up dates."
+}

@@ -1,0 +1,89 @@
+{
+  "offer_price_hkd": 28.0,
+  "offer_shares_total": 42444800,
+  "hk_public_offer_subscription_multiple": 2.67,
+  "international_offer_subscription_multiple": 2.3,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 140,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Zhejiang Leapmotor Technology Co., Ltd.",
+      "shares_allocated": 8406400,
+      "pct_of_offer_shares": 19.81,
+      "pct_of_total_issued_shares_after": 1.03,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-26",
+      "source_page": 14
+    },
+    {
+      "name": "Gotion High-Tech Co., Ltd.",
+      "shares_allocated": 8406400,
+      "pct_of_offer_shares": 19.81,
+      "pct_of_total_issued_shares_after": 1.03,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-26",
+      "source_page": 14
+    },
+    {
+      "name": "Image Frame Investment (HK) Limited",
+      "shares_allocated": 7005400,
+      "pct_of_offer_shares": 16.5,
+      "pct_of_total_issued_shares_after": 0.86,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-03-26",
+      "source_page": 14
+    },
+    {
+      "name": "Castrol Holdings International Limited",
+      "shares_allocated": 2802100,
+      "pct_of_offer_shares": 6.6,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-26",
+      "source_page": 14
+    },
+    {
+      "name": "Shanghai Zizhu High-tech Zone (Group) Co., Ltd",
+      "shares_allocated": 1401000,
+      "pct_of_offer_shares": 3.3,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-26",
+      "source_page": 14
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 66.02,
+  "waiver_allottees": [
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 4171400,
+      "pct_of_offer_shares": 9.8,
+      "relationship": "Connected client under paragraph 5(1) of the Placing Guidelines; connected client of Orient Securities (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "shares_allocated": 4617500,
+      "pct_of_offer_shares": 10.9,
+      "relationship": "Close associate of existing Shareholders holding less than 5% of voting rights",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    },
+    {
+      "name": "Image Frame Investment (HK) Limited",
+      "shares_allocated": 7005400,
+      "pct_of_offer_shares": 16.5,
+      "relationship": "Existing Shareholder, ultimately controlled by a substantial Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.81,
+  "top25_placees_pct_of_offer_shares": 104.58,
+  "notes": "Cornerstone lock-up ends 2024-03-26 for all five investors per the lock-up table. Top 25 placee percentage is taken as stated (Global Offering basis, before over-allotment) and exceeds 100% per the document's table; Top 1 placee is shown as the 8,406,400-share cornerstone allocation."
+}

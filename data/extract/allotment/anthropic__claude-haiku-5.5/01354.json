@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 7.5,
+  "offer_shares_total": 16666800,
+  "hk_public_offer_subscription_multiple": 118.87,
+  "international_offer_subscription_multiple": 0.98,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 122,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "THE REYNOLD LEMKINS GROUP (ASIA) LIMITED",
+      "shares_allocated": 1320000,
+      "pct_of_offer_shares": 7.92,
+      "pct_of_total_issued_shares_after": 1.98,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-02",
+      "source_page": 5
+    },
+    {
+      "name": "Xi'an Dingzhun Education and Technology Co., Ltd./西安盯准教育科技有限公司",
+      "shares_allocated": 1463700,
+      "pct_of_offer_shares": 8.78,
+      "pct_of_total_issued_shares_after": 2.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-02",
+      "source_page": 5
+    },
+    {
+      "name": "Xi'an Tianbo Diagnostics Co., Ltd./西安天博诊断技术有限公司",
+      "shares_allocated": 4391100,
+      "pct_of_offer_shares": 26.35,
+      "pct_of_total_issued_shares_after": 6.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-02",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.05,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 26.35,
+  "top25_placees_pct_of_offer_shares": 81.81,
+  "notes": "Cornerstone lock-up dates are per the lock-up table on page 6; the Reynold Lemkins lock-up ends January 2, 2025 and the other two end July 2, 2025. The document does not identify any waiver allottees, so that list is empty."
+}

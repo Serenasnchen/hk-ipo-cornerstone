@@ -1,0 +1,271 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CPE Peepal Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CPE Management International II Limited (owned by natural persons, none holding 30% or more)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party in the general cornerstone disclosure",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "CPE Peepal Investment Limited is a BVI company whose primary business activity is investment holding; subsidiary of CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership.",
+      "source_page": 224
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party in the general cornerstone disclosure",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "HHLRA, part of the Hillhouse Group, is a Cayman exempted company acting as investment manager of investment funds (limited partnerships); intends to hold through HACF, L.P.",
+      "source_page": 224
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party in the general cornerstone disclosure",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Acts as investment manager for and on behalf of underlying clients of UBS (Lux) Equity Fund—Greater China, China Opportunity and other China equity funds and mandates.",
+      "source_page": 224
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party in the general cornerstone disclosure",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Singapore fund management company (A/I LFMC licence) subscribing as discretionary investment manager of Enreal China Master Fund and Forreal China Value Fund; fund type not further specified.",
+      "source_page": 225
+    },
+    {
+      "name": "Supercluster Universe Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Capital Opportunities Master Fund / Boyu Group, LLC, ultimately controlled by Mr. Xiaomeng Tong",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party in the general cornerstone disclosure",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Cayman company and controlled subsidiary of Boyu Capital Opportunities Master Fund, managed by Boyu Capital Management (Singapore); provides catalytic capital and strategic support for leading companies.",
+      "source_page": 225
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited and Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Parties; Fullgoal Fund is 27.775% owned by Guotai Haitong, parent of GTJA Securities (an Overall Coordinator and Underwriter), so treated as connected clients of GTJA",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Fullgoal HK (wholly owned by Fullgoal Fund) and Fullgoal Fund subscribe on behalf of independent clients; funds are open-ended publicly raised securities investment funds registered with CSRC.",
+      "source_page": 225
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (holds 54.53% of GF Fund Management)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Each of the 13 managed funds stated to be an Independent Third Party",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "GF Fund Management (AUM over RMB 2 trillion) and GF Fund HK subscribe as discretionary investment managers of a total of 13 funds under their management.",
+      "source_page": 226
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd. and Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimate clients of the swap (HTCI Ultimate Clients) stated to be Independent Third Parties; HTCI (Huatai Capital Investment, a subsidiary of HTSC) holds the shares under OTC swaps",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Shanghai Greenwoods manages domestic private funds subscribing via total return swap; HK Greenwoods subscribes as investment manager of Golden China Master Fund and Greenwoods Value Income Fund.",
+      "source_page": 227
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Stated that all investors in the fund are Independent Third Parties",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Wholly owned subsidiary of Mirae Asset Securities Co., Ltd. (Korea investment bank), licensed for type 9 asset management; subscribes on behalf of discretionary fund Mirae Asset Visionary X Fund.",
+      "source_page": 228
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party, as are the Perseverance Funds",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Acts as investment advisor or investment manager on a discretionary basis of no more than six funds and/or managed accounts; holds Capital Markets Services Licence for fund management.",
+      "source_page": 228
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chang Hongna (through Gallantlion Resources PTE. LTD.)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$7,500,000",
+      "evidence": "Primarily engaged in international commodity trading and conducts global capital market investments across TMT, advanced manufacturing and bio-pharmaceuticals.",
+      "source_page": 229
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. WU Weiwei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Procures 3W Global Fund, which aims to maximize absolute return and seek long-term capital growth through value investing.",
+      "source_page": 229
+    },
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Eastern Bell Capital Fund II, L.P. (GP: Eastern Bell Capital II Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Wholly owned subsidiary of Eastern Bell Capital Fund II, L.P.; Eastern Bell Capital II is a leading investor focusing on early and growth stage investments.",
+      "source_page": 229
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Established May 2019 in Beijing; wholly-owned subsidiary of Industrial and Commercial Bank of China Limited, listed in Shanghai and Hong Kong.",
+      "source_page": 229
+    },
+    {
+      "name": "Protium Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Lu Ning",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Investment management firm focused on Greater China equity opportunities; SFC licensed for Type 4 and Type 9; beneficially 100% owned by Lu Ning; strategy type not specified.",
+      "source_page": 230
+    },
+    {
+      "name": "Voyage42 Master Fund and SCC Foresight Ventures Ltd. (Source Code Capital)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Enlightenment Trust (Jersey), with Mr. Charlie Cao and family as beneficiaries",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states neither fund is a close associate of existing Shareholder Guoce Xingchi, as Mr. Cao cannot control it",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Source Code Capital focuses on AI and robotics, intelligent manufacturing, internet and healthcare, has invested in over 300 startup companies.",
+      "source_page": 230
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "WT Funds pursue absolute return and long-term capital appreciation by investing primarily in listed securities of companies with great exposure to the PRC.",
+      "source_page": 230
+    },
+    {
+      "name": "E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; shareholders include GF Securities and Guangdong Finance Trust",
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Leading comprehensive asset management company in the PRC and a QDII; E Fund HK is licensed for Type 1, 4 and 9 and acts for its parent on a discretionary basis.",
+      "source_page": 231
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited (holds 62.2% of China AMC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of CLSA Limited (Overall Coordinator and Underwriter) as CLSA is an indirect subsidiary of CITIC Securities",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Wholly-owned subsidiary of China Asset Management Co., Ltd.; holds Offer Shares on behalf of funds managed on a discretionary basis; no single beneficial owner holds 30% or more.",
+      "source_page": 231
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC – Disruptive Innovation Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun (owner of investment manager Cithara Investment International Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Cayman exempted segregated portfolio company; objective is to deliver risk adjusted absolute return with a focus on long-term capital preservation.",
+      "source_page": 232
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "XIAO Jian",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Cayman exempted company managed by Harbourview Investment Pte. Ltd.; pursues a long-short investment strategy in global listed equities.",
+      "source_page": 232
+    },
+    {
+      "name": "Value Partners Hong Kong Limited and Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited (Stock Exchange code 806)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Major independent Asian asset manager headquartered in Hong Kong; wholly-owned subsidiaries procure funds including Chinese Mainland Focus and China Greenchip funds.",
+      "source_page": 232
+    },
+    {
+      "name": "China Orient Multi-Strategy Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Central Huijin Investment Ltd (via China Orient Asset Management (International) Holding Limited)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent; fund holds 30% or more interest through China Orient Asset Management (International) Holding Limited",
+      "investment_amount_text": "US$1,731,168",
+      "evidence": "Cayman company managed by China Orient International Asset Management Limited; described as multi-strategy; ultimately controlled by Central Huijin Investment Ltd, a state-owned investment company.",
+      "source_page": 233
+    },
+    {
+      "name": "China Merchants Securities Investment Management (Hong Kong) Company Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Merchants Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent; a wholly-owned subsidiary of China Merchants Securities International Company Limited",
+      "investment_amount_text": "US$1,000,000",
+      "evidence": "Wholly-owned subsidiary of China Merchants Securities International; business scope primarily includes proprietary investment and serves as overseas proprietary investment platform.",
+      "source_page": 233
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor list is built from the cornerstone table and information section; sub-entities are grouped under their parent names. Stated Independent Third Party status is given in a general statement covering all investors. Classifications of HHLRA, Arc Avenue, Greenwoods, Perseverance, Yield Royal, and Protium are other_or_unclear because the chapter does not state the fund strategy. Several ultimate parents or domiciles are inferred from described structures. Amounts are for the grouped investors per the table."
+}

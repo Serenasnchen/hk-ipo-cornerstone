@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIMM Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Leung Ming Shu",
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Introduced through Pegasus Capital, a Pre-IPO Investor. Indirectly 25% owned by 58.com Inc.; 75% owned by Mr. Leung, CFO of 58.com group. The chapter's general independence statement does not specifically address GIMM.",
+      "investment_amount_text": "US$6.37 million (HK$50 million)",
+      "evidence": "GIMM is incorporated in the British Virgin Islands and principally engaged in investment holding. It is owned as to 75% by Mr. Leung Ming Shu, who is CFO of 58.com group.",
+      "source_page": 344
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of one of the Joint Overall Coordinators (CITIC Securities group), not of the issuer. Described as independent of the issuer.",
+      "investment_amount_text": "US$4.00 million",
+      "evidence": "ChinaAMC (HK) is a wholly-owned subsidiary of China Asset Management Co., Ltd., owned as to 62.2% by CITIC Securities. A top Chinese fund management company in Hong Kong.",
+      "source_page": 344
+    },
+    {
+      "name": "JKKB Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Management Committee of the Xiaoshan Economic and Technological Development Zone",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "SPV wholly owned by Hangzhou Jinkai Kangbei partnership; LP 99.9% Xiaoshan Assets Operation (state-owned, owned 90% by Xiaoshan Capital Group); GP Caitong Capital, a subsidiary of Caitong Securities, a Joint Bookrunner. Connected client of Caitong Securities. Believed to be independent third parties.",
+      "investment_amount_text": "HK$ equivalent of RMB94 million (US$13.08 million)",
+      "evidence": "JKKB is a special purpose vehicle wholly owned by Hangzhou Jinkai Kangbei; 99.9% LP is Hangzhou Xiaoshan Economic and Technological Development Zone State-owned Assets Operation Co., Ltd.",
+      "source_page": 345
+    },
+    {
+      "name": "Mr. Carl Wu (吳啟楠)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Individual, stated to be an Independent Third Party. Co-Founder and CEO of New Frontier Group; former Managing Director at Blackstone.",
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "Mr. Wu is an individual Cornerstone Investor and an Independent Third Party. He is Co-Founder and CEO of New Frontier Group, an integrated healthcare system company in China.",
+      "source_page": 345
+    },
+    {
+      "name": "SS Morgan Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Zeng Qi (曾淇)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Founded and wholly owned by Ms. Zeng Qi, stated as an Independent Third Party. Headquartered in Hong Kong; invests its own capital in healthcare.",
+      "investment_amount_text": "US$6.00 million",
+      "evidence": "SS Morgan, established in the British Virgin Islands in July 2024 and headquartered in Hong Kong, is an investment holding company... founded and wholly owned by Ms. Zeng Qi, an Independent Third Party.",
+      "source_page": 346
+    },
+    {
+      "name": "Minwise Business Consulting Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Qin Tianyu (秦天宇)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned and managed by its chairman and ultimate beneficial owner Mr. Qin Tianyu, stated as an Independent Third Party. Primarily business consulting and investing its own funds.",
+      "investment_amount_text": "US$4.00 million",
+      "evidence": "Minwise is a limited company incorporated in Hong Kong in April 2021... also investing its own funds. Minwise is wholly owned and managed by Mr. Qin Tianyu, an Independent Third Party.",
+      "source_page": 346
+    },
+    {
+      "name": "Ms. Wang Qianqing (汪牽擎)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Individual, stated to be an Independent Third Party. Founder of YCISM and Suiu medical aesthetics businesses.",
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "Ms. Wang is an individual Cornerstone Investor and an Independent Third Party. Ms. Wang founded YCISM in 2016 and launched Suiu in 2020.",
+      "source_page": 346
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for individuals and personal holding vehicles were classified as family_office_or_individual. GIMM's domicile and its independence status are not clearly stated in the chapter. The chapter says each cornerstone investor is independent 'save as disclosed below', but no specific exception is named for GIMM."
+}

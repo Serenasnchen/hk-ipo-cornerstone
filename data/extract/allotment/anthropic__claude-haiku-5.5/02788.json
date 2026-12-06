@@ -1,0 +1,242 @@
+{
+  "offer_price_hkd": 10.99,
+  "offer_shares_total": 500000000,
+  "hk_public_offer_subscription_multiple": 447.2,
+  "international_offer_subscription_multiple": 19.85,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 219,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 70741000,
+      "pct_of_offer_shares": 14.15,
+      "pct_of_total_issued_shares_after": 3.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "China Hongqiao Group Limited",
+      "shares_allocated": 21222000,
+      "pct_of_offer_shares": 4.24,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 21222000,
+      "pct_of_offer_shares": 4.24,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "Glencore International AG",
+      "shares_allocated": 21222000,
+      "pct_of_offer_shares": 4.24,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "Mercuria Holdings (Singapore) Pte. Ltd.",
+      "shares_allocated": 21222000,
+      "pct_of_offer_shares": 4.24,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 6204000,
+      "pct_of_offer_shares": 1.24,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd. and CICC Financial Trading Limited",
+      "shares_allocated": 4407000,
+      "pct_of_offer_shares": 0.88,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "TURQUOISE HIME, L.P.",
+      "shares_allocated": 10611000,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "Investcorp Verdant Holdings Limited",
+      "shares_allocated": 10611000,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "CPIC Investment Management (H.K.) Company Limited",
+      "shares_allocated": 7074000,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "GF Management Co., Ltd. and GF International Investment Management Limited",
+      "shares_allocated": 7074000,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited and Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 7074000,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 6
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 7074000,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 6
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "shares_allocated": 7074000,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 6
+    },
+    {
+      "name": "Polymer Capital Management (HK) Limited",
+      "shares_allocated": 7074000,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 6
+    },
+    {
+      "name": "Pointer Investment (H.K.) Ltd.",
+      "shares_allocated": 7074000,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 6
+    },
+    {
+      "name": "Brilliant Partners Fund LP and China Core Fund",
+      "shares_allocated": 7074000,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 6
+    },
+    {
+      "name": "Cephei Capital Management (Hong Kong) Limited",
+      "shares_allocated": 4244000,
+      "pct_of_offer_shares": 0.85,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-23",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.66,
+  "waiver_allottees": [
+    {
+      "name": "Hillhouse Investment Management Limited",
+      "shares_allocated": 53056000,
+      "pct_of_offer_shares": 10.61,
+      "relationship": "Close associate of Cornerstone Investor HHLRA",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Lingren Private Equity Fund Management Partnership Enterprise (Limited Partnership)",
+      "shares_allocated": 35000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Close associate of Cornerstone Investor HHLRA",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Robeco HK Limited",
+      "shares_allocated": 2829000,
+      "pct_of_offer_shares": 0.57,
+      "relationship": "Close associate of Cornerstone Investor Turquoise Hime",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Investcorp",
+      "shares_allocated": 3537000,
+      "pct_of_offer_shares": 0.71,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CICC FT",
+      "shares_allocated": 5825000,
+      "pct_of_offer_shares": 1.17,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 5425000,
+      "pct_of_offer_shares": 1.09,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 353500,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 24.77,
+  "top25_placees_pct_of_offer_shares": 79.72,
+  "notes": "Reallocation shown as N/A so set to false. Cornerstone lock-up is a single date (May 23, 2026) for all cornerstones; Investcorp and CICC FT also receive placee allocations listed under consents, and the cornerstone total of 49.66% excludes those additional placee shares."
+}

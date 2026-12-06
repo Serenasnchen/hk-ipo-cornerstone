@@ -1,0 +1,80 @@
+{
+  "offer_price_hkd": 58.85,
+  "offer_shares_total": 11588800,
+  "hk_public_offer_subscription_multiple": 3546.91,
+  "international_offer_subscription_multiple": 5.53,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 130,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Golden Link",
+      "shares_allocated": 1699200,
+      "pct_of_offer_shares": 14.66,
+      "pct_of_total_issued_shares_after": 1.76,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-29",
+      "source_page": 6
+    },
+    {
+      "name": "Taiwan ZMAX",
+      "shares_allocated": 170000,
+      "pct_of_offer_shares": 1.47,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-29",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 16.13,
+  "waiver_allottees": [
+    {
+      "name": "Mr. Liang Jianhong (梁建宏)",
+      "shares_allocated": 20400,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "Spouse of Ms. Zheng Beibei (鄭蓓蓓), an existing Shareholder holding approximately 1.30% of the Company’s issued share capital immediately before the Global Offering.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd. (“GF Securities AM”)",
+      "shares_allocated": 5400,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "GF Securities AM is a member of the same group of companies as GF Securities (Hong Kong) Brokerage Limited (“GF Securities (Hong Kong) Brokerage”).",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China International Capital Corporation Limited (“CICC”)",
+      "shares_allocated": 3000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "CICC is a member of the same group of companies as China International Capital Corporation Hong Kong Securities Limited (“CICCHKS”).",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Value Partners Hong Kong Limited (“VPHK”)",
+      "shares_allocated": 1300,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "VPHK is a member of the same group of companies as GF Securities (Hong Kong) Brokerage",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Value Partners Limited (“VPL”)",
+      "shares_allocated": 100,
+      "pct_of_offer_shares": 0.0009,
+      "relationship": "VPL is a member of the same group of companies as GF Securities (Hong Kong) Brokerage",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 29.32,
+  "top25_placees_pct_of_offer_shares": 90.77,
+  "notes": ""
+}

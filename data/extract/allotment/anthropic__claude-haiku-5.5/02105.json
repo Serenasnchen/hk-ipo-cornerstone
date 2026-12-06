@@ -1,0 +1,89 @@
+{
+  "offer_price_hkd": 12.41,
+  "offer_shares_total": 63728000,
+  "hk_public_offer_subscription_multiple": 5.81,
+  "international_offer_subscription_multiple": 1.09,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 117,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Yuyao Yangming Equity Investment Fund Co., Ltd.",
+      "shares_allocated": 38021000,
+      "pct_of_offer_shares": 59.66,
+      "pct_of_total_issued_shares_after": 9.75,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-12-29",
+      "source_page": 10
+    },
+    {
+      "name": "Future Industry Investment Fund II",
+      "shares_allocated": 9505000,
+      "pct_of_offer_shares": 14.91,
+      "pct_of_total_issued_shares_after": 2.44,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2023-12-29",
+      "source_page": 10
+    },
+    {
+      "name": "Ningbo Yaoshang Yanchuang Chenkai Venture Capital Partnership (Limited Partnership)",
+      "shares_allocated": 5386000,
+      "pct_of_offer_shares": 8.45,
+      "pct_of_total_issued_shares_after": 1.38,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2023-12-29",
+      "source_page": 10
+    },
+    {
+      "name": "OrbiMed Asia Partners III, L.P.",
+      "shares_allocated": 1894500,
+      "pct_of_offer_shares": 2.98,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2023-12-29",
+      "source_page": 10
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 86.0,
+  "waiver_allottees": [
+    {
+      "name": "Future Industry Investment Fund II",
+      "shares_allocated": 9505000,
+      "pct_of_offer_shares": 14.91,
+      "relationship": "Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 2
+    },
+    {
+      "name": "OrbiMed Asia Partners III, L.P.",
+      "shares_allocated": 1894500,
+      "pct_of_offer_shares": 2.98,
+      "relationship": "Existing substantial Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 2
+    },
+    {
+      "name": "Ningbo Yaoshang Yanchuang Chenkai Venture Capital Partnership (Limited Partnership)",
+      "shares_allocated": 5386000,
+      "pct_of_offer_shares": 8.45,
+      "relationship": "Close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 2
+    },
+    {
+      "name": "Mr. Lin Dianhai",
+      "shares_allocated": 2298500,
+      "pct_of_offer_shares": 3.61,
+      "relationship": "Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 59.66,
+  "top25_placees_pct_of_offer_shares": 89.93,
+  "notes": "Mr. Lin Dianhai's placement of 2,298,500 shares is a non-cornerstone waiver allottee. Cornerstone lock-up dates are all 2023-12-29 per the lock-up table, with a six-month lock-up period from listing."
+}

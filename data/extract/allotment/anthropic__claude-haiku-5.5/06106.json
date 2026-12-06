@@ -1,0 +1,161 @@
+{
+  "offer_price_hkd": 101.6,
+  "offer_shares_total": 10497300,
+  "hk_public_offer_subscription_multiple": 5934.56,
+  "international_offer_subscription_multiple": 21.29,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 134,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 1156650,
+      "pct_of_offer_shares": 11.02,
+      "pct_of_total_issued_shares_after": 1.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "Yuanbao Family Office Limited",
+      "shares_allocated": 1156650,
+      "pct_of_offer_shares": 11.02,
+      "pct_of_total_issued_shares_after": 1.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 771100,
+      "pct_of_offer_shares": 7.35,
+      "pct_of_total_issued_shares_after": 0.7,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "shares_allocated": 462650,
+      "pct_of_offer_shares": 4.41,
+      "pct_of_total_issued_shares_after": 0.42,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "Ruihua (International) Investment Limited",
+      "shares_allocated": 385550,
+      "pct_of_offer_shares": 3.67,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "Zhonghe Capital",
+      "shares_allocated": 231300,
+      "pct_of_offer_shares": 2.2,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "Yishao Capital Management (HK) Limited",
+      "shares_allocated": 231300,
+      "pct_of_offer_shares": 2.2,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "Nova Kerry Inc.",
+      "shares_allocated": 154200,
+      "pct_of_offer_shares": 1.47,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-24",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.34,
+  "waiver_allottees": [
+    {
+      "name": "CICC Financial Trading Limited (in connection with Hangzhou Zheshi OTC Swaps)",
+      "shares_allocated": 430700,
+      "pct_of_offer_shares": 4.1,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Aochuang Hangzhou OTC Swaps)",
+      "shares_allocated": 501200,
+      "pct_of_offer_shares": 4.77,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Tibet Longrising OTC Swaps)",
+      "shares_allocated": 3700,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Shanghai Tongyi OTC Swaps)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.0038,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 7700,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 270450,
+      "pct_of_offer_shares": 2.58,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Company Limited",
+      "shares_allocated": 115100,
+      "pct_of_offer_shares": 1.1,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.0185,
+  "top25_placees_pct_of_offer_shares": 82.2603,
+  "notes": "Cornerstone lock-up end date taken from page 13 (all tranches December 24, 2026); the Zhonghe Capital allocation is held via GF Securities Asset Management. Waiver allottee percentages are as stated, assuming the over-allotment option is not exercised."
+}

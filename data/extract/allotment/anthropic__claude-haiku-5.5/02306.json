@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 4.08,
+  "offer_shares_total": 120060000,
+  "hk_public_offer_subscription_multiple": 28.68,
+  "international_offer_subscription_multiple": 1.29,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 112,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Sun Mass Energy",
+      "shares_allocated": 15063000,
+      "pct_of_offer_shares": 12.55,
+      "pct_of_total_issued_shares_after": 1.73,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-01-18",
+      "source_page": 11
+    },
+    {
+      "name": "Maoyan HK",
+      "shares_allocated": 9534000,
+      "pct_of_offer_shares": 7.94,
+      "pct_of_total_issued_shares_after": 1.1,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-01-18",
+      "source_page": 11
+    },
+    {
+      "name": "Mr. Ding Shijia",
+      "shares_allocated": 9534000,
+      "pct_of_offer_shares": 7.94,
+      "pct_of_total_issued_shares_after": 1.1,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-01-18",
+      "source_page": 11
+    },
+    {
+      "name": "TradArt",
+      "shares_allocated": 3813000,
+      "pct_of_offer_shares": 3.18,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-01-18",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.61,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 12.55,
+  "top25_placees_pct_of_offer_shares": 66.1,
+  "notes": "Offer shares total is the Global Offering figure before over-allotment (120,060,000). Cornerstone lock-up date taken from the lock-up table (January 18, 2024); the text separately describes a 12-month Lock-up Period from the Listing Date. Top placee percentages are the 'total Offer Shares, over-allotment not exercised' column."
+}

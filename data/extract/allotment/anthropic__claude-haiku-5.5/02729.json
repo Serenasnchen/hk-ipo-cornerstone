@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 16.66,
+  "offer_shares_total": 36798000,
+  "hk_public_offer_subscription_multiple": 2153.26,
+  "international_offer_subscription_multiple": 3.37,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 123,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 5.71,
+  "top25_placees_pct_of_offer_shares": 74.49,
+  "notes": "No cornerstone section appears in the document. The lock-up tables cover Pre-Listing Concert Parties and Pre-IPO Investors, not cornerstone investors. Reallocation is marked N/A and the final HK public offer equals the initial amount, so no clawback is indicated."
+}

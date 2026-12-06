@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hongkong Valsun Technology Limited (香港華成雲商科技有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sailvan Times (ChiNext-listed, 301381.SZ)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Indirect wholly-owned subsidiary of Sailvan Times, an existing minority Shareholder (about 0.46%) and existing minority client of the Company.",
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "Valsun Technology is an indirect wholly-owned subsidiary of Sailvan Times. Sailvan Times is an integrated cross-border e-commerce services provider which is listed on ChiNext",
+      "source_page": 332
+    },
+    {
+      "name": "LC Logistics, Inc. (樂艙物流股份有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority client and existing minority supplier of the Company; close associate of Ms. Li Yan, an existing minority Shareholder (about 0.50%).",
+      "investment_amount_text": "HK$25.00 million",
+      "evidence": "LC Logistics, Inc. is an integrated cross-border seaborne logistics service provider in China which is listed on the Main Board of the Hong Kong Stock Exchange (stock code: 02490).",
+      "source_page": 332
+    },
+    {
+      "name": "Ms. Wong, Ka Wai Vivian",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by Pre-IPO investor Shenzhen Capital Group; chapter states she is an Independent Third Party.",
+      "investment_amount_text": "HK$30.00 million",
+      "evidence": "Ms. Wong is an individual Cornerstone Investor. She has been working in Centralcon Properties Company Limited since November 2015, with her current position as a director therein.",
+      "source_page": 332
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Ms. Wong's domicile is not stated in the chapter; domicile for Valsun uses its ultimate parent Sailvan Times. Ultimate controlling entity of Sailvan Times is not stated. Related-party status for Ms. Wong is inferred from the chapter's general Independent Third Party statement."
+}

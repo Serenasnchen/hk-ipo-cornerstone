@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Junshi Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiong Fengxiang and Xiong Jun (acting in concert), via Shanghai Junshi Biosciences Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Shanghai Junshi Biosciences Co., Ltd. (HKEX 1877, SSE 688180), an innovation-driven biopharmaceutical company; chapter says independent from the Company.",
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Junshi Hong Kong is a wholly-owned subsidiary of Shanghai Junshi Biosciences Co., Ltd., an innovation-driven biopharmaceutical company; controlled by Mr. Xiong Fengxiang and Mr. Xiong Jun.",
+      "source_page": 264
+    },
+    {
+      "name": "Sanjin International Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Guilin Sanjin Pharmaceutical Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Guilin Sanjin Pharmaceutical Co., Ltd. (Shenzhen Stock Exchange, 002275), a traditional Chinese medicine company; chapter says independent from the Company.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Sanjin International is a BVI company principally engaged in investment holding, wholly owned by Guilin Sanjin Pharmaceutical Co., Ltd., engaged in traditional Chinese medicines and related pharmaceuticals.",
+      "source_page": 264
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shandong Provincial People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Shandong Development Investment Holding Group Co., Ltd., which is about 97.88% owned by the Shandong provincial SASAC; chapter says independent from the Company.",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Guohui HK is wholly owned by Shandong Development Investment Holding Group Co., Ltd., which is owned as to approximately 97.88% by the State-owned Assets Supervision and Administration Commission of Shandong Provincial People's Government.",
+      "source_page": 264
+    },
+    {
+      "name": "Charm Harvest International Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Tang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Mr. Tang, an executive Director and Controlling Shareholder of the Company; a core connected person and close associate of an existing shareholder. Waiver granted by the Stock Exchange.",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "CHIL is a Hong Kong company primarily engaged in investment activities, wholly owned by Mr. Tang, an executive Director and Controlling Shareholder.",
+      "source_page": 255
+    },
+    {
+      "name": "WuXi Biologics HealthCare Venture",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "WuXi Biologics (Cayman) Inc. (HKEX 2269)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of WuXi Biologics (Cayman) Inc., a CRDMO company listed in Hong Kong; chapter says independent from the Company.",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "WuXi Biologics Venture is a limited liability partnership established in Hong Kong, focusing on investments in companies in the biopharmaceutical, biotechnology and healthcare sectors.",
+      "source_page": 265
+    },
+    {
+      "name": "Splendid Zhonghe (Tianjin) Investment Management Co., Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Splendid Zhonghe (Beijing) Capital Co., Ltd. (Zhonghe Capital), a full-industry-chain investment platform; largest individual shareholder Mr. Zhang Jingting (30.80%), described as independent third party.",
+      "investment_amount_text": "US$1.0 million",
+      "evidence": "Zhonghe Capital is a full-industry-chain investment platform with cumulative AUM exceeding RMB29 billion, making strategic investments in more than 200 listed companies and growth enterprises.",
+      "source_page": 265
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not state the issuer's industry, so Junshi's classification as strategic_industry_corporate rests on it being an operating biopharma company. The Zhonghe investor is named Splendid Zhonghe (Tianjin) Investment Management Co., Ltd. in the text; the tables label it Zhonghe Capital. Its subscription may be made through QDII(s). Ultimate controller of Zhonghe Capital is not stated. CHIL is named Charm Harvest International Limited in the chapter (abbreviated CHIL). WuXi Biologics Venture domicile is coded mainland_china based on the Cayman parent's operations, which is an inference."
+}

@@ -1,0 +1,80 @@
+{
+  "offer_price_hkd": 22.15,
+  "offer_shares_total": 63432300,
+  "hk_public_offer_subscription_multiple": 3.5,
+  "international_offer_subscription_multiple": 1.08,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 138,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Modern Direct Investment New Energy Technology Co., Limited",
+      "shares_allocated": 17296000,
+      "pct_of_offer_shares": 27.27,
+      "pct_of_total_issued_shares_after": 5.91,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-07",
+      "source_page": 4
+    },
+    {
+      "name": "Zhuhai Gokin New Energy Investment Co., Ltd",
+      "shares_allocated": 4791100,
+      "pct_of_offer_shares": 7.55,
+      "pct_of_total_issued_shares_after": 1.64,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-07",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 34.82,
+  "waiver_allottees": [
+    {
+      "name": "Modern Direct Investment New Energy Technology Co., Limited",
+      "shares_allocated": 17296000,
+      "pct_of_offer_shares": 27.27,
+      "relationship": "Cornerstone investor and close associate of Shangrao Economic and Technological Development Zone Industrial Development Investment Co., Ltd., an Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Zhuhai Gokin New Energy Investment Co., Ltd (through GF Securities AM)",
+      "shares_allocated": 4791100,
+      "pct_of_offer_shares": 7.55,
+      "relationship": "The asset manager of the investor is a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Changzhou Jingmao International Trade Co., Ltd. (through GF Securities AM)",
+      "shares_allocated": 3611700,
+      "pct_of_offer_shares": 5.69,
+      "relationship": "The asset manager of the investor is a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Hymson Laser Intelligent Equipment (Jiangsu) Co., Ltd. (through GF Securities AM)",
+      "shares_allocated": 3504900,
+      "pct_of_offer_shares": 5.53,
+      "relationship": "The asset manager of the investor is a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Wuxi DK Electronic Materials Co., Ltd. (through GF Securities AM)",
+      "shares_allocated": 2844200,
+      "pct_of_offer_shares": 4.48,
+      "relationship": "The asset manager of the investor is a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.27,
+  "top25_placees_pct_of_offer_shares": 89.44,
+  "notes": "Top 1 and top 25 percentages are from the placee concentration table (of total Offer Shares, Over-allotment not exercised). Cornerstone lock-up ends 7 November 2025 for both investors, and the cornerstone total is taken from the subtotal row."
+}

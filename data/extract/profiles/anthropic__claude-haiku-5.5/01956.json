@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "China Orient Enhanced Income Fund",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Central Huijin Investment Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6,000 thousand",
+      "evidence": "Discretionary fund managed by China Orient International Asset Management Limited; ultimately controlled by Central Huijin Investment Ltd, a state-owned investment company acting for the PRC. Investors stated to be Independent Third Parties.",
+      "source_page": 263
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6,000 thousand",
+      "evidence": "HGI is an SFC-licensed asset manager subscribing as discretionary investment manager for funds and mandate accounts; wholly owned by Harvest Financial Group, under Harvest Fund Management Co., Ltd. Independent third party.",
+      "source_page": 263
+    },
+    {
+      "name": "First Seafront Asset Management Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "First Seafront Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000 thousand",
+      "evidence": "HK-incorporated SFC-licensed (Types 1, 4, 9) investment manager for discretionary Cayman funds; ultimately owned by First Seafront Holding Limited. Chapter does not state fund strategy. Independent Third Party.",
+      "source_page": 264
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shandong Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000 thousand",
+      "evidence": "Wholly owned by Shandong Development Investment Holding Group Co., Ltd., which is about 97.88% owned by the State-owned Assets Supervision and Administration Commission of Shandong Province.",
+      "source_page": 264
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000 thousand",
+      "evidence": "HK-incorporated wholly-owned subsidiary of Huatai Securities Co., Ltd. (HTSC), a securities group listed in Shanghai, Hong Kong and London. Investors stated to be Independent Third Parties.",
+      "source_page": 265
+    },
+    {
+      "name": "CMBC International Investment (HK) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Minsheng Bank Corp., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,000 thousand",
+      "evidence": "Directly wholly owned by CMBC International Holdings Limited, which is wholly owned by China Minsheng Bank Corp., Ltd., listed in Shanghai (600016) and Hong Kong (1988).",
+      "source_page": 265
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Cornerstone investors are identified in the table on page 263. Independence (related_to_issuer false) is taken from the chapter's blanket statement that all Cornerstone Investors are Independent Third Parties. The chapter spells CMBC International inconsistently (CBMC on page 262). China Orient EIF is classified by its ultimate controlling state investor, Central Huijin. First Seafront's strategy is not described, so its type is unclear."
+}

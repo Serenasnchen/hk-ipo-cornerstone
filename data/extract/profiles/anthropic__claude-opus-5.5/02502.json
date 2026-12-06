@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhongsheng Holdings Company Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Zhongsheng Group Holdings Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through the business network of Director Mr. Yiu Chiu Fai; otherwise no relationship",
+      "investment_amount_text": "US$6 million or 10% of Offer Shares, whichever lower",
+      "evidence": "Investment holding subsidiary of Zhongsheng Group Holdings (HK listed, 881), principally engaged in sale and service of motor vehicles",
+      "source_page": 413
+    },
+    {
+      "name": "Genesis M Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zenith Steel Group Co., Ltd. (Dong Caiping holds approx. 57.20%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Zenith Steel holds 22.27% of Shenzhen Jinma (subsidiary of Controlling Shareholder Jinma Energy) and buys coke from / provides consultancy to the Jinma Group; not a connected person of the Company",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Wholly-owned subsidiary of Zenith Steel, an iron and steel conglomerate; Jinma Group sells coke to Zenith Steel Group",
+      "source_page": 414
+    },
+    {
+      "name": "Prosperity Steel United Singapore Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "You Zhenhua",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through business network with the Jinma Group; otherwise no relationship",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Principal activity is trading of commodities; one of the largest iron ore traders in the world, also trading coal and nickel ore",
+      "source_page": 416
+    },
+    {
+      "name": "Max Success Group Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yeung Chi Ming",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through the business network of Director Mr. Yiu Chiu Fai; otherwise no relationship",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Investment holding company wholly owned by Mr. Yeung Chi Ming",
+      "source_page": 416
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Zhongsheng is an auto dealer group, not clearly in the issuer's value chain; classified other_or_unclear. Its amount is capped at lower of US$6 million or 10% of Offer Shares (table shows US$3.357-4.578 million). Genesis M's parent has business dealings with the Controlling Shareholder's group (not directly with the issuer); marked related. Max Success domicile assumed Hong Kong based on Mr. Yeung's HK roles, not explicitly stated."
+}

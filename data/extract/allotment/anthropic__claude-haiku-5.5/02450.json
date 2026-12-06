@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 1.91,
+  "offer_shares_total": 66000000,
+  "hk_public_offer_subscription_multiple": 12.26,
+  "international_offer_subscription_multiple": 0.95,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 137,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "China Galaxy International Asset Management (Hong Kong) Co., Limited",
+      "shares_allocated": 1308000,
+      "pct_of_offer_shares": 1.98,
+      "relationship": "Connected client of distributor China Galaxy International Securities (Hong Kong) Co., Limited; fellow subsidiary of the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.3,
+  "top25_placees_pct_of_offer_shares": 66.1,
+  "notes": "No cornerstone investor section appears in the document. The 2.00 percent-scale figures in the concentration table are shown against the 66,000,000 global offer shares; the lock-up table gives the Company and Controlling Shareholders a last lock-up day of 20 July 2023, with the controlling shareholder lock-up split into a first six-month period ending 20 July 2023 and a second period ending 20 January 2024."
+}

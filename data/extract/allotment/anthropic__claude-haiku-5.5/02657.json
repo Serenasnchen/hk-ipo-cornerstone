@@ -1,0 +1,206 @@
+{
+  "offer_price_hkd": 77.77,
+  "offer_shares_total": 13966450,
+  "hk_public_offer_subscription_multiple": 1235.81,
+  "international_offer_subscription_multiple": 19.79,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 149,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "shares_allocated": 1501150,
+      "pct_of_offer_shares": 10.75,
+      "pct_of_total_issued_shares_after": 1.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 1200950,
+      "pct_of_offer_shares": 8.6,
+      "pct_of_total_issued_shares_after": 0.86,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Loyal Valley Capital",
+      "shares_allocated": 1000750,
+      "pct_of_offer_shares": 7.17,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "shares_allocated": 1000750,
+      "pct_of_offer_shares": 7.17,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "SynerSuccess Capital Ltd.",
+      "shares_allocated": 800600,
+      "pct_of_offer_shares": 5.73,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "shares_allocated": 500350,
+      "pct_of_offer_shares": 3.58,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "shares_allocated": 200150,
+      "pct_of_offer_shares": 1.43,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-29",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 44.43,
+  "waiver_allottees": [
+    {
+      "name": "Gemsolar Capital Series SPC – Gemsolar Meda Investment Fund SP",
+      "shares_allocated": 390300,
+      "pct_of_offer_shares": 2.79,
+      "relationship": "close associate of Xiamen Womeida Investment Co., Ltd., an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Brightness Ocean Investment Ltd.",
+      "shares_allocated": 100100,
+      "pct_of_offer_shares": 0.72,
+      "relationship": "close associate of Zhangjiagang Xinghanyanchuang Investment Partnership (Limited Partnership), an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "shares_allocated": 509000,
+      "pct_of_offer_shares": 3.64,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Loyal Valley Capital",
+      "shares_allocated": 334150,
+      "pct_of_offer_shares": 2.39,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "SynerSuccess Capital Ltd.",
+      "shares_allocated": 267300,
+      "pct_of_offer_shares": 1.91,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "shares_allocated": 66800,
+      "pct_of_offer_shares": 0.48,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "shares_allocated": 401000,
+      "pct_of_offer_shares": 2.87,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Tulip Fund, L.P.",
+      "shares_allocated": 334150,
+      "pct_of_offer_shares": 2.39,
+      "relationship": "A close associate of a Cornerstone Investor, Duckling Fund",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "shares_allocated": 160000,
+      "pct_of_offer_shares": 1.15,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 3300,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 36500,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 36500,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 79350,
+      "pct_of_offer_shares": 0.57,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 243150,
+      "pct_of_offer_shares": 1.74,
+      "relationship": "A connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.39,
+  "top25_placees_pct_of_offer_shares": 83.22,
+  "notes": "Clawback marked N/A for both tranches, so no reallocation. Cornerstone lock-up end date 2026-06-29 is from the page 9 table; Mega Prime and Dajia Life appear in both cornerstone and waiver tables."
+}

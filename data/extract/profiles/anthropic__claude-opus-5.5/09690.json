@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhejiang Leapmotor Technology Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "a Chinese NEV company with full-suite of R&D capabilities... designs, develops, manufactures and sells NEVs; subscribing via EPF GuangYing Overseas No.17 QDII SMA",
+      "source_page": 366
+    },
+    {
+      "name": "Gotion High-Tech Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Li Zhen",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "engage in independent research and development, production and sales of EV lithium-ion batteries... Its major products are EV batteries and ESS batteries",
+      "source_page": 366
+    },
+    {
+      "name": "Image Frame Investment (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder; ultimately controlled by Tencent, a substantial shareholder holding 19.68% of Class A Shares; exercising anti-dilution option; has Board representation",
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "ultimately controlled by Tencent Holdings Limited, a global technology company listed on the Stock Exchange (stock code: 0700), one of our substantial shareholders",
+      "source_page": 367
+    },
+    {
+      "name": "Castrol Holdings International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BP p.l.c",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Business partner of the Group in lubricating oils sales and distribution",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "world-leading manufacturer, distributor and marketer of premium lubricating oils and greases; subsidiary of bp, an integrated energy company",
+      "source_page": 367
+    },
+    {
+      "name": "Shanghai Zizhu High-tech Zone (Group) Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Shanghai Zijiang (Group) Co., Ltd. (beneficial owner Mr. Shen Wen)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "entity established and approved by the PRC government to be responsible for the development of transferred land plots in Shanghai Zizhu High-tech Zone",
+      "source_page": 368
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Shanghai Zizhu is described as a government-approved high-tech zone development entity but is ultimately controlled by Shanghai Zijiang, a private investment holding group owned by Mr. Shen Wen; classification as local platform is ambiguous (could be family_office/private). Image Frame (Tencent) is a technology company and existing shareholder; classified as strategic corporate. Tencent's domicile assumed mainland China/HK-listed. Leapmotor, Gotion and Shanghai Zizhu subscribe via Everbright PGIM Fund Management QDII SMAs. Castrol relationship: issuer acquainted through business relationship."
+}

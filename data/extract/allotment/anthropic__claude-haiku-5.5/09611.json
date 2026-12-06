@@ -1,0 +1,197 @@
+{
+  "offer_price_hkd": 31.0,
+  "offer_shares_total": 52259100,
+  "hk_public_offer_subscription_multiple": 1149.76,
+  "international_offer_subscription_multiple": 9.02,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 172,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Qualcomm Ventures LLC",
+      "shares_allocated": 2010600,
+      "pct_of_offer_shares": 3.85,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-21",
+      "source_page": 7
+    },
+    {
+      "name": "Jiangxi Guokong Private Equity Fund Management Co., Ltd.",
+      "shares_allocated": 3896700,
+      "pct_of_offer_shares": 7.46,
+      "pct_of_total_issued_shares_after": 0.75,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-21",
+      "source_page": 7
+    },
+    {
+      "name": "WILL semiconductor Limited",
+      "shares_allocated": 2513200,
+      "pct_of_offer_shares": 4.81,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-21",
+      "source_page": 7
+    },
+    {
+      "name": "Hong Kong Yuto Printing Company Limited",
+      "shares_allocated": 2513200,
+      "pct_of_offer_shares": 4.81,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-21",
+      "source_page": 7
+    },
+    {
+      "name": "Qingdao Guanlan and Guotai Junan Investments (Hong Kong) Limited (in connection with Guanlan OTC Swaps)",
+      "shares_allocated": 2010600,
+      "pct_of_offer_shares": 3.85,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-21",
+      "source_page": 7
+    },
+    {
+      "name": "Endless Growth NH Limited",
+      "shares_allocated": 1256600,
+      "pct_of_offer_shares": 2.4,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-21",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 27.18,
+  "waiver_allottees": [
+    {
+      "name": "Endless Growth NH Limited",
+      "shares_allocated": 1256600,
+      "pct_of_offer_shares": 2.4,
+      "relationship": "Shareholders of Endless Growth are an existing minority shareholder of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GTHT Onshore Ultimate Client under the Employee Preferential Offering",
+      "shares_allocated": 3339500,
+      "pct_of_offer_shares": 6.39,
+      "relationship": "Service trust subscribed by Eligible Employees under the Employee Preferential Offering",
+      "relationship_category": "director_employee_or_connected_person",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Yuanxin Investments",
+      "shares_allocated": 351800,
+      "pct_of_offer_shares": 0.67,
+      "relationship": "Close associates of existing shareholders of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Qingdao Guanlan",
+      "shares_allocated": 1093900,
+      "pct_of_offer_shares": 2.09,
+      "relationship": "Same fund manager entity as Qingdao Guanlan and Guotai Junan Investments (Hong Kong) Limited cornerstone; further allocation under paragraph 18 consent",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Gemming Capital Limited",
+      "shares_allocated": 158000,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "Close associate of Qingdao Guanlan",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 1093900,
+      "pct_of_offer_shares": 2.09,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 493300,
+      "pct_of_offer_shares": 0.94,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 59800,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 2704200,
+      "pct_of_offer_shares": 5.17,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "ABCI Asset Management Limited",
+      "shares_allocated": 25100,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 351800,
+      "pct_of_offer_shares": 0.67,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management Co., Ltd",
+      "shares_allocated": 514400,
+      "pct_of_offer_shares": 0.98,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 38700,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Galaxy International Investment Company Limited",
+      "shares_allocated": 578100,
+      "pct_of_offer_shares": 1.11,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 7.46,
+  "top25_placees_pct_of_offer_shares": 82.69,
+  "notes": "Cornerstone total of 27.18% and top1/top25 figures taken from the stated tables (top1/top25 use the no-over-allotment column). Guanlan Linze is named in the Qingdao Guanlan row without its own share figures, so it is omitted from the waiver list; Gemming Capital's 158000 shares are listed separately."
+}

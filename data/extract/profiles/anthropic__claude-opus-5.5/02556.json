@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "VH Nanchang Donghu Asset Capital LPF",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government of Nanchang Municipality of the PRC",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.50 million",
+      "evidence": "Held 80% by Nanchang Industry Investment (ultimately controlled by People's Government of Nanchang Municipality) and 20% by Nanchang Dongkong (Finance Bureau of Donghu District).",
+      "source_page": 403
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "VH Nanchang Donghu is a Hong Kong-incorporated LPF managed by GP Victoria Harbour International Financial Holdings Limited (largest shareholder JY (HK), ultimate largest shareholder Mr. Sun Guangfu). Its LPs are Nanchang local government/SOE vehicles, so it is classified by the LPs; the ultimate parent is given as the Nanchang Municipal Government (80% LP). Domicile was set to mainland China on the same basis, although the fund is Hong Kong-incorporated. Both investors are stated to be Independent Third Parties.\n\nThe investors array contains only VH Nanchang Donghu. A second cornerstone investor, Barjai, is described on page 403 and should have been included but was omitted. Its details per the chapter:\n- name: Barjai Trading Company Limited\n- investor_type: local_government_or_soe_platform\n- ultimate_parent: People's Government of Jiangxi Province of the PRC\n- domicile: mainland_china (Barjai is Hong Kong-incorporated; its parent is in mainland China)\n- related_to_issuer: false (stated to be an Independent Third Party)\n- relationship_note: null\n- investment_amount_text: HK$19.85 million (equivalent to US$2.54 million)\n- evidence: Wholly owned by Hua Gan Holdings, wholly controlled by Jiangxi Financial Holding Group, ultimately wholly-owned by the People's Government of Jiangxi Province.\n- source_page: 403"
+}

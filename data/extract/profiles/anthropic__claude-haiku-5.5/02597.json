@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Tongzhou International Development Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Beijing SASAC",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of Beijing Tongzhou Development Group Co., Ltd., ultimately beneficially owned by Beijing SASAC; a close associate of existing shareholders Oriental Huagai and Huagai VC, which are also controlled by Beijing SASAC.",
+      "investment_amount_text": "approximately HK$131.4 million (RMB120,000,000)",
+      "evidence": "Tongzhou International is wholly-owned subsidiary of Beijing Tongzhou Development Group, ultimately beneficially owned by the Beijing SASAC; State-owned Assets Supervision and Administration Commission of Tongzhou District, Beijing.",
+      "source_page": 302
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The Cornerstone Investor is named as Tongzhou International Development Limited in the chapter; the parent Beijing Tongzhou is a state-owned industrial park developer and financial services group. Investor type classified as local government/SOE platform based on ownership by Beijing SASAC/Tongzhou District SASAC. The chapter describes the investment amount as approximately HK$131.4 million; the RMB 120,000,000 figure is shown in the table. Page 310 introduces the investor, so source_page reflects the description starting on page 302."
+}

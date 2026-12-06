@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 8.88,
+  "offer_shares_total": 106562500,
+  "hk_public_offer_subscription_multiple": 9.84,
+  "international_offer_subscription_multiple": 1.13,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 83,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GF Fund Management Co., Ltd. (廣發基金管理有限公司)",
+      "shares_allocated": 13256000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-08-09",
+      "source_page": 5
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited (國惠(香港)控股有限公司)",
+      "shares_allocated": 8837500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.83,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-08-09",
+      "source_page": 5
+    },
+    {
+      "name": "Maxwell Technology Pte. Ltd.",
+      "shares_allocated": 13152500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-08-09",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "XINCHAO (HK) INVESTMENT LIMITED (欣潮(香港)投資有限公司)",
+      "shares_allocated": 1126000,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of the Relevant Existing Minority Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 6184500,
+      "pct_of_offer_shares": null,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Maxwell Technology Pte. Ltd.",
+      "shares_allocated": 13152500,
+      "pct_of_offer_shares": null,
+      "relationship": "A company in the same group of a supplier of the Company",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.44,
+  "top25_placees_pct_of_offer_shares": 87.39,
+  "notes": "Cornerstone offer-share percentages are not stated in the cornerstone table, so they are null; the table gives only percentages of total issued H shares and total issued share capital. Lock-up end date taken from the cornerstone lock-up table on page 12 (August 9, 2027); page 19 refers to a nine-month lock-up, which conflicts with this."
+}

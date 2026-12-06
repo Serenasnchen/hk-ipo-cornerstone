@@ -1,0 +1,143 @@
+{
+  "offer_price_hkd": 27.64,
+  "offer_shares_total": 47130200,
+  "hk_public_offer_subscription_multiple": 481.71,
+  "international_offer_subscription_multiple": 3.46,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 82,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Junshi Hong Kong Limited",
+      "shares_allocated": 5668200,
+      "pct_of_offer_shares": 12.03,
+      "pct_of_total_issued_shares_after": 1.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-27",
+      "source_page": 2
+    },
+    {
+      "name": "Sanjin International Co., Ltd.",
+      "shares_allocated": 4251200,
+      "pct_of_offer_shares": 9.02,
+      "pct_of_total_issued_shares_after": 0.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-27",
+      "source_page": 3
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "shares_allocated": 1983800,
+      "pct_of_offer_shares": 4.21,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-27",
+      "source_page": 3
+    },
+    {
+      "name": "CHIL",
+      "shares_allocated": 1983800,
+      "pct_of_offer_shares": 4.21,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-27",
+      "source_page": 3
+    },
+    {
+      "name": "WuXi Biologics HealthCare Venture",
+      "shares_allocated": 850200,
+      "pct_of_offer_shares": 1.8,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-27",
+      "source_page": 3
+    },
+    {
+      "name": "Splendid Zhonghe (Tianjin) Investment Management Co., Ltd.",
+      "shares_allocated": 283400,
+      "pct_of_offer_shares": 0.6,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-27",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.87,
+  "waiver_allottees": [
+    {
+      "name": "CHIL",
+      "shares_allocated": 1983800,
+      "pct_of_offer_shares": 4.21,
+      "relationship": "Core connected person of the Company and close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 1769400,
+      "pct_of_offer_shares": 3.75,
+      "relationship": "Existing shareholder of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 485200,
+      "pct_of_offer_shares": 1.03,
+      "relationship": "Connected client of CLSA as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 36000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client of CLSA as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 2339600,
+      "pct_of_offer_shares": 4.96,
+      "relationship": "Connected client of CLSA as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 36000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client of HTI as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    },
+    {
+      "name": "ABCI Asset Management Limited",
+      "shares_allocated": 198600,
+      "pct_of_offer_shares": 0.42,
+      "relationship": "Connected client of ABCI Capital and ABCI Securities as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 1769400,
+      "pct_of_offer_shares": 3.75,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 4
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 12.03,
+  "top25_placees_pct_of_offer_shares": 78.9,
+  "notes": "E Fund Management Co., Ltd. appears twice in the waiver allottee table (as an existing shareholder and as a connected client of GF Securities), each for 1,769,400 shares. Cornerstone lock-up end date is the same for all cornerstones (2026-10-27)."
+}

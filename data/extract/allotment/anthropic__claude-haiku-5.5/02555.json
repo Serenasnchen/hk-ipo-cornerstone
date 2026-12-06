@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 17.5,
+  "offer_shares_total": 147763400,
+  "hk_public_offer_subscription_multiple": 0.5,
+  "international_offer_subscription_multiple": 1.11,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 122,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Yunhang Supply Chain (Hong Kong) Limited",
+      "shares_allocated": 13273000,
+      "pct_of_offer_shares": 8.98,
+      "relationship": "Close associate of an existing shareholder of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 671000,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "Member of same group as GF Securities (Hong Kong) Brokerage Limited, a distributor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.11,
+  "top25_placees_pct_of_offer_shares": 97.13,
+  "notes": "No cornerstone investor section appears; the lock-up tables cover controlling shareholders, pre-IPO investors and existing shareholders. Claw-back is stated as not triggered, but 7,440,800 shares were reallocated from the Public Offer to the International Offer, so reallocation is recorded as false under the clawback definition."
+}

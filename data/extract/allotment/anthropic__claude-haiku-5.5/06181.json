@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 40.5,
+  "offer_shares_total": 22368900,
+  "hk_public_offer_subscription_multiple": 582.15,
+  "international_offer_subscription_multiple": 11.9,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 108,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 6751000,
+      "pct_of_offer_shares": 30.18,
+      "pct_of_total_issued_shares_after": 4.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-27",
+      "source_page": 5
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 2025300,
+      "pct_of_offer_shares": 9.05,
+      "pct_of_total_issued_shares_after": 1.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-27",
+      "source_page": 5
+    },
+    {
+      "name": "CPE Greater China Enterprises Growth Fund",
+      "shares_allocated": 2025300,
+      "pct_of_offer_shares": 9.05,
+      "pct_of_total_issued_shares_after": 1.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-27",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 48.29,
+  "waiver_allottees": [
+    {
+      "name": "BA Sky Limited",
+      "shares_allocated": 384300,
+      "pct_of_offer_shares": 1.72,
+      "relationship": "Existing shareholder/Director or its close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 30.18,
+  "top25_placees_pct_of_offer_shares": 63.05,
+  "notes": "Cornerstone lock-up dates are all December 27, 2024 per the cornerstone lock-up table; the China Southern Asset Management name spans pages 5 and 6. Placee concentration figures assume no exercise of the over-allotment option."
+}

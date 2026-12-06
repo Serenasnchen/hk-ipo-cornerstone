@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "China Post Life Insurance Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party with no relationship with the Company; subscribes through QDII programs in the PRC; ultimately controlled by China Post Group Corporation Limited, which is controlled by the Ministry of Finance of the State Council.",
+      "investment_amount_text": "US$50.0 million (HK$391.9 million)",
+      "evidence": "China Post Life Insurance Company Limited, a life insurance company controlled by China Post Group Corporation Limited, which is controlled by the Ministry of Finance of the State Council",
+      "source_page": 386
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; 100% owned by Postal Savings Bank of China (stock code 1658), controlled by China Post Group Corporation Limited; shares held via GFAM QDII asset management accounts.",
+      "investment_amount_text": "US$15.0 million (HK$117.6 million)",
+      "evidence": "PSBC Wealth Management Co., Ltd. ... in which Postal Savings Bank of China Co., Ltd. holds a 100% stake and is controlled by China Post Group Corporation Limited ... wealth management products to the general public",
+      "source_page": 386
+    },
+    {
+      "name": "Valin Group Hongkong International Trade Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Hunan Provincial People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; wholly-owned subsidiary of Hunan Iron & Steel Group, a state-owned enterprise controlled by Hunan provincial SASAC.",
+      "investment_amount_text": "US$26.5 million (HK$207.9 million)",
+      "evidence": "Valin HK is a wholly-owned subsidiary of Hunan Iron & Steel Group, a state-owned enterprise controlled by the State-owned Assets Supervision and Administration Commission of Hunan Provincial People's Government",
+      "source_page": 377
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes on a non-discretionary basis to hedge Tibet Longrising OTC Swaps for ultimate clients (nine private funds managed by Tibet Longrising Asset Management Co., Ltd.); CICC FT is a connected client of CICCHKS.",
+      "investment_amount_text": "US$20.0 million (HK$156.8 million)",
+      "evidence": "CICC Financial Trading Limited and China International Capital Corporation Limited will enter into a series of cross border delta-one OTC swap transactions with each other and the ultimate clients",
+      "source_page": 377
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Hedges Shenzhen Yongxin OTC Swaps on a non-discretionary basis for the GTHT Ultimate Client (Shenzhen Yongxin Industrial Investment Partnership Enterprise (Limited Partnership)); indirectly wholly owned by Guotai Haitong Securities.",
+      "investment_amount_text": "US$12.8 million (HK$100.0 million)",
+      "evidence": "Guotai Junan Investments (Hong Kong) Limited is a Hong Kong incorporated company... indirectly wholly owned by Guotai Haitong Securities Co., Ltd., a leading securities firm in China",
+      "source_page": 379
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Cornerstone investors are listed in a table with subscribing entities paired with ultimate clients. Tibet Longrising and CICC FT entry uses CICC Financial Trading Limited as the subscriber; Shenzhen Yongxin and GTINV entry uses GTINV as the subscriber. Investor_type for CICC FT and GTINV follows the broker-managed vehicle rule; their ultimate clients are private funds (Tibet Longrising) and a limited partnership (Shenzhen Yongxin), which the chapter does not classify further. PSBC Wealth subscribes via GFAM QDII accounts, classed as asset manager. Valin HK classed as SOE platform; chapter does not state its industry relationship to the issuer. Ultimate parent of CICC FT is listed and no controlling person is stated."
+}

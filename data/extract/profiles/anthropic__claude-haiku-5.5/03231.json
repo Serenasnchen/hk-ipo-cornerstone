@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "SensePower Management Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "SenseTime Group Inc.",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Pre-IPO Investor Jiujiang Youdi (an existing minority shareholder); both are ultimately owned by SenseTime Group Inc.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "SensePower is an indirect wholly-owned subsidiary of SenseTime Group Inc., listed on the Main Board (0020.HK), principally engaged in research, development and application of AI infrastructure and big models.",
+      "source_page": 231
+    },
+    {
+      "name": "CYGG Holding Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Yao Jinbo (姚勁波)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Wuba Qianmo (an existing minority shareholder); CYGG is a subsidiary of companies ultimately controlled by Mr. Yao Jinbo, who also controls Wuba Qianmo's holder.",
+      "investment_amount_text": "US$1,000,000",
+      "evidence": "CYGG is a BVI company principally engaged in investment holding, a wholly-owned subsidiary of 58.com Inc.; Quantum Bloom Group Ltd is controlled >50% voting by Mr. Yao Jinbo and >30% by Tencent.",
+      "source_page": 231
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Investor types are other_or_unclear because the chapter does not state the issuer's industry, so strategic fit cannot be confirmed; SensePower's parent is an AI company and CYGG's group is a multi-sector investor. Domicile for SensePower is not stated in the chapter. The chapter says each investor is an Independent Third Party, but also says both are close associates of existing shareholders, so related_to_issuer is marked true. Lock-up is nine months after the Listing Date."
+}

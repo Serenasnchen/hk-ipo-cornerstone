@@ -1,0 +1,314 @@
+{
+  "offer_price_hkd": 28.2,
+  "offer_shares_total": 104915200,
+  "hk_public_offer_subscription_multiple": 104.82,
+  "international_offer_subscription_multiple": 6.8,
+  "reallocation_or_clawback_triggered": null,
+  "number_of_international_placees": 138,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "WILL semiconductor Limited",
+      "shares_allocated": 9678300,
+      "pct_of_offer_shares": 9.22,
+      "pct_of_total_issued_shares_after": 1.65,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Xin Ma Apparel International Limited",
+      "shares_allocated": 9678300,
+      "pct_of_offer_shares": 9.22,
+      "pct_of_total_issued_shares_after": 1.65,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "JSC International Investment Fund SPC",
+      "shares_allocated": 7466100,
+      "pct_of_offer_shares": 7.12,
+      "pct_of_total_issued_shares_after": 1.27,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "NGS Super Pty Limited",
+      "shares_allocated": 5530400,
+      "pct_of_offer_shares": 5.27,
+      "pct_of_total_issued_shares_after": 0.94,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Desay SV Automotive Singapore Pte. Ltd.",
+      "shares_allocated": 2765200,
+      "pct_of_offer_shares": 2.64,
+      "pct_of_total_issued_shares_after": 0.47,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Factorial Master Fund",
+      "shares_allocated": 1935600,
+      "pct_of_offer_shares": 1.84,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "shares_allocated": 1935600,
+      "pct_of_offer_shares": 1.84,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Valliance Asset Management Limited",
+      "shares_allocated": 1935600,
+      "pct_of_offer_shares": 1.84,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Alphahill Capital Limited",
+      "shares_allocated": 1382600,
+      "pct_of_offer_shares": 1.32,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Joyson Electronics Holdings Hong Kong Limited",
+      "shares_allocated": 1382600,
+      "pct_of_offer_shares": 1.32,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Jupiter Global Master Fund Ltd.",
+      "shares_allocated": 1382600,
+      "pct_of_offer_shares": 1.32,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "GRANITE ASIA IX VCC (for the account of and on behalf of GX ACCESS)",
+      "shares_allocated": 1382600,
+      "pct_of_offer_shares": 1.32,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Longhorn and CICC Financial Trading Limited (in connection with Longhorn OTC Swaps)",
+      "shares_allocated": 1382600,
+      "pct_of_offer_shares": 1.32,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "NonaVerse (Hong Kong) Limited",
+      "shares_allocated": 1382600,
+      "pct_of_offer_shares": 1.32,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Qingdao Guanlan and Guotai Junan Investments (Hong Kong) Limited (in connection with Guanlan OTC Swaps)",
+      "shares_allocated": 1382600,
+      "pct_of_offer_shares": 1.32,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    },
+    {
+      "name": "Jinyi Capital Multi-Strategy Fund SPC Ltd.",
+      "shares_allocated": 553000,
+      "pct_of_offer_shares": 0.53,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-09",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 48.76,
+  "waiver_allottees": [
+    {
+      "name": "OmniVision HK (WILL semiconductor Limited)",
+      "shares_allocated": 4147800,
+      "pct_of_offer_shares": null,
+      "relationship": "Close associate of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Xin Ma Apparel International Limited",
+      "shares_allocated": 6913000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Desay SV Automotive Singapore Pte. Ltd.",
+      "shares_allocated": 1106000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Factorial Master Fund",
+      "shares_allocated": 802000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "shares_allocated": 885000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Valliance Asset Management Limited",
+      "shares_allocated": 885000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Alphahill Capital Limited",
+      "shares_allocated": 553000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Jupiter Global Master Fund Ltd.",
+      "shares_allocated": 553000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GRANITE ASIA IX VCC (for the account of and on behalf of GX ACCESS)",
+      "shares_allocated": 553000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Longhorn and CICC Financial Trading Limited (in connection with CICC Longhorn OTC swaps)",
+      "shares_allocated": 553000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "NonaVerse (Hong Kong) Limited",
+      "shares_allocated": 670500,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Qingdao Guanlan and GF Global Capital Limited (in connection with GF Guanlan OTC Swaps)",
+      "shares_allocated": 276000,
+      "pct_of_offer_shares": null,
+      "relationship": "Cornerstone Investor and Independent Third Party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 857200,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client of CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 3236900,
+      "pct_of_offer_shares": 3.09,
+      "relationship": "Connected client of GTJA Securities",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 276000,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 28000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 276000,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "Connected client of GTJA Securities",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.81,
+  "top25_placees_pct_of_offer_shares": 89.95,
+  "notes": "Claw-back stated as N/A. Waiver table gives % of issued shares, not offer shares; CICC FT's 857,200 connected-client shares are split (Longhorn 553,000 = 0.53%, Hengde Jinze 304,200 = 0.29%) with no combined % stated, and overlap with the Longhorn further allocation row; CICC FT and GTJA Investment also act as holders in cornerstone swap entries."
+}

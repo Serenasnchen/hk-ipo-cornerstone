@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Timber Kangaroo Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Cheng Sai Kit (鄭世傑)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Cheng Sai Kit, described as an independent third party; no relationship with the issuer stated.",
+      "investment_amount_text": "US$3,000,000 (approximately HK$23,316,600)",
+      "evidence": "Timber Kangaroo is an investment institution whose principal business includes investment management and investment advisory services, focusing on technology, consumer, healthcare and financial sectors.",
+      "source_page": 310
+    },
+    {
+      "name": "Yulong International Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Su Shijin (蘇施錦)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Ms. Su Shijin, described as an independent third party; no relationship with the issuer stated.",
+      "investment_amount_text": "US$7,000,000 (approximately HK$54,405,400)",
+      "evidence": "Yulong International is an investment firm primarily focused on domestic and overseas capital markets, with business centered on secondary market equity investments and financing advisory services.",
+      "source_page": 310
+    },
+    {
+      "name": "Ms. Shen Zhenyu (沈臻宇)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Chairwoman and 4.92% shareholder of Harbin Gloria Pharmaceuticals Co., Ltd. (Shenzhen-listed); stated to be an independent third party.",
+      "investment_amount_text": "US$10,000,000 (approximately HK$77,722,000)",
+      "evidence": "Ms. Shen Zhenyu is the Chairwoman of Harbin Gloria Pharmaceuticals Co., Ltd. ... She directly holds approximately 4.92% equity interest... Ms. Shen Zhenyu is an independent third party.",
+      "source_page": 310
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Timber Kangaroo and Yulong International is not stated in the chapter beyond general business descriptions, so classified as other_or_unclear. Domicile for Timber Kangaroo and Yulong is inferred only from BVI incorporation; the location of their ultimate owners is not stated. Shen Zhenyu's domicile is not stated."
+}

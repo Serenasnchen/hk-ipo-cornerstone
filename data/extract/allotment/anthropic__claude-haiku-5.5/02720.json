@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 12.25,
+  "offer_shares_total": 28205000,
+  "hk_public_offer_subscription_multiple": 3654.23,
+  "international_offer_subscription_multiple": 2.94,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 74,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Orbit Venture Capital Management Co., Limited",
+      "shares_allocated": 6530500,
+      "pct_of_offer_shares": 23.15,
+      "pct_of_total_issued_shares_after": 5.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-09",
+      "source_page": 5
+    },
+    {
+      "name": "Huangshan Dejun Enterprise Management Co., Ltd.",
+      "shares_allocated": 4081500,
+      "pct_of_offer_shares": 14.47,
+      "pct_of_total_issued_shares_after": 3.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-02-09",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 37.62,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 23.15,
+  "top25_placees_pct_of_offer_shares": 89.85,
+  "notes": "Reallocation is marked N/A for both offerings, so no clawback is recorded. The document does not mention any waiver or consent allottees. Top 1 placee (Orbit VC) is also a cornerstone investor; the cornerstone lock-up ends 2027-02-09 per page 7."
+}

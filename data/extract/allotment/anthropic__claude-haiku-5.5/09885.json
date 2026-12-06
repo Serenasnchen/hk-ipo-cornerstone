@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 20.0,
+  "offer_shares_total": 15808800,
+  "hk_public_offer_subscription_multiple": 5.6,
+  "international_offer_subscription_multiple": 2.08,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 126,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "ZGC International Limited",
+      "shares_allocated": 5014400,
+      "pct_of_offer_shares": 31.72,
+      "pct_of_total_issued_shares_after": 0.79,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2023-12-28",
+      "source_page": 12
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.72,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 38.15,
+  "top25_placees_pct_of_offer_shares": 104.72,
+  "notes": "Offer shares total is the global offering size before any over-allotment exercise; the over-allotment option had not been exercised as of the announcement. The top 25 placee percentage of 104.72% is as stated in the concentration table (assuming no over-allotment exercise) and exceeds 100% because of how the table reports it; the document does not state a waiver list."
+}

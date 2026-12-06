@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 3.22,
+  "offer_shares_total": 181112000,
+  "hk_public_offer_subscription_multiple": 11.39,
+  "international_offer_subscription_multiple": 1.01,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 114,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Tasly (Hong Kong) Pharmaceutical Investment Limited",
+      "shares_allocated": 12074000,
+      "pct_of_offer_shares": 6.67,
+      "pct_of_total_issued_shares_after": 0.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-07",
+      "source_page": 5
+    },
+    {
+      "name": "Tasly (International) Healthcare Investment & Development Company Limited",
+      "shares_allocated": 24148000,
+      "pct_of_offer_shares": 13.33,
+      "pct_of_total_issued_shares_after": 1.91,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-07",
+      "source_page": 5
+    },
+    {
+      "name": "Suzhou Ceyuan Fuhai Enterprise Management Partnership (Limited Partnership)",
+      "shares_allocated": 70525000,
+      "pct_of_offer_shares": 38.94,
+      "pct_of_total_issued_shares_after": 5.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-07",
+      "source_page": 5
+    },
+    {
+      "name": "Huang Guangwei",
+      "shares_allocated": 9659000,
+      "pct_of_offer_shares": 5.33,
+      "pct_of_total_issued_shares_after": 0.76,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-07-07",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 64.27,
+  "waiver_allottees": [
+    {
+      "name": "Huang Guangwei",
+      "shares_allocated": 9659000,
+      "pct_of_offer_shares": 5.33,
+      "relationship": "A Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 38.94,
+  "top25_placees_pct_of_offer_shares": 89.95,
+  "notes": "Cornerstone lock-up ends 2025-07-07 for all four cornerstones. Huang Guangwei also appears in the existing shareholder lock-up table (7,502,000 shares, lock-up to 2026-01-07), which is separate from his cornerstone shares."
+}

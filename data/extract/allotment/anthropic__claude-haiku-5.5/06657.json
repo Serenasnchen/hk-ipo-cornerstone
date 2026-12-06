@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 36.0,
+  "offer_shares_total": 9262000,
+  "hk_public_offer_subscription_multiple": 6.58,
+  "international_offer_subscription_multiple": 1.04,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 132,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Jiangsu Yuanli Industrial Investment Co., Ltd.",
+      "shares_allocated": 7222200,
+      "pct_of_offer_shares": 77.98,
+      "pct_of_total_issued_shares_after": 3.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-08",
+      "source_page": 2
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 77.98,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 77.98,
+  "top25_placees_pct_of_offer_shares": 89.87,
+  "notes": "The cornerstone lock-up end date of January 8, 2025 is taken from the lock-up table on page 9, as the page 2 table gives no date. The 3.20% figure is the percentage of total issued share capital after the Global Offering."
+}

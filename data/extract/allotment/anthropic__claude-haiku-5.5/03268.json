@@ -1,0 +1,125 @@
+{
+  "offer_price_hkd": 28.86,
+  "offer_shares_total": 40250000,
+  "hk_public_offer_subscription_multiple": 174.12,
+  "international_offer_subscription_multiple": 4.5,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 69,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Baoyue Lake Shenzhen Industrial Investment Win-Win Enterprise Management Limited",
+      "shares_allocated": 7726900,
+      "pct_of_offer_shares": 19.2,
+      "pct_of_total_issued_shares_after": 2.56,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-09",
+      "source_page": 6
+    },
+    {
+      "name": "Meiko Elec. Hong Kong Co., Limited",
+      "shares_allocated": 1354100,
+      "pct_of_offer_shares": 3.36,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-09",
+      "source_page": 6
+    },
+    {
+      "name": "Streamax Electronics Limited",
+      "shares_allocated": 1083300,
+      "pct_of_offer_shares": 2.69,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-09",
+      "source_page": 7
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Oriental SP",
+      "shares_allocated": 1732500,
+      "pct_of_offer_shares": 4.3,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-09",
+      "source_page": 7
+    },
+    {
+      "name": "Jinyi Capital Multi-Strategy Fund SPC Ltd.",
+      "shares_allocated": 406200,
+      "pct_of_offer_shares": 1.01,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-09",
+      "source_page": 7
+    },
+    {
+      "name": "Open Wealth Management Limited",
+      "shares_allocated": 1039500,
+      "pct_of_offer_shares": 2.58,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-09",
+      "source_page": 7
+    },
+    {
+      "name": "China Winning Limited",
+      "shares_allocated": 812400,
+      "pct_of_offer_shares": 2.02,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-09",
+      "source_page": 7
+    },
+    {
+      "name": "Chau Tsang Cheong",
+      "shares_allocated": 1732500,
+      "pct_of_offer_shares": 4.3,
+      "pct_of_total_issued_shares_after": 0.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-09",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.47,
+  "waiver_allottees": [
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 762000,
+      "pct_of_offer_shares": 1.89,
+      "relationship": "A connected client of China International Capital Corporation Hong Kong Securities Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 1291500,
+      "pct_of_offer_shares": 3.21,
+      "relationship": "A connected client of China Merchants Securities (HK) Co., Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 1501000,
+      "pct_of_offer_shares": 3.73,
+      "relationship": "A connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Winning Limited HK",
+      "shares_allocated": 804000,
+      "pct_of_offer_shares": 2.0,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.2,
+  "top25_placees_pct_of_offer_shares": 81.91,
+  "notes": "The cornerstone table column for existing shareholders reads No for all rows, though Baoyue Win-Win and Meiko HK are described as existing minority shareholders in the waiver text. China Winning HK is a close associate of cornerstone China Winning and is categorised as other since no matching enum value exists."
+}

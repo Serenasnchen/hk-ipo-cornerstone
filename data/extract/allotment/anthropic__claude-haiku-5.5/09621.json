@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 9.78,
+  "offer_shares_total": 57540500,
+  "hk_public_offer_subscription_multiple": 1388.75,
+  "international_offer_subscription_multiple": 1.3,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 97,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "shares_allocated": 3209500,
+      "pct_of_offer_shares": 5.58,
+      "pct_of_total_issued_shares_after": 0.78,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-05-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Nanshan Emerging Industry Investment (Hong Kong) Co., Limited",
+      "shares_allocated": 5112000,
+      "pct_of_offer_shares": 8.88,
+      "relationship": "A placee and a close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 30.83,
+  "top25_placees_pct_of_offer_shares": 89.72,
+  "notes": "Reallocation is shown as N/A and HK/international split is 10%/90%, so no clawback is indicated. The cornerstone table has no total row, and the pct of total issued shares uses the 0.78% column (all classes) rather than the H Share column (0.79%)."
+}

@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 19.32,
+  "offer_shares_total": 40536500,
+  "hk_public_offer_subscription_multiple": 22.12,
+  "international_offer_subscription_multiple": 4.7,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 104,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "TruMed",
+      "shares_allocated": 6797500,
+      "pct_of_offer_shares": 16.77,
+      "pct_of_total_issued_shares_after": 2.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-07-16",
+      "source_page": 10
+    },
+    {
+      "name": "Botanee",
+      "shares_allocated": 2818500,
+      "pct_of_offer_shares": 6.95,
+      "pct_of_total_issued_shares_after": 1.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-07-16",
+      "source_page": 10
+    },
+    {
+      "name": "Juzi Holding",
+      "shares_allocated": 4027000,
+      "pct_of_offer_shares": 9.93,
+      "pct_of_total_issued_shares_after": 1.75,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-07-16",
+      "source_page": 10
+    },
+    {
+      "name": "Harvest",
+      "shares_allocated": 8054000,
+      "pct_of_offer_shares": 19.87,
+      "pct_of_total_issued_shares_after": 3.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2023-07-16",
+      "source_page": 10
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 53.52,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 763000,
+      "pct_of_offer_shares": 1.88,
+      "relationship": "Connected client of Huatai Financial Holdings (Hong Kong) Limited (Overall Coordinator), same group; holds shares non-discretionarily for independent clients via TRS (consent under para 5(1) of Placing Guidelines)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.9,
+  "top25_placees_pct_of_offer_shares": 83.7,
+  "notes": "2023 multi-part file; page numbers are within the 'Summary' part (cornerstone table on part page 10, printed p.12). Cornerstone names are the prospectus short names (TruMed, Botanee, Juzi Holding, Harvest); full legal names are not given in this announcement. existing_shareholder_or_associate set false because the text says each cornerstone is an Independent Third Party and all international placees are independent of existing shareholders (no explicit column). Lock-up date is the 'Cornerstone Investors' row of the lock-up table (July 16, 2023). Waiver pct is of Offer Shares initially available (same as final offer size). Placee concentration percentages are stated to one decimal."
+}

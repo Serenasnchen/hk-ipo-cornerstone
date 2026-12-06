@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 25.0,
+  "offer_shares_total": 19704000,
+  "hk_public_offer_subscription_multiple": 12.05,
+  "international_offer_subscription_multiple": 1.11,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 243,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Golden Future LPF",
+      "shares_allocated": 3127600,
+      "pct_of_offer_shares": 15.87,
+      "pct_of_total_issued_shares_after": 1.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-26",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 15.87,
+  "waiver_allottees": [
+    {
+      "name": "Golden Future LPF",
+      "shares_allocated": 3127600,
+      "pct_of_offer_shares": 15.87,
+      "relationship": "Sole general partner CNI Securities Group Limited is a distributor; connected client of distributor; consent under paragraph 5(1) of Placing Guidelines",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.87,
+  "top25_placees_pct_of_offer_shares": 80.47,
+  "notes": "Golden Future is also listed as a customer/client of the issuer and as a connected client of distributor CNI Securities; the same allotment is shown in each table. Cornerstone lock-up ends 26 November 2024 per the lock-up section."
+}

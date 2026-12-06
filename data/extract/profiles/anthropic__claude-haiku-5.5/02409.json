@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huzhou Wuxing Tourism Development Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Huzhou Wuxing State-owned Capital Supervision and Administration Services Centre",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced to the Company through the Sole Overall Coordinator; chapter states all cornerstone investors are independent third parties. Subscription is made through Orient Fund Management Co., Ltd. on its behalf.",
+      "investment_amount_text": "USD12.0 million",
+      "evidence": "Huzhou Wuxing is directly wholly owned by Huzhou Wuxing Traffic and Tourism Investment Development Group; ultimately wholly-owned by Huzhou Wuxing State-owned Capital Supervision and Administration Services Centre, a subsidiary body of Huzhou Wuxing District Finance Bureau.",
+      "source_page": 410
+    },
+    {
+      "name": "Guodian Shipping (Hong Kong) Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Wang Yanping",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted with the Company through a business event attended by executive Director and CFO Mr. He Gang in or around October 2022; no other relationship stated.",
+      "investment_amount_text": "RMB20.0 million",
+      "evidence": "Guodian Shipping is a Hong Kong company providing shipping services, indirectly wholly-owned by Fujian Guohang Ocean Shipping (Group), one of the largest shipping enterprises in the PRC dry bulk shipping industry; ultimately controlled by Mr. Wang Yanping.",
+      "source_page": 410
+    },
+    {
+      "name": "Danube Bridge Shipping Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Chen Can",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted with the Company in or around 2012 through management as both companies are in the shipping industry; no other relationship stated.",
+      "investment_amount_text": "USD1.5 million",
+      "evidence": "Danube Bridge Shipping is an investment holding company, indirectly wholly-owned by Shanghai Ebridge Haikong Industrial Development (EBRiDGE), focused on investment and asset management with a focus on shipping; ultimately controlled by Mr. Chen Can.",
+      "source_page": 411
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are as stated in the introduction (USD12.0m, RMB20.0m, USD1.5m); the summary tables give HK$ equivalents at the offer price range (e.g., Huzhou Wuxing HK$81,586,500 at low-end). Huzhou Wuxing's subscription is capped at 4.99%. Guodian Shipping's ultimate parent is an individual and its domicile is inferred from the PRC operating group, since the chapter does not state Mr. Wang's residence. Danube Bridge Shipping's classification as strategic is a judgment: the chapter describes investment and asset management focused on shipping, and does not state its exact business overlap with the issuer."
+}

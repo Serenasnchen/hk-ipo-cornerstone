@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhuhai Gokin New Energy Investment Co., Ltd",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Gaojing Solar Energy Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Gaojing Solar, which is one of the issuer's five largest suppliers and also bought PV cells from the issuer (under 1% of revenue each year).",
+      "investment_amount_text": "HKD106.12 million",
+      "evidence": "Zhuhai Gokin is wholly owned by Gaojing Solar Energy Co., Ltd, a sizeable group in the photovoltaic industry; Gaojing Solar is one of our five largest suppliers of our Group.",
+      "source_page": 458
+    },
+    {
+      "name": "Modern Direct Investment New Energy Technology Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Shangrao Economic and Technological Development Zone Management Committee and Jiangxi Provincial State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Shangrao Development Zone, an existing shareholder of the issuer (Shangrao Talent owns 60% of Shangrao Development Zone and 69.9% partnership interest in Modern Direct Investment).",
+      "investment_amount_text": "HKD386.97 million",
+      "evidence": "Modern Direct Investment is wholly owned by Shangrao Modern Industry Guide Fund Centre (Limited Partnership), a government industry guide fund; ultimately controlled by Jiangxi SASAC and the Development Zone Committee.",
+      "source_page": 458
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Modern Direct Investment is incorporated in Hong Kong but its ultimate controllers are PRC state/government bodies, so domicile is recorded as mainland_china. The ultimate controller of Gaojing Solar/Zhuhai Gokin is not stated; Gaojing Solar is recorded as ultimate parent with no controller identified. Zhuhai Gokin subscribes via GF Securities AM QDII asset management plan on a non-discretionary basis; classified by the ultimate client (Zhuhai Gokin) as the chapter states. Investment amounts are the stated total per investor; the chapter's table also gives per-price share counts that are not included here."
+}

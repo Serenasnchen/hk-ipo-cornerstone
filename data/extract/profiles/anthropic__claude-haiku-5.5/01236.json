@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "KCH Vision Investment Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Zhuji Municipal Finance Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Company's view that the investor and its ultimate beneficial owner are Independent Third Parties; the Company became acquainted through its business network and introduction by business partners.",
+      "investment_amount_text": "approximately HK$277 million",
+      "evidence": "Zhuji Municipal State-Owned Assets Management Co., Ltd. held by Zhuji Municipal Finance Bureau as ultimate beneficial owner as to 90%; chain runs via Zhuji High-Tech Industry Investment Group and Zhuji Jingkai Chuangrong to KCH Vision.",
+      "source_page": 215
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Single cornerstone investor. Ownership chain is complex: KCH Vision is held through Tianjin Kangchengheng No. 2 partnership, whose LP Zhuji Kangchengheng Shengguo is 94% owned by Zhuji Jingkai Chuangrong, a subsidiary of Zhuji municipal SOE group; the chain ends at Zhuji Municipal Finance Bureau (ultimate owner of Zhuji State-Owned Assets Management, 90%) and Zhejiang Provincial Finance Department via Zhejiang Financial Development. Ultimate parent is recorded as Zhuji Municipal Finance Bureau, but the chapter's description of the chain is multi-layered. Investor is classified as a local government platform based on the chain, while the chapter itself does not state a business classification. Related-party status is taken from the Company's independence statement."
+}

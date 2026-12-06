@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Guoneng Environmental Protection Investment Group Co., Limited (國能環保投資集團有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Jinan Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states cornerstone investors are independent of the Company, its connected persons and associates.",
+      "investment_amount_text": "US$50,000,000",
+      "evidence": "Incorporated in Hong Kong; wholly owned by Jinan Energy Group Co., Ltd., a state-owned energy company controlled by the Stated-owned Assets Supervision and Administration Commission of Jinan Government.",
+      "source_page": 301
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited (“Mirae Asset Securities”)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states cornerstone investors are independent of the Company, its connected persons and associates.",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Wholly owned subsidiary of Mirae Asset Securities Co., Ltd., an investment bank incorporated in the Republic of Korea, ultimately controlled by Mirae Asset Capital Co., Ltd.; SFC licensed Type 9 activity.",
+      "source_page": 301
+    },
+    {
+      "name": "SDG Asset Management (HK) Limited (“SDG Asset”)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shandong Provincial Government (Shandong SASAC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Invests as manager for SDG Asset Management (HK) Limited-Client Account 3 on behalf of Guohui (HK) Holdings Co., Limited, a Shandong state-owned investment holding subsidiary. Chapter states independence from the Company.",
+      "investment_amount_text": "HK$100,000,000",
+      "evidence": "Investment manager for Client Account 3 on behalf of Guohui (HK) Holdings Co., Limited, a wholly owned subsidiary of Shandong Development Investment Holding Group, a state-owned investment holding company controlled by Shandong SASAC.",
+      "source_page": 301
+    },
+    {
+      "name": "H&T Intelligent Control International Co., Limited (“H&T”)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen H&T Intelligent Control Co., Ltd. (深圳和而泰智能控制股份有限公司)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states cornerstone investors are independent of the Company, its connected persons and associates.",
+      "investment_amount_text": "HK$80,000,000",
+      "evidence": "Incorporated in Hong Kong in 2011, principally engaged in R&D of intelligent controller products, import-export trade and investment management; wholly owned by Shenzhen H&T Intelligent Control Co., Ltd., listed on Shenzhen Stock Exchange.",
+      "source_page": 302
+    },
+    {
+      "name": "Mr. Lan Kun (蘭坤)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; founder, executive director and major shareholder of Shenzhen Dream'ee Private Equity Securities Fund Management Co., Ltd. and Dream'ee (HongKong) Capital Ltd.",
+      "investment_amount_text": "HK$50,000,000",
+      "evidence": "An individual investor and founder, executive director and major shareholder of Shenzhen Dream'ee Private Equity Securities Fund Management Co., Ltd. and Dream'ee (HongKong) Capital Ltd.; Mr. Lan is an Independent Third Party.",
+      "source_page": 302
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "H&T's classification as strategic_industry_corporate is inferred from its operating business; the chapter does not state the issuer's industry. Lan Kun's domicile is not stated. Guoneng and SDG are classified by their state-owned ultimate parents; SDG is classified by its ultimate client per the instructions. The lock-up is six months from the Listing Date."
+}

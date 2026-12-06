@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 12.99,
+  "offer_shares_total": 33333400,
+  "hk_public_offer_subscription_multiple": 2.66,
+  "international_offer_subscription_multiple": 1.06,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "China Mobile International Holdings Limited / 中國移動國際控股有限公司",
+      "shares_allocated": 11432000,
+      "pct_of_offer_shares": 34.3,
+      "pct_of_total_issued_shares_after": 8.57,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-14",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 34.3,
+  "waiver_allottees": [
+    {
+      "name": "Jingwei Hirain Technologies (Hong Kong) Corporation Limited / 經緯恒潤科技(香港)有限公司",
+      "shares_allocated": 1905200,
+      "pct_of_offer_shares": 5.72,
+      "relationship": "Close associate of Beijing Jingwei Hengrun Technology Co., Ltd., an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 34.3,
+  "top25_placees_pct_of_offer_shares": 89.94,
+  "notes": "Cornerstone lock-up is 6 months ending 14 July 2025. The top 25 placee figure is from the placee concentration table; the H Shareholder table on page 10 shows 93.54% on a different basis."
+}

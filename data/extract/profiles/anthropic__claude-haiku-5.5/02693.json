@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Pingmei Shenma (Hong Kong) International Investment Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Henan Provincial People's Government State-owned Assets Supervision and Administration Commission (via China Pingmei Shenma Holding Group Co., Ltd.)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Company, its connected persons and associates; no other relationship described.",
+      "investment_amount_text": "HK$29,696,400",
+      "evidence": "Pingmei HK is wholly owned by China Pingmei Shenma Holding Group Co., Ltd., a state-owned enterprise controlled by the State-owned Assets Supervision and Administration Commission of Henan Provincial People's Government.",
+      "source_page": 393
+    },
+    {
+      "name": "Chuangli Yingtai Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shanghai Chuangli Group Co., Ltd. (Shanghai Stock Exchange, stock code 603012)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent of the Company, its connected persons and associates; no other relationship described.",
+      "investment_amount_text": "HK$24,747,000",
+      "evidence": "Chuangli HK is wholly-owned by Anhui Chuangli, ultimately controlled by Shanghai Chuangli Group Co., Ltd. (SSE listed). Anhui Chuangli provides coal mining equipment such as shearers and roadheaders.",
+      "source_page": 393
+    },
+    {
+      "name": "Hong Kong Jinyuan Industry and Trade Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Gao Qixing (approx. 54.68%) and Sun Jinrong (approx. 45.32%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimate owners Gao Qixing and Sun Jinrong are stated to be Independent Third Parties; chapter also states all Cornerstone Investors are independent of the Company.",
+      "investment_amount_text": "HK$10,887,950",
+      "evidence": "Jinyuan HK is wholly owned by Huaibei Jinyuan Industry and Trade Limited, ultimately beneficially owned as to approximately 54.68% and 45.32% by Gao Qixing and Sun Jinrong, both Independent Third Parties.",
+      "source_page": 393
+    },
+    {
+      "name": "Degao Mining Technology Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Gao Jie (95%) and Guo Xilin (5%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimate owners Gao Jie and Guo Xilin are stated to be Independent Third Parties; chapter also states all Cornerstone Investors are independent of the Company.",
+      "investment_amount_text": "HK$10,887,950",
+      "evidence": "Degao Mining is wholly owned by Anhui Degao Mining Technology Limited, ultimately beneficially owned as to 95% and 5% by Gao Jie and Guo Xilin, each an Independent Third Party.",
+      "source_page": 394
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts taken from the Cornerstone Placing table (Total Investment Amount column, HK$). Jinyuan HK and Degao Mining are classified as family_office_or_individual because they are holding vehicles of individuals, though their business descriptions (coal-series kaolin sales, equity investment holding) and their parents' mining-equipment operations make the classification somewhat ambiguous. Domicile for Jinyuan HK and Degao Mining reflects Hong Kong incorporation; the chapter does not state where the individual owners reside. Independence statements for all investors are general and apply to each Cornerstone Investor."
+}

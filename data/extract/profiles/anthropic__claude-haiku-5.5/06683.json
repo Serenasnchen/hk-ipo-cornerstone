@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Blink Field Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Yuan",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; acquainted with the Company through its business network. Not a connected person.",
+      "investment_amount_text": "US$15 million (final amount adjusted downward to approximately US$11.2 million, about HK$87.4 million, due to Rule 8.08(3) limit)",
+      "evidence": "Blink Field Limited is a company established in the BVI with limited liability and wholly-owned by Mr. Zhang Yuan. Chapter states each Cornerstone Investor is an Independent Third Party.",
+      "source_page": 500
+    },
+    {
+      "name": "NETDRAGON WEBSOFT INC.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "NetDragon Websoft Holdings Limited (stock code 777, listed on the Stock Exchange)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter; acquainted with the Company through its business network. Not a connected person.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "NetDragon is incorporated in the BVI and is a wholly-owned subsidiary of NetDragon Websoft Holdings Limited, listed on the Stock Exchange (777), principally engaged in online and mobile games development and operation.",
+      "source_page": 500
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Investor types are based on the chapter's description. NetDragon is an operating games company, but the chapter does not link its business to the issuer's industry, so it is classed as other_or_unclear rather than strategic. Domicile is not stated for Mr. Zhang Yuan or NetDragon's ultimate parent; only BVI incorporation is given. Lock-up is twelve months from Listing Date. Blink Field's allocation was reduced from US$15 million to about US$11.2 million under Rule 8.08(3)."
+}

@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 0.9,
+  "offer_shares_total": 140000000,
+  "hk_public_offer_subscription_multiple": 14.49,
+  "international_offer_subscription_multiple": 1.04,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 130,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Liu Liyun",
+      "shares_allocated": 16664000,
+      "pct_of_offer_shares": 11.9,
+      "pct_of_total_issued_shares_after": 2.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-21",
+      "source_page": 4
+    },
+    {
+      "name": "Guo Shaojun",
+      "shares_allocated": 16664000,
+      "pct_of_offer_shares": 11.9,
+      "pct_of_total_issued_shares_after": 2.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-21",
+      "source_page": 4
+    },
+    {
+      "name": "Yang Yingwu",
+      "shares_allocated": 22220000,
+      "pct_of_offer_shares": 15.87,
+      "pct_of_total_issued_shares_after": 2.85,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-21",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.68,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 15.87,
+  "top25_placees_pct_of_offer_shares": 89.26,
+  "notes": "Cornerstone total of 39.68% is stated; all three cornerstones have a lock-up ending 21 June 2024. Over-allotment option not exercised and no reallocation stated (clawback 'No')."
+}

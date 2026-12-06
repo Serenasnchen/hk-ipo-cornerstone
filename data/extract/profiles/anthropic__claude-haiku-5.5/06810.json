@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "China Orient Enhanced Income Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Central Huijin Investment Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Cayman Islands fund managed by China Orient International Asset Management Limited; ultimately controlled by Central Huijin Investment Ltd, a state-owned investment company, on behalf of the PRC. Chapter states it is an Independent Third Party.",
+      "source_page": 193
+    },
+    {
+      "name": "XINWUTANG CO., LIMITED",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiashan County Finance Bureau (Jiashan County People's Government State-owned Assets Supervision and Administration Office)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Shanshang Investment, an existing minority Shareholder of the Company",
+      "investment_amount_text": "US$31.57 million",
+      "evidence": "Wholly owned by Jiashan Xinwutang Equity Investment Partnership, controlled via Zhejiang Equity Service Group and ultimately by Jiashan County Finance Bureau, a government body. Close associate of Shanshang Investment.",
+      "source_page": 193
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Lock-up periods differ by investor: China Orient Enhanced Income Fund 11 months and XINWUTANG CO., LIMITED 6 months from the Listing Date, so a single lockup_months value is not given. China Orient Enhanced Income Fund is a Cayman-incorporated fund; it is classified as asset_manager_long_only from its description as a managed fund, with the state link given only as ultimate control by Central Huijin, which the chapter does not describe as a client relationship. Investment amounts exclude brokerage and levies. Both investor descriptions start on page 193; the allocation table is on page 202."
+}

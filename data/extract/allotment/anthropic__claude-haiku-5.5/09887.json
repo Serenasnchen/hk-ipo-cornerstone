@@ -1,0 +1,242 @@
+{
+  "offer_price_hkd": 35.0,
+  "offer_shares_total": 36862500,
+  "hk_public_offer_subscription_multiple": 3494.78,
+  "international_offer_subscription_multiple": 40.78,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 141,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Loyal Valley Capital Advantage Fund III LP",
+      "shares_allocated": 1121300,
+      "pct_of_offer_shares": 3.04,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Valley Global Limited",
+      "shares_allocated": 897100,
+      "pct_of_offer_shares": 2.43,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund",
+      "shares_allocated": 897100,
+      "pct_of_offer_shares": 2.43,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Gaoyi Asset Management Partnership (Limited Partnership) and Huatai Capital Investment Limited",
+      "shares_allocated": 1794200,
+      "pct_of_offer_shares": 4.87,
+      "pct_of_total_issued_shares_after": 0.93,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "shares_allocated": 448500,
+      "pct_of_offer_shares": 1.22,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "TruMed Healthcare Master Fund",
+      "shares_allocated": 123300,
+      "pct_of_offer_shares": 0.33,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "TruMed Health Innovation Fund LP",
+      "shares_allocated": 2119400,
+      "pct_of_offer_shares": 5.75,
+      "pct_of_total_issued_shares_after": 1.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "OrbiMed Genesis Master Fund, L.P.",
+      "shares_allocated": 1401700,
+      "pct_of_offer_shares": 3.8,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "The Biotech Growth Trust PLC",
+      "shares_allocated": 841000,
+      "pct_of_offer_shares": 2.28,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 6
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "shares_allocated": 1794200,
+      "pct_of_offer_shares": 4.87,
+      "pct_of_total_issued_shares_after": 0.93,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 1379300,
+      "pct_of_offer_shares": 3.74,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 190600,
+      "pct_of_offer_shares": 0.52,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 7
+    },
+    {
+      "name": "FORESIGHT GLOBAL SUPERIOR CHOICE SPC - GLOBAL SUPERIOR CHOICE FUND 1 SP and Foresight Global Superior Choice SPC - Vision Fund 1 SP",
+      "shares_allocated": 1121300,
+      "pct_of_offer_shares": 3.05,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 7
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "shares_allocated": 897100,
+      "pct_of_offer_shares": 2.43,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 7
+    },
+    {
+      "name": "Hankang Biotech Fund III, L.P.",
+      "shares_allocated": 224200,
+      "pct_of_offer_shares": 0.61,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 7
+    },
+    {
+      "name": "Splendid Biotech Fund L.P.",
+      "shares_allocated": 224200,
+      "pct_of_offer_shares": 0.61,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-01-24",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 41.98,
+  "waiver_allottees": [
+    {
+      "name": "Loyal Valley Fund III",
+      "shares_allocated": 1121300,
+      "pct_of_offer_shares": 3.04,
+      "relationship": "Existing shareholder of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Golden Valley Global Limited",
+      "shares_allocated": 897100,
+      "pct_of_offer_shares": 2.43,
+      "relationship": "Close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Golden Valley Value Select Master Fund",
+      "shares_allocated": 897100,
+      "pct_of_offer_shares": 2.43,
+      "relationship": "Close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Splendid Biotech Fund L.P.",
+      "shares_allocated": 224200,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "Close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Hankang Biotech Fund III, L.P.",
+      "shares_allocated": 224200,
+      "pct_of_offer_shares": 0.61,
+      "relationship": "Close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 40000,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 1116600,
+      "pct_of_offer_shares": 3.03,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 60000,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Limited",
+      "shares_allocated": 494000,
+      "pct_of_offer_shares": 1.34,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 7.91,
+  "top25_placees_pct_of_offer_shares": 61.82,
+  "notes": "Cornerstone lock-up end dates are all 2026-01-24 per pages 11-12, and the cornerstone table total of 41.98% is as stated. Top 1 and top 25 placee figures are from the placee concentration analysis on page 21, assuming no over-allotment exercise."
+}

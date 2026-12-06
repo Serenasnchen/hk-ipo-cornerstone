@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 5.13,
+  "offer_shares_total": 28390000,
+  "hk_public_offer_subscription_multiple": 4.77,
+  "international_offer_subscription_multiple": 1.53,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 114,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Power Bright",
+      "shares_allocated": 1366000,
+      "pct_of_offer_shares": 4.81,
+      "relationship": "existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "PCW",
+      "shares_allocated": 2594000,
+      "pct_of_offer_shares": 9.14,
+      "relationship": "existing Shareholder (Pre-IPO Investor)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 37.25,
+  "top25_placees_pct_of_offer_shares": 104.68,
+  "notes": "No cornerstone investor section appears in the announcement. The top 25 placee figure of 104.68% is as stated in the table (assuming no over-allotment exercise) and exceeds 100% because it counts the top placees' subscriptions as a share of total Offer Shares on an overlapping basis; the table is reported as printed."
+}

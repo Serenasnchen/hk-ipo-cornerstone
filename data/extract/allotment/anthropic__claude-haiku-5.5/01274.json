@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 29.65,
+  "offer_shares_total": 22116000,
+  "hk_public_offer_subscription_multiple": 6.46,
+  "international_offer_subscription_multiple": 1.07,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Zhejiang Qixin Zhixing Information Technology Co., Ltd.",
+      "shares_allocated": 7812000,
+      "pct_of_offer_shares": 35.32,
+      "pct_of_total_issued_shares_after": 3.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-19",
+      "source_page": 3
+    },
+    {
+      "name": "Suzhou Industrial Park Industrial Investment Fund (Limited Partnership)",
+      "shares_allocated": 5217700,
+      "pct_of_offer_shares": 23.59,
+      "pct_of_total_issued_shares_after": 2.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-19",
+      "source_page": 3
+    },
+    {
+      "name": "SilkyWater Absolute Return LPF",
+      "shares_allocated": 2635100,
+      "pct_of_offer_shares": 11.91,
+      "pct_of_total_issued_shares_after": 1.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-19",
+      "source_page": 3
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Prosperity II SP",
+      "shares_allocated": 1844600,
+      "pct_of_offer_shares": 8.34,
+      "pct_of_total_issued_shares_after": 0.82,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-06-19",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 79.17,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 35.32,
+  "top25_placees_pct_of_offer_shares": 89.95,
+  "notes": "Cornerstone lock-up dates are 19 June 2024 per the Note 3 on page 10, while the controlling and pre-IPO lock-ups end 19 December 2024. The document does not mention any waiver allottees, so that list is empty."
+}

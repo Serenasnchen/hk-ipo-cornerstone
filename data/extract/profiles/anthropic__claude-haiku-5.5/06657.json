@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiangsu Yuanli Industrial Investment Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Administration Office of Wuxi City Huishan District",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the cornerstone investor and its QDII subscriber are independent third parties with no relationship to the issuer; no existing shareholding or business relationship described.",
+      "investment_amount_text": "HK$260.0 million",
+      "evidence": "Jiangsu Yuanli was incorporated on May 27, 2021, in Wuxi City, Jiangsu Province... is a local state-owned capital equity investment platform... ultimately wholly owned by State-owned Assets Administration Office of Wuxi City Huishan District",
+      "source_page": 340
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription is held via Zhonghai Trust Co., Ltd. (a QDII asset manager) for Zhonghai Yuanli QDII Single Fund Trust on behalf of Jiangsu Yuanli; investor classified by ultimate client (Jiangsu Yuanli) as the chapter identifies it as the subscriber. Share counts vary by offer price; figures at low-end HK$36.00 (7,222,200 shares) quoted for the investment amount of HK$260.0 million."
+}

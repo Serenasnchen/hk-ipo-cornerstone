@@ -1,0 +1,386 @@
+{
+  "offer_price_hkd": 68.88,
+  "offer_shares_total": 67010500,
+  "hk_public_offer_subscription_multiple": 338.7,
+  "international_offer_subscription_multiple": 16.5,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 119,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "shares_allocated": 2259500,
+      "pct_of_offer_shares": 3.37,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 5
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 2259500,
+      "pct_of_offer_shares": 3.37,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 5
+    },
+    {
+      "name": "HCEP Management Limited",
+      "shares_allocated": 2259500,
+      "pct_of_offer_shares": 3.37,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 5
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 1129750,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 5
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 3389250,
+      "pct_of_offer_shares": 5.06,
+      "pct_of_total_issued_shares_after": 1.01,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 5
+    },
+    {
+      "name": "Turing International Limited",
+      "shares_allocated": 3389250,
+      "pct_of_offer_shares": 5.06,
+      "pct_of_total_issued_shares_after": 1.01,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 5
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC – Bosideng Industry Investment Fund SP",
+      "shares_allocated": 3389250,
+      "pct_of_offer_shares": 5.06,
+      "pct_of_total_issued_shares_after": 1.01,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 2259500,
+      "pct_of_offer_shares": 3.37,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "Schonfeld Strategic Advisors (Hong Kong) Limited",
+      "shares_allocated": 2259500,
+      "pct_of_offer_shares": 3.37,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 1129750,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "Alpine Investment Management Limited",
+      "shares_allocated": 2259500,
+      "pct_of_offer_shares": 3.37,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "shares_allocated": 1129750,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "Aqua Ocean Limited",
+      "shares_allocated": 2259500,
+      "pct_of_offer_shares": 3.37,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "shares_allocated": 1129750,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 1129750,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 1129750,
+      "pct_of_offer_shares": 1.69,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-27",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 48.89,
+  "waiver_allottees": [
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 4405500,
+      "pct_of_offer_shares": 6.57,
+      "relationship": "Cornerstone Investor and existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Taikang Life and Taikang Asset Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 1468550,
+      "pct_of_offer_shares": 2.19,
+      "relationship": "Taikang Life is Cornerstone Investor and existing Shareholder or close associate; Taikang HK is close associate of Taikang Life",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "shares_allocated": 2146000,
+      "pct_of_offer_shares": 3.2,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 2146000,
+      "pct_of_offer_shares": 3.2,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HCEP Management Limited",
+      "shares_allocated": 2146000,
+      "pct_of_offer_shares": 3.2,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 1129500,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 1129500,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Turing International Limited",
+      "shares_allocated": 1129500,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC – Bosideng Industry Investment Fund SP",
+      "shares_allocated": 1129500,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 903600,
+      "pct_of_offer_shares": 1.35,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Schonfeld Strategic Advisors (Hong Kong) Limited",
+      "shares_allocated": 903600,
+      "pct_of_offer_shares": 1.35,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 338850,
+      "pct_of_offer_shares": 0.51,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Alpine Investment Management Limited",
+      "shares_allocated": 1807200,
+      "pct_of_offer_shares": 2.7,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "shares_allocated": 338850,
+      "pct_of_offer_shares": 0.51,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Boyu Capital Management (Singapore) Pte. Ltd.",
+      "shares_allocated": 903650,
+      "pct_of_offer_shares": 1.35,
+      "relationship": "Close associate of a Cornerstone Investor (Aqua Ocean)",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "shares_allocated": 169400,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Tulip Fund, L.P.",
+      "shares_allocated": 169400,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Close associate of a Cornerstone Investor (Martis)",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 282350,
+      "pct_of_offer_shares": 0.42,
+      "relationship": "Same entity as Cornerstone Investor; existing Shareholder and/or close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Taikang Asset Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 56450,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Close associate of Taikang Life",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 338850,
+      "pct_of_offer_shares": 0.51,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Invesco Hong Kong Limited",
+      "shares_allocated": 564750,
+      "pct_of_offer_shares": 0.84,
+      "relationship": "Close associate of a Cornerstone Investor (Invesco Great Wall Fund Management)",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 287450,
+      "pct_of_offer_shares": 0.43,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Haitong Opportunity Fund II S.P.",
+      "shares_allocated": 28200,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 796250,
+      "pct_of_offer_shares": 1.19,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 28200,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.74,
+  "top25_placees_pct_of_offer_shares": 92.13,
+  "notes": "Cornerstone lock-up is a single date (2026-04-27) for all cornerstones. Barings sub-entities Barings Singapore Pte. Ltd. and Baring Asset Management Limited are listed as close associates without separate share figures and are not separately itemised. The cornerstone pct columns shown are percentages of total issued H Shares, which equal percentages of offer shares here."
+}

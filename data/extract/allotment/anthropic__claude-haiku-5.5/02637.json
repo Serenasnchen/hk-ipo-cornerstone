@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 86.4,
+  "offer_shares_total": 11500000,
+  "hk_public_offer_subscription_multiple": 3165.1,
+  "international_offer_subscription_multiple": 6.3,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 46,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HARVEST INTERNATIONAL PREMIUM VALUE (SECONDARY MARKET) FUND SPC ACTING ON BEHALF OF AND FOR THE ACCOUNT OF HARVEST ORIENTAL SP",
+      "shares_allocated": 1981700,
+      "pct_of_offer_shares": 17.23,
+      "pct_of_total_issued_shares_after": 2.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-19",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 17.23,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 1892800,
+      "pct_of_offer_shares": 16.46,
+      "relationship": "Connected client of Huatai Financial Holdings (Hong Kong) Limited (placee with consent under paragraph 1C(1) of Placing Guidelines)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "Guosen (HK) Financial Products Company Limited",
+      "shares_allocated": 613400,
+      "pct_of_offer_shares": 5.33,
+      "relationship": "Connected client of Guosen Securities (HK) Brokerage Company, Limited (placee with consent under paragraph 1C(1) of Placing Guidelines)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 17.23,
+  "top25_placees_pct_of_offer_shares": 89.66,
+  "notes": "Reallocation is inferred as not triggered because final Hong Kong and international offer share numbers equal their initial amounts; no explicit statement found. Cornerstone lock-up is a single date (April 19, 2026) on page 7; the cornerstone row is on page 5."
+}

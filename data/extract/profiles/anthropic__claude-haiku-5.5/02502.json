@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Zhongsheng Holdings Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Huang Yi and Mr. Li Guoqiang (acting in concert, ~48.5% of Zhongsheng Group Holdings)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through business network of Director Mr. Yiu Chiu Fai; no other past or present relationship. Zhongsheng Group is a motor vehicle sales and service group, an industry-unrelated sector to the issuer's business as described; Zhongsheng HK is a wholly-owned subsidiary of Zhongsheng Group Holdings (HK-listed, stock code 881).",
+      "investment_amount_text": "US$6 million (approximately HK$ per Note 2 cap; table shows US$3,357k at HK$1.1, US$3,968k at HK$1.3, US$4,578k at HK$1.5)",
+      "evidence": "Zhongsheng HK is a wholly-owned subsidiary of Zhongsheng Group Holdings... principal activity of Zhongsheng Group is sale and service of motor vehicles, luxury and mid-to-high end brands, 417 dealerships.",
+      "source_page": 402
+    },
+    {
+      "name": "Genesis M Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Dong Caiping (董才平) holds ~57.20% of Zenith Steel Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Zenith Steel holds 22.27% of Shenzhen Jinma (51%-owned subsidiary of Jinma Energy, the Controlling Shareholder), making it a subsidiary-level connected person of Jinma Energy; Jinma Group sells coke to and receives consultancy services from Zenith Steel Group. Prospectus states Zenith Steel is not a connected person of the Company.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Genesis M Co., Limited is a wholly-owned subsidiary of Zenith Steel Group Co., Ltd... an iron and steel conglomerate; Jinma Group sells coke to Zenith Steel Group.",
+      "source_page": 403
+    },
+    {
+      "name": "Prosperity Steel United Singapore Pte. Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "You Zhenhua (游振華), an individual",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through business network with Jinma Group; no other relationship stated. Prospectus says PSU is not an existing Shareholder or connected person.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "PSU is one of the largest iron ore traders in the world and is also very active in trading other commodities including coal and nickel ore.",
+      "source_page": 404
+    },
+    {
+      "name": "Max Success Group Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yeung Chi Ming",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through business network of Director Mr. Yiu Chiu Fai; no other past or present relationship besides the cornerstone investment.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Max Success Group Holdings Limited is an investment holding company wholly owned by Mr. Yeung Chi Ming, managing director of Sun Fai Industrial Co.",
+      "source_page": 405
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Domicile for Max Success set to mainland_china based on Mr. Yeung's Tianjin CPPCC membership, but the chapter does not state his residence explicitly; Hong Kong ties are also mentioned (Tuen Mun, Joint Committee), so domicile is uncertain. Prosperity Steel's investor_type is unclear because the chapter describes only trading activity. Zhongsheng HK investment amount in US$ is capped at US$6 million per Note 2 with table amounts shown; no HK$ figure was stated for each investor. Prosperity Steel United Singapore is described as trading commodities and is not shown to be in the issuer's industry; classified other_or_unclear. The Max Success investor_type was set to family_office_or_individual as a holding vehicle of an individual. Zhongsheng HK investment_amount_text reflects the table value at HK$1.1 rather than a single stated figure."
+}

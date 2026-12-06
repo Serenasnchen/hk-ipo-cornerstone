@@ -1,0 +1,29 @@
+code,field,gold,pred
+00600,waiver_allottee_found (recall),WILL semiconductor Limited,
+00600,waiver_allottee_found (recall),Guotai Junan Investments (Hong Kong) Limited,
+00600,waiver_allottee_found (recall),Huatai Capital Investment Limited,
+00600,waiver_allottee_not_invented (precision),,OmniVision HK
+00600,waiver_allottee_not_invented (precision),,GTJA Investment
+00600,waiver_allottee_not_invented (precision),,HTCI
+01191,cornerstone.pct_of_offer_shares,JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP): 16.33,
+01191,waiver_allottee_found (recall),"E Fund Management (Hong Kong) Co., Ltd.",
+01191,waiver_allottee_not_invented (precision),,UBS AM Singapore
+02271,cornerstone.existing_shareholder,Heyuan Trading (Hong Kong) Limited: False,
+02271,cornerstone.existing_shareholder,Wu Mingwu: False,
+02373,cornerstone.existing_shareholder,TruMed: False,
+02373,cornerstone.existing_shareholder,Botanee: False,
+02373,cornerstone.existing_shareholder,Juzi Holding: False,
+02373,cornerstone.existing_shareholder,Harvest: False,
+02460,waiver_allottee_found (recall),UBS Asset Management (Singapore) Ltd.,
+02460,waiver_allottee_found (recall),UBS Asset Management (Singapore) Ltd.,
+02460,waiver_allottee_not_invented (precision),,UBS AM Singapore
+02460,waiver_allottee_not_invented (precision),,UBS AM Singapore
+02460,waiver_allottee_not_invented (precision),,UBS AM Singapore
+02460,waiver_allottee.category,Boyu Capital Opportunities Master Fund: other,connected_client_of_underwriter
+02460,waiver_allottee.category,China Post Life Insurance Company Limited: other,connected_client_of_underwriter
+02460,waiver_allottee.category,Athos Capital Limited: other,connected_client_of_underwriter
+02460,waiver_allottee.category,Ghisallo Master Fund LP: other,connected_client_of_underwriter
+02460,waiver_allottee.category,Pamalican Fund Ltd.: other,connected_client_of_underwriter
+02509,waiver_allottee.category,Huadong Medicine Investment Holding (Hong Kong) Limited: existing_shareholder_or_associate,connected_client_of_underwriter
+02509,waiver_allottee.category,JianXin Medical Technology Limited: existing_shareholder_or_associate,connected_client_of_underwriter
+06883,waiver_allottee_found (recall),INTERPARFUMS,

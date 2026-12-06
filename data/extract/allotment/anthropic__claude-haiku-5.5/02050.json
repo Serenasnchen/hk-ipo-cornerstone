@@ -1,0 +1,422 @@
+{
+  "offer_price_hkd": 22.53,
+  "offer_shares_total": 414379500,
+  "hk_public_offer_subscription_multiple": 747.92,
+  "international_offer_subscription_multiple": 23.57,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 256,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Schroder Investment Management Limited, Schroder Investment Management (Singapore) Ltd and Schroder Investment Management (Hong Kong) Limited (Schroders)",
+      "shares_allocated": 49443600,
+      "pct_of_offer_shares": 11.93,
+      "pct_of_total_issued_shares_after": 1.19,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "GIC Private Limited (GIC)",
+      "shares_allocated": 31337400,
+      "pct_of_offer_shares": 7.56,
+      "pct_of_total_issued_shares_after": 0.76,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited (HK Greenwoods)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd and Huatai Capital Investment Limited (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 6
+    },
+    {
+      "name": "Green Better Limited (Green Better)",
+      "shares_allocated": 10445800,
+      "pct_of_offer_shares": 2.52,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 7
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd. (Verition)",
+      "shares_allocated": 10445800,
+      "pct_of_offer_shares": 2.52,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 7
+    },
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited (Eastern Bell Capital VIII)",
+      "shares_allocated": 10445800,
+      "pct_of_offer_shares": 2.52,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 7
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd (Mirae Securities)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 7
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd. (ICBC Wealth)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 7
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd. (PSBC Wealth) (through GF Securities Asset Management (Guangdong) Co., Ltd as the qualified domestic institutional investor)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 7
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd (Taikang Life)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 8
+    },
+    {
+      "name": "Mega Prime Development Limited (Mega Prime)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 8
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP (Wind Sabre)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 8
+    },
+    {
+      "name": "Martis Fund, L.P. (Martis Fund)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 8
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc (MSIP)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 8
+    },
+    {
+      "name": "Jane Street Asia Trading Limited (Jane Street)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 8
+    },
+    {
+      "name": "3W Fund Management Limited (3W Fund)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 47.22,
+  "waiver_allottees": [
+    {
+      "name": "Schroder Investment Management (Singapore) Ltd",
+      "shares_allocated": 10445800,
+      "pct_of_offer_shares": 2.52,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC Asset Management (Global) Company Limited",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Close associate of ICBC Wealth, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Invesco Hong Kong Limited",
+      "shares_allocated": 1045000,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Close associate of Invesco Great Wall QDII, through which ICBC Wealth makes its cornerstone investment",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Jane Street Financial Limited",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Close associate of Jane Street, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Mirae Asset Global Investments (Hong Kong) Ltd",
+      "shares_allocated": 70000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Close associate of Mirae Securities, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited",
+      "shares_allocated": 35000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Close associate of Mirae Securities, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "PSBC Wealth (through GF Securities AM as the qualified domestic institutional investor)",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Greenwoods Asset Management Limited",
+      "shares_allocated": 984700,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Close associate of HK Greenwoods and Shanghai Greenwoods, each a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HTCI (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 1105300,
+      "pct_of_offer_shares": 0.27,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Wind Sabre Capital Limited",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Close associate of Wind Sabre, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 1045000,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "HTCI (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "HTCI",
+      "shares_allocated": 575000,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CSOP Asset Management Limited and CSOP Asset Management Pte. Ltd.",
+      "shares_allocated": 313000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CSOP Asset Management Limited and CSOP Asset Management Pte. Ltd.",
+      "shares_allocated": 731000,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "PSBC Wealth (through GF Securities AM as the qualified domestic institutional investor)",
+      "shares_allocated": 6963800,
+      "pct_of_offer_shares": 1.68,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "PSBC Wealth (through GF Securities AM as the qualified domestic institutional investor)",
+      "shares_allocated": 348000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Value Partners Hong Kong Limited (VP)",
+      "shares_allocated": 175000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CICC Financial Trading Limited (CICCFT)",
+      "shares_allocated": 874000,
+      "pct_of_offer_shares": 0.21,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (CSI)",
+      "shares_allocated": 4361700,
+      "pct_of_offer_shares": 1.05,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited (CSAM)",
+      "shares_allocated": 69500,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.45,
+  "top25_placees_pct_of_offer_shares": 63.26,
+  "notes": "Subscription multiples are stated before the offer size adjustment and reallocation; clawback applied. All cornerstone lock-ups end 2025-12-22; the waiver allottee table also lists some cornerstones and connected clients, with HTCI and PSBC Wealth appearing in more than one row."
+}

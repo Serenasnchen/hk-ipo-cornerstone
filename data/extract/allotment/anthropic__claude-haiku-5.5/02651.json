@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 20.0,
+  "offer_shares_total": 10861800,
+  "hk_public_offer_subscription_multiple": 108.25,
+  "international_offer_subscription_multiple": 0.96,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 112,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 32.22,
+  "top25_placees_pct_of_offer_shares": 81.97,
+  "notes": "No cornerstone section appears in the document. The allotment table shows 863,300 shares reallocated from the International to the Hong Kong Public Offering, while the text says the 4,344,700-share reallocation was not triggered; reallocation is recorded as true based on the table. Top 1 and top 25 percentages are from the placee concentration table."
+}

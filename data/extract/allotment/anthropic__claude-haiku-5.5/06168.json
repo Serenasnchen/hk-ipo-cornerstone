@@ -1,0 +1,188 @@
+{
+  "offer_price_hkd": 24.0,
+  "offer_shares_total": 53829200,
+  "hk_public_offer_subscription_multiple": 711.11,
+  "international_offer_subscription_multiple": 13.55,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 129,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Yongcheng No. 2 Hong Kong Limited/永誠貳號香港有限公司",
+      "shares_allocated": 4583300,
+      "pct_of_offer_shares": 8.51,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 3270300,
+      "pct_of_offer_shares": 6.08,
+      "pct_of_total_issued_shares_after": 0.76,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Shenzhen Luohu Investment Holding Co., Ltd./深圳市羅湖投資控股有限公司",
+      "shares_allocated": 9004800,
+      "pct_of_offer_shares": 16.73,
+      "pct_of_total_issued_shares_after": 2.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Pimlico Family Office Limited/凱因家族辦公室有限公司",
+      "shares_allocated": 1962200,
+      "pct_of_offer_shares": 3.65,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Seraphim Advantage Inc.",
+      "shares_allocated": 1635100,
+      "pct_of_offer_shares": 3.04,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Dream'ee Yongxin OTC Swaps)/CICC Financial Trading Limited(與君宜永信場外掉期有關)",
+      "shares_allocated": 1352700,
+      "pct_of_offer_shares": 2.51,
+      "pct_of_total_issued_shares_after": 0.31,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Lingbao Gold International Company Limited/靈寶黃金國際有限公司",
+      "shares_allocated": 1250000,
+      "pct_of_offer_shares": 2.32,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "GF Fund Management Co., Ltd./廣發基金管理有限公司",
+      "shares_allocated": 833300,
+      "pct_of_offer_shares": 1.55,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 44.38,
+  "waiver_allottees": [
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 833600,
+      "pct_of_offer_shares": 1.55,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Pimlico Family Office Limited/凱因家族辦公室有限公司",
+      "shares_allocated": 625000,
+      "pct_of_offer_shares": 1.16,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Seraphim Advantage Inc.",
+      "shares_allocated": 333000,
+      "pct_of_offer_shares": 0.62,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "GF Fund Management Co., Ltd./廣發基金管理有限公司",
+      "shares_allocated": 729000,
+      "pct_of_offer_shares": 1.35,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 96800,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "A close associate of GF Fund Management Co., Ltd., a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 208000,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "A close associate of GF Fund Management Co., Ltd., a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 416000,
+      "pct_of_offer_shares": 0.77,
+      "relationship": "A close associate of GF Fund Management Co., Ltd., a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Yongcheng No. 2 Hong Kong Limited/永誠貳號香港有限公司",
+      "shares_allocated": 4583300,
+      "pct_of_offer_shares": 8.51,
+      "relationship": "A close associate of Hainan Yongcheng No. 15 Investment Partnership (Limited Partnership), an existing Shareholder. A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Dream'ee Yongxin OTC Swaps)/CICC Financial Trading Limited(與君宜永信場外掉期有關)",
+      "shares_allocated": 1352700,
+      "pct_of_offer_shares": 2.51,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 163500,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 85000,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.73,
+  "top25_placees_pct_of_offer_shares": 67.19,
+  "notes": "Offer shares are shown taking into account the full exercise of the Offer Size Adjustment Option, before any Over-allotment Option exercise. All cornerstone lock-ups end 25 December 2025 per page 11; Yongcheng No. 2 is also listed as an existing-shareholder associate."
+}

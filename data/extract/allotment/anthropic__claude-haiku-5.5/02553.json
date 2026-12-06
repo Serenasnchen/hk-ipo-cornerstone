@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 14.6,
+  "offer_shares_total": 40000000,
+  "hk_public_offer_subscription_multiple": 1421.54,
+  "international_offer_subscription_multiple": 0.95,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 97,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 13.28,
+  "top25_placees_pct_of_offer_shares": 76.47,
+  "notes": "The document shows 2,000,000 H Shares reallocated from the International Offering to the Hong Kong Public Offering, though the claw-back line reads N/A. No cornerstone section or waiver allottee list appears in the text."
+}

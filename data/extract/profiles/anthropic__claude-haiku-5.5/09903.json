@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "ZTE (H.K.) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "ZTE Corporation (listed on Shenzhen Stock Exchange and Hong Kong Stock Exchange)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly-owned subsidiary of ZTE Corporation; chapter does not state a relationship with the issuer or independence.",
+      "investment_amount_text": "RMB20,000,000 (includes brokerage and levies)",
+      "evidence": "ZTE HK is a limited company incorporated in Hong Kong and is primarily engaged in information technology business. It is a wholly-owned subsidiary of ZTE Corporation.",
+      "source_page": 352
+    },
+    {
+      "name": "XN Mountain",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Wang Jianguo (60%) and Mr. Yin Jian (40%) via Focustar Capital",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing minority Shareholders (manages Nanjing Xingna Heyuan, Nanjing Xingnafeng, Focustar Fund and XN Speed); Stock Exchange waiver obtained.",
+      "investment_amount_text": "US$17,000,000",
+      "evidence": "XN Mountain is a company incorporated in the British Virgin Islands wholly owned by Focustar Capital, whose investments primarily focus on the PRC's consumer and technology industries.",
+      "source_page": 352
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter; Well Smart Developments Limited holds 77.86% of the segregated portfolio.",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Wind Sabre Fund SPC is a segregated portfolio company incorporated in the Cayman Islands and is an Independent Third Party. Fund strategy is not described.",
+      "source_page": 352
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG (listed on SIX Swiss Exchange and NYSE)",
+      "domicile": "europe",
+      "related_to_issuer": null,
+      "relationship_note": "Acts for UBS (Lux) and other UBS China-focused equity funds and mandates; relationship with issuer not stated.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "UBS AM Singapore is a wholly owned subsidiary of UBS Asset Management AG, an investment management company, which is wholly ultimately owned by UBS Group AG.",
+      "source_page": 353
+    },
+    {
+      "name": "Teamsun Technology (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Beijing Teamsun Technology Co., Ltd (listed on Shanghai Stock Exchange, 600410.SH)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly-owned subsidiary of Beijing Teamsun, an IT system integration and AI-related services company.",
+      "investment_amount_text": "HK$33,000,000",
+      "evidence": "Teamsun HK is the wholly owned subsidiary of Beijing Teamsun Technology Co., Ltd, who principally engages in system integration, productized IT services, application software development, and AI related products.",
+      "source_page": 353
+    },
+    {
+      "name": "Qin Wan Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Held by Mr. Wang Jian (51%), Mr. Zhuang Yong (20%), Mr. Zhang Bin (20%) and Mr. Zheng Haoran (9%), each an Independent Third Party.",
+      "investment_amount_text": "RMB100,000,000",
+      "evidence": "Qin Wan Investment Limited is a limited company incorporated in the British Virgin Islands, primarily engaged in investment activities, focusing on the upstream and downstream industry chain of the AI sector.",
+      "source_page": 353
+    },
+    {
+      "name": "OCM Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Li Mingyuan",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Li Mingyuan, an Independent Third Party.",
+      "investment_amount_text": "US$10,000,000 (includes brokerage and levies)",
+      "evidence": "OCM Limited is an investment company incorporated in Hong Kong and is principally engaged in equity investments. OCM is wholly owned by Mr. Li Mingyuan, an Independent Third Party.",
+      "source_page": 354
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tongfu Microelectronics Co., Ltd (listed on Shenzhen Stock Exchange, 002156.SZ)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly-owned subsidiary of Tongfu, an integrated circuit packaging and testing provider.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Ocean Fine Industrial is a wholly owned subsidiary of Tongfu Microelectronics Co., Ltd, an integrated circuit packaging and testing service provider.",
+      "source_page": 354
+    },
+    {
+      "name": "HTCI (Huatai OTC Swap, Hengxin Fund Management)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Ultimate Client (domestic private securities investment fund; Mr. Zheng Youxin holds 68.74% beneficial interest)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Holds shares as hedging counterparty under a back-to-back total return swap with HTSC; ultimate economic owner is the Huatai Ultimate Client managed by Hengxin Fund Management. Independent of HTCI per chapter.",
+      "investment_amount_text": "US$21,000,000",
+      "evidence": "HTCI and HTSC will enter into a back-to-back total return swap transaction in connection with a total return swap order placed by Hengxin Fund Management for the Huatai Ultimate Client.",
+      "source_page": 354
+    },
+    {
+      "name": "Fourth Paradigm International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Beijing Fourth Paradigm Technology Co., Ltd (H shares listed, 6682.HK); controlled by Dr. Dai Wenyuan",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Fourth Paradigm is independent and not a close associate of the Company or its shareholders.",
+      "investment_amount_text": "HK$100,000,000",
+      "evidence": "Fourth Paradigm is a wholly-owned subsidiary of Beijing Fourth Paradigm Technology Co., Ltd, a leading AI company. Fourth Paradigm is independent from and not considered a close associate of the Company.",
+      "source_page": 355
+    },
+    {
+      "name": "Engine International Technology Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Enginetech Computer Co., LTD; ultimate beneficial owner Mr. Yu Yueyuan (62.73%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Business platform of Enginetech in Hong Kong; chapter states Engine International and Mr. Yu Yueyuan are Independent Third Parties.",
+      "investment_amount_text": "RMB30,000,000",
+      "evidence": "Engine International primarily serves as the business platform and window of Enginetech in Hong Kong, a wholly-owned subsidiary of Enginetech Computer Co., LTD. Mr. Yu Yueyuan is a director of Enginetech.",
+      "source_page": 356
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Eric Li (via Grandiflora Hook GP Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per chapter; holds beneficial interest on discretionary basis for clients.",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Duckling Fund, L.P. is an exempted limited partnership registered under the laws of Cayman Islands; its general partner is 100% ultimately controlled by Mr. Eric Li. Fund strategy not stated.",
+      "source_page": 356
+    },
+    {
+      "name": "DeepRoot Alpha Ltd",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Ma Hailan (80% owner of DeepRoot Partners, the investment manager); XN Crane International holds 28.57% beneficial interest",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states DeepRoot Alpha is independent and not a close associate, though XN Crane's sole shareholder Mr. Yin Jian controls existing shareholder Nanjing Xingnafeng.",
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "DeepRoot Alpha is the investment holding vehicle of DeepRoot Partners, whose investments primarily focus on companies with high growth potential.",
+      "source_page": 356
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Company Limited (Orient Securities holds 35.41%; no other 30% holder)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Subscribes for Better Supply Chain (HK) Holdings Co. Limited (UBO Peng Zimei) and China Universal Special Situation Fund SPC-CUAM Flexible Strategy Fund SP; chapter states Independent Third Party.",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "China Universal (HK) is a wholly owned subsidiary of China Universal Asset Management Company Limited; it manages investment funds and discretionary accounts. Subscribes as investment manager for funds.",
+      "source_page": 357
+    },
+    {
+      "name": "China Orient International Asset Management Limited (China Orient EIF and China Orient MSMF)",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Central Huijin Investment Ltd (state-owned investment company, via China Orient Asset Management (International) Holding Limited)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager of China Orient EIF and China Orient MSMF (Cayman funds); chapter states all are Independent Third Parties.",
+      "investment_amount_text": "US$7,000,000 (China Orient EIF) and US$3,000,000 (China Orient MSMF); subtotal HK$77,805,349",
+      "evidence": "China Orient Asset Management (International) Holding Limited is ultimately controlled by Central Huijin Investment Ltd, a state-owned investment company mandated to act as investor in major state-owned financial enterprises.",
+      "source_page": 357
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Co., Ltd (62.2% of China AMC; listed on SSE and HKEX)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes for certain mutual funds and mandate accounts; chapter states Independent Third Party.",
+      "investment_amount_text": "US$6,000,000",
+      "evidence": "China AMC (HK) is a wholly-owned subsidiary of China Asset Management Co., Ltd, a QDII providing services to retail and institutional investors; it participated for mutual funds and mandate accounts.",
+      "source_page": 358
+    },
+    {
+      "name": "CFIG Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sino IC Leasing Co., Ltd (no shareholder holds 30% or more)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Equity investment platform wholly owned by Sino IC Leasing, a financial leasing company focused on the integrated circuit industry; chapter states Independent Third Party.",
+      "investment_amount_text": "RMB15,000,000",
+      "evidence": "CFIG Holdings Limited is wholly owned by Sino IC Leasing Co., Ltd, a domestic financial leasing company focused on the integrated circuit industry. Principal business is equity investments.",
+      "source_page": 358
+    },
+    {
+      "name": "Alphahill Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Acts as discretionary investment manager for Alphahill Future Fund, Manifold Master Fund and York House Investment Limited; relationship with issuer not stated.",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Alphahill Capital Limited is a licensed corporation in Hong Kong holding type 4 and type 9 licences; its principal business is asset management. Fund strategy and type not stated.",
+      "source_page": 359
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Table lists China Orient EIF and MSMF separately with a combined subtotal; they are described as one entry here. Investor type for Wind Sabre, Duckling Fund and Alphahill Capital is other_or_unclear because the chapter does not state fund strategy. HTCI's full legal name is not given in the chapter. Related-to-issuer is null where the chapter does not explicitly state independence from the issuer."
+}

@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 49.5,
+  "offer_shares_total": 7920000,
+  "hk_public_offer_subscription_multiple": 7558.4,
+  "international_offer_subscription_multiple": 21.65,
+  "reallocation_or_clawback_triggered": null,
+  "number_of_international_placees": 442,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Allianz Global Investors Asia Pacific Limited",
+      "shares_allocated": 789100,
+      "pct_of_offer_shares": 9.96,
+      "pct_of_total_issued_shares_after": 2.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-08",
+      "source_page": 5
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited for and on behalf of the Managed Account of Mega Prime Development Limited",
+      "shares_allocated": 378800,
+      "pct_of_offer_shares": 4.78,
+      "pct_of_total_issued_shares_after": 1.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-08",
+      "source_page": 5
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "shares_allocated": 441900,
+      "pct_of_offer_shares": 5.58,
+      "pct_of_total_issued_shares_after": 1.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-08",
+      "source_page": 5
+    },
+    {
+      "name": "VEKEN (HONGKONG) ECONOMIC AND TRADE CO., LIMITED",
+      "shares_allocated": 404000,
+      "pct_of_offer_shares": 5.1,
+      "pct_of_total_issued_shares_after": 1.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-08",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 25.43,
+  "waiver_allottees": [
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 16000,
+      "pct_of_offer_shares": 0.2,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 9.96,
+  "top25_placees_pct_of_offer_shares": 83.49,
+  "notes": "The document does not explicitly state whether clawback/reallocation occurred; final HK public offer shares equal the initial 792,000. Cornerstone lock-up dates are uniform at March 8, 2026. Percentages assume no exercise of the Over-allotment Option."
+}

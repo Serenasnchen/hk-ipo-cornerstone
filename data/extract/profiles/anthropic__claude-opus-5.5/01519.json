@@ -1,0 +1,150 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Aspex Management (HK) Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder AMF-9 Holdings Limited (approx. 0.77%), which it wholly owns",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Cayman Islands exempted company operating as a private investment fund, managed by Aspex Management (HK) Limited, licensed for type 9 asset management",
+      "source_page": 333
+    },
+    {
+      "name": "Jallion Global Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Capital Fund IV, L.P.",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; with Joyous holds approx. 2.08% in aggregate",
+      "investment_amount_text": "US$11,000,000",
+      "evidence": "Controlled by Boyu Capital Fund IV, L.P.; Boyu provides growth and transformational capital for leading businesses",
+      "source_page": 334
+    },
+    {
+      "name": "Joyous Tempinis Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Capital Fund IV, L.P.",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; with Jallion holds approx. 2.08% in aggregate",
+      "investment_amount_text": "US$16,261,530",
+      "evidence": "Controlled by Boyu Capital Fund IV, L.P.; Boyu provides growth and transformational capital for leading businesses",
+      "source_page": 334
+    },
+    {
+      "name": "D1 SPV Master Holdco I (Hong Kong) Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Daniel Sundheim",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; with D1 SPV Jupiter holds approx. 3.11% in aggregate",
+      "investment_amount_text": "US$29,496,008.35",
+      "evidence": "D1 Capital Partners L.P. manages private investment vehicles and other accounts which invest globally, in both public and private companies",
+      "source_page": 334
+    },
+    {
+      "name": "D1 SPV Jupiter (Hong Kong) Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Daniel Sundheim",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; with D1 SPV Master Holdco I holds approx. 3.11% in aggregate",
+      "investment_amount_text": "US$10,766,491.65",
+      "evidence": "D1 Capital Partners L.P. manages private investment vehicles and other accounts which invest globally, in both public and private companies",
+      "source_page": 334
+    },
+    {
+      "name": "Hidden Hill SPV VIII",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "GLP Pte. Ltd.",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding approx. 0.39%",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "SPV wholly-owned by Hidden Hill Foundation Fund L.P., a private equity fund registered in the Cayman Islands",
+      "source_page": 335
+    },
+    {
+      "name": "SC GGF III Holdco, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "SC US (TTGP), Ltd.",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding approx. 1.62%",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Wholly-owned by Sequoia Capital Global Growth Fund III, an investment fund whose primary purpose is to make equity investments in private companies",
+      "source_page": 335
+    },
+    {
+      "name": "CELESTIAL OCEAN INVESTMENTS LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "S.F. Holding Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding approx. 1.54%",
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "Indirectly wholly owned by SF Holding, the largest integrated logistics service provider in China and Asia",
+      "source_page": 335
+    },
+    {
+      "name": "Dahlia Investments Pte. Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Temasek Holdings (Private) Limited",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding approx. 0.77%",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Indirect wholly owned subsidiary of Temasek, a global investment company headquartered in Singapore",
+      "source_page": 336
+    },
+    {
+      "name": "Eternal Earn Holding Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; with Parallel Cluster holds approx. 2.08% in aggregate",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "Subsidiary of TPP Fund II, L.P., ultimately controlled by Tencent, a leading provider of Internet value-added services in China",
+      "source_page": 336
+    },
+    {
+      "name": "Parallel Cluster Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder; with Eternal Earn holds approx. 2.08% in aggregate",
+      "investment_amount_text": "US$12,000,000",
+      "evidence": "Wholly-owned subsidiary of Parallel Cluster Investment L.P., ultimately controlled by Tencent",
+      "source_page": 336
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders (Tencent-controlled entities)",
+      "investment_amount_text": "US$35,000,000",
+      "evidence": "Company incorporated in the BVI, wholly-owned by Tencent",
+      "source_page": 336
+    },
+    {
+      "name": "JNRY III HOLDINGS LIMITED",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Hillhouse Investment Management, Ltd.",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding approx. 2.00%",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Ultimately managed and controlled by Hillhouse Investment, a global private equity firm",
+      "source_page": 336
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "All cornerstone investors are existing shareholders or their close associates. Aspex and D1 classified as hedge funds though the chapter only describes them as private investment funds/vehicles investing in public and private companies. Tencent entities classified as strategic corporate (Tencent is an internet company, not a logistics peer); Tencent domicile set as mainland China based on business description though listed in Hong Kong. Hidden Hill is a PE fund ultimately controlled by GLP (logistics real estate). Cayman/BVI vehicles without stated parent location marked 'other'."
+}

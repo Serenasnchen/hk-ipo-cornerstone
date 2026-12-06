@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "MC Management 10 RSC Ltd",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Mubadala Investment Company",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per company; not an existing shareholder or connected person. Indirectly wholly owned by Mubadala Capital LLC, alternative asset management subsidiary of Mubadala Investment Company (Abu Dhabi).",
+      "investment_amount_text": "US$150.0 million",
+      "evidence": "MC Management is indirectly wholly owned by Mubadala Capital LLC; Mubadala Capital is the alternative asset management subsidiary of Mubadala Investment Company, a c. US$330 billion global investor headquartered in Abu Dhabi, UAE.",
+      "source_page": 484
+    },
+    {
+      "name": "T&D United Capital Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "T&D Holdings, Inc. (TYO: 8795)",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per company; not an existing shareholder or connected person. Wholly-owned subsidiary of T&D Holdings, a publicly-listed Japanese life insurance group.",
+      "investment_amount_text": "US$100.0 million",
+      "evidence": "T&D United Capital Co., Ltd. is a wholly-owned subsidiary of T&D Holdings, Inc. (TYO: 8795). T&D is a publicly-listed life insurance group consisting of three core life insurers in Japan.",
+      "source_page": 485
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter lists two cornerstone investors. MC Management's investor type is inferred from its parent Mubadala Investment Company (a sovereign wealth fund per Abu Dhabi context) and the chapter does not explicitly say sovereign; treat as an inference from the parent's described profile as an investor. Its Mubadala Capital unit is an alternative asset manager, so the classification is uncertain. The chapter's Cornerstone Investments aggregate is about US$250.0 million, and the page-1 investor table uses 'Cornerstone Investor' headings on page 494 (PDF page 494) with the description starting on page 494 for MC Management and page 495 for TDUC; source_page values reflect the page where each description begins (MC Management begins on page 494, TDUC begins on page 495)."
+}

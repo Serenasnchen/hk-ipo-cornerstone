@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 71.2,
+  "offer_shares_total": 10980900,
+  "hk_public_offer_subscription_multiple": 3317.47,
+  "international_offer_subscription_multiple": 7.37,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 333,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Cithara Global Multi-Strategy SPC - Bosideng Industry Investment Fund SP",
+      "shares_allocated": 547500,
+      "pct_of_offer_shares": 4.99,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-22",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Tongyi Investment Management Co., Ltd. and Huatai Capital Investment Limited (in connection with a back-to-back total return swap)",
+      "shares_allocated": 547500,
+      "pct_of_offer_shares": 4.99,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-22",
+      "source_page": 6
+    },
+    {
+      "name": "Great Praise Investment SPC - Selected AI Fund SP",
+      "shares_allocated": 547500,
+      "pct_of_offer_shares": 4.99,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-22",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 14.96,
+  "waiver_allottees": [
+    {
+      "name": "HTCI (in connection with the Tongyi OTC Swaps)",
+      "shares_allocated": 547500,
+      "pct_of_offer_shares": 4.99,
+      "relationship": "A connected client of Huatai Financial Holdings (Hong Kong) Limited and a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (\"CSI\")",
+      "shares_allocated": 1095400,
+      "pct_of_offer_shares": 9.98,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (\"GTJA Investments\")",
+      "shares_allocated": 7000,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.96,
+  "top25_placees_pct_of_offer_shares": 84.52,
+  "notes": "Cornerstone lock-up for all three cornerstones ends 2026-03-22 (single date stated). The cornerstone percentages of total issued shares are 0.60% each as stated in the table; the Top 1 placee figure of 14.96% is taken from the placee concentration table (Top 1 = 1,643,200 shares, the HTCI-related holder)."
+}

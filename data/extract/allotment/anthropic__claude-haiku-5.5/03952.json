@@ -1,0 +1,134 @@
+{
+  "offer_price_hkd": 85.5,
+  "offer_shares_total": 13441900,
+  "hk_public_offer_subscription_multiple": 4571.99,
+  "international_offer_subscription_multiple": 7.89,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 93,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "OAKTREE CAPITAL MANAGEMENT, L.P.",
+      "shares_allocated": 916400,
+      "pct_of_offer_shares": 6.82,
+      "pct_of_total_issued_shares_after": 0.89,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Alphahill Capital Limited",
+      "shares_allocated": 916400,
+      "pct_of_offer_shares": 6.82,
+      "pct_of_total_issued_shares_after": 0.89,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "HARVEST GLOBAL INVESTMENTS LIMITED (嘉實國際資產管理有限公司)",
+      "shares_allocated": 733100,
+      "pct_of_offer_shares": 5.45,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "shares_allocated": 641400,
+      "pct_of_offer_shares": 4.77,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "E Fund Management Co., Ltd/ E FUND MANAGEMENT (HONG KONG) CO., LIMITED (易方達資產管理(香港)有限公司)",
+      "shares_allocated": 458200,
+      "pct_of_offer_shares": 3.41,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Eurus Holdings SPC acting for and on behalf of OAAM Diversified Opportunities IV S.P.",
+      "shares_allocated": 274900,
+      "pct_of_offer_shares": 2.05,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "LBC HK Opportunity Fund Limited",
+      "shares_allocated": 274900,
+      "pct_of_offer_shares": 2.05,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "shares_allocated": 274900,
+      "pct_of_offer_shares": 2.05,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Factorial Master Fund",
+      "shares_allocated": 274900,
+      "pct_of_offer_shares": 2.05,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Oasis Investments II Master Fund Ltd.",
+      "shares_allocated": 274900,
+      "pct_of_offer_shares": 2.05,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 37.52,
+  "waiver_allottees": [
+    {
+      "name": "ZIJINNING Limited Partnership",
+      "shares_allocated": 165000,
+      "pct_of_offer_shares": 1.23,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CMBI (Singapore) Pte. Limited",
+      "shares_allocated": 91000,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 4600,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 6.82,
+  "top25_placees_pct_of_offer_shares": 78.18,
+  "notes": "Cornerstone lock-up is six months, ending 2026-12-29, for all ten cornerstones; the cornerstone table shows the same percentage for both the H-share and total-capital columns. Percentages assume the over-allotment option is not exercised."
+}

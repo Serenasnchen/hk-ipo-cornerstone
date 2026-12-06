@@ -1,0 +1,161 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$100 million",
+      "evidence": "GIC is a leading global investment firm established in 1981 to secure Singapore's financial future. As the manager of Singapore's foreign reserves, it takes a long-term approach to investing.",
+      "source_page": 246
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited (Fidelity International)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$100 million",
+      "evidence": "FIL Investment Management (Hong Kong) Limited has entered into a Cornerstone Investment Agreement as fiduciary and agent for Fidelity China Special Situations PLC and several Fidelity funds.",
+      "source_page": 246
+    },
+    {
+      "name": "BlackRock, Inc. investment management subsidiaries (BlackRock Funds)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "BlackRock, Inc.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25 million",
+      "evidence": "Investment management subsidiaries of BlackRock, Inc. have discretionary investment management authority over various funds including absolute return and master funds. BlackRock is listed on the NYSE.",
+      "source_page": 247
+    },
+    {
+      "name": "Mercedes-Benz AG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mercedes-Benz Group AG",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder of the issuer; wholly owned by Mercedes-Benz Group AG; the only cornerstone investor to have Board representation.",
+      "investment_amount_text": "US$25 million",
+      "evidence": "Mercedes-Benz AG is a German joint stock company wholly owned by Mercedes-Benz Group AG. Mercedes-Benz AG is our existing Shareholder.",
+      "source_page": 247
+    },
+    {
+      "name": "Oaktree Capital Management, L.P. (Oaktree Funds)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Oaktree is the investment manager of Oaktree Emerging Markets Equity Fund, L.P. and separately managed accounts within its Emerging Markets Equity strategy. Oaktree is a Delaware limited partnership.",
+      "source_page": 247
+    },
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder of the issuer; shares wholly owned by BYD (H.K.) Co., Limited, a wholly-owned subsidiary of BYD Company Limited.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Golden Link Worldwide Limited shares are wholly owned by BYD (H.K.) Co., Limited which is a wholly-owned subsidiary of BYD Company Limited. Golden Link is our existing Shareholder.",
+      "source_page": 247
+    },
+    {
+      "name": "Templeton Asset Management Ltd",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Franklin Resources, Inc.",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "TAML is an indirect wholly-owned subsidiary of Franklin Resources, Inc. TAML will subscribe as discretionary investment manager for Franklin Templeton Investment Funds Templeton China Fund and Templeton Dragon Fund.",
+      "source_page": 248
+    },
+    {
+      "name": "Arcane Nexus Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Boyu Group, LLC (ultimately controlled by Mr. Xiaomeng Tong)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Arcane Nexus is a controlled subsidiary of Boyu Capital Opportunities Master Fund, managed by Boyu Capital Management (Singapore). Boyu provides growth and transformational capital for leading companies.",
+      "source_page": 248
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd. and CICC Financial Trading Limited (Gaoyi Entities)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Perseverance Asset Management is an affiliate of Shanghai Gaoyi; CICC FT holds Offer Shares on a non-discretionary basis to hedge OTC swaps for CICC FT Ultimate Clients (Gaoyi).",
+      "investment_amount_text": "US$10 million",
+      "evidence": "CICC FT Ultimate Clients (Gaoyi) are certain investment funds managed by Shanghai Gaoyi Asset Management Partnership (Limited Partnership), a PRC private investment fund manager focused on secondary market.",
+      "source_page": 248
+    },
+    {
+      "name": "CPIC Investment Management (H.K.) Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "CPIC IMHK subscribes as investment manager for and on behalf of China Pacific Property Insurance Co., Ltd. CPIC is a leading composite insurance company in the PRC based in Shanghai.",
+      "source_page": 250
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited (GF Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "GF Fund Management and GF Fund HK will subscribe as discretionary investment managers of certain funds. Controlling shareholder of GF Fund Management is GF Securities Co., Ltd., holding 54.53%.",
+      "source_page": 250
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "ChinaAMC (HK) is a wholly-owned subsidiary of China Asset Management Co., Ltd., owned as to 62.2% by CITIC Securities Company Limited. It will hold Offer Shares on behalf of independent third parties on a discretionary basis.",
+      "source_page": 251
+    },
+    {
+      "name": "Suzhou Mosu Technology Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government State-owned Assets Supervision and Administration Office of Xiangcheng District of Suzhou (60%) and Suzhou Highspeed Rail New Town Management Committee (40%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$24.75 million",
+      "evidence": "Suzhou Mosu is a special-purpose vehicle for investing in the Company, jointly established by Suzhou High Speed Rail New City Innovation and Entrepreneurship Investment Co., Ltd. and Suzhou Tongyuan Investment Development Co., Ltd.",
+      "source_page": 251
+    },
+    {
+      "name": "GigaDevice Semiconductor (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "GigaDevice Semiconductor Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter describes GigaDevice as a fabless integrated circuit design company in the same sector; no existing shareholding or business relationship with the issuer is stated.",
+      "investment_amount_text": "US$6 million",
+      "evidence": "GigaDevice Semiconductor (HK) Limited is a wholly-owned subsidiary of GigaDevice Semiconductor Inc., a PRC joint stock company listed on the Shanghai and Hong Kong stock exchanges.",
+      "source_page": 251
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts from the cornerstone table in US$ million. GIC ultimate parent not stated in chapter. Franklin Templeton and Boyu domicile chosen from investment-manager location; ultimate parents not fully disclosed. Oaktree and BlackRock classified as asset managers although some funds are absolute return or master funds. Gaoyi Entities classification is ambiguous because the chapter does not state the type of ultimate client funds; classed as other_or_unclear. Related-party status for investors other than Mercedes-Benz AG and Golden Link is taken from the general independence statement."
+}

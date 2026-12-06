@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 41.94,
+  "offer_shares_total": 44178600,
+  "hk_public_offer_subscription_multiple": 21.14,
+  "international_offer_subscription_multiple": 2.78,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Mercedes-Benz Mobility Services GmbH",
+      "shares_allocated": 2927500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.54,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Ltd.",
+      "shares_allocated": 6501800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.19,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 5987400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.1,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "GOTION HIGH-TECH (HK) LIMITED",
+      "shares_allocated": 3905900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "EVE Asia Co., Limited",
+      "shares_allocated": 2384300,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-24",
+      "source_page": 7
+    },
+    {
+      "name": "RoboSense HongKong Limited",
+      "shares_allocated": 935500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-24",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 37200,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client of Huatai Financial Holdings (Hong Kong) Limited (same group); non-discretionary basis",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 935800,
+      "pct_of_offer_shares": 2.12,
+      "relationship": "Connected client of GF Securities (Hong Kong) Brokerage Limited (same group); non-discretionary basis",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Shenzhen Victory Investment Fund Management Company Limited",
+      "shares_allocated": 898400,
+      "pct_of_offer_shares": 2.03,
+      "relationship": "Connected client of Victory Securities Company Limited (wholly-owned subsidiary); discretionary basis",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.72,
+  "top25_placees_pct_of_offer_shares": 81.34,
+  "notes": "No cornerstone placement table; cornerstones appear only in the lock-up table, which gives shares and % of shareholding (used for pct_of_total_issued_shares_after) but no % of Offer Shares or total row on that basis (subtotal 22,642,400 shares, 4.16% of shareholding). Victory Investment figure is the stated maximum number of Offer Shares to be allocated (Part B, discretionary)."
+}

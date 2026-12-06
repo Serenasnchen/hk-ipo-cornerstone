@@ -1,0 +1,80 @@
+{
+  "offer_price_hkd": 20.81,
+  "offer_shares_total": 52859200,
+  "hk_public_offer_subscription_multiple": 3559.68,
+  "international_offer_subscription_multiple": 7.05,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 72,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Digital Vista",
+      "shares_allocated": 16818800,
+      "pct_of_offer_shares": 31.82,
+      "pct_of_total_issued_shares_after": 3.93,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-11-26",
+      "source_page": 5
+    },
+    {
+      "name": "SpreadCom",
+      "shares_allocated": 1874000,
+      "pct_of_offer_shares": 3.55,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-26",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 35.37,
+  "waiver_allottees": [
+    {
+      "name": "Digital Vista",
+      "shares_allocated": 7640800,
+      "pct_of_offer_shares": 14.46,
+      "relationship": "Cornerstone Investor and close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management Co, Ltd.",
+      "shares_allocated": 8600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co, Ltd.",
+      "shares_allocated": 8600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 4000,
+      "pct_of_offer_shares": 0.008,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Haitong International Asset Management (HK) Limited",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.0008,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 46.27,
+  "top25_placees_pct_of_offer_shares": 104.87,
+  "notes": "Clawback shown as N/A and the final HK pool equals the initial 5,286,000, so no reallocation is treated as not triggered. The Top 25 placee figure of 104.87% exceeds 100% as stated in the document, which is internally inconsistent with the offer size."
+}

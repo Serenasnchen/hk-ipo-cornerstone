@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Yuanfeng Asset Management and HTCI (in connection with the Yuanfeng Asset Management OTC Swaps)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "HTCI Ultimate Client (Yuanfeng Asset Management), a domestic private fund managed by Beijing Yuanfeng Asset Management L.L.P.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI is a connected client of Huatai (a Joint Sponsor/Underwriter) holding on a non-discretionary basis; the ultimate client is stated to be an independent third party of the Company.",
+      "investment_amount_text": "US$18.45 million (at high-end HK$162.00)",
+      "evidence": "HTCI Ultimate Client (Yuanfeng Asset Management) is a domestic private fund managed by Beijing Yuanfeng Asset Management L.L.P.; a private securities investment fund manager registered with AMAC.",
+      "source_page": 324
+    },
+    {
+      "name": "CPE",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per general statement; CPE Funds are Cayman Islands funds managed by China Pinnacle Equity Management Limited; no single UBO holds 30% or more.",
+      "investment_amount_text": "US$21.55 million (at high-end HK$162.00)",
+      "evidence": "CPE Greater China Enterprises Growth Fund and CPE Growth Fund #1 are Cayman Islands exempted companies managed by China Pinnacle Equity Management Limited (CPE).",
+      "source_page": 325
+    },
+    {
+      "name": "Shanghai Greenwoods and HTCI (in connection with the Greenwoods OTC Swaps)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Jiang Jinzhi (chairman and ultimate beneficial owner of Shanghai Greenwoods)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI is a connected client of Huatai holding on a non-discretionary basis; ultimate clients are stated to be independent third parties of the Company.",
+      "investment_amount_text": "US$29.70 million (at high-end HK$162.00)",
+      "evidence": "HTCI Ultimate Clients (Greenwoods) are certain domestic private funds managed by Shanghai Greenwoods Asset Management Co., Ltd. as fund manager on a discretionary basis.",
+      "source_page": 326
+    },
+    {
+      "name": "New Alternative Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Yu Feng (majority owner and controller of Yunfeng Capital)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "BVI company wholly owned by Yunfeng Capital Limited; stated to be an Independent Third Party.",
+      "investment_amount_text": "US$25.00 million (at high-end HK$162.00)",
+      "evidence": "New Alternative Limited is a BVI company wholly-owned by Yunfeng Capital Limited, a subsidiary of Yunfeng Investments Limited (Yunfeng Capital), majority-owned and controlled by Mr. Yu Feng, an Independent Third Party.",
+      "source_page": 327
+    },
+    {
+      "name": "New Golden Future Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Yu Feng (majority owner and controller of Yunfeng Capital)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "BVI company wholly owned by Yunfeng Capital; stated to be an Independent Third Party.",
+      "investment_amount_text": "US$25.00 million (at high-end HK$162.00)",
+      "evidence": "New Golden Future Limited is a BVI company wholly owned by Yunfeng Capital, majority-owned and controlled by Mr. Yu Feng, an Independent Third Party.",
+      "source_page": 327
+    },
+    {
+      "name": "DAMSIMF",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Danny Yong (controlling stake of Dymon Asia Capital Ltd); an Australian sovereign wealth fund holds over 30% of DAMSIMF",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one, per the chapter.",
+      "investment_amount_text": "US$25.00 million (at high-end HK$162.00)",
+      "evidence": "DAMSIMF is a multi-manager, multi-asset class fund which seeks to generate absolute consistent uncorrelated returns with minimal volatility, managed by Dymon Asia Capital (Singapore) Pte. Ltd.",
+      "source_page": 327
+    },
+    {
+      "name": "CloudAlpha Capital",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide (fully control CloudAlpha Capital)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent third parties.",
+      "investment_amount_text": "US$20.00 million (at high-end HK$162.00)",
+      "evidence": "CloudAlpha Capital Management Limited, founded 2014, is a global-leading hedge fund manager focused on technology; manages equity long-short hedge funds with AUM of about US$2 billion.",
+      "source_page": 328
+    },
+    {
+      "name": "3W Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei Wu",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; subscribes via 3W Global Fund.",
+      "investment_amount_text": "US$10.00 million (at high-end HK$162.00)",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth primarily through fundamental investment principle with value approach.",
+      "source_page": 328
+    },
+    {
+      "name": "HUAQIN TELECOM HONG KONG LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huaqin Technology Co., Ltd. (stock code 603296.SH)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary and overseas holding platform of Huaqin Technology, an intelligent product company; stated to be independent third party; no specific business relationship with the issuer described.",
+      "investment_amount_text": "US$30.00 million (at high-end HK$162.00)",
+      "evidence": "HUAQIN TELECOM HONG KONG LIMITED is a wholly-owned subsidiary of Huaqin Technology Co., Ltd., serving as the overseas holding platform; Huaqin is a globally leading intelligent product company.",
+      "source_page": 328
+    },
+    {
+      "name": "Metazone Link (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "TCL Industries Holdings Co., Ltd.; Mr. Li Dongsheng is its chairman and ultimate beneficial owner",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of TCL Industries Holdings; stated to be independent third party; no specific business relationship with the issuer described.",
+      "investment_amount_text": "US$20.00 million (at high-end HK$162.00)",
+      "evidence": "Metazone Link (HK) Limited is a wholly owned subsidiary of TCL Industries Holdings Co., Ltd., one of the major home appliance and consumer electronics conglomerates.",
+      "source_page": 328
+    },
+    {
+      "name": "Sky Royal Trading Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Chen Mingyong",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Controlled by Mr. Chen Mingyong, founder and CEO of OPPO; stated to be independent third party.",
+      "investment_amount_text": "US$10.00 million (at high-end HK$162.00)",
+      "evidence": "Sky Royal Trading Limited is a private company organized under the laws of Hong Kong, controlled by Mr. Chen Mingyong, founder and chief executive officer of OPPO.",
+      "source_page": 329
+    },
+    {
+      "name": "Green Better Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation (stock code 1810)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Xiaomi Corporation, an investment company; stated to be independent third party.",
+      "investment_amount_text": "US$10.00 million (at high-end HK$162.00)",
+      "evidence": "Green Better Limited is an investment company incorporated in the BVI and a wholly-owned subsidiary of Xiaomi Corporation, principally engaged in smartphones, IoT and lifestyle products.",
+      "source_page": 329
+    },
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "New China Life Insurance Company Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as investment manager for discretionary accounts owned by New China Life Insurance; stated to be independent third party.",
+      "investment_amount_text": "US$10.00 million (at high-end HK$162.00)",
+      "evidence": "New China Asset Management, as investment manager acting as agent for discretionary accounts owned by New China Life Insurance Company Ltd., has agreed to subscribe for the H Shares.",
+      "source_page": 329
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc. (no shareholder holds 30% or more)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one, per the chapter; the Stock Exchange granted a waiver for allocation to existing minority shareholders.",
+      "investment_amount_text": "US$10.00 million (at high-end HK$162.00)",
+      "evidence": "Taikang Life Insurance Co., Ltd, a company incorporated in China, is a wholly owned subsidiary of Taikang Insurance Group Inc.; provides personal security and investment products.",
+      "source_page": 329
+    },
+    {
+      "name": "Summit Ridge Capital SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Zhiwei Wang (independent third party); ultimate controlling shareholder of manager S Harmony Asset Management Limited is Mr. Ding Zhijun",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Segregated portfolio of S Harmony Investment Fund SPC (Cayman); managed by S Harmony; stated to be independent third party.",
+      "investment_amount_text": "US$10.00 million (at high-end HK$162.00)",
+      "evidence": "Summit Ridge Capital SP is a segregated portfolio of S Harmony Investment Fund SPC, a Cayman Islands segregated portfolio company; S Harmony acts as discretionary investment manager.",
+      "source_page": 330
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of ICBC; invests on behalf of 14 wealth management products; stated to be independent third party.",
+      "investment_amount_text": "US$10.00 million (at high-end HK$162.00)",
+      "evidence": "ICBC Wealth invests on behalf of 14 wealth management products managed by it on a discretionary basis with AUM of about RMB56 billion; the Offer Shares are part of the underlying assets.",
+      "source_page": 330
+    },
+    {
+      "name": "GBAD Fund Management (Mega Prime Development Limited)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (jointly owned by ten shareholders, each under 13%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Mega Prime is wholly owned by GBA Homeland Limited; subscribes through account managed by GBAD Fund Management; stated to be independent third party.",
+      "investment_amount_text": "US$10.00 million (at high-end HK$162.00)",
+      "evidence": "Mega Prime Development Limited is a BVI company and wholly-owned subsidiary of GBA Homeland Limited, which is wholly owned by Greater Bay Area Homeland Investments Limited (GBAHIL).",
+      "source_page": 331
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Well Smart Developments Limited (wholly owned by Chow Tai Fook (Nominee) Limited), the only holder of 30% or more",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an independent third party; may obtain external prime broker financing for its subscription.",
+      "investment_amount_text": "US$5.00 million (at high-end HK$162.00)",
+      "evidence": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP is a fund established in the Cayman Islands holding securities on a discretionary basis for independent third-party clients.",
+      "source_page": 331
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts shown are the high-end (HK$162.00) figures from the table on pages 322-323; the low-end and mid-point tables give different per-investor US$ amounts. Investor types for several private fund vehicles (Yuanfeng, Greenwoods, Yunfeng vehicles, Summit Ridge, GBAD, Wind Sabre) are unclear from the chapter. Related-to-issuer for most investors follows the general statement that all are independent third parties except DAMSIMF and Taikang Life. Lock-up of six months from the Listing Date."
+}

@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 30.5,
+  "offer_shares_total": 23975200,
+  "hk_public_offer_subscription_multiple": 256.01,
+  "international_offer_subscription_multiple": 2.6,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 84,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 25400,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 38200,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 76400,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 25.28,
+  "top25_placees_pct_of_offer_shares": 78.06,
+  "notes": "No cornerstone investors section appears in the announcement; the lock-up tables cover key persons, Pathfinder SIIs and pre-IPO investors, not cornerstones. Placee concentration percentages are taken from the 'Allotment as % of total Offer Shares' column."
+}

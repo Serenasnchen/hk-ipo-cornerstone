@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "J.P. Morgan Investment Management Inc.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter states JPMIMI is an existing Shareholder or close associate of an existing Shareholder (Rule 10.04 waiver disclosed).",
+      "investment_amount_text": "US$66 million",
+      "evidence": "JPMIMI is the investment advisor for JPMorgan funds; wholly owned subsidiary of JPMorgan Asset Management Holdings Inc., ultimately owned by JPMorgan Chase & Co. Acts for funds (mutual fund style).",
+      "source_page": 253
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Not listed among existing Shareholder-related investors; UBS AM is a connected client of UBS Securities Hong Kong Limited and UBS AG Hong Kong Branch (underwriters).",
+      "investment_amount_text": "US$66 million",
+      "evidence": "UBS AM acts as investment manager for and on behalf of UBS (Lux) Equity Funds and UBS (HK) Fund Series, and other segregated accounts and mandates.",
+      "source_page": 254
+    },
+    {
+      "name": "New Alternative Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Yu Feng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Yunfeng Capital Limited; Yunfeng Capital majority-owned and controlled by Mr. Yu Feng, an Independent Third Party.",
+      "investment_amount_text": "US$45 million",
+      "evidence": "New Alternative Limited is a BVI company wholly owned by Yunfeng Capital Limited, a wholly owned subsidiary of Yunfeng Investments Limited. Chapter does not state its business.",
+      "source_page": 254
+    },
+    {
+      "name": "New Golden Future Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Yu Feng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Yunfeng Capital; Yunfeng Capital majority-owned and controlled by Mr. Yu Feng, an Independent Third Party.",
+      "investment_amount_text": "US$21 million",
+      "evidence": "New Golden Future Limited is a BVI company wholly owned by Yunfeng Capital. Chapter does not state its business.",
+      "source_page": 254
+    },
+    {
+      "name": "Alisoft China Holding Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Alibaba Group Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Indirect wholly owned subsidiary of Alibaba Group; chapter does not state a relationship with the issuer.",
+      "investment_amount_text": "US$55 million",
+      "evidence": "Alisoft China is an indirect wholly-owned subsidiary of Alibaba Group Holding Limited, holding company of PRC subsidiaries primarily involved in cloud computing business.",
+      "source_page": 255
+    },
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Aspex Management (HK) Limited; no relationship to issuer stated.",
+      "investment_amount_text": "US$42 million",
+      "evidence": "Aspex Master Fund is a company incorporated and registered as a mutual fund in the Cayman Islands, managed by Aspex Management (HK) Limited, licensed for type 9 activities.",
+      "source_page": 255
+    },
+    {
+      "name": "Janchor Partners Pan-Asian Master Fund",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Janchor Partners is founded and controlled by an Independent Third Party (unnamed in chapter).",
+      "investment_amount_text": "US$42 million",
+      "evidence": "Janchor Partners is a long-term industrialist investor partnering with companies with superior business models and growth prospects; Cayman Islands investment fund.",
+      "source_page": 255
+    },
+    {
+      "name": "abrdn Asia Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Aberdeen Group plc",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter states abrdn Asia is an existing Shareholder or close associate of an existing Shareholder.",
+      "investment_amount_text": "US$19 million",
+      "evidence": "abrdn Asia, as investment manager on a discretionary basis for abrdn SICAV I and abrdn OEIC I funds, is incorporated in Singapore and a wholly-owned indirect subsidiary of Aberdeen Group plc.",
+      "source_page": 256
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter states Barings is an existing Shareholder or close associate of an existing Shareholder.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Barings, investment manager for Barings International Umbrella Fund - Barings Hong Kong China Fund, is a subsidiary of Barings LLC, a subsidiary of MassMutual.",
+      "source_page": 256
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Not listed among existing Shareholder-related investors; no other relationship stated.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Mirae Asset Securities is one of the largest investment banks incorporated in the Republic of Korea, providing brokerage, wealth management, investment banking, sales & trading and principal investments.",
+      "source_page": 256
+    },
+    {
+      "name": "AGIC Partners Holding (Cayman) II Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Hongping Cai",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately controlled by Mr. Hongping Cai, an Independent Third Party; wholly owned by AGIC Fund II L.P.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "AGIC provides capital and strategic support for leading companies across the globe in sectors including advanced industrial and healthcare technology.",
+      "source_page": 257
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Yunmin Chai",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Hel Ved Capital Management Limited; no relationship to issuer stated.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Hel Ved seeks to preserve capital and seek risk adjusted absolute returns, investing primarily in Asia driven technology, media, communications and consumer discretionary companies.",
+      "source_page": 257
+    },
+    {
+      "name": "Huaqin Telecom Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huaqin Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Huaqin Technology (Shanghai-listed); not listed among existing Shareholder-related investors.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Huaqin Telecom, a wholly-owned subsidiary of Huaqin Technology Co., Ltd., serves as the overseas holding platform of Huaqin Technology; Huaqin is a globally leading intelligent product company.",
+      "source_page": 257
+    },
+    {
+      "name": "Huadeng Summit Fortitude Ventures Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "No shareholder holds 30% or more; no relationship to issuer stated.",
+      "investment_amount_text": "US$8 million",
+      "evidence": "Huadeng Technology is a BVI company; Huadeng and its affiliates have a profound background in the semiconductor industry and investment.",
+      "source_page": 258
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Postal Savings Bank of China (HKEX 1658), ultimately controlled by China Post Group Corporation Limited; not listed among existing Shareholder-related investors.",
+      "investment_amount_text": "US$8 million",
+      "evidence": "PSBC Wealth, a wealth management company 100% held by Postal Savings Bank of China Co., Ltd., invests on behalf of 5 wealth management products on a discretionary basis.",
+      "source_page": 258
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter states Taikang Life is an existing Shareholder or close associate of an existing Shareholder.",
+      "investment_amount_text": "US$8 million",
+      "evidence": "Taikang Life, a wholly owned subsidiary of Taikang Insurance Group Inc., is investing on a proprietary basis and provides personal security and investment and wealth management products.",
+      "source_page": 258
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Masahiko Yamaguchi",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by MY.Alpha Management HK Advisors Limited, indirectly wholly owned by Masahiko Yamaguchi, an Independent Third Party.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "MY Asian is a Cayman Islands fund managed by MY.Alpha, a hedge fund manager with SFC Type 4 and Type 9 licences; seeks consistent risk-adjusted returns.",
+      "source_page": 259
+    },
+    {
+      "name": "Qube Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Sub-managed by Qube Research & Technologies Hong Kong Limited; no beneficial owner holds 30% or more.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Qube is a Cayman Islands exempted company sub-managed by QRT HK; QRT is a global investment manager deploying diverse investment strategies across geographies, asset classes and time frames.",
+      "source_page": 259
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are US$ figures from the table at page 260 (HK$ equivalents not given per investor). Classification of Alisoft China as strategic depends on issuer industry, which the chapter does not state. Janchor, Aspex, Qube, Huadeng, and Yunfeng entities are classified on limited business descriptions; Yunfeng domicile not stated. Lock-up is six months from Listing Date."
+}

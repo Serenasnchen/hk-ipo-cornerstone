@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$13 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate; provides personal security, investment and wealth management products",
+      "source_page": 225
+    },
+    {
+      "name": "Sunshine Life Insurance Corporation Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "Sunshine Insurance Group Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Mainly engaged in life insurance, health insurance and accident insurance business; subscribes through QDIIs",
+      "source_page": 225
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8 million",
+      "evidence": "Large fund management company; subscription made as discretionary investment manager of certain funds and/or segregated accounts",
+      "source_page": 225
+    },
+    {
+      "name": "REDWOOD ELITE LIMITED",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhao John Huan (via Hony Capital Group, L.P. and Goldstream Investment Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8 million",
+      "evidence": "Investment holding entity of GIL (HK-listed), controlled by Hony Capital, one of the most successful Chinese private equity firms",
+      "source_page": 226
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "One of the largest investment banks in Korea, providing brokerage, wealth management, investment banking, sales & trading and principal investments",
+      "source_page": 226
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Ms. Zhuo Ying",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "SFC-licensed discretionary investment manager of Sino Opulence SPC; procures Sino Opulence Fund (sole UBO Leo Group Co., Ltd.) to subscribe",
+      "source_page": 226
+    },
+    {
+      "name": "Hesai Hong Kong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Hesai Group (controlled by Dr. Li Yifan, Dr. Sun Kai and Mr. Xiang Shaoqing)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Hesai Group is a supplier of the Group",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Wholly owned by Hesai Group, a global leader in lidar solutions; Hesai Group is a supplier of our Group",
+      "source_page": 227
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shandong Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "Wholly owned by Shandong Development Investment Holding Group, ~97.88% owned by Shandong Provincial SASAC",
+      "source_page": 227
+    },
+    {
+      "name": "CR Construction Group Holdings Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Zhejiang Construction Investment Group Co Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "HK-listed main contractor providing building construction and RMAA works in Hong Kong, Malaysia and the UK",
+      "source_page": 227
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "All investors stated to be Independent Third Parties; Hesai Group is nonetheless disclosed as a supplier. Redwood domicile set to Hong Kong (GIL HK-listed; Hony Capital's location not stated). RIME is a discretionary manager for a fund whose sole beneficial owner is Leo Group (a Shenzhen-listed company); classification as asset manager is a judgement. CR Construction is a construction contractor with no stated link to issuer's industry; whether its parent is state-owned is not stated."
+}

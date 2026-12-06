@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "LVC Entities (Loyal Valley Fund III, Golden Valley Global Limited, Golden Valley Value Select Master Fund)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lijun Lin",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Loyal Valley Fund III is an existing Shareholder; Golden Valley Global Limited and Golden Valley Value Select Master Fund are close associates of Loyal Valley Fund III and other existing Shareholders.",
+      "investment_amount_text": "US$13.00 million",
+      "evidence": "Loyal Valley Fund III is a private equity fund established in 2020 by Loyal Valley Capital. Loyal Valley Capital ... a private equity firm with over RMB50 billion of assets under management.",
+      "source_page": 526
+    },
+    {
+      "name": "OrbiMed Genesis Master Fund, L.P. and The Biotech Growth Trust PLC (together OrbiMed)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Genesis is an exempted limited partnership incorporated in the Cayman Islands and invests primarily in innovative life sciences companies; BIOG is a publicly listed trust organized in England and Wales.",
+      "source_page": 526
+    },
+    {
+      "name": "Shanghai Gaoyi and Huatai Capital Investment Limited (Gaoyi Entities, including Perseverance Asset Management)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Shanghai Gaoyi is a PRC partnership engaged in asset management with a primary focus on investments in secondary market; funds bear all economic return and loss via delta-one OTC swaps.",
+      "source_page": 527
+    },
+    {
+      "name": "TruMed Healthcare Master Fund and TruMed Health Innovation Fund LP (together TruMed)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ting Wang",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "TruMed Healthcare Master Fund is a healthcare focused pooled investment fund ... TruMed Health Innovation Fund LP is an exempted limited partnership incorporated in the Cayman Islands.",
+      "source_page": 528
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Huang River Investment Limited is wholly owned by Tencent Holdings Limited, a company listed on the Stock Exchange. Each of Huang River Investment Limited and Tencent is an Independent Third Party.",
+      "source_page": 529
+    },
+    {
+      "name": "E Fund Management Co., Ltd. and E Fund Management (Hong Kong) Co., Ltd. (together E Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "E Fund Management Co., Ltd. is a leading comprehensive asset management company in the PRC and a QDII approved by the relevant PRC authority; it manages assets on behalf of underlying clients.",
+      "source_page": 529
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC - Global Superior Choice Fund 1 SP and Foresight Global Superior Choice SPC - Vision Fund 1 SP (together Foresight Funds)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Foresight Funds are sub funds of Foresight Global Superior Choice SPC, incorporated in the Cayman Islands, each an Independent Third Party; managed by Foresight Fund (Hong Kong) Limited.",
+      "source_page": 530
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.00 million",
+      "evidence": "Sage Partners Master Fund is a discretionary fund registered in the Cayman Islands focusing on healthcare with a long-term fundamental-based approach; managed by Sage Partners Limited.",
+      "source_page": 530
+    },
+    {
+      "name": "Hankang Biotech Fund III, L.P. and Splendid Biotech Fund L.P. (together Hankang Entities)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Meichai Zhang",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Hankang Entities are close associates of Suzhou Hankang, Beijing Hankang and Hankang SME, each an existing Shareholder of the Company.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Hankang Capital is a venture capital fund committed to the pharmaceutical and biotechnology industry. Hankang Biotech Fund III, L.P. is a Cayman Islands limited partnership managed by Hankang Biotech III, LLC.",
+      "source_page": 530
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Cornerstone investors are presented as groups with sub-entities listed in the allocation table; each group is recorded once at its first page. Investor types for OrbiMed, TruMed, Huang River, Foresight Funds and Sage Partners are unclear from the chapter; Gaoyi Entities classified as hedge fund based on described strategy, with HTCI a Huatai Securities subsidiary. Domiciles for LVC Entities and Huang River are not stated."
+}

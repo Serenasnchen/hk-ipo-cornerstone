@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Golden Future LPF (金利富通有限合夥基金)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Ms. BAO Quan (包全)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Chapter states Golden Future is an Independent Third Party. Its sole limited partner, MK Tech Investment Holding Limited, is wholly owned by Mr. MEI Kai, who owns 70.0% of Customer F, one of the issuer's five largest customers. Golden Future was introduced to the issuer by Mr. MEI Kai.",
+      "investment_amount_text": "US$10.0 million (approximately HK$78.2 million)",
+      "evidence": "Golden Future is a limited partnership fund registered in Hong Kong ... principally engaged in equity investment. Sole GP is CNI Securities Group Limited, licensed for Types 1, 2 and 4 regulated activities.",
+      "source_page": 424
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Classification as broker_or_bank_affiliate is based on the securities group GP and its affiliated asset manager; the chapter does not describe Golden Future as a broker vehicle explicitly, so private_equity_or_vc is an alternative. related_to_issuer is left null because the chapter calls the investor an Independent Third Party but discloses an indirect link via its limited partner to a major customer's chairman. Ultimate parent is Ms. BAO Quan as 98.75% holder of the GP; the chapter does not state an ultimate parent for the limited partner side beyond Mr. MEI Kai's ownership of MK Tech's parent-level interest. Lock-up is six months from listing date."
+}

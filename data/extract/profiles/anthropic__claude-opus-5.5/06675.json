@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Sunwoda Electronics is a customer of the Company (stated as Independent Third Party)",
+      "investment_amount_text": "HK$40,000,000.00",
+      "evidence": "wholly owned by Sunwoda Electronic Co., Ltd., Shenzhen-listed, primarily focuses on the lithium-ion battery business; a customer of our Company",
+      "source_page": 207
+    },
+    {
+      "name": "Longwei Hong Kong Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shanghai Baolong Automotive Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Baolong Automotive is an existing shareholder; its affiliate is a major customer; Longwei HK is a close associate of an existing minority shareholder",
+      "investment_amount_text": "HK$23,509,645.23",
+      "evidence": "principal activities comprise outbound investments and sale of automotive parts; ultimately controlled by Shanghai Baolong Automotive Corporation, auto parts company",
+      "source_page": 207
+    },
+    {
+      "name": "Oakwise Growth Fund SPC - Greater China Fund SP",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Gotion High-tech Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$73,580,000.00",
+      "evidence": "managed by Oakwise Capital Management Limited; the ultimate beneficial owner of Oakwise is Gotion High-tech Co., Ltd., a Shenzhen-listed company",
+      "source_page": 207
+    },
+    {
+      "name": "Tembusu Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "David Su Tuong Sing",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$15,673,096.82",
+      "evidence": "BVI company engaging in investment activities, wholly owned and controlled by David Su Tuong Sing, an individual investor",
+      "source_page": 207
+    },
+    {
+      "name": "Andrew Y Yan",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Andrew Y Yan",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$15,673,096.82",
+      "evidence": "managing partner of SAIF Partners, a leading Asian private equity firm, and an individual investor",
+      "source_page": 208
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Leo Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$15,673,096.82",
+      "evidence": "RIME procures Sino Opulence Fund to subscribe; sole ultimate beneficial owner of Sino Opulence Fund is Leo Group Co., Ltd., Shenzhen-listed",
+      "source_page": 208
+    },
+    {
+      "name": "Thalassa Capital Dynamics SPC (acting for and on behalf of Thalassa Horizon SP)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Ma Lin and Mr. Zhu Hangjun",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$49,300,000.00",
+      "evidence": "Cayman investment entity primarily engaged in equity investment, ultimately wholly owned by Mr. Ma Lin and Mr. Zhu Hangjun",
+      "source_page": 208
+    },
+    {
+      "name": "Chample International Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Li Feng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$30,000,000.00",
+      "evidence": "BVI investment holding company wholly-owned and controlled by Mr. Li Feng",
+      "source_page": 208
+    },
+    {
+      "name": "Libra Stable Value and Fixed Income Segregated Portfolio Company acting for and on behalf of Libra Fixed Income One SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tjeng Ka Wing",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$20,000,000.00",
+      "evidence": "open-ended Cayman SPC investing in listed/unlisted stocks, derivatives, IPOs, futures, options, currencies and convertibles",
+      "source_page": 208
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Oakwise and RIME are fund vehicles managed by HK asset managers but ultimate beneficial owners are listed corporates (Gotion High-tech, Leo Group); classified as corporate investment arms, though Gotion is a battery firm and Leo Group's industry is not stated. Thalassa Capital type unclear (equity investment entity owned by two individuals). Investment amounts are HK$ equivalents based on exchange rate; Sunwoda amount inclusive of fees. Domiciles of individual-owned vehicles not stated (BVI/Cayman incorporation)."
+}

@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Heyuan Trading (Hong Kong) Limited (禾元商貿(香港)有限公司)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Sun Yonggen (孫永根)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Sun Yonggen, described as an Independent Third Party; no other relationship stated.",
+      "investment_amount_text": "RMB10,000,000 (equivalent to HK$10,989,000)",
+      "evidence": "Heyuan Trading is a company incorporated in Hong Kong in 2015 with limited liability, wholly owned by Sun Yonggen, an Independent Third Party. Principally engaged in trading of bulk raw materials, including mono ethylene glycol.",
+      "source_page": 465
+    },
+    {
+      "name": "Wu Mingwu (吳明武)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party; he is chairman and president of Shanying International Holdings Co., Ltd., a Shanghai-listed company, which the chapter does not link to the issuer.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Wu Mingwu, an Independent Third Party, is the chairman and president of Shanying International Holdings Co., Ltd., listed on the Shanghai Stock Exchange (stock code: 600567).",
+      "source_page": 466
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Heyuan Trading's business is trading of raw materials and the chapter does not say it operates in the issuer's industry, so it is classed as other_or_unclear. Wu Mingwu's domicile is not stated in the chapter. Investor is described as subscribing with a guaranteed allocation; no other ambiguity."
+}

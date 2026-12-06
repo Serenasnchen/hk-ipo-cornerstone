@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 32.8,
+  "offer_shares_total": 19207300,
+  "hk_public_offer_subscription_multiple": null,
+  "international_offer_subscription_multiple": null,
+  "reallocation_or_clawback_triggered": null,
+  "number_of_international_placees": null,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": null,
+  "top25_placees_pct_of_offer_shares": null,
+  "notes": "The document gives the offer price and offer share structure but no subscription results, allocation table, cornerstone section, or placee concentration data. It is not a full allotment results announcement, so the results fields are null and cornerstone fields reflect the absence of a cornerstone section."
+}

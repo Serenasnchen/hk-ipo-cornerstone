@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "STMicroelectronics Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "STMicroelectronics N.V.",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per Company; wholly-owned subsidiary of ST NV, a global semiconductor company listed in Paris, Milan and New York.",
+      "investment_amount_text": "US$50 million",
+      "evidence": "STHK was established as a limited liability company in Hong Kong with a principal business of semiconductor sales and marketing. STHK is a wholly-owned subsidiary of STMicroelectronics N.V.",
+      "source_page": 365
+    },
+    {
+      "name": "Jiangsu State-Owned Enterprise Mixed Ownership Reform Fund (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiangsu Provincial People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing shareholder Wujiang Industrial Investment (ultimately controlled by Wujiang SASAC and Jiangsu provincial government bodies).",
+      "investment_amount_text": "US$25 million",
+      "evidence": "Jiangsu Gaotou... controlled by Jiangsu Provincial People's Government. Jiangsu Mixed Ownership Reform Fund... close associates of one of our existing Shareholders, Wujiang Industrial Investment.",
+      "source_page": 364
+    },
+    {
+      "name": "Jiangsu Suzhou High-end Equipment Industry Special Mother Fund (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Finance Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing shareholder Wujiang Industrial Investment; limited partner includes Wujiang Dongfang State-owned Capital.",
+      "investment_amount_text": "US$12.5 million",
+      "evidence": "the ultimate beneficial owner of... Suzhou High-end Equipment is... Suzhou Finance Bureau. Suzhou High-end Equipment are therefore close associates of... Wujiang Industrial Investment.",
+      "source_page": 365
+    },
+    {
+      "name": "Suzhou Dongfang Chuanglian Investment Management Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Wujiang SASAC",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing shareholder Wujiang Industrial Investment; wholly-owned by Wujiang Dongfang State-owned Capital, ultimately controlled by Wujiang SASAC.",
+      "investment_amount_text": "US$12.5 million",
+      "evidence": "Dongfang Chuanglian is wholly-owned by Wujiang Dongfang State-owned Capital, which is ultimately controlled by Wujiang SASAC.",
+      "source_page": 365
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are in US$ per the table on pages 366-367 (US$50m, US$25m, US$12.5m, US$12.5m totaling US$100m). Investor type for Suzhou High-end Equipment and Jiangsu Mixed Ownership Reform Fund is classified as local government/SOE platform based on provincial/city state ownership; the chapter describes them as private equity/fund vehicles. Page 366 table lists investment amounts; the Jiangsu Mixed Ownership Reform Fund and Suzhou High-end Equipment are described as limited partnerships. Dongfang Chuanglian's investor type is an investment management company owned by state capital, classified accordingly. Lock-up is six months per page 370."
+}

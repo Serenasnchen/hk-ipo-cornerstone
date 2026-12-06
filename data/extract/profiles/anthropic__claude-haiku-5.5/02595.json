@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "RTW Master Fund, Ltd., RTW Innovation Master Fund, Ltd. and RTW Biotech Opportunities Ltd (together, RTW Funds)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Rod Wong (sole member of RTW Investments GP, LLC, per the chapter)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "RTW Funds are collective investment vehicles managed by RTW Investments, LP, a healthcare and biotech investment management firm based in New York. Rod Wong, an Independent Third Party, is sole member of its GP.",
+      "source_page": 495
+    },
+    {
+      "name": "TruMed Healthcare Master Fund and TruMed Health Innovation Fund LP (together, TruMed)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Ting Wang (controls TruMed Investment Management Limited and TruMed Health Innovation Fund GP Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12,500,000",
+      "evidence": "TruMed Healthcare Master Fund is a healthcare focused pooled investment fund incorporated in the Cayman Islands; Ms. Ting Wang, an Independent Third Party, ultimately beneficially owns more than 30% interest.",
+      "source_page": 495
+    },
+    {
+      "name": "OrbiMed Genesis Master Fund, L.P., The Biotech Growth Trust PLC and OrbiMed Partners Master Fund Limited (together, OrbiMed)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "OrbiMed Advisors LLC / OrbiMed Capital LLC (management committee of Carl L. Gordon, Sven H. Borho and W. Carter Neild)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12,500,000",
+      "evidence": "Genesis, BIOG and OPM are investment funds managed by OrbiMed Advisors or OrbiMed Capital; each of the management committee members is a third party independent of the Company.",
+      "source_page": 496
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "UBS AM Singapore acts as delegate of the investment manager for discretionary funds including UBS (Lux) Equity Fund and UBS (HK) Fund Series; wholly owned subsidiary of UBS Asset Management AG, ultimately owned by UBS Group AG.",
+      "source_page": 497
+    },
+    {
+      "name": "Vivo Opportunity Fund Holdings, L.P. and Vivo Opportunity Cayman Fund, L.P. (together, Vivo Funds)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Vivo Capital, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Vivo Opportunity Fund Holdings, L.P. is a private fund organized under Delaware law investing primarily in public healthcare and life sciences companies; managed by Vivo Capital, LLC.",
+      "source_page": 497
+    },
+    {
+      "name": "China Universal Asset Management Company Limited and China Universal Asset Management (Hong Kong) Company Limited (together, CUAM Entities)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "CUAM is a fund and asset management company managing 363 mutual funds including QDII funds; owned by Orient Securities, Shanghai Jingjujin, Shanghai United (ultimately controlled by Shanghai SASAC) and CES.",
+      "source_page": 498
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd. and Fullgoal Asset Management (HK) Limited (together, Fullgoal Entities)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Fullgoal Fund is a fund management company established in China in 1999 and a QDII; relevant funds are open-ended publicly raised securities investment funds registered with the CSRC.",
+      "source_page": 499
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (in connection with Tibet Longrising OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Holds Offer Shares on a non-discretionary basis as hedge for OTC swaps with CSICM Ultimate Clients (Tibet Longrising); a connected client of CITIC Securities (Hong Kong) Limited and CLSA Limited.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "CSICM is a wholly-owned subsidiary of CITICS, holding securities on a non-discretionary basis on behalf of independent third parties; the Tibet Longrising OTC Swaps are fully funded by the ultimate clients.",
+      "source_page": 500
+    },
+    {
+      "name": "Lake Bleu Prime Healthcare Master Fund Limited, Lake Bleu Innovation Healthcare Master Fund Limited and LBC HK Opportunity Fund Limited (together, Lake Bleu Entities)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Bin LI (ultimate beneficial owner of Lake Bleu Capital (Hong Kong) Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associates of an existing minority Shareholder of the Company, per the chapter; the Stock Exchange granted a waiver under Rule 10.04.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "Lake Bleu Entities are close associates of an existing minority Shareholder. Each is a long-bias fund investing primarily in publicly traded equities, managed by Lake Bleu Capital (Hong Kong) Limited.",
+      "source_page": 502
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for RTW, TruMed, OrbiMed, Vivo and Lake Bleu are inferred from fund descriptions as the chapter does not use the words hedge fund or private equity; Lake Bleu is classed as hedge_fund because it is described as a long-bias fund. Domicile is unknown for OrbiMed as no base is stated. Amounts are per cornerstone group as shown in the placing table. Related_to_issuer is false for all groups except Lake Bleu, per the chapter's statement that all others are Independent Third Parties. Cayman-incorporated vehicles were mapped to domicile other."
+}

@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Orinno Investment (Chengdu High-tech Orinno Youchan Equity Investment Fund Partnership (Limited Partnership))",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Financial Bureau of State Capital of Chengdu Hi-Tech Zone (成都高新區國資金融局)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Chapter states the Company became acquainted with the investor through the Group's business network in its ordinary course of operation; no shareholding or business relationship with the issuer is otherwise described, and the chapter states the Cornerstone Investor and the QDII are independent of the Company.",
+      "investment_amount_text": "US$19,970,000 (approximately HK$156,736,542)",
+      "evidence": "Orinno Investment is a limited partnership incorporated in the PRC managed by Chengdu High-tech New Economy Venture Capital Co., Ltd. and ultimately controlled and beneficially owned by Financial Bureau of State Capital of Chengdu Hi-Tech Zone.",
+      "source_page": 273
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription is made via Caitong Fund High-tech New Orinno Overseas No. 191 (QDII) single asset management programme on behalf of Orinno Investment; classified by the ultimate state-owned client per instructions. The chapter does not state the investor's exact relationship to the issuer beyond business network acquaintance, so related_to_issuer is left null. Chapter says the cornerstone investor is independent, but this is stated for the Cornerstone Investor and QDII collectively."
+}

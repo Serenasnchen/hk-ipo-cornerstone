@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 39.55,
+  "offer_shares_total": 10112280,
+  "hk_public_offer_subscription_multiple": 2115.21,
+  "international_offer_subscription_multiple": 5.56,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 106,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 17.5,
+  "top25_placees_pct_of_offer_shares": 75.95,
+  "notes": "The document has no cornerstone investor section and no waiver allottee disclosure. Placee concentration percentages are the 'Allotment as % of total Offer Shares' figures from the placee concentration table."
+}

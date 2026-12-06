@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 102.23,
+  "offer_shares_total": 10436900,
+  "hk_public_offer_subscription_multiple": 529.79,
+  "international_offer_subscription_multiple": 3.72,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 50,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Horizon Together Holding Ltd.",
+      "shares_allocated": 2142060,
+      "pct_of_offer_shares": 20.52,
+      "pct_of_total_issued_shares_after": 1.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-30",
+      "source_page": 6
+    },
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Huangshan SP)",
+      "shares_allocated": 2023960,
+      "pct_of_offer_shares": 19.39,
+      "pct_of_total_issued_shares_after": 1.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-30",
+      "source_page": 6
+    },
+    {
+      "name": "Smart Ventures Limited",
+      "shares_allocated": 380500,
+      "pct_of_offer_shares": 3.65,
+      "pct_of_total_issued_shares_after": 0.25,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-30",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.56,
+  "waiver_allottees": [
+    {
+      "name": "CMBI (Singapore) Pte. Limited (“CMBI SG”)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.0038,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (“CSI”)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.0038,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Global Technology & Internet Fund (“Fullgoal Fund”)",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": 0.0038,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 20.52,
+  "top25_placees_pct_of_offer_shares": 89.9,
+  "notes": "Cornerstone lock-up end dates are from the page 12 table (March 30, 2026). The three connected-client allottees are listed on page 6 and in the connected-client table on page 18."
+}

@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiangsu Mixed Ownership Reform Fund",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiangsu Provincial People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders Suchuang Energy Investment and Nanjing Konggang (Jiangsu state-owned shareholders aggregated); subscribes via Jiangsu Govtor Zhengli Technology Innovation Limited",
+      "investment_amount_text": "US$13.5 million",
+      "evidence": "PE/VC fund managed by Jiangsu Gaotou VC, wholly-owned by Jiangsu Hi-Tech Investment Group, controlled by Jiangsu Provincial People's Government",
+      "source_page": 481
+    },
+    {
+      "name": "Suzhou High-end Equipment Fund",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Finance Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders Suchuang Energy Investment and Nanjing Konggang; subscribes via HONGKONG ZENGERSC LIMITED",
+      "investment_amount_text": "US$27.6 million",
+      "evidence": "GP Suzhou Zhanxin Fund held 75% by Suzhou Innovation Investment, ultimately controlled by the Suzhou Finance Bureau; LPs include Jiangsu and Wujiang state-owned funds",
+      "source_page": 481
+    },
+    {
+      "name": "Changshu Southeast Investment Holding Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder and close associate of existing Shareholders Southeast Investment and Southeast Xinneng (Changshu Entities); subscribes via HongKong ZengerHT Limited",
+      "investment_amount_text": "US$38.8 million",
+      "evidence": "Changshu Entities treated as state-owned shareholders within Jiangsu Province, aggregated for public float purposes",
+      "source_page": 482
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Southeast Investment Holding's ultimate controller and business not stated in this chapter; classified as local SOE platform based on it being grouped with state-owned shareholders within Jiangsu Province for public float aggregation (inferred). Jiangsu Mixed Ownership Reform Fund and Suzhou High-end Equipment Fund are PE fund structures but government-controlled."
+}

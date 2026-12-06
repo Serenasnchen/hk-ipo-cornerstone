@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Water Live Wealth Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Directors confirm each Cornerstone Investor is an Independent Third Party; the Company became acquainted with it through the Group's business network or the Sole Overall Coordinator.",
+      "investment_amount_text": "HK$20.0 million",
+      "evidence": "To the best knowledge of our Directors after reasonable enquiries, (i) each of the Cornerstone Investors is an Independent Third Party; the table lists Water Live Wealth Limited with HK$20.0 million investment.",
+      "source_page": 226
+    },
+    {
+      "name": "Vital Message",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Directors confirm each Cornerstone Investor is an Independent Third Party; the Company became acquainted with it through the Group's business network or the Sole Overall Coordinator.",
+      "investment_amount_text": "HK$5.0 million",
+      "evidence": "To the best knowledge of our Directors after reasonable enquiries, (i) each of the Cornerstone Investors is an Independent Third Party; the table lists Vital Message with HK$5.0 million investment.",
+      "source_page": 226
+    },
+    {
+      "name": "Mr. Yuen Tsz Ho Ronald",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Directors confirm each Cornerstone Investor is an Independent Third Party; the Company became acquainted with him through the Group's business network or the Sole Overall Coordinator.",
+      "investment_amount_text": "HK$3.0 million",
+      "evidence": "To the best knowledge of our Directors after reasonable enquiries, (i) each of the Cornerstone Investors is an Independent Third Party; the table lists Mr. Yuen Tsz Ho Ronald with HK$3.0 million investment.",
+      "source_page": 226
+    }
+  ],
+  "lockup_months": null,
+  "notes": "The pages provided give only names, investment amounts and share numbers for the three cornerstone investors; their business type, ultimate parent and domicile are not stated, so investor_type is other_or_unclear for the two entities and domicile is unknown. The lock-up period is not stated in the text provided. Individual classification as family_office_or_individual is based on the name format and the 'Mr.' prefix. The investor descriptions start on page 226 per the table; page 224 contains only the general placing description."
+}

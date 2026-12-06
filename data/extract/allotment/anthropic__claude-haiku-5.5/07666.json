@@ -1,0 +1,278 @@
+{
+  "offer_price_hkd": 10.5,
+  "offer_shares_total": 201229000,
+  "hk_public_offer_subscription_multiple": 6910.96,
+  "international_offer_subscription_multiple": 33.86,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 208,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "BlackRock",
+      "shares_allocated": 37304500,
+      "pct_of_offer_shares": 18.54,
+      "pct_of_total_issued_shares_after": 3.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 11191000,
+      "pct_of_offer_shares": 5.56,
+      "pct_of_total_issued_shares_after": 0.97,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "China Venture Capital Innovation Investment Fund Co., Ltd.",
+      "shares_allocated": 7460500,
+      "pct_of_offer_shares": 3.71,
+      "pct_of_total_issued_shares_after": 0.65,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "Mirae",
+      "shares_allocated": 5968500,
+      "pct_of_offer_shares": 2.97,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "HHLRA",
+      "shares_allocated": 5968500,
+      "pct_of_offer_shares": 2.97,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "Deerfield",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "RTW Funds",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "Arc Avenue",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "Huadeng Technology",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "Isometry Global",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "ICBCUBS Entities",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "China AMC (HK)",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Fund",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "Lake Bleu",
+      "shares_allocated": 2984000,
+      "pct_of_offer_shares": 1.48,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "Sage Partners",
+      "shares_allocated": 2984000,
+      "pct_of_offer_shares": 1.48,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "ICBC Wealth Management",
+      "shares_allocated": 1492000,
+      "pct_of_offer_shares": 0.74,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    },
+    {
+      "name": "ORIX Asia AM",
+      "shares_allocated": 1492000,
+      "pct_of_offer_shares": 0.74,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-12",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 54.87,
+  "waiver_allottees": [
+    {
+      "name": "Martis Fund",
+      "shares_allocated": 3730500,
+      "pct_of_offer_shares": 1.85,
+      "relationship": "A placee, an existing shareholder and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Yael Capital Management Limited",
+      "shares_allocated": 4477000,
+      "pct_of_offer_shares": 2.22,
+      "relationship": "A placee and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Mr. Tse Eric S Y",
+      "shares_allocated": 746500,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A placee and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Life Franklin Asset Management Co., Limited",
+      "shares_allocated": 261000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "A placee and a close associate of an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China AMC (HK)",
+      "shares_allocated": 3730000,
+      "pct_of_offer_shares": 1.85,
+      "relationship": "Connected client as a cornerstone",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 1500,
+      "pct_of_offer_shares": 0.0007,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 1500,
+      "pct_of_offer_shares": 0.0007,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "shares_allocated": 12000,
+      "pct_of_offer_shares": 0.006,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "DWS Investments Hong Kong Limited",
+      "shares_allocated": 12000,
+      "pct_of_offer_shares": 0.006,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 373000,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 2348500,
+      "pct_of_offer_shares": 1.17,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.54,
+  "top25_placees_pct_of_offer_shares": 68.03,
+  "notes": "Cornerstone pct_of_total_issued_shares_after uses the total issued share capital column; lock-up date for all cornerstones is 2026-11-12 per page 16. Connected client relationship categories are assigned from the connected distributor wording and are approximate."
+}

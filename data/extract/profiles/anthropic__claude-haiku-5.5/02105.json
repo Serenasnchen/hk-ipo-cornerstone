@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Yuyao Yangming Equity Investment Fund Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Sino-Italy Ningbo Ecological Park Administration Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Sino-Italy Ningbo Ecological Park Holding Group; the Company has a separate Cooperation Agreement (March 2023) and expected Lease with the Ecological Park Administration Committee. Chapter states the Cornerstone Investment Agreement is not inter-conditional with that Cooperation Agreement.",
+      "investment_amount_text": "HK$471,840,610",
+      "evidence": "Wholly-owned by Sino-Italy Ningbo Ecological Park Holding Group Co., Ltd.; held indirectly as to 85% by Sino-Italy Ningbo Ecological Park Administration Committee, a subordinate of the Ningbo Municipal People's Government.",
+      "source_page": 381
+    },
+    {
+      "name": "Future Industry Investment Fund II",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of one (per chapter). Chapter says FIIF has Board representation in the Company and its shares are not counted toward public float.",
+      "investment_amount_text": "HK$117,957,050",
+      "evidence": "General partner CS Capital Co., Ltd. describes itself as an independent private equity fund manager; limited partners include Ministry of Finance (25.00%) and State Development & Investment Corporation (10.04%).",
+      "source_page": 383
+    },
+    {
+      "name": "Ningbo Yaoshang Yanchuang Chenkai Venture Capital Partnership (Limited Partnership)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mrs. Liu Zeng",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of one (per chapter); shares not counted toward public float.",
+      "investment_amount_text": "HK$66,840,260",
+      "evidence": "Limited partnership established in the PRC; general partner Ningbo Yaoshang Yanchuang Private Equity Fund Management Co., Ltd., whose beneficial owner is Mrs. Liu Zeng; about RMB61 million AUM.",
+      "source_page": 383
+    },
+    {
+      "name": "OrbiMed Asia Partners III, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing substantial Shareholder; one of its advisor shareholders, David Guowei Wang, is a non-executive Director of the Company. Chapter says OrbiMed will be a substantial Shareholder after the offering.",
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Exempted limited partnership registered under the laws of the Cayman Islands; invests in the healthcare sector from early-stage private companies to large multinational corporations; approx. US$551 million capital commitments.",
+      "source_page": 383
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Yuyao is classified as local government/SOE platform, and the chapter states it is an Independent Third Party, but it has a separate cooperation and lease arrangement with the Ecological Park Administration Committee, its ultimate controller. FIIF is a PE-managed fund whose LPs include the Ministry of Finance and an SASAC-owned company; I classified it as private equity rather than sovereign because the chapter gives no controlling state client. OrbiMed domicile set to other because only Cayman Islands registration is stated. Page numbers are the PDF page markers; the printed page numbers differ (Yuyao 372, FIIF/Yanchuang/OrbiMed 373-374)."
+}

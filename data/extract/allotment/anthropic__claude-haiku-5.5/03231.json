@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 14.45,
+  "offer_shares_total": 45000000,
+  "hk_public_offer_subscription_multiple": 140.02,
+  "international_offer_subscription_multiple": 0.99,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 87,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "SensePower Management Limited",
+      "shares_allocated": 1089600,
+      "pct_of_offer_shares": 2.42,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-06-08",
+      "source_page": 5
+    },
+    {
+      "name": "CYGG Holding Limited",
+      "shares_allocated": 544800,
+      "pct_of_offer_shares": 1.21,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-06-08",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 3.63,
+  "waiver_allottees": [
+    {
+      "name": "SensePower Management Limited",
+      "shares_allocated": 1089600,
+      "pct_of_offer_shares": 2.42,
+      "relationship": "A cornerstone investor and a close associate of an existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CYGG Holding Limited",
+      "shares_allocated": 544800,
+      "pct_of_offer_shares": 1.21,
+      "relationship": "A cornerstone investor and a close associate of an existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 22.84,
+  "top25_placees_pct_of_offer_shares": 93.79,
+  "notes": "Cornerstone lock-up of nine months ends 8 June 2027 per page 16; both cornerstones are existing shareholder associates under a waiver. The percentage of total issued share capital after offering uses the all-classes column (0.26% and 0.13%); the H-share column shows 0.39% and 0.19%."
+}

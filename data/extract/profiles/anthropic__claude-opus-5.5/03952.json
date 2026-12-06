@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "OAKTREE CAPITAL MANAGEMENT, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Brookfield Corporation",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Global investment management firm; investment manager of Oaktree Emerging Markets Equity Fund and funds within its Emerging Markets Equity strategy.",
+      "source_page": 213
+    },
+    {
+      "name": "Alphahill Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "SFC licensed Type 4 and Type 9; principal business is asset management, acting as investment manager for several funds.",
+      "source_page": 213
+    },
+    {
+      "name": "HARVEST GLOBAL INVESTMENTS LIMITED",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8 million",
+      "evidence": "Subscribes as discretionary investment manager for certain funds and mandate accounts; subsidiary of Harvest Fund Management, one of the largest asset managers in China.",
+      "source_page": 213
+    },
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "CDH Investments",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7 million",
+      "evidence": "Managed by CDH Investments, which invests in private equity, venture and growth, private credit, public equities and real estate.",
+      "source_page": 214
+    },
+    {
+      "name": "E Fund Management Co., Ltd/E FUND MANAGEMENT (HONG KONG) CO., LIMITED",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Leading comprehensive asset management company in the PRC; a QDII managing assets on behalf of underlying clients on a discretionary basis.",
+      "source_page": 214
+    },
+    {
+      "name": "Eurus Holdings SPC",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "ORIX Corporation",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "Segregated portfolio company registered as mutual fund in Cayman; OAAM DO IV managed by ORIX Asia Asset Management on a discretionary basis.",
+      "source_page": 215
+    },
+    {
+      "name": "LBC HK Opportunity Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Bin LI",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "A long-bias fund primarily investing in publicly traded equities, managed by Lake Bleu Capital (Hong Kong) Limited.",
+      "source_page": 215
+    },
+    {
+      "name": "Dream’ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Lan Kun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "Private open-ended fund company, umbrella fund primarily engaged in cornerstone investment; manager wholly owned by Mr. Lan Kun.",
+      "source_page": 215
+    },
+    {
+      "name": "Factorial Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Barun Agarwal",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "Master fund managed by Factorial Management Limited on a discretionary basis, SFC Type 9 licensed in Hong Kong.",
+      "source_page": 216
+    },
+    {
+      "name": "Oasis Investments II Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Seth Fischer",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "Cayman exempted fund managed by Oasis Management; invests globally across capital structures with a focus on Asia.",
+      "source_page": 216
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts stated in USD millions in the table. Lake Bleu, FMF and Oasis classified as hedge funds based on master-fund/long-bias/cross-capital-structure descriptions; chapter does not explicitly say hedge fund. Eurus domicile: Cayman vehicle controlled by ORIX (Japan), so other_asia. Oasis domiciled in Cayman with multiple offices. Dream'ee HK Fund: Mr. Lan Kun may hold 30%+ of the sub-fund."
+}

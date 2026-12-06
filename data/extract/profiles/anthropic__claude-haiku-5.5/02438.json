@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "ZGC International Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Zhongguancun Development Group Co., Ltd. (state-owned enterprise established by Beijing municipal government)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted with cornerstone investors through the Group's business network; chapter states they are Independent Third Parties and not connected persons.",
+      "investment_amount_text": "US$8.0 million (HK$62.6 million equivalent)",
+      "evidence": "ZGC International Limited is wholly-owned by ZGC International Holding Limited, a wholly-owned subsidiary of Zhongguancun Development Group Co., Ltd., a state-owned enterprise established by the Beijing municipal government.",
+      "source_page": 428
+    },
+    {
+      "name": "Jingkai Juzhi Nanjing Jingkai Juzhi Investment L.P.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Nanjing Economic and Technological Development Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states cornerstone investors are Independent Third Parties and not connected persons of the Company.",
+      "investment_amount_text": "RMB30.0 million (HK$32.4 million equivalent)",
+      "evidence": "Xingang HD is an indirectly wholly-owned subsidiary of the Finance Bureau of Nanjing Economic and Technological Development Zone Management Committee, which is also the ultimate beneficiary of Jingkai Juzhi.",
+      "source_page": 428
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor name for Jingkai Juzhi is given as Nanjing Jingkai Juzhi Investment L.P. (南京經開聚智科創投資合夥企業(有限合夥)); the English name is split across lines in the text. Subscription amount for Jingkai Juzhi is inclusive of fees, ZGC's is exclusive. Lock-up is six months from the Listing Date."
+}

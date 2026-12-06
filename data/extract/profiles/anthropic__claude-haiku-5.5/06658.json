@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Wuhu Fanchang District Rural Revitalization Development Group (Hong Kong) Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance Bureau of Fanchang District, Wuhu City (State-owned Assets Supervision and Administration Commission of the People's Government of Fanchang District, Wuhu City)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders. Huaan Fund (about 1.80% pre-listing) is 25% owned by Fanchang Chungu as limited partner, and Xingnong Fund (about 1.57%) is wholly owned by Fanchang Chungu.",
+      "investment_amount_text": "HK$70,164 thousand",
+      "evidence": "Fanchang Revitalization Group is owned 23.08% by Wuhu Fanchang Chungu Industry Investment Fund and 76.92% by the Finance Bureau of Fanchang District, Wuhu City; Fanchang Chungu is ultimately wholly owned by the Fanchang District Finance Bureau.",
+      "source_page": 177
+    },
+    {
+      "name": "Top New Development Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Jiang Nanchun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Chapter says the investor is an Independent Third Party, but after the Track Record Period the Company had a business relationship with a subsidiary of Focus Media (controlled by Mr. Jiang Nanchun) for distributing advertisements.",
+      "investment_amount_text": "US$10,000 thousand",
+      "evidence": "Top New Development Limited is an investment holding company incorporated in Hong Kong, ultimately controlled by Mr. Jiang Nanchun, an Independent Third Party and founder and chairman of Focus Media.",
+      "source_page": 177
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Huaan Fund and Xingnong Fund are existing shareholders described in the introduction, not cornerstone investors, so they are excluded. The chapter does not state Mr. Jiang Nanchun's domicile; domicile for Top New is based on Hong Kong incorporation. Top New's related_to_issuer value is a judgment from the business relationship and conflicts with the chapter's Independent Third Party statement. Investment amounts are as stated in the table, where figures are in thousands."
+}

@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "HHLRA, part of the Hillhouse Group, will subscribe as investment manager on behalf of HHLRA Funds (Cayman limited partnerships); manages capital for global institutions. Chapter does not state a fund type.",
+      "source_page": 238
+    },
+    {
+      "name": "GF Management Co., Ltd. and GF International Investment Management Limited (GF Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "GF Fund Management, AUM over 2 trillion yuan, invests as discretionary manager of nine funds; controlling shareholder GF Securities owns 54.53%. Each fund is an Independent Third Party.",
+      "source_page": 238
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "MSIP is a UK company; ultimate parent Morgan Stanley, a global financial services firm providing investment banking, sales and trading services.",
+      "source_page": 239
+    },
+    {
+      "name": "Samson Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "CHEN En",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by CHEN En, an Independent Third Party; introduced by one of the Underwriters.",
+      "investment_amount_text": "US$6.4 million",
+      "evidence": "Samson Group, incorporated in Hong Kong, is a diversified investment group wholly owned by CHEN En (陳恩), an Independent Third Party.",
+      "source_page": 239
+    },
+    {
+      "name": "Huatai Capital Investment Limited (in connection with Haojun Investment OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI holds shares on a non-discretionary basis to hedge OTC swaps with ultimate client Ningbo Meishan Free Trade Port Zone Haojun Investment Management Co., Ltd., an Independent Third Party.",
+      "investment_amount_text": "US$5.8 million",
+      "evidence": "HTCI, an indirect wholly-owned subsidiary of HTSC, will hold Offer Shares to hedge Haojun Investment OTC Swaps; economic interests pass to the HTCI Ultimate Client (Haojun Investment).",
+      "source_page": 239
+    },
+    {
+      "name": "Eternal Summer Consulting Company Ltd.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "XIA Zuoquan (via Summer Trust, an irrevocable discretionary trust)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Eternal Summer, a BVI company, is wholly owned by Pure Lotus Investment, which is wholly owned by Summer Trust, a Hong Kong trust established by XIA Zuoquan, an Independent Third Party.",
+      "source_page": 240
+    },
+    {
+      "name": "Shrewd Pioneer Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "FONG, Siu Wan",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by one of the Underwriters.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Shrewd Pioneer, a BVI company, is wholly owned by FONG, Siu Wan, an Independent Third Party; an institutional investor dedicated to secondary-market investments.",
+      "source_page": 240
+    },
+    {
+      "name": "Richfirm (Hong Kong) Development Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shunde District, Foshan City",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Treated as a close associate of existing Shareholders ultimately controlled by Guangdong government or state-owned authorities; waiver under Rule 10.04 granted.",
+      "investment_amount_text": "US$3.2 million",
+      "evidence": "Richfirm is wholly owned by Yuet Tak Trading, held 50% by Shunhui Information, ultimately owned by Shunde SASAC, and 50% by Changde Real Estate, ultimately owned by Shunde SASAC and Guangdong Dept of Finance.",
+      "source_page": 241
+    },
+    {
+      "name": "VVC Technology Fund Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "VVC Technology, a Cayman mutual fund registered with CIMA, is over 80% owned by Vertex China TM Ltd., which is backed by a Singapore sovereign fund; both are Independent Third Parties.",
+      "source_page": 241
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription amounts sum to US$98.4 million. Ultimate parent of VVC Technology not stated beyond sovereign-fund backing of Vertex China TM. HHLRA type is unclear from the chapter. HTCI investor type follows broker rule; ultimate client Haojun Investment is a private fund manager. Independence statements for the GF Fund and MSIP are general and were applied as false. Samson Group's domicile is Hong Kong; its ultimate owner is an individual."
+}

@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 12.1,
+  "offer_shares_total": 47880000,
+  "hk_public_offer_subscription_multiple": 2.29,
+  "international_offer_subscription_multiple": 1.01,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 116,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Changxing Xingchang Industrial Investment Partnership (Limited Partnership)",
+      "shares_allocated": 17000000,
+      "pct_of_offer_shares": 35.51,
+      "pct_of_total_issued_shares_after": 4.58,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-02-19",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 35.51,
+  "waiver_allottees": [
+    {
+      "name": "Changxing Xingchang Industrial Investment Partnership (Limited Partnership)",
+      "shares_allocated": 17000000,
+      "pct_of_offer_shares": 35.51,
+      "relationship": "Core connected person",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 35.51,
+  "top25_placees_pct_of_offer_shares": 89.9,
+  "notes": "Top 1 and top 25 placee percentages are taken from the 'Allotment as % of total Offer Shares' column of the placee concentration table, not the international-offering percentages. The cornerstone lock-up date of 19 February 2025 is as stated in the lock-up table, while the other lock-ups end 19 August 2025."
+}

@@ -1,0 +1,194 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Taibai Investments Pte. Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Temasek Holdings (Private) Limited",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (holds less than 1%).",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Indirect wholly owned subsidiary of Temasek, a global investment company headquartered in Singapore with net portfolio value of S$434 billion.",
+      "source_page": 267
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co.",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (holds less than 1%).",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Investment advisor or investment manager for and on behalf of JPMorgan funds, segregated accounts and mandates.",
+      "source_page": 267
+    },
+    {
+      "name": "CPE River Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50 million",
+      "evidence": "Subsidiary of CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership with corporate and entrepreneurial investors.",
+      "source_page": 267
+    },
+    {
+      "name": "Ninety One Asia Pte. Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (holds less than 1%).",
+      "investment_amount_text": "US$30 million",
+      "evidence": "MAS-regulated fund manager; discretionary manager of Enreal China Master Fund and Forreal China Value Fund, long-only funds.",
+      "source_page": 267
+    },
+    {
+      "name": "Alibaba Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Alibaba Group Holding Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Wholly owned subsidiary of Alibaba Group Holding Limited; a holding company for Alibaba's strategic investments.",
+      "source_page": 268
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25 million",
+      "evidence": "Wholly owned by Tencent Holdings, engaged in communication, social, digital content, games, fintech and business services in the PRC.",
+      "source_page": 268
+    },
+    {
+      "name": "Goldman Sachs Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "The Goldman Sachs Group, Inc.",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (holds less than 1%).",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Discretionary investment manager acquiring Shares for and on behalf of its managed account clients and funds.",
+      "source_page": 268
+    },
+    {
+      "name": "Manulife Investment Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Manulife Financial Corporation",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Investment manager of Manulife Hong Kong Equity Fund and Dragon Growth Fund; SFC Type 9 licensed.",
+      "source_page": 268
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding approximately 1.9% of total issued share capital.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group, an insurance and financial service conglomerate.",
+      "source_page": 269
+    },
+    {
+      "name": "China Universal Asset Management Company Limited and China Universal Asset Management (Hong Kong) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "CUAM is an existing minority Shareholder or close associate (holds less than 1%).",
+      "investment_amount_text": "US$20 million",
+      "evidence": "CUAM engaged in fund and asset management, managing 396 mutual funds; China Universal (HK) manages funds and discretionary accounts.",
+      "source_page": 269
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (holds less than 1%).",
+      "investment_amount_text": "US$20 million",
+      "evidence": "HK asset manager with SFC Type 1, 4, 9 licenses; owned 55% by Bosera Asset Management and 45% by China Merchants Fund Management.",
+      "source_page": 270
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (holds less than 1%); invests through a connected client of an underwriter.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Subscribes as investment manager of wealth management products under its discretionary management; wholly owned by ICBC.",
+      "source_page": 270
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (holds less than 1%).",
+      "investment_amount_text": "US$20 million",
+      "evidence": "SFC Type 9 licensed discretionary investment manager of commingled funds and institutional separate managed accounts.",
+      "source_page": 271
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Business encompasses investment, investment holding and establishment or management of private equity funds; subscribes via Mega Prime and Poly Platinum.",
+      "source_page": 271
+    },
+    {
+      "name": "Metazone Link (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Li Dongsheng",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Wholly-owned subsidiary of TCL Industries Holdings, a major home appliance and consumer electronics conglomerate.",
+      "source_page": 272
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Nicholas Maounis",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Verition manages a multi-strategy, multi-manager hedge fund focused on global investment strategies.",
+      "source_page": 272
+    },
+    {
+      "name": "Schonfeld Global Master Fund L.P. and Schonfeld IR Master Fund Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Schonfeld Strategic Partners Fund LLC",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate (holds less than 1%).",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Schonfeld is a global, diversified alternative investment management firm pursuing diverse strategies.",
+      "source_page": 272
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "China Universal Investors (CUAM and China Universal (HK)) and GBAHIL (via Mega Prime and Poly Platinum) each signed separate agreements but are shown as single rows with combined amounts. Temasek classified as sovereign fund though chapter only calls it a global investment company. ICBC Wealth is a bank subsidiary but invests client wealth management products, classified as asset manager. IvyRock's long-only status not stated. Domicile for Alibaba/Tencent vehicles and CPE River inferred; CPE River entities are BVI/Cayman incorporated. Issuer's industry not stated in chapter, so strategic classification of Alibaba, Tencent and TCL is based on their being operating corporates."
+}

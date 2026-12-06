@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 11.5,
+  "offer_shares_total": 24194000,
+  "hk_public_offer_subscription_multiple": 32.22,
+  "international_offer_subscription_multiple": 1.25,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 116,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Cangzhou Chuangrong Equity Investment Fund Co., Ltd.",
+      "shares_allocated": 9487500,
+      "pct_of_offer_shares": 39.21,
+      "pct_of_total_issued_shares_after": 1.84,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-12-21",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 39.21,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 39.21,
+  "top25_placees_pct_of_offer_shares": 69.81,
+  "notes": "The cornerstone lock-up is a single date of 21 December 2024 per the lock-up table on page 5. No placees are explicitly identified as waiver allottees in the document."
+}

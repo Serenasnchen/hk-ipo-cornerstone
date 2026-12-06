@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Xiangjiang Zhicheng",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Changsha Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; no other relationship stated for this investor.",
+      "investment_amount_text": "HK$425,706,747",
+      "evidence": "Hunan Guochuang is a wholly owned subsidiary of Hunan Xiangjiang New Area State Owned Capital Investment Co., Ltd., controlled by the SASAC of Changsha Municipal People's Government. Primarily engages in equity investment.",
+      "source_page": 369
+    },
+    {
+      "name": "Zhijia No. 1",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Guangxi Zhuang Autonomous Region",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; no other relationship stated for this investor.",
+      "investment_amount_text": "RMB70,000,000",
+      "evidence": "Beibu Gulf Industrial Investment Fund Management Co., Ltd. is wholly owned by Guangxi Beibu Gulf Investment Group, a company controlled by the SASAC of the Guangxi Zhuang Autonomous Region Government.",
+      "source_page": 370
+    },
+    {
+      "name": "ICBCUBS",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited (80%) and UBS Group AG (20%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; no other relationship stated for this investor.",
+      "investment_amount_text": "US$1,000,000",
+      "evidence": "ICBC UBS Asset Management Company Limited is a company incorporated in Beijing, primarily engaged in fund raising, fund sales, asset management; subscribes through QDIIs funded by ICBCUBS QDII funds.",
+      "source_page": 371
+    },
+    {
+      "name": "ICBCUBSI",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "ICBC UBS Asset Management Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; ultimate beneficial owner of the discretionary account is stated to be an Independent Third Party.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "ICBC UBS Asset Management (International) Company Limited is licensed by the SFC for Type 9 (Asset Management); wholly owned by ICBCUBS; manages a discretionary account participating in the cornerstone investment.",
+      "source_page": 371
+    },
+    {
+      "name": "QHKY Qunwei",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Shanghai Chongshan Investment Co., Ltd. (sole investor), wholly owned by Jiangsu Lianfa Textile Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; no other relationship stated for this investor.",
+      "investment_amount_text": "HK$20,000,000",
+      "evidence": "Qianhai Kaiyuan Qunwei QDII Single Asset Management Plan is a specific asset management plan, sole investor Shanghai Chongshan Investment Co., Ltd.; investment made through QDII programs in the PRC managed by QHKY Fund.",
+      "source_page": 382
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types are inferred from described business: QHKY Qunwei and ICBCUBS are QDII-based asset management products. The chapter does not state whether any investor is an existing shareholder; the Xiangjiang State Investment exception refers to existing shareholders Xiangjiang Investment and Xiangjiang Intelligent Innovation, not to any listed cornerstone investor. Ultimate parent for ICBCUBS is shown as shareholders with percentages, not a single controller."
+}

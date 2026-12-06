@@ -1,0 +1,224 @@
+{
+  "offer_price_hkd": 36.0,
+  "offer_shares_total": 30000000,
+  "hk_public_offer_subscription_multiple": 2251.85,
+  "international_offer_subscription_multiple": 10.03,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 88,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Nice First Investments Limited",
+      "shares_allocated": 1072000,
+      "pct_of_offer_shares": 3.57,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-03",
+      "source_page": 5
+    },
+    {
+      "name": "SLD International Enterprises Limited",
+      "shares_allocated": 2222200,
+      "pct_of_offer_shares": 7.41,
+      "pct_of_total_issued_shares_after": 0.75,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-03",
+      "source_page": 5
+    },
+    {
+      "name": "Cheng A International Co., Limited",
+      "shares_allocated": 498000,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-03",
+      "source_page": 5
+    },
+    {
+      "name": "Shenwan Hongyuan Securities Co., Ltd.",
+      "shares_allocated": 216400,
+      "pct_of_offer_shares": 0.72,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-03",
+      "source_page": 5
+    },
+    {
+      "name": "First Seafront Fund Series SPC",
+      "shares_allocated": 3055400,
+      "pct_of_offer_shares": 10.18,
+      "pct_of_total_issued_shares_after": 1.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-03",
+      "source_page": 5
+    },
+    {
+      "name": "New Harvest Wealth Securities Company Limited",
+      "shares_allocated": 416600,
+      "pct_of_offer_shares": 1.39,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-03",
+      "source_page": 5
+    },
+    {
+      "name": "Luminous Horizon Limited",
+      "shares_allocated": 1111000,
+      "pct_of_offer_shares": 3.7,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-03",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 277600,
+      "pct_of_offer_shares": 0.93,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-03",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.56,
+  "waiver_allottees": [
+    {
+      "name": "Nice First Investments Limited",
+      "shares_allocated": 1063000,
+      "pct_of_offer_shares": 3.54,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Zhou Wanyuan",
+      "shares_allocated": 2361000,
+      "pct_of_offer_shares": 7.87,
+      "relationship": "Close associate of the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Shenwan Hongyuan Securities Co., Ltd.",
+      "shares_allocated": 833000,
+      "pct_of_offer_shares": 2.78,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "New Harvest Wealth Securities Company Limited",
+      "shares_allocated": 833000,
+      "pct_of_offer_shares": 2.78,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal HK",
+      "shares_allocated": 416000,
+      "pct_of_offer_shares": 1.39,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 56000,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 1049400,
+      "pct_of_offer_shares": 3.5,
+      "relationship": "Connected Client as a placee and a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 555000,
+      "pct_of_offer_shares": 1.85,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 416000,
+      "pct_of_offer_shares": 1.39,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 13600,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CMBI (Singapore) Pte. Limited",
+      "shares_allocated": 2200,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal HK",
+      "shares_allocated": 693600,
+      "pct_of_offer_shares": 2.31,
+      "relationship": "Connected Client as a placee and a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 750000,
+      "pct_of_offer_shares": 2.5,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 444000,
+      "pct_of_offer_shares": 1.48,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 111000,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Connected Client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.28,
+  "top25_placees_pct_of_offer_shares": 88.17,
+  "notes": "All cornerstone lock-ups end 3 August 2026 (six months); the controlling shareholders' lock-ups end 3 February 2027. Waiver allottees' percentages are from the waiver table, which uses a different base of 6,250,000 treasury shares in some notes."
+}

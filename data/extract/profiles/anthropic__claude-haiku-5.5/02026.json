@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Discretionary manager of ESI Managed Funds (an open-end mutual fund and a segregated mandate), which are described as Independent Third Parties; Prudential plc is the only ultimate beneficial owner.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Eastspring, acting as the discretionary investment manager for and on behalf of two discretionary funds (the ESI Managed Funds)... comprise an open-end mutual fund and a segregated mandate... Independent Third Parties.",
+      "source_page": 472
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Michael Germino",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder through Ghisallo Master Fund LP; a close associate of Ghisallo is an existing shareholder holding approximately 0.6% before the Global Offering.",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Ghisallo Fund Master Ltd is wholly owned by Ghisallo Master Fund LP, a pooled investment fund domiciled in the Cayman Islands... Ghisallo Master is an existing Shareholder of the Company.",
+      "source_page": 473
+    },
+    {
+      "name": "Hel Ved Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Yunmin Chai",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder holding approximately 0.1% of the Company prior to the Global Offering.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "HVMF's investment objective is to preserve capital and seek risk adjusted absolute returns... managed by Hel Ved Capital Management Limited... HVMF is an existing Shareholder of the Company.",
+      "source_page": 473
+    },
+    {
+      "name": "Athos Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Matthew Love Moskey and Friedrich Bela Schulte-Hillen",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Investment advisor for Athos Asia Event Driven Master Fund and New Holland Tactical Alpha Fund LP; wholly owned by Independent Third Parties.",
+      "investment_amount_text": "US$25 million",
+      "evidence": "Athos Capital serves as the discretionary investment manager of each of Athos Asia Event Driven Master Fund and New Holland Tactical Alpha Fund LP... wholly-owned by Independent Third Parties.",
+      "source_page": 474
+    },
+    {
+      "name": "Ocean Arete Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Li Zemin and Ms. Yang Yiqi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Discretionary investment manager of Arete Macro Fund and sub-investment manager of Tycho Arete Macro Fund (UCITS); ultimate beneficial owners are Independent Third Parties.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Ocean Arete Limited is licensed by the SFC to perform type 9 Asset Management activities in Hong Kong... Mr. Li Zemin... and his spouse, Ms. Yang Yiqi, are ultimate beneficial owners... Independent Third Party.",
+      "source_page": 474
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for Ghisallo, Athos and Ocean Arete are not stated in the chapter (fund strategy not described as hedge fund), so set to other_or_unclear. Eastspring is an asset manager of Prudential plc (an insurer group); classified as asset manager because the vehicles are a mutual fund and segregated mandate. Domicile for Ghisallo and Hel Ved funds is Cayman Islands (coded other); Athos domicile not stated. Lock-up of six months from Listing Date. Eastspring and Ocean Arete page cites start pages."
+}

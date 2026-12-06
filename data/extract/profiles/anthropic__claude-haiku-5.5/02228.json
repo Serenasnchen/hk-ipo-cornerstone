@@ -1,0 +1,95 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Successful Lotus Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Dr. Lee Ka-Kit",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Investment holding company wholly owned by Dr. Lee Ka-Kit, described as an Independent Third Party; incorporated in the BVI.",
+      "investment_amount_text": "HK$40.0 million",
+      "evidence": "Investment holding company incorporated in the BVI on February 7, 2018, wholly-owned by Dr. Lee Ka-Kit, an Independent Third Party.",
+      "source_page": 524
+    },
+    {
+      "name": "IntelliMed One Investment Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "BVI company managed by TruMed Investment Management Limited, an Independent Third Party; no shareholder holds more than 25%.",
+      "investment_amount_text": "US$3.491 million",
+      "evidence": "IntelliMed One Investment Limited, incorporated under the laws of the BVI on April 17, 2020, is managed by its investment manager, TruMed Investment Management Limited, an Independent Third Party.",
+      "source_page": 524
+    },
+    {
+      "name": "Mammoth Medical Solutions",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mrs. Namirah Khairunnisa Yussof",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Sole proprietorship wholly owned and managed by Mrs. Yussof, an Independent Third Party; engaged in medical and pharmaceutical business.",
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Mammoth Medical Solutions, a sole proprietorship established under the laws of Brunei Darussalam on June 24, 2020, is wholly owned and managed by Mrs. Namirah Khairunnisa Yussof, an Independent Third Party.",
+      "source_page": 525
+    },
+    {
+      "name": "Begonia No. 1 LPF",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Hong Kong private equity fund managed by Ocean Cedar Asset Management as general partner; sole limited partner CW LYL Capital Limited, an Independent Third Party. Ocean Cedar is partly owned by Shanghai Guosheng Capital Management Co., Ltd.",
+      "investment_amount_text": "US$12.0 million",
+      "evidence": "Begonia No. 1 LPF is a private equity fund managed by Ocean Cedar Asset Management Company Limited acting as its general partner and investment manager.",
+      "source_page": 525
+    },
+    {
+      "name": "Prof. Bradley L. Pentelute",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Individual investor introduced by the Co-founders; chapter describes him as a professor at MIT but does not state independence from the issuer.",
+      "investment_amount_text": "US$1.0 million",
+      "evidence": "Prof. Bradley Lether Pentelute is an individual investor and has extensive experience in chemistry industry. Our Company became acquainted with Prof. Pentelute through introduction by the Co-founders.",
+      "source_page": 526
+    },
+    {
+      "name": "Ginkgo Capital Global Fund SPC - Ginkgo Capital Global Fund I SP",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Kung Hung Ka",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Segregated portfolio of a Cayman Islands fund; shares issued to Wealth Strategy Holding Limited, wholly owned by Mr. Kung Hung Ka, an Independent Third Party. Investment manager Ginkgo Capital Co., Limited is an Independent Third Party.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "All the participating, redeemable, non-voting shares in Ginkgo Capital Global Fund SPC attributable to Ginkgo Capital Global Fund I SP were issued to Wealth Strategy Holding Limited, wholly owned by Mr. Kung Hung Ka.",
+      "source_page": 526
+    },
+    {
+      "name": "Biocytogen Pharmaceuticals (Beijing) Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Dr. Shen Yuelei and Dr. Ni Jian (controlling 27.6% of voting rights)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Listed on the Main Board of the Stock Exchange (02315); supplied biological test kits to the Company in 2024.",
+      "investment_amount_text": "RMB10.0 million",
+      "evidence": "Biocytogen supplied biological test kits to our Company in 2024. Dr. Shen Yuelei and his spouse Dr. Ni Jian controlled 27.6% of the voting rights in Biocytogen.",
+      "source_page": 527
+    },
+    {
+      "name": "FaaS Capital Longevity Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xu Weifeng",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "BVI company wholly owned by Mr. Xu Weifeng, an Independent Third Party, principally engaged in investment businesses.",
+      "investment_amount_text": "HK$20.0 million",
+      "evidence": "FaaS Capital Longevity Limited, incorporated under the laws of the BVI on September 20, 2023, is wholly owned by Mr. Xu Weifeng, an Independent Third Party, and is principally engaged in investment businesses.",
+      "source_page": 527
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Ginkgo Fund I and FaaS Capital is inferred from holding-vehicle ownership by individuals; Begonia No. 1 ultimate parent is not stated (Guosheng Capital only partly owns Ocean Cedar). Prof. Pentelute's independence status and domicile are not stated. Lock-up is six months from the Listing Date."
+}

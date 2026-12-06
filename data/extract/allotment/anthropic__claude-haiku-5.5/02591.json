@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 18.68,
+  "offer_shares_total": 36556400,
+  "hk_public_offer_subscription_multiple": 5341.66,
+  "international_offer_subscription_multiple": 10.67,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 143,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "June Star Global Limited",
+      "shares_allocated": 2100800,
+      "pct_of_offer_shares": 5.75,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-14",
+      "source_page": 5
+    },
+    {
+      "name": "Ginkgo Capital Global Fund SPC-XtalPi AI Fund SP",
+      "shares_allocated": 840200,
+      "pct_of_offer_shares": 2.3,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-14",
+      "source_page": 5
+    },
+    {
+      "name": "Marketingforce Management Ltd",
+      "shares_allocated": 420000,
+      "pct_of_offer_shares": 1.15,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-14",
+      "source_page": 5
+    },
+    {
+      "name": "DENG Haifeng",
+      "shares_allocated": 420000,
+      "pct_of_offer_shares": 1.15,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-14",
+      "source_page": 5
+    },
+    {
+      "name": "LI Huifeng",
+      "shares_allocated": 420000,
+      "pct_of_offer_shares": 1.15,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-14",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 11.49,
+  "waiver_allottees": [
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 2460000,
+      "pct_of_offer_shares": 6.73,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 8.25,
+  "top25_placees_pct_of_offer_shares": 88.71,
+  "notes": "Cornerstone lock-up end date of May 14, 2026 is from the cornerstone lock-up table on page 8; the page 5 table shows the percentage of total issued share capital after the Global Offering, not H shares. The waiver allottee table on page 5 is the connected-client allocation to GTJAI, which is also described on pages 20-21."
+}

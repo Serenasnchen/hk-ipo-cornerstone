@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "M&G Investors (funds managed by M&G Investments)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "M&G plc",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "M&G Investors comprise The Prudential Assurance Company Limited, an existing minority shareholder, and its close associates",
+      "investment_amount_text": "US$85 million",
+      "evidence": "leading international savings and investments business, with £365 billion of assets under management and administration... investment made by funds managed by M&G Investments",
+      "source_page": 297
+    },
+    {
+      "name": "CPE Elm Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing minority Shareholder C-Open Education Investment Limited",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Wholly owned by CPE Global Opportunities Fund II, L.P., an exempted limited partnership; investor base comprises corporate and entrepreneurial investors",
+      "source_page": 297
+    },
+    {
+      "name": "Anatole Investment Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Xiaofan Yang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "International investment management firm based in Hong Kong; subscribing via Anatole Partners Master Fund, L.P. and/or Anatole Partners Enhanced Master Fund, L.P.",
+      "source_page": 298
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Discretionary investment manager of certain commingled funds and institutional separate managed account",
+      "source_page": 298
+    },
+    {
+      "name": "CoreView Capital Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Vincent Leyi Gao and Ms. Yijun Jiang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Investment manager of CoreView Master Fund Limited; fundamental research-driven approach to making long-term investments in high quality businesses",
+      "source_page": 298
+    },
+    {
+      "name": "Schonfeld Global Master Fund L.P. and Schonfeld IR Master Fund Pte. Ltd. (Schonfeld)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Schonfeld Strategic Partners Fund LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Schonfeld is a global, diversified alternative investment management firm pursuing a diverse range of investment strategies across sectors, asset classes and geographies",
+      "source_page": 298
+    },
+    {
+      "name": "Burkehill Global Management, LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Christopher Rich",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Delaware LP, SEC-registered adviser; global investment management firm pursuing strategies across industry sectors, asset classes and geographies",
+      "source_page": 299
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "CPE Investment ultimate parent not stated (owned by multiple natural persons, none ≥30%); domicile set unknown (BVI/Cayman vehicles). AIM, Burkehill classified as hedge funds based on master-fund structures/multi-strategy description; chapter does not explicitly say hedge fund. Schonfeld's controlling owner is a US-based independent third party."
+}

@@ -1,0 +1,80 @@
+{
+  "offer_price_hkd": 35.0,
+  "offer_shares_total": 30004800,
+  "hk_public_offer_subscription_multiple": 0.6,
+  "international_offer_subscription_multiple": 1.18,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 106,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GAIG",
+      "shares_allocated": 10561600,
+      "pct_of_offer_shares": 35.2,
+      "pct_of_total_issued_shares_after": 5.17,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-07-09",
+      "source_page": 4
+    },
+    {
+      "name": "Hongkong Pony AI Limited",
+      "shares_allocated": 1517300,
+      "pct_of_offer_shares": 5.06,
+      "pct_of_total_issued_shares_after": 0.74,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-07-09",
+      "source_page": 4
+    },
+    {
+      "name": "Voyager Global Inc.",
+      "shares_allocated": 6627700,
+      "pct_of_offer_shares": 22.09,
+      "pct_of_total_issued_shares_after": 3.25,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-07-09",
+      "source_page": 4
+    },
+    {
+      "name": "WeRide Inc.",
+      "shares_allocated": 4416000,
+      "pct_of_offer_shares": 14.72,
+      "pct_of_total_issued_shares_after": 2.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-07-09",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 77.06,
+  "waiver_allottees": [
+    {
+      "name": "GAIG",
+      "shares_allocated": 10561600,
+      "pct_of_offer_shares": 35.2,
+      "relationship": "An existing Shareholder and core connected person",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Hongkong Pony AI Limited",
+      "shares_allocated": 1517300,
+      "pct_of_offer_shares": 5.06,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Voyager Global Inc.",
+      "shares_allocated": 6627700,
+      "pct_of_offer_shares": 22.09,
+      "relationship": "Close associate of an existing Shareholder (Jovial Lane Limited)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 35.2,
+  "top25_placees_pct_of_offer_shares": 93.95,
+  "notes": "Cornerstone lock-up dates use the cornerstone table (July 9, 2025, 12 months); the controlling shareholder table shows January 9, 2025 for other holdings, and the announcement misdates the first six-month period as 2024. Cornerstone allocations are from the cornerstone table on page 4."
+}

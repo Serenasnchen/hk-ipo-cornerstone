@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 12.9,
+  "offer_shares_total": 33442600,
+  "hk_public_offer_subscription_multiple": 4007.64,
+  "international_offer_subscription_multiple": 0.99,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 152,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Jiaxing Xinyang Private Equity Asset Management Co., Ltd. and Huatai Capital Investment Limited",
+      "shares_allocated": 7830600,
+      "pct_of_offer_shares": 23.42,
+      "pct_of_total_issued_shares_after": 1.99,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-10",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 23.42,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 29.3,
+  "top25_placees_pct_of_offer_shares": 87.97,
+  "notes": "The Hong Kong allotment table states Claw-back triggered No, but 651,600 shares were reallocated from the International Offering to the Hong Kong Public Offering, so reallocation is recorded as true. Cornerstone pct_of_total_issued_shares_after uses the total issued share capital figure (1.99%); the cornerstone is listed as one joint entry (Jiaxing Xinyang and HTCI)."
+}

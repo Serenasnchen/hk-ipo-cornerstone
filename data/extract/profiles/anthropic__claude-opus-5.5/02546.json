@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sparky International Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhaojin Mining Industry Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$144.32 million (32,000,000 Shares)",
+      "evidence": "Wholly-owned by Zhaojin Mining (HKEX: 1818), primarily engaged in the exploration, mining, ore processing, and smelting of gold products.",
+      "source_page": 297
+    },
+    {
+      "name": "GIGA Industries Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "Wholly owned subsidiary of GBAHIL, whose business encompasses investment, investment holding and the establishment or management of private equity funds.",
+      "source_page": 297
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Development Fund LP",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$30.00 million",
+      "evidence": "Wholly-controlled subsidiary of Greater Bay Area Homeland Development Fund LP, a private fund; GP ultimately wholly-owned by GBAHIL; managed by GBA Development Fund.",
+      "source_page": 297
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "GIGA Industries and Poly Platinum are grouped under GBAHIL (subtotal HK$80 million). Poly Platinum's fund is Cayman-domiciled with nine LPs each <16%; its GP is owned by GBAHIL (Hong Kong, ten shareholders each <13%), so no single controlling parent. Sparky's investment amount is based on a fixed share count at the maximum Offer Price of HK$4.51."
+}

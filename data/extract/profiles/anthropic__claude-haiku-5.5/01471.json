@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hong Tai International III LPF (洪泰國際三號有限合夥基金)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Ms. Shen Yanjie (through Hong Tai International Holding Limited, which is wholly owned by her)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party and not a connected person of the issuer. Private fund managed by Starwin as GP, with Hong Tai Securities as investment manager; Hong Tai is a connected client of Hong Tai Securities, a Joint Bookrunner. Introduced by a Qingdao local government.",
+      "investment_amount_text": "HK$36,234,000",
+      "evidence": "Hong Tai is a private fund managed by Starwin as general partner and Hong Tai Securities Limited as its investment manager; Hong Tai Securities is a licensed corporation and one of the Joint Bookrunners.",
+      "source_page": 323
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Liu Haoran (劉浩然)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party. Wholly owned by Mr. Liu Haoran. Introduced through the Underwriters.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Reynold Lemkins is an investment holding company incorporated in Hong Kong... invests primarily in emerging growth companies with a focus on technology and healthcare.",
+      "source_page": 324
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Hong Tai's ownership is ambiguous: the chapter says Zhu Jianhua owns 42.6% as a limited partner, while Starwin's beneficial owner is Hong Tai International, wholly owned by Ms. Shen Yanjie. Ultimate parent is recorded as Ms. Shen Yanjie on the Starwin/Hong Tai International chain. Investor type for Hong Tai is a judgment call, since the chapter describes a broker-managed fund. The chapter does not state Reynold Lemkins' investor domicile beyond its Hong Kong incorporation."
+}

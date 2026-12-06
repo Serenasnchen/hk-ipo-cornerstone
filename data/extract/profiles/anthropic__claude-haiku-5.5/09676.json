@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Xinmin Tianshi Agricultural Industry Development Company Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Xinmin City Finance Affair Service Center",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investor and the QDII are independent of the Company, its connected persons and associates; the Company became acquainted with it through the Group's business network in its ordinary course of operation.",
+      "investment_amount_text": "HK$104,953,190 (equivalent of RMB96,410,000, including brokerage, levies and trading fee)",
+      "evidence": "State-owned limited liability company wholly owned by Liaoning Pengrun Urban Construction Development Group Co., Ltd., which is ultimately controlled by Xinmin City Finance Affair Service Center, a public institution established by Xinmin City Finance Bureau.",
+      "source_page": 283
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription is held through GF Securities Asset Management (Guangdong) Co., Ltd., a QDII engaged by the investor to hold the shares on its behalf; classification follows the investor's state ownership as described. Offer Shares are subject to a six-month lock-up from the Listing Date."
+}

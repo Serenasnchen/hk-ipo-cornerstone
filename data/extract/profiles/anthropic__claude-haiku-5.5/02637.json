@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party with no connected-person relationship or existing shareholding. Its management shares are held by HGI (91%, a wholly-owned subsidiary of Harvest Fund Management Co., Ltd.) and HGCI (9%).",
+      "investment_amount_text": "approximately US$22.0 million (about HK$171 million at US$1.00 = HK$7.7828)",
+      "evidence": "Harvest Oriental SP is a fund launched in October 2024... HGCI, the fund manager of Harvest Oriental on a discretionary basis, is ... licensed for type 9 (asset management) activities. HGCI is principally engaged in asset management.",
+      "source_page": 384
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Single cornerstone investor. Classification as asset_manager_long_only is inferred from the fund being a discretionary asset-management vehicle run by Harvest Fund Management's group; the chapter does not state the client base. Domicile reflects the ultimate parent HFM (mainland China) while the fund itself is Cayman-incorporated. No ultimate parent is stated because no shareholder of HFM holds a 30% or more beneficial interest. HK$ amount is derived by the drafter and is not stated in the chapter."
+}

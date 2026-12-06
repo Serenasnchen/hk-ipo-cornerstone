@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Woseon Limited Partnership",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiaxing SASAC (State-owned Assets Supervision and Administration Commission of the People's Government of Jiaxing City)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investor is an Independent Third Party, not a connected person, and not an existing Shareholder or close associate of one.",
+      "investment_amount_text": "HK$175.09 million to HK$182.75 million (based on Offer Price range HK$2.74 to HK$2.86)",
+      "evidence": "Woseon's general partner Bizoe Holding is a wholly-owned subsidiary of Xiuzhou Finance, wholly owned by Jiaxiu Holding, owned by Zhejiang Jiaxing High-tech Holding, an investment arm of Jiaxing SASAC.",
+      "source_page": 380
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Woseon is a Hong Kong limited partnership formed May 7, 2024; ownership chain described on page 383. Investment amount varies with final Offer Price; the chapter gives three amounts. Lock-up is twelve months from Listing Date. Investor type reflects the chain to Jiaxing SASAC and local state-owned investment platforms; the chapter does not state its business beyond this."
+}

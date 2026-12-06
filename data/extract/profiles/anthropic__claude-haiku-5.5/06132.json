@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Foresight Funds (GSC Fund 1, Vision Fund 1, Horizon Fund 1, Horizon Next Fund, FCE Fund)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent of the Company, its Group and connected persons; not an existing Shareholder or close associate.",
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Funds managed in full discretion by Foresight Fund (Hong Kong) Limited; no ultimate beneficial owner of any LP or GP holds 30% or more. Chapter does not state a fund type for the vehicles.",
+      "source_page": 262
+    },
+    {
+      "name": "Key Broad Future Limited (凱博未來有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the Xuancheng People's Government (via Xuancheng Economic Development Zone Key Industry Investment Partnership)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent of the Company, its Group and connected persons; not an existing Shareholder or close associate.",
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Xuancheng Economic Development Zone Key Industry Investment Partnership is ultimately controlled by the State-owned Assets Supervision and Administration Commission of the Xuancheng People's Government.",
+      "source_page": 263
+    },
+    {
+      "name": "LBC HK Opportunity Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Bin Li (ultimate beneficial owner of Lake Bleu Capital (Hong Kong) Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent of the Company, its Group and connected persons; Bin Li described as an Independent Third Party.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "LBC HK is a long-bias fund that primarily invests in publicly traded equities; managed by Lake Bleu Capital (Hong Kong) Limited on a discretionary basis.",
+      "source_page": 263
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Fei (ultimate beneficial owner of Sage Partners Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent of the Company and connected persons; no investor holds 30% or more of Sage Partners.",
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Sage Partners is a Cayman exempted company, a discretionary fund focusing on healthcare and emerging technologies using a long-term fundamental-based approach.",
+      "source_page": 264
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund (盤京港景投資基金)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Xiao Jian (holds 100% of Panjing Fund; also 60% of Harbourview Investment)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent of the Company, its Group and connected persons; Xiao Jian and Huang Jinwei described as Independent Third Parties.",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Harbourview Investment pursues a long-short investment strategy in managing the assets of Panjing Fund, a Cayman exempted company; Harbourview holds a Singapore Capital Markets Services Licence.",
+      "source_page": 264
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd. (泰康人壽保險有限責任公司)",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc. (泰康保險集團股份有限公司); no shareholder holds 30% or more of the group",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be independent of the Company, its Group and connected persons; not an existing Shareholder or close associate.",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Taikang Life is a PRC company and wholly-owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate; provides personal security and investment products.",
+      "source_page": 264
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Foresight Funds is presented as one cornerstone investor comprising five sub-funds; its investor type is unclear from the chapter. Cayman-domiciled vehicles are coded as 'other'. Sage Partners' and Panjing's fund strategies are described without explicit fund-type labels; hedge_fund is inferred from discretionary long-short or long-term strategies. Lock-up is six months from the Listing Date."
+}

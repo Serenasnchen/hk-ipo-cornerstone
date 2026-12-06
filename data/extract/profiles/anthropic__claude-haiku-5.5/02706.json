@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Etown SP)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Beijing Economic-Technological Development Area Finance and State Owned Assets Supervision and Administration Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Industrial Upgrade Fund II, an existing Shareholder holding about 4.55% before listing; both are controlled by the same ultimate beneficial owner.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Etown SP is wholly owned by JSC Yizhi, whose limited partner Industrial Upgrade Fund is ultimately controlled by Beijing Economic-Technological Development Area Finance and State Owned Assets Supervision and Administration Bureau.",
+      "source_page": 412
+    },
+    {
+      "name": "JINGSHENG HENGXING TECHNOLOGY PTE. LTD.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Knowledge Atlas Technology Joint Stock Company Limited (stock code 2513)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors other than Etown are independent of the Company and its connected persons; it was introduced via the Group's historical financing or the Overall Coordinators.",
+      "investment_amount_text": "US$4 million",
+      "evidence": "Incorporated in Singapore, principally engaged in business development and marketing in the high-tech sector; indirectly wholly-owned by Knowledge Atlas, a listed leading AI company in the PRC.",
+      "source_page": 413
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Infini Global Capital (Infini Capital Global, a Cayman Islands holding company)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors other than Etown are independent of the Company and its connected persons.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Infini Global Master Fund is a multi-strategy discretionary investment fund managed by Infini Capital Management Limited and Infini Capital Management (ME) Limited, both wholly-owned by Infini Capital Global, a Cayman Island holding company.",
+      "source_page": 413
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (jointly owned by ten shareholders, none holding 15% or more)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the Cornerstone Investors other than Etown are independent of the Company and its connected persons.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "BVI company, an investment company actively participating in HK IPOs as cornerstone investor; wholly-owned by GBA Homeland Limited, owned by GBAHIL, whose business includes establishing or managing private equity funds.",
+      "source_page": 413
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Lock-up periods differ by investor: Infini and Mega Prime 6 months, JINGSHENG HENGXING 9 months, Etown 11 months, so a single lockup_months value is null. Classification of JINGSHENG as strategic is inferred from its AI parent and the chapter does not name the issuer's industry. Mega Prime classification is ambiguous between private equity and other; its subscription runs through a licensed asset manager (Greater Bay Area Development Fund Management Limited). Infini domicile set to other because the ultimate parent is a Cayman holding company, though its managers are in Hong Kong and Abu Dhabi. JINGSHENG domicile set to mainland_china based on its ultimate parent Knowledge Atlas described as a PRC company."
+}

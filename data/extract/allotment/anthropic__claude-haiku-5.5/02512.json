@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 4.6,
+  "offer_shares_total": 115000000,
+  "hk_public_offer_subscription_multiple": 25.79,
+  "international_offer_subscription_multiple": 1.09,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 137,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 7.98,
+  "top25_placees_pct_of_offer_shares": 69.28,
+  "notes": "No cornerstone investor section appears in the document. The Ru Yi lock-up table (controlling shareholder, 345,000,000 shares) is not a cornerstone allocation. Placee percentages are the 'Allotment as % of total Offer Shares' column from the placee concentration table."
+}

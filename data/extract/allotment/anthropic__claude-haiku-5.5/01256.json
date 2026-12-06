@@ -1,0 +1,224 @@
+{
+  "offer_price_hkd": 1.55,
+  "offer_shares_total": 1617310000,
+  "hk_public_offer_subscription_multiple": 9.09,
+  "international_offer_subscription_multiple": 1.95,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 45,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "E-Town Shenghai Fund",
+      "shares_allocated": 224382000,
+      "pct_of_offer_shares": 13.87,
+      "pct_of_total_issued_shares_after": 1.02,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    },
+    {
+      "name": "Hefei Construction Investment",
+      "shares_allocated": 111664000,
+      "pct_of_offer_shares": 6.9,
+      "pct_of_total_issued_shares_after": 0.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    },
+    {
+      "name": "Ocean Fine Industrial",
+      "shares_allocated": 100000000,
+      "pct_of_offer_shares": 6.18,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    },
+    {
+      "name": "Chipmore International",
+      "shares_allocated": 48386000,
+      "pct_of_offer_shares": 2.99,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    },
+    {
+      "name": "GBAHIL",
+      "shares_allocated": 75924000,
+      "pct_of_offer_shares": 4.69,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    },
+    {
+      "name": "CITIC AM HK",
+      "shares_allocated": 64516000,
+      "pct_of_offer_shares": 3.99,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    },
+    {
+      "name": "Direct Link Resources",
+      "shares_allocated": 64516000,
+      "pct_of_offer_shares": 3.99,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    },
+    {
+      "name": "Orix",
+      "shares_allocated": 21258000,
+      "pct_of_offer_shares": 1.31,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    },
+    {
+      "name": "Grit No.1 Equity Fund",
+      "shares_allocated": 38708000,
+      "pct_of_offer_shares": 2.39,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 46.33,
+  "waiver_allottees": [
+    {
+      "name": "E-Town Shenghai Fund",
+      "shares_allocated": 224382000,
+      "pct_of_offer_shares": 13.87,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC AM HK",
+      "shares_allocated": 64516000,
+      "pct_of_offer_shares": 3.99,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Bicycle Investment Limited",
+      "shares_allocated": 19354000,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 50000,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC AM HK",
+      "shares_allocated": 64516000,
+      "pct_of_offer_shares": 3.99,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GF Securities AM",
+      "shares_allocated": 50000,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Ocean Fine Industrial",
+      "shares_allocated": 30322000,
+      "pct_of_offer_shares": 1.87,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Ms. Bao Qin",
+      "shares_allocated": 19354000,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "A close associate of Ocean Fine Industrial, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Chipmore International",
+      "shares_allocated": 52846000,
+      "pct_of_offer_shares": 3.27,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GBAHIL",
+      "shares_allocated": 19348000,
+      "pct_of_offer_shares": 1.2,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Mega Prime",
+      "shares_allocated": 9674000,
+      "pct_of_offer_shares": 0.6,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Poly Platinum",
+      "shares_allocated": 9674000,
+      "pct_of_offer_shares": 0.6,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Mr. Wang Zhaoyi",
+      "shares_allocated": 6450000,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "A close associate of Direct Link Resources, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Grit No.1 Equity Fund",
+      "shares_allocated": 12566000,
+      "pct_of_offer_shares": 0.78,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.87,
+  "top25_placees_pct_of_offer_shares": 89.57,
+  "notes": "Cornerstone lock-up is April 8, 2027 per the cornerstone lock-up table; the Single Largest Shareholder lock-up ends October 8, 2027 and is not included. Mega Prime and Poly Platinum are sub-allocations within the GBAHIL cornerstone row, so the cornerstone total of 46.33% is not double-counted."
+}

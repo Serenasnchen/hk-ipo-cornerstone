@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Segregated portfolio company in Cayman; management shares 91% held by HGI, wholly-owned subsidiary of Harvest Fund Management; HGCI is discretionary fund manager engaged in asset management",
+      "source_page": 395
+    },
+    {
+      "name": "Hengtong Optic-electric International Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Cui Genliang and Mr. Cui Wei",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Primarily engaged in the trading of fiber optic cables, power cables, power supply materials; wholly owned by Hengtong Optic-electric (SSE: 600487)",
+      "source_page": 396
+    },
+    {
+      "name": "Dream’ee (Hong Kong) Open-ended Fund Company acting on behalf of and for the account of Dream’ee JuneBeast Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Lan Kun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.24 million",
+      "evidence": "Private open-ended fund company incorporated in Hong Kong as an umbrella fund, primarily engaged in equity investment; manager Dream’ee Capital licensed for Type 9",
+      "source_page": 396
+    },
+    {
+      "name": "Deep Source Holdings Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. You Zhenhua",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "HKEX-listed; engaged in distribution/trading of bulk commodities and provision of securities and derivatives financial services, margin financing and fund management",
+      "source_page": 397
+    },
+    {
+      "name": "Haitian Huayuan (Singapore) Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Haitian International Holdings Limited",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.88 million",
+      "evidence": "Primarily engaged in wholesale of machinery and equipment and manufacture and repair of plastic processing machinery; wholly owned by Haitian International (1882)",
+      "source_page": 397
+    },
+    {
+      "name": "New Fortune Holdings Group Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Net-A-Go Technology Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.80 million",
+      "evidence": "Investment holding company incorporated in BVI, wholly owned by Net-A-Go Technology Company Limited (stock code: 1483)",
+      "source_page": 397
+    },
+    {
+      "name": "Qianhai Hezhong Investment Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Tan Xiaolong",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "BVI company primarily engaged in investment and management, wholly owned by Mr. Tan Xiaolong, an Independent Third Party",
+      "source_page": 397
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter states all cornerstone investors are independent of the Group and not existing shareholders. Deep Source is a diversified listed company (commodities trading plus financial services); classified other_or_unclear. New Fortune is an investment holding subsidiary of a listed company whose business is not described. Hengtong and Haitian classified strategic based on industrial business, though no strategic relationship is stated. Harvest's HGCI fund manager is controlled by Chen Di; HFM's largest shareholder is China CREDIT Trust. Domiciles of Deep Source/New Fortune inferred from HKEX listing."
+}

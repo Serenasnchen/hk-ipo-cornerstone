@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Ping An of China Asset Management (Hong Kong) Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "Ping An Insurance (Group) Company of China, Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Ping An AM acts as the investment manager for Ping An Life Insurance on a fully discretionary basis... will hold the Offer HDRs on behalf of its participating life insurance policyholders",
+      "source_page": 293
+    },
+    {
+      "name": "Wanguo Gold Group Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "principally engages in the business of mining, ore processing and sale of the concentrates products and gold products in China and Solomon Islands",
+      "source_page": 294
+    },
+    {
+      "name": "Glencore International AG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Glencore plc",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "one of the world's largest global diversified natural resource companies and a major producer and marketer of more than 60 commodities",
+      "source_page": 294
+    },
+    {
+      "name": "Mercuria Holdings (Singapore) Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mercuria Energy Group Limited",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "wholly-owned subsidiary of Mercuria Energy Group, one of the world's leading independent energy and commodity trading companies... metals and minerals trading",
+      "source_page": 294
+    },
+    {
+      "name": "Trafigura Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Trafigura Group Pte. Ltd.",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Trafigura Group is a leading commodities group... move oil and petroleum products, metals and minerals, gas and power",
+      "source_page": 294
+    },
+    {
+      "name": "Intera Mining Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "JCHX Mining Management Co Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "wholly-owned by JCHX, an international mining corporation engaged in mine development services, mine investment, mine engineering design",
+      "source_page": 294
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "will purchase the Offer HDRs as cornerstone investors in their capacity as the discretionary investment managers of certain funds under their management",
+      "source_page": 295
+    },
+    {
+      "name": "CNGR Hong Kong Material Science & Technology Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "CNGR Advanced Material Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing minority Shareholder of the Company (aggregate less than 5% voting rights before Listing)",
+      "investment_amount_text": "US$7 million",
+      "evidence": "wholly-owned subsidiary of CNGR, a global leader in the new energy materials industry... core products are precursor cathode active materials",
+      "source_page": 295
+    },
+    {
+      "name": "Eurus Holdings SPC (acting for and on behalf of OAAM Diversified Opportunities III S.P.)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "ORIX Corporation",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "segregated portfolio company registered as a mutual fund... ORIX Asia AM acts as the investment manager on a discretionary basis of OAAM DO III",
+      "source_page": 295
+    },
+    {
+      "name": "Wind Sabre Fund SPC (acting on behalf of Wind Sabre Opportunities Fund SP)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Wind Sabre Capital Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Cayman fund holding securities on a discretionary basis for clients; may obtain external financing from a prime broker",
+      "source_page": 296
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Dymon Asia Capital Ltd",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "multi-manager, multi-asset class fund which seeks to generate absolute consistent uncorrelated returns with minimal volatility",
+      "source_page": 296
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "CNGR is a close associate of an existing minority shareholder despite the general Independent Third Party statement. Wind Sabre classified as hedge fund based on Cayman SPC structure and prime broker financing; not explicitly stated. ORIX vehicle (Eurus) is a mutual fund managed by ORIX Asia AM; Japanese parent, domicile set to other_asia. Mercuria domicile based on Geneva HQ of parent although vehicle is Singapore-incorporated. DAMSIMF has an Australian sovereign wealth fund holding over 30%, but classified by its multi-strategy fund nature. Ultimate parent for Wind Sabre given as its controlling investment manager. Table total HK$1,191.16 million vs text HK$1,191.14 million."
+}

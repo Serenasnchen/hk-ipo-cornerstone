@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 14.28,
+  "offer_shares_total": 39420200,
+  "hk_public_offer_subscription_multiple": 1.99,
+  "international_offer_subscription_multiple": 1.02,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 113,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 20.24,
+  "top25_placees_pct_of_offer_shares": 89.95,
+  "notes": "The document has no cornerstone investor section; the lock-up tables cover controlling shareholders, pre-IPO investors and existing shareholders, not cornerstones. No waiver or consent allottee list is stated."
+}

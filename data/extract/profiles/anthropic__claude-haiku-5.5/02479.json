@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned by Liu Haoran, described as an Independent Third Party; the chapter's general statement also says each Cornerstone Investor is an Independent Third Party.",
+      "investment_amount_text": "US$15,000,000 (HK$117,180,000)",
+      "evidence": "Reynold Lemkins is an investment holding company incorporated in Hong Kong... wholly-owned by Liu Haoran (劉浩然), an Independent Third Party.",
+      "source_page": 317
+    },
+    {
+      "name": "Suzhou Harvest International Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned by SIP Industrial Investment Fund, which is a close associate of China-Singapore Ventures, an existing Shareholder and Pre-IPO Investor.",
+      "investment_amount_text": "US$12,200,000 (HK$95,306,400, inclusive of brokerage and fees)",
+      "evidence": "Suzhou Harvest... is wholly-owned by Suzhou Industrial Park Industrial Investment Fund (Limited Partnership)... ultimate controller... wholly-owned by Suzhou Industrial Park Administrative Committee, a PRC governmental authority.",
+      "source_page": 317
+    },
+    {
+      "name": "Xuzhou Economic and Technology Development Zone (HK) Investment Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Xuzhou Economic and Technology Development Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Covered by the chapter's general statement that each Cornerstone Investor is an Independent Third Party; no specific relationship described.",
+      "investment_amount_text": "US$10,000,000 (HK$78,120,000)",
+      "evidence": "Xuzhou ETDZ (HK)... is ultimately wholly owned by Xuzhou Economic and Technology Development Zone Management Committee... It is an overseas investment platform of Xuzhou ETDZ Committee.",
+      "source_page": 318
+    },
+    {
+      "name": "Gold Wings Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wu Yi",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Wu Yi, described as an Independent Third Party; the chapter's general statement also says each Cornerstone Investor is an Independent Third Party.",
+      "investment_amount_text": "US$3,841,000 (HK$30,000,000)",
+      "evidence": "Gold Wings Holdings Limited is a company incorporated in BVI... wholly owned by Wu Yi (吳毅), an Independent Third Party. Gold Wings is principally engaged in investments in primary and secondary markets.",
+      "source_page": 318
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for Reynold Lemkins and Gold Wings are holding vehicles of individuals, classified as family_office_or_individual; the chapter describes them as investment companies. Suzhou Harvest is classified by its ultimate state-owned client per the instructions. Xuzhou ETDZ (HK) domicile recorded as mainland China based on its ultimate parent. Investor descriptions start on pages 317-318 as shown in the chapter; the chapter's introductory page 315 carries no investor-specific description."
+}

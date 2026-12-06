@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC on behalf of Harvest Oriental SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fortuna Capital Management Limited (sole participating shareholder); ultimate beneficial owner YANG Dehui",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter; introduced through one of the Underwriters.",
+      "investment_amount_text": "US$10 million (approximately HK$77.69 million)",
+      "evidence": "Harvest is a fund launched in October 2024; Harvest Global Investments Limited is a licensed asset manager (type 9) owned by Harvest Fund Management Co., Ltd; Fortuna Capital is a BVI equity investment company.",
+      "source_page": 313
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type is inferred: the chapter describes a Cayman segregated-portfolio fund managed by an SFC-licensed asset manager with an equity investment focus, but does not explicitly state it is a long-only mutual fund, so classification is somewhat uncertain; the domicile is given as Cayman Islands/BVI-linked and set to other. Ultimate parent is taken as Fortuna Capital's ultimate beneficial owner, though the chapter describes HFM as the group parent of HGI."
+}

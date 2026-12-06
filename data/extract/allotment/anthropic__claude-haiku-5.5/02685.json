@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 9.8,
+  "offer_shares_total": 13347500,
+  "hk_public_offer_subscription_multiple": 9366.28,
+  "international_offer_subscription_multiple": 15.07,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 97,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities Asset Management Company Limited (CITIC Asset Management)",
+      "shares_allocated": 500,
+      "pct_of_offer_shares": 0.004,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 20.66,
+  "top25_placees_pct_of_offer_shares": 102.76,
+  "notes": "No cornerstone section appears in the announcement. The placee concentration table shows Top 25 allotments of 13,716,000 shares, which exceeds the 12,012,500 international offer shares and gives 102.76% of total offer shares, so the figure is reported as stated but looks internally inconsistent. Top 1 figure is the total-offer-shares percentage assuming no over-allotment exercise."
+}

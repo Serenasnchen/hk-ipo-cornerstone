@@ -1,0 +1,44 @@
+{
+  "offer_price_hkd": 8.08,
+  "offer_shares_total": 24358400,
+  "hk_public_offer_subscription_multiple": 990.0,
+  "international_offer_subscription_multiple": 1.13,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 130,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HiTai (Hong Kong) Limited",
+      "shares_allocated": 4746800,
+      "pct_of_offer_shares": 19.49,
+      "pct_of_total_issued_shares_after": 2.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-29",
+      "source_page": 5
+    },
+    {
+      "name": "Taller industrial Co., Limited",
+      "shares_allocated": 1324400,
+      "pct_of_offer_shares": 5.44,
+      "pct_of_total_issued_shares_after": 0.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-29",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 24.92,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 264400,
+      "pct_of_offer_shares": 1.09,
+      "relationship": "Connected client of Overall Coordinator Huatai Financial Holdings (Hong Kong) Limited; fellow subsidiary of Huatai Securities Co., Ltd.",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.49,
+  "top25_placees_pct_of_offer_shares": 59.18,
+  "notes": "Placee concentration percentages used are those assuming no exercise of the Over-allotment Option. Cornerstone lock-up dates are from the lock-up table on page 9; the cornerstone table on page 5 does not state lock-up dates."
+}

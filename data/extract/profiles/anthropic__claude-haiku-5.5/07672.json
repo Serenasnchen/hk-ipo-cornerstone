@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GF Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (holds 54.53% of GF Fund Management; listed in Hong Kong and Shenzhen)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes as discretionary investment manager of certain funds under its management; the chapter states each fund is an independent third party.",
+      "investment_amount_text": "US$15,000,000 (HK$117,717,000)",
+      "evidence": "GF Fund Management will subscribe for the Offer Shares as cornerstone investors in its capacity as the discretionary investment manager of certain funds under its management. Assets under management exceeded RMB2 trillion.",
+      "source_page": 271
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shandong Province",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Shandong Development Investment Holding Group Co., Ltd., which is about 97.88% owned by the Shandong provincial SASAC.",
+      "investment_amount_text": "US$10,000,000 (HK$78,478,000)",
+      "evidence": "Guohui HK is wholly owned by Shandong Development Investment Holding Group Co., Ltd., which is owned as to approximately 97.88% by the State-owned Assets Supervision and Administration Commission of Shandong Province.",
+      "source_page": 271
+    },
+    {
+      "name": "Maxwell Technology Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Suzhou Maxwell Technologies Co., Ltd. (listed on Shenzhen Stock Exchange, stock code 300751)",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Suzhou Maxwell. Its subsidiary Maxwell Technologies (Zhuhai) Co., Ltd. (90% owned by Suzhou Maxwell) was a supplier of the Group during the Track Record Period, on arm's length commercial terms.",
+      "investment_amount_text": "RMB100,000,000 (HK$116,795,141)",
+      "evidence": "Suzhou Maxwell is principally engaged in the design, R&D, production and sales of intelligent manufacturing equipment. Maxwell Zhuhai, owned 90% by Suzhou Maxwell, was a supplier of our Group.",
+      "source_page": 271
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Investment amounts are shown at the low-end price; the chapter gives the same HK$ subscription total at all price points. Guohui domicile recorded as Hong Kong (incorporated there) with mainland ultimate parent. Maxwell's supplier link is through an affiliate (Maxwell Zhuhai), not Maxwell itself. Source pages are PDF page 271 (printed page 262) for all three investors."
+}

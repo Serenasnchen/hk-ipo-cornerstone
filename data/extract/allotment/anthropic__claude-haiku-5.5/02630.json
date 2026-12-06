@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 33.37,
+  "offer_shares_total": 17597800,
+  "hk_public_offer_subscription_multiple": 6238.42,
+  "international_offer_subscription_multiple": 16.87,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 70,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 3600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.63,
+  "top25_placees_pct_of_offer_shares": 89.79,
+  "notes": "No cornerstone section appears in the announcement, so has_cornerstone_investors is set to false on that basis. The only waiver/consent allottee listed is a connected client with 3,600 shares."
+}

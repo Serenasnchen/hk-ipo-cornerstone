@@ -1,0 +1,61 @@
+{
+  "offer_price_hkd": 38.0,
+  "offer_shares_total": 23031900,
+  "hk_public_offer_subscription_multiple": 156.58,
+  "international_offer_subscription_multiple": 11.96,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 72,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GF Management Co., Ltd.",
+      "shares_allocated": 1031000,
+      "pct_of_offer_shares": 4.48,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "GF International Investment Management Limited; HUATAI CAPITAL INVESTMENT LIMITED",
+      "shares_allocated": 1237200,
+      "pct_of_offer_shares": 5.37,
+      "pct_of_total_issued_shares_after": 0.47,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Beijing Financial Street Capital Operation Group Co., Ltd.",
+      "shares_allocated": 3026600,
+      "pct_of_offer_shares": 13.14,
+      "pct_of_total_issued_shares_after": 1.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Yishao Capital Management (HK) Limited",
+      "shares_allocated": 309300,
+      "pct_of_offer_shares": 1.34,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "All View Focus Fund LPF",
+      "shares_allocated": 1629000,
+      "pct_of_offer_shares": 7.07,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.4,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 13.14,
+  "top25_placees_pct_of_offer_shares": 102.88,
+  "notes": "Reallocation is shown as N/A and the HK final shares equal the initial allocation, so no clawback is recorded. The GF International and HUATAI CAPITAL rows share one allocation line and are combined; top 25 placee percentage exceeds 100% because the placee table counts cornerstone allotments on the offer-share base."
+}

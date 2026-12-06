@@ -1,0 +1,260 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Chongqing Industrial Parent Fund",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Chongqing State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter's list of existing minority shareholders and close associates).",
+      "investment_amount_text": "HK$2,176,752,285",
+      "evidence": "Yufu Holding is wholly owned by Chongqing State-owned Assets Supervision and Administration Commission and is the largest limited partner (about 68.75%) of Chongqing Industrial Parent Fund.",
+      "source_page": 305
+    },
+    {
+      "name": "Linyuan Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Mr. Lin and Linyuan Investment are Existing Minority Shareholders; subscription is held through HTCI (Huatai connected client) under a back-to-back TRS.",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Linyuan Fund is a registered private offering fund in mainland China managed by Linyuan Investment, a private fund management company; the chapter does not state its strategy.",
+      "source_page": 306
+    },
+    {
+      "name": "GF Fund Management",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter's list).",
+      "investment_amount_text": "US$30 million",
+      "evidence": "GF Fund Management is a large fund management company licensed as Qualified Investment Manager of Public Fund, QDII, RQFII, QFII and others; controlling shareholder GF Securities holds 54.53%.",
+      "source_page": 307
+    },
+    {
+      "name": "GF Fund HK",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of GF Fund Management; treated with GF Fund as existing minority Shareholder or close associate.",
+      "investment_amount_text": "US$6.3 million",
+      "evidence": "GF International Investment Management Limited is a wholly-owned subsidiary of GF Fund Management, licensed by SFC for Type 1, 4 and 9 regulated activities.",
+      "source_page": 307
+    },
+    {
+      "name": "New China Asset Management",
+      "investor_type": "insurance",
+      "ultimate_parent": "New China Life Insurance Company Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Acts as investment manager for its discretionary account New China Life Traditional Insurance Account, ultimate beneficial owner being New China Life Insurance Company Ltd.",
+      "source_page": 308
+    },
+    {
+      "name": "Bess Broadway",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yee Chun Keung",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Bess Broadway Limited is a BVI company ultimately owned as to 80% by Mr. Yee Chun Keung, an individual investor, and 20% by an automobile parts manufacturer. Mr. Yee is an Independent Third Party.",
+      "source_page": 309
+    },
+    {
+      "name": "Sanhua (Hong Kong)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhejiang Sanhua Intelligent Controls Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Sanhua (Hong Kong) is indirectly wholly owned by Zhejiang Sanhua Intelligent Controls Co., Ltd., listed in Shenzhen and Hong Kong; it principally engages in commercial trading.",
+      "source_page": 309
+    },
+    {
+      "name": "Zhongsheng",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhongsheng Group Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Indirectly wholly-owned by Zhongsheng Group Holdings Limited, a leading national automobile distribution group in the PRC providing sales, aftersales, parts and financial services.",
+      "source_page": 309
+    },
+    {
+      "name": "Zhink International",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Shen Zhigang",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Zhink International Pte. Ltd. is owned as to 96.25% by Mr. Shen Zhigang, chairman of Zhejiang Zhink Group Co., Ltd., which focuses on PET and textile industries.",
+      "source_page": 309
+    },
+    {
+      "name": "Gold Wings",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "WU Yi",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Gold Wings Holdings Limited is a BVI company wholly owned by WU Yi, an Independent Third Party. Gold Wings is primarily engaged in investment.",
+      "source_page": 310
+    },
+    {
+      "name": "Honour Goal Investments",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mao Zhenhua",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Wholly owned via Zhongchengxin (HK) by Zhongchengxin Investment, primarily engaged in industrial investment and asset management, with more than 20 equity investment projects. Ultimately majority owned by Mao Zhenhua.",
+      "source_page": 310
+    },
+    {
+      "name": "Hichain Logistics HK",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Hichain Logistics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$26 million",
+      "evidence": "Principally engaged in investment holding and integrated logistics services; ultimate holding company Hichain Logistics Co., Ltd. is listed in Shenzhen and engages in high-end logistics equipment manufacturing.",
+      "source_page": 310
+    },
+    {
+      "name": "Schroders",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one (per chapter's list); SIMSL and SIMHK act as discretionary investment managers for six funds/accounts focused on Asian Equities.",
+      "investment_amount_text": "US$24 million",
+      "evidence": "SIMSL and SIMHK each act as discretionary investment manager for a total of six funds and/or segregated accounts with a focus on Asian Equities; both are ultimately wholly owned by Schroders plc.",
+      "source_page": 310
+    },
+    {
+      "name": "Mirae Securities",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Mirae Asset Securities Co., Ltd. is one of the largest investment banks in the Republic of Korea, providing brokerage, investment banking, sales & trading and principal investments.",
+      "source_page": 311
+    },
+    {
+      "name": "New Alternative",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Yu Feng",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "New Alternative Limited is a BVI company wholly owned by Yunfeng Capital Limited, which is majority-owned and controlled by Mr. Yu Feng. The chapter does not describe its business.",
+      "source_page": 311
+    },
+    {
+      "name": "PSBC Wealth",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes through QDIIs; wholly owned by Postal Savings Bank of China (stock code 1658).",
+      "investment_amount_text": "US$20 million",
+      "evidence": "PSBC Wealth Management Co., Ltd. is 100% held by Postal Savings Bank of China Co., Ltd. and ultimately controlled by China Post Group Corporation Limited; business is public and non-public wealth management products and entrusted asset management.",
+      "source_page": 311
+    },
+    {
+      "name": "Skyler International",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Wu Jianshu",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Skyler International Co., Ltd is a Marshall Islands investment company primarily engaged in equity investments; ultimate controlling shareholder is Mr. Wu Jianshu, chairman of Ningbo Tuopu Group.",
+      "source_page": 311
+    },
+    {
+      "name": "Xingyu HK",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Changzhou Xingyu Automotive Lighting Systems Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Wholly owned by Changzhou Xingyu Automotive Lighting Systems Co., Ltd., listed in Shanghai, which supplies lighting products to vehicle manufacturers.",
+      "source_page": 312
+    },
+    {
+      "name": "China MeiDong",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "China MeiDong Auto Holdings Limited is a Cayman company listed in Hong Kong (1268); its subsidiaries are engaged in automobile dealership business authorized by manufacturers in the PRC.",
+      "source_page": 312
+    },
+    {
+      "name": "Ghisallo Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Michael Germino",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Ghisallo Fund Master Ltd is wholly owned by Ghisallo Master Fund LP, a Cayman pooled investment fund with notional AUM about US$5.9 billion; Michael Germino controls the GP and manager. Strategy not stated.",
+      "source_page": 312
+    },
+    {
+      "name": "Jump Trading",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Jump Trading Pacific Pte. Ltd. is a member of Jump Trading Group, a global financial trading group headquartered in Chicago; its capital markets team makes strategic investments in equity raisings. Controlled by two revocable trusts.",
+      "source_page": 312
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Robert Jain",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Cayman fund managed by Jain Global LLC pursuing multi-strategy investments across fundamental equities, rates and macro, equity arbitrage, credit, systematic and commodities; Mr. Robert Jain controls Jain Global.",
+      "source_page": 313
+    },
+    {
+      "name": "China Alpha Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Junyan Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "China Alpha Fund Management (HK) Limited holds SFC Type 4 and Type 9 licences, focuses on equity investment in Greater China, and is ultimately wholly owned by Mr. Junyan Wang; it advises China Alpha Multi-Joy Value Fund.",
+      "source_page": 313
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Aggregate US$826.47 million per chapter; 23 entries in the allocation table, with GF Fund Management and GF Fund HK listed separately. Linyuan Fund is subscribed through HTCI (connected client of Huatai) under TRS arrangements. Classifications for Linyuan Fund, Ghisallo Fund, New Alternative and China Alpha Fund are uncertain because the chapter does not state their strategy or business precisely. Jump Trading and Zhink International were classified by best fit. Chapter states all other cornerstones are independent third parties, so related_to_issuer is false for those. Schroders' name is as in the chapter; the subscribing entities are SIMSL and SIMHK."
+}

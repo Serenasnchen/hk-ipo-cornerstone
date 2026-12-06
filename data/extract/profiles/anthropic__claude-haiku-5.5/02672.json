@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GLY New Mobility 2. LP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Yifeng Holding Investment Limited, wholly owned by Mr. Li Yu (李宇), the general partner; four individual limited partners each hold 25.0%",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party of the Company, its connected persons and associates",
+      "investment_amount_text": "HK$10.0 million",
+      "evidence": "GLY New Mobility is an exempted limited partnership incorporated in the Cayman Islands in 2022... focuses on investments in the new mobility industrial chain, AI and robotics, smart cities and the low-carbon sharing economy.",
+      "source_page": 327
+    },
+    {
+      "name": "Mr. Ke Jiaqi (柯家琪)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an individual investor and an Independent Third Party; serves as President of Xiamen Hengxing Group",
+      "investment_amount_text": "HK$10.0 million",
+      "evidence": "Mr. Ke is an individual investor and an independent third party. Mr. Ke currently serves as the President of Xiamen Hengxing Group, a comprehensive investment group.",
+      "source_page": 328
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Investor type for GLY New Mobility is unclear: the chapter describes a Cayman LP with a Type 9 investment adviser but does not state it is a PE/VC or other fund type. Chapter gives no domicile for Mr. Ke. Combined subscription is approximately HKD20.0 million; the chapter's stated lock-up is 12 months from the Listing Date (restriction on disposal), not 6 months."
+}

@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Gardex Development Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Guangzhou Automobile Group Co., Ltd. (GAC Group)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Indirect wholly-owned subsidiary of GAC Group, a company listed in Hong Kong (2238) and Shanghai (601238); chapter does not state a business relationship with the issuer.",
+      "investment_amount_text": "HK$53,715,000 (equivalent to approximately US$6.9 million)",
+      "evidence": "Gardex Development Limited is a company incorporated under the laws of the Hong Kong, principally engaged in investment. Indirect wholly-owned subsidiary of Guangzhou Automobile Group Co., Ltd. (GAC Group)",
+      "source_page": 347
+    },
+    {
+      "name": "Joyson Electronic USA LLC",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ningbo Joyson Electronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly-owned subsidiary of Ningbo Joyson Electronics Co., Ltd., a major automotive component supplier listed in Shanghai (600699); chapter does not state a direct business relationship with the issuer.",
+      "investment_amount_text": "US$3 million",
+      "evidence": "Joyson Electronic USA LLC ... primarily focusing on investments. Wholly-owned subsidiary of Ningbo Joyson Electronics Co., Ltd., a major supplier of components for automobile manufacturers",
+      "source_page": 347
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for both is inferred from parent company being an automotive group/automotive component supplier, since the investors themselves are described as investment-focused entities; the chapter does not explicitly say they are in the issuer's industry. Related_to_issuer set to null because the chapter does not state any relationship with the issuer, and it says the cornerstone investors are Independent Third Parties in general terms (page 346), which is a general statement covering all investors. The chapter states that all cornerstone investors are independent third parties, so related_to_issuer could arguably be false; left null given ambiguity. Lock-up of six months applies to all cornerstone investors."
+}

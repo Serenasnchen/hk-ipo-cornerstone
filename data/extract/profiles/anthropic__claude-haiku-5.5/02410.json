@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Changxing Xingchang Industrial Investment Partnership (Limited Partnership) (長興興長產業投資合夥企業(有限合夥))",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Changxing County Finance Bureau (長興縣財政局), under the supervision and management of Changxing County People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by existing Shareholders; Zhejiang-related Entities (existing shareholders) are ultimately under Zhejiang Provincial People's Government supervision, which the chapter describes as a relationship with Changxing Xingchang; the chapter states no side arrangement and that it is not accustomed to take instructions from the Company.",
+      "investment_amount_text": "US$26,324,209 (approximately HK$205.70 million); 17,000,000 Offer Shares at HK$12.10",
+      "evidence": "Changxing Xingchang is an entity under the supervision and management of Changxing County People's Government, a county government in Zhejiang Province; wholly owned chain ultimately held by Changxing County Finance Bureau.",
+      "source_page": 458
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Changxing Xingchang subscribes via a QDII (Zhonghai Trust Co., Ltd.) on its behalf; classified by the issuer's ultimate government ownership, not the QDII. Related-to-issuer set to false based on the chapter's independent-third-party framing, but the chapter notes the Zhejiang-related existing shareholders are under the same provincial government supervision, so this is somewhat ambiguous. Lock-up is six months from Listing Date."
+}

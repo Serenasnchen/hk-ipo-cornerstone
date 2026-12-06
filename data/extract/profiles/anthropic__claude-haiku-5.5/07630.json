@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huatai Capital Investment Limited (HTCI), holding for Nanjing Biotech and Pharmaceutical Valley Construction and Development Co., Ltd. (BPV)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Nanjing Jiangbei New Area Management Committee, via Nanjing Jiangbei New Area Industrial Investment Group and Nanjing Yangtze State-owned Assets Investment Group; ultimately administered by Nanjing government of Jiangsu province",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimate Client (BPV) stated to be an Independent Third Party. HTCI is a subsidiary of Huatai Securities and holds the shares as nominee under a back-to-back TRS for BPV.",
+      "investment_amount_text": "US$12.25 million",
+      "evidence": "HTCI will hold the Offer Shares... pass the full economic exposure ultimately to the Ultimate Client (BPV). BPV is wholly owned by Nanjing Jiangbei New Area Industrial Investment Group Co., Ltd.",
+      "source_page": 285
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Guangxi Tencent Venture Investment Co., Ltd., an existing shareholder of the Company. Wholly owned by Tencent Holdings (listed in HK, stock code 00700).",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Huang River Investment Limited is wholly owned by Tencent Holdings Limited, a company listed on the Stock Exchange... Tencent is principally engaged in communication, social, digital content, games, fintech in the PRC.",
+      "source_page": 286
+    },
+    {
+      "name": "Prosper High Holding Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Guangxi Tencent Venture Investment Co., Ltd., an existing shareholder. Wholly owned by TPP Fund II, L.P., ultimately controlled by Tencent Holdings.",
+      "investment_amount_text": "US$1.99 million",
+      "evidence": "Prosper High Holding Limited is wholly owned by TPP Fund II, L.P., whose general partner is TPP GP II, Ltd., which is in turn ultimately controlled by Tencent Holdings.",
+      "source_page": 286
+    },
+    {
+      "name": "LAV Star Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Dr. Yi SHI",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of LAV USD, an existing shareholder of the Company. Wholly owned by LAV Fund VI, L.P.; ultimate control via LAV Corporate VI GP, Ltd., owned by Dr. Yi Shi. Shares aggregated with LAV USD holdings.",
+      "investment_amount_text": "US$2.50 million",
+      "evidence": "LAV Star Limited is wholly owned by LAV Fund VI, L.P. ... general partner ... LAV Corporate VI GP, Ltd., a Cayman exempted company wholly owned by Dr. Yi SHI.",
+      "source_page": 286
+    },
+    {
+      "name": "LAV Star Opportunities Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Dr. Yi SHI",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of LAV USD, an existing shareholder. Wholly owned by LAV Fund VI Opportunities, L.P.; ultimate control via LAV Corporate VI GP Opportunities, Ltd., owned by Dr. Yi Shi.",
+      "investment_amount_text": "US$2.50 million",
+      "evidence": "LAV Star Opportunities Limited is wholly owned by LAV Fund VI Opportunities, L.P. ... LAV Corporate VI GP Opportunities, Ltd., a Cayman exempted company wholly owned by Dr. Shi.",
+      "source_page": 286
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Global Superior Choice Fund 1 SP (GSC Fund 1)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chen Guangming (founder of Foresight Fund Management Company)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter's general statement. Managed on discretionary basis by Foresight Fund (Hong Kong) Limited; investment advisor Foresight Fund Management Company, Shanghai-based.",
+      "investment_amount_text": "US$1.45 million",
+      "evidence": "The Funds are currently managed on discretionary basis by Foresight Fund (Hong Kong) Limited... Foresight Fund Management Company is the investment advisor of the Funds and is a Shanghai-based asset management company.",
+      "source_page": 286
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Vision Fund 1 SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chen Guangming (founder of Foresight Fund Management Company)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter's general statement. Managed by Foresight Fund (Hong Kong) Limited; advisor Foresight Fund Management Company, Shanghai-based.",
+      "investment_amount_text": "US$2.55 million",
+      "evidence": "Vision Fund 1 is a sub fund of Foresight Global Superior Choice SPC... managed on discretionary basis by Foresight Fund (Hong Kong) Limited. Investment advisor is Shanghai-based Foresight Fund Management Company.",
+      "source_page": 286
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Horizon Fund 1 SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chen Guangming (founder of Foresight Fund Management Company)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter's general statement. Managed by Foresight Fund (Hong Kong) Limited; advisor Foresight Fund Management Company, Shanghai-based.",
+      "investment_amount_text": "US$0.50 million",
+      "evidence": "Horizon Fund 1 is a sub fund of Foresight Global Superior Choice SPC... managed on discretionary basis by Foresight Fund (Hong Kong) Limited. Investment advisor is Shanghai-based Foresight Fund Management Company.",
+      "source_page": 286
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC — Horizon Next SP (Horizon Next Fund)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chen Guangming (founder of Foresight Fund Management Company)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter's general statement. Managed by Foresight Fund (Hong Kong) Limited; advisor Foresight Fund Management Company, Shanghai-based.",
+      "investment_amount_text": "US$0.50 million",
+      "evidence": "Horizon Next Fund is a sub fund of Foresight Global Superior Choice SPC... managed on discretionary basis by Foresight Fund (Hong Kong) Limited. Investment advisor is Shanghai-based Foresight Fund Management Company.",
+      "source_page": 286
+    },
+    {
+      "name": "Worldwide Healthcare Partners LLC (WWHCP)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Exome Holdco LLC",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder of the Company. Investment manager Exome Asset Management LLC, which also manages EMH, another existing shareholder.",
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "Worldwide Healthcare Partners LLC is a limited liability company organized under the laws of the State of Delaware... Exome Holdco LLC is the ultimate beneficial owner of Exome Asset GP LLC and Exome Asset Management LLC.",
+      "source_page": 286
+    },
+    {
+      "name": "First Quarter Moon OFC — Phecda Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter's general statement. Managed on discretionary basis by First Quarter Moon Asset Management Limited. Global Access Electronics Limited holds 48.4% interest, wholly owned by Sai MicroElectronics Inc (Shenzhen-listed, stock code 300456).",
+      "investment_amount_text": "US$2.5 million",
+      "evidence": "First Quarter Moon OFC — Phecda Fund is a sub-fund of First Quarter Moon OFC, an open-ended fund company incorporated in Hong Kong... primarily engaged in investments in Hong Kong, China and US equity markets.",
+      "source_page": 287
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Tencent Holdings and LAV USD and Sai MicroElectronics are parent/related entities, not separate subscribers; Foresight Fund Management Company is the adviser, not a subscriber. Domicile for LAV and Foresight parent is not stated in the chapter (LAV set to unknown). Investor types for Foresight funds, WWHCP and Phecda are not stated and set to other_or_unclear. HTCI is a nominee for BPV; classified by ultimate client per instructions. Amounts are US$ subscription figures from the table at HK$19.75 low end; page numbers are PDF page numbers."
+}

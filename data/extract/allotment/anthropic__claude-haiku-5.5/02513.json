@@ -1,0 +1,251 @@
+{
+  "offer_price_hkd": 116.2,
+  "offer_shares_total": 37419500,
+  "hk_public_offer_subscription_multiple": 1159.46,
+  "international_offer_subscription_multiple": 15.28,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 221,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Qizhi SP)",
+      "shares_allocated": 11985900,
+      "pct_of_offer_shares": 32.03,
+      "pct_of_total_issued_shares_after": 2.72,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 6
+    },
+    {
+      "name": "JinYi Capital Multi-Strategy Fund SPC Ltd. (acting for and on behalf of Structured Credit SP Fund)",
+      "shares_allocated": 468700,
+      "pct_of_offer_shares": 1.25,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 1941800,
+      "pct_of_offer_shares": 5.19,
+      "pct_of_total_issued_shares_after": 0.44,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Gaoyi and CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps)",
+      "shares_allocated": 602600,
+      "pct_of_offer_shares": 1.61,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 6
+    },
+    {
+      "name": "WT Asset Management",
+      "shares_allocated": 3006500,
+      "pct_of_offer_shares": 8.03,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 2008800,
+      "pct_of_offer_shares": 5.37,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 6
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 2812300,
+      "pct_of_offer_shares": 7.52,
+      "pct_of_total_issued_shares_after": 0.64,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 6
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 1205200,
+      "pct_of_offer_shares": 3.22,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 6
+    },
+    {
+      "name": "RIME",
+      "shares_allocated": 645400,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 7
+    },
+    {
+      "name": "Optimas Capital Limited",
+      "shares_allocated": 669600,
+      "pct_of_offer_shares": 1.79,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 7
+    },
+    {
+      "name": "Luster LightTech International Limited",
+      "shares_allocated": 334800,
+      "pct_of_offer_shares": 0.89,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-07",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 68.63,
+  "waiver_allottees": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Qizhi SP)",
+      "shares_allocated": 11985900,
+      "pct_of_offer_shares": 32.03,
+      "relationship": "A cornerstone investor and a close associate of an existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "JinYi Capital Multi-Strategy Fund SPC Ltd. (acting for and on behalf of Structured Credit SP Fund)",
+      "shares_allocated": 468700,
+      "pct_of_offer_shares": 1.25,
+      "relationship": "A cornerstone investor and a close associate of an existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Luster LightTech International Limited",
+      "shares_allocated": 334800,
+      "pct_of_offer_shares": 0.89,
+      "relationship": "A cornerstone investor and a close associate of an existing minority shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited (in connection with HTCI TRS with Zhongke Chuangxing Technology Investment Co., Ltd.)",
+      "shares_allocated": 28400,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "A placee, a close associate of an existing minority shareholder and a connected client",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CICC FT (in connection with Gaoyi OTC Swaps and the CICCFT OTC Swaps)",
+      "shares_allocated": 602600,
+      "pct_of_offer_shares": 1.61,
+      "relationship": "Cornerstone investor and connected client (in connection with Gaoyi OTC Swaps)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CICC FT (in connection with the CICCFT OTC Swaps)",
+      "shares_allocated": 92300,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Connected client (in connection with the CICCFT OTC Swaps)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Huatai Capital Investment Limited (in connection with HTCI TRSs with Huatai Onshore Ultimate Clients and Huatai Offshore Ultimate Client)",
+      "shares_allocated": 147600,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "Connected client (for and on behalf of Huatai Onshore Ultimate Clients)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Huatai Capital Investment Limited (in connection with HTCI TRSs with Huatai Offshore Ultimate Client)",
+      "shares_allocated": 18900,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client (for and on behalf of Huatai Offshore Ultimate Client)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (in connection with GTJAI TRSs with GTHT Onshore Underlying Clients)",
+      "shares_allocated": 88700,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 13400,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd and Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 66900,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Haitong International Asset Management (HK) Limited",
+      "shares_allocated": 6600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 6600,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 66900,
+      "pct_of_offer_shares": 0.18,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "BOCOM International Asset Management Limited",
+      "shares_allocated": 18900,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 32.03,
+  "top25_placees_pct_of_offer_shares": 83.35,
+  "notes": "Cornerstone lock-up is six months to 2026-07-07 per page 18. The second Huatai row on page 9 has a blank name cell, so the name was taken from the group context; the 1159.46 HK multiple is as stated in the public offer section."
+}

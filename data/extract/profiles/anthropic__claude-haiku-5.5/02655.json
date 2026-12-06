@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huikai Hong Kong Economic Development Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Management Office of Wuxi Huishan Economic Development Zone",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states Huikai HK is ultimately controlled by a Wuxi development-zone state asset office; general confirmation that all Cornerstone Investors are independent third parties.",
+      "investment_amount_text": "HK$54,250,000",
+      "evidence": "Huikai HK ... is ultimately controlled by the State-owned Assets Management Office of Wuxi Huishan Economic Development Zone; Huikai HK is principally engaged in financial service activities, including investment holding.",
+      "source_page": 329
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Umbrella fund primarily engaged in cornerstone investment; investment manager Dream'ee (Hong Kong) Capital Limited is wholly owned by Mr. Lan Kun. Chapter states Mr. Lan Kun and Ms. Zhang Jingruo are Independent Third Parties.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Dream'ee HK Fund is a private open-ended fund company incorporated in Hong Kong in August 2025 as an umbrella fund governed by the SFO, primarily engaged in cornerstone investment.",
+      "source_page": 329
+    },
+    {
+      "name": "RIME Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Zhuo Ying",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "SFC-licensed firm (Types 1, 4, 9) ultimately controlled by Ms. Zhuo Ying, described as an Independent Third Party; procures Sino Opulence Multi-Value Strategy Fund SPC, also ultimately controlled by Ms. Zhuo Ying, to subscribe.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "RIME Capital ... is ultimately controlled by Ms. Zhuo Ying, an Independent Third Party. RIME Capital has agreed to procure Sino Opulence Multi-Value Strategy Fund SPC ... to subscribe for such number of the Offer Shares.",
+      "source_page": 329
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Dream'ee HK Fund and RIME Capital is not stated in the chapter as a specific category and is classified as other_or_unclear. Dream'ee's ultimate parent is not clearly stated; the sentence on Ms. Zhang Jingruo holding 100% is garbled in the text. The independence confirmation applies to all investors collectively. Subscriber for RIME's allocation is Sino Opulence SPC, whose investor type is not separately described."
+}

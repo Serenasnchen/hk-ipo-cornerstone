@@ -1,0 +1,282 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei WU",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing minority Shareholder 3W Global",
+      "investment_amount_text": "US$80.0 million",
+      "evidence": "3W Global Fund and 3W Rivus Fund pursue to maximize absolute return and seek long-term capital growth",
+      "source_page": 343
+    },
+    {
+      "name": "QM120 Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Qiming Venture Partners",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Qiming Venture Partners is a leading venture capital firm in China",
+      "source_page": 343
+    },
+    {
+      "name": "QM125 Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Qiming Venture Partners",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing minority Shareholder QM120",
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Owned by Qiming Venture Partners VIII Investments, LLC; Qiming is a leading venture capital firm in China",
+      "source_page": 343
+    },
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "registered as a mutual fund in the Cayman Islands, managed by Aspex Management (HK) Limited, type 9 licensed",
+      "source_page": 344
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "The Funds pursue to achieve absolute return and long-term capital appreciation",
+      "source_page": 344
+    },
+    {
+      "name": "Hao Great China Focus Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Zhang Hao",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.0 million",
+      "evidence": "Fund managed by Hao Capital; Hao Advisors manages assets on behalf of a global institutional investor base",
+      "source_page": 344
+    },
+    {
+      "name": "Ping An Life Insurance Company of China, Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Ping An Insurance (Group) Company of China, Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Ping An Asset HK and Ping An Life are close associates of existing minority Shareholder PA GCC",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Ping An Life Insurance is one of China's leading life insurance companies; Ping An Asset HK invests on its behalf",
+      "source_page": 345
+    },
+    {
+      "name": "Huadeng Technology Peak Fortitude Ventures Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "a company incorporated in the BVI; no shareholder holding 30% or more",
+      "source_page": 345
+    },
+    {
+      "name": "Lion Global Investors Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Oversea-Chinese Banking Corporation Limited",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "one of the leading asset management companies in Singapore; invests for LionGlobal funds and Great Eastern mandates",
+      "source_page": 345
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Shanghai Greenwoods Asset Management Co., Ltd. (economic clients); CICC FT owned by China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "CICC FT holds shares via OTC swaps for private funds managed by Shanghai Greenwoods, a PRC asset manager focusing on value investments",
+      "source_page": 346
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Masahiko Yamaguchi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12.0 million",
+      "evidence": "managed by MY.Alpha, a hedge fund manager",
+      "source_page": 348
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "discretionary investment manager for an open-end mutual fund and a segregated mandate; manages US$286 billion",
+      "source_page": 348
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "investment manager for UBS equity funds and segregated accounts",
+      "source_page": 349
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group; provides life insurance and wealth management products",
+      "source_page": 349
+    },
+    {
+      "name": "Aspirational China Growth GP Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Huihui Li",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "extensive experience in Asia's high-tech and consumer investment sectors; invests in high-value companies",
+      "source_page": 349
+    },
+    {
+      "name": "Charoen Pokphand Robot Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Cheng Cheung Ling and Mr. Tse Eric S Y (50% each)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "investment holding company ultimately owned 50% by Ms. Cheng Cheung Ling and 50% by Mr. Tse Eric S Y",
+      "source_page": 350
+    },
+    {
+      "name": "Digital China (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Digital China Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Digital China Group is a digital transformation partner in IT distribution, cloud services and AI-driven industrial upgrading",
+      "source_page": 350
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Jinxiu Zhonghe (Beijing) Capital Management Co., Ltd. (economic client); GTJA HK owned by Guotai Haitong Securities",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "GTJA HK is a close associate of existing Shareholders Nanchang Zhengtong and Shanghai Haitong Zhida funds",
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "GTJA HK holds shares via OTC swaps for Jinxiu No. 608 Private Investment Fund managed by Zhonghe Capital",
+      "source_page": 350
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "fund management company established with CSRC approval, headquartered in Shenzhen; Huatai Securities holds 41.16%",
+      "source_page": 351
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.8 million",
+      "evidence": "QDII fund manager; relevant funds are open-ended publicly raised securities investment funds",
+      "source_page": 352
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.2 million",
+      "evidence": "wholly owned subsidiary of Fullgoal Fund with Type 1, 4 and 9 SFC licenses",
+      "source_page": 352
+    },
+    {
+      "name": "Yeebo Alpha Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Yeebo (International Holdings) Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$6.5 million",
+      "evidence": "group manufactures LCDs/TFT modules and provides AI compute and related services",
+      "source_page": 352
+    },
+    {
+      "name": "Enhanced Investment Products Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Vectis Trust (Tobias Bland family trust)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "manages offshore private investment funds incl. E.I.P. China Multi-Strategy Fund and China Convertible Bond Fund",
+      "source_page": 353
+    },
+    {
+      "name": "Tessy Holding Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "BVI company principally engaged in equity investment, owned by six Independent Third Parties",
+      "source_page": 353
+    },
+    {
+      "name": "New Opportunities SPC",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "People's Government of Fujian Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing minority Shareholder Maxwise Investments Limited",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Huafu International, 100% held by Huafu Securities, is the 100% participating shareholder of Initial Growth SP",
+      "source_page": 353
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Qiming Venture Partners (US$35.0m) split into QM125 (US$20.0m) and QM120 (US$15.0m); Fullgoal (US$8.0m) split into Fullgoal Fund (US$4.8m) and Fullgoal HK (US$3.2m). CICC FT and GTJA HK hold shares via delta-one swaps for private funds (Shanghai Greenwoods; Jinxiu 608/Zhonghe Capital); classified by economic client. Aspex described as Cayman 'mutual fund' with no strategy stated. New Opportunities SPC could also be seen as local-government linked (Huafu Securities majority owned by Fujian provincial entities)."
+}

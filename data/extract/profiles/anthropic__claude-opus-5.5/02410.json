@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Changxing Xingchang Industrial Investment Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Changxing County People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Introduced by existing Shareholders; it and the Zhejiang-related Entities (existing Shareholders) are ultimately under the supervision and management of Zhejiang Provincial People's Government; participation required a waiver/consent and its shares do not count towards public float.",
+      "investment_amount_text": "US$26,324,209 (approximately HK$205.70 million)",
+      "evidence": "Changxing Xingchang is an entity under the supervision and management of Changxing County People's Government, a county government in Zhejiang Province.",
+      "source_page": 458
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription is made through a QDII, Zhonghai Trust Co., Ltd., in the name of Zhonghai Xingkong QDII Single Fund Trust, on behalf of Changxing Xingchang. It is ultimately controlled via Changxing Economic and Technology Development Zone Public Affairs Service Center and Changxing County Finance Bureau, both under Changxing County People's Government. The relationship is marked related because it is treated as connected with existing Shareholders (the Zhejiang-related Entities) under common provincial-government supervision, although it is not itself stated to be an existing shareholder."
+}

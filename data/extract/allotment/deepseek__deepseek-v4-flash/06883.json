@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 2.88,
+  "offer_shares_total": 333400000,
+  "hk_public_offer_subscription_multiple": 35.84,
+  "international_offer_subscription_multiple": 3.5,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 210,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 3800000,
+      "pct_of_offer_shares": 1.14,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 3500000,
+      "pct_of_offer_shares": 1.05,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 9.81,
+  "top25_placees_pct_of_offer_shares": 73.9,
+  "notes": "No cornerstone investors are mentioned. The placee concentration analysis includes scenarios for both assumptions; values used are 'assuming no exercise of the Over-allotment Option'."
+}

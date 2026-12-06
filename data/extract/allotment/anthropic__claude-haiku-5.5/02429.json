@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 10.35,
+  "offer_shares_total": 22576500,
+  "hk_public_offer_subscription_multiple": 11.29,
+  "international_offer_subscription_multiple": 1.41,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 143,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Nayuki Holdings Limited",
+      "shares_allocated": 5981000,
+      "pct_of_offer_shares": 26.49,
+      "pct_of_total_issued_shares_after": 0.77,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-11-02",
+      "source_page": 9
+    },
+    {
+      "name": "SensePower Management Limited",
+      "shares_allocated": 2631500,
+      "pct_of_offer_shares": 11.66,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-11-02",
+      "source_page": 9
+    },
+    {
+      "name": "Mr. Wei Jinbin",
+      "shares_allocated": 1511000,
+      "pct_of_offer_shares": 6.69,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-11-02",
+      "source_page": 9
+    },
+    {
+      "name": "Shenzhen Maliujia Network Technology Co., Ltd.",
+      "shares_allocated": 1042000,
+      "pct_of_offer_shares": 4.62,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-11-02",
+      "source_page": 9
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.46,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 26.49,
+  "top25_placees_pct_of_offer_shares": 84.71,
+  "notes": "Cornerstone lock-up dates are from the lock-up table on page 12; the cornerstone table itself gives no dates. The placee concentration percentages use the total Offer Shares column; the International Offer Shares column gives 29.44 and 94.13 for top 1 and top 25."
+}

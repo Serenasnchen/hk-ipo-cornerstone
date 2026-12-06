@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "MR Global (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen Mindray Bio-medical Electronics Co., Ltd. (direct parent, listed on Shenzhen Stock Exchange; no further controller stated)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Mindray, its wholly owned parent, is a supplier of the Group for IVD equipment and reagents.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "MR Global is directly wholly owned by Shenzhen Mindray Bio-medical Electronics Co., Ltd. ... Mindray is currently a supplier of the Group for IVD equipment and reagents.",
+      "source_page": 266
+    },
+    {
+      "name": "Snibe Diagnostic (Hong Kong) Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen New Industries Biomedical Engineering Co., Ltd. (direct parent, listed on Shenzhen Stock Exchange; no further controller stated)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Snibe, its wholly owned parent, is currently a supplier of the Group for IVD equipment and reagents.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Snibe Hong Kong is directly wholly owned by Shenzhen New Industries Biomedical Engineering Co., Ltd. ... Snibe is currently a supplier of the Group for IVD equipment and reagents.",
+      "source_page": 266
+    },
+    {
+      "name": "Fosun Diagnostics (Shanghai) Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shanghai Fosun Pharmaceutical (Group) Co., Ltd. (direct parent, listed in Hong Kong and Shanghai; no further controller stated)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Fosun Diagnostics is currently a supplier of the Group for IVD equipment and reagents. Subscription is held via CITIC Trust Company Limited acting as QDII manager of a trust product.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Focused on the IVD industry ... Fosun Diagnostics is currently a supplier of the Group for IVD equipment and reagents. Fosun Diagnostics is directly wholly owned by Shanghai Fosun Pharmaceutical (Group) Co.",
+      "source_page": 267
+    },
+    {
+      "name": "Timestar Elite Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. YIP Yu Kwan",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Ms. YIP is personally acquainted with certain Directors of the Company; chapter describes Timestar Elite as an Independent Third Party.",
+      "investment_amount_text": "US$3.79 million",
+      "evidence": "Timestar Elite Limited ... is principally engaged in investment holding. Timestar Elite is wholly-owned by Ms. YIP Yu Kwan, a former director of Shenzhen Salubris Pharmaceuticals ...",
+      "source_page": 267
+    },
+    {
+      "name": "Corelink",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. LIN Jixun",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing substantial shareholder (12.45% as of Latest Practicable Date); wholly owned by Mr. LIN Jixun, a non-executive Director and Founder.",
+      "investment_amount_text": "US$3.38 million",
+      "evidence": "Corelink is a limited liability company incorporated in the British Virgin Islands ... It is principally engaged in investment holding. Corelink is wholly-owned by Mr. LIN Jixun, one of our Founders and a non-executive Director.",
+      "source_page": 267
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Ultimate controlling parties of the corporate investors are not stated beyond their listed parents; domicile for Timestar Elite and Corelink individuals not stated in chapter. Fosun Diagnostics subscribes via a QDII trust product managed by CITIC Trust. Lock-up is six months from Listing Date."
+}

@@ -1,0 +1,548 @@
+{
+  "offer_price_hkd": 26.2,
+  "offer_shares_total": 90884000,
+  "hk_public_offer_subscription_multiple": 1813.77,
+  "international_offer_subscription_multiple": 34.33,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 277,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "BA Sprout Limited",
+      "shares_allocated": 4447000,
+      "pct_of_offer_shares": 4.89,
+      "pct_of_total_issued_shares_after": 0.73,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "BA HM Limited",
+      "shares_allocated": 1482200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 5929400,
+      "pct_of_offer_shares": 6.52,
+      "pct_of_total_issued_shares_after": 0.98,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "Arcane Nexus Limited",
+      "shares_allocated": 2964600,
+      "pct_of_offer_shares": 3.26,
+      "pct_of_total_issued_shares_after": 0.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "Beijing Shunao Business Information Consulting Partnership (Limited Partnership)",
+      "shares_allocated": 2964600,
+      "pct_of_offer_shares": 3.26,
+      "pct_of_total_issued_shares_after": 0.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "CDH Emerging Markets Fund II, L.P.",
+      "shares_allocated": 2964600,
+      "pct_of_offer_shares": 3.26,
+      "pct_of_total_issued_shares_after": 0.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "HCEP Master Fund and HCEP Long Only Master Fund",
+      "shares_allocated": 2964600,
+      "pct_of_offer_shares": 3.26,
+      "pct_of_total_issued_shares_after": 0.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 5
+    },
+    {
+      "name": "NewTrails Capital L.P.",
+      "shares_allocated": 1334000,
+      "pct_of_offer_shares": 1.47,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "NEWTRAILS FOREST L.P.",
+      "shares_allocated": 1630600,
+      "pct_of_offer_shares": 1.79,
+      "pct_of_total_issued_shares_after": 0.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 2371600,
+      "pct_of_offer_shares": 2.61,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 1740200,
+      "pct_of_offer_shares": 1.91,
+      "pct_of_total_issued_shares_after": 0.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 631400,
+      "pct_of_offer_shares": 0.69,
+      "pct_of_total_issued_shares_after": 0.1,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 2075200,
+      "pct_of_offer_shares": 2.28,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 296400,
+      "pct_of_offer_shares": 0.33,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "Charisma Mega Limited",
+      "shares_allocated": 1482200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 6
+    },
+    {
+      "name": "TruMed Healthcare Master Fund",
+      "shares_allocated": 148200,
+      "pct_of_offer_shares": 0.16,
+      "pct_of_total_issued_shares_after": 0.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 7
+    },
+    {
+      "name": "TruMed Health Innovation Fund LP",
+      "shares_allocated": 1334000,
+      "pct_of_offer_shares": 1.47,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 7
+    },
+    {
+      "name": "Qihui Runjin (Qingdao) Private Equity Investment Fund Partnership (Limited Partnership)",
+      "shares_allocated": 1482200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1482200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 7
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "shares_allocated": 1482200,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-09",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "BA HM Limited",
+      "shares_allocated": 593000,
+      "pct_of_offer_shares": 0.65,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 593000,
+      "pct_of_offer_shares": 0.65,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Boyu Capital Management (Singapore) Pte. Ltd.",
+      "shares_allocated": 483200,
+      "pct_of_offer_shares": 0.53,
+      "relationship": "Close associate of Arcane Nexus, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Boyu Capital Investment Management Co., Ltd.",
+      "shares_allocated": 109800,
+      "pct_of_offer_shares": 0.12,
+      "relationship": "Close associate of Arcane Nexus, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Morgan Stanley & Co International Plc",
+      "shares_allocated": 222000,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Close associate of Beijing Shunao, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Morgan Stanley Investment Management Company",
+      "shares_allocated": 222000,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Close associate of Beijing Shunao, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Long River Private Equity Wakanda Holding Limited",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Close associate of Beijing Shunao, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CDH Emerging Markets Fund II, L.P.",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "HCEP Management Limited",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Close associate of the HCEP Funds, Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "NewTrails Capital L.P.",
+      "shares_allocated": 266400,
+      "pct_of_offer_shares": 0.29,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "NEWTRAILS FOREST L.P.",
+      "shares_allocated": 325600,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 234000,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 62000,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 251800,
+      "pct_of_offer_shares": 0.28,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 44200,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Concord Capital (HK) Limited",
+      "shares_allocated": 323600,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "Close associate of Charisma Mega, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Charisma Partner Consumer Fund II, L.P.",
+      "shares_allocated": 148000,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Close associate of Charisma Mega, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "TruMed Health Innovation Fund LP",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 352400,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "Close associate of Qihui Runjin, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "ChinaAMC (HK)",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Close associate of ChinaAMC (HK), a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 2600400,
+      "pct_of_offer_shares": 2.86,
+      "relationship": "Close associate of ChinaAMC (HK), a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 59200,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Close associate of ChinaAMC (HK), a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Jane Street Financial Limited",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Close associate of Jane Street, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CICC FT",
+      "shares_allocated": 352400,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Qihui Runjin",
+      "shares_allocated": 1482200,
+      "pct_of_offer_shares": 1.63,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "ChinaAMC (HK)",
+      "shares_allocated": 1778200,
+      "pct_of_offer_shares": 1.96,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "ChinaAMC",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CSI",
+      "shares_allocated": 2600400,
+      "pct_of_offer_shares": 2.86,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC AM",
+      "shares_allocated": 59200,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "CLSA Global Long Term Value Fund, L.P.",
+      "shares_allocated": 59200,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "E Fund Management",
+      "shares_allocated": 2327000,
+      "pct_of_offer_shares": 2.56,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "E Fund HK",
+      "shares_allocated": 340600,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "GF Global Capital Limited",
+      "shares_allocated": 44600,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd.",
+      "shares_allocated": 296000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd.",
+      "shares_allocated": 148000,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "China Merchants Fund Management Company",
+      "shares_allocated": 15000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 7.18,
+  "top25_placees_pct_of_offer_shares": 71.97,
+  "notes": "Cornerstone table gives no total row for offer-share percentages, so the total is null. Cornerstone lock-ups all end 2026-05-09 per the lock-up table. Connected-client allocations for ChinaAMC (HK) and E Fund entries include cornerstone shares, and the Chapter 4.15 consent relationships are labelled as close associates or cornerstone investors, classified as other."
+}

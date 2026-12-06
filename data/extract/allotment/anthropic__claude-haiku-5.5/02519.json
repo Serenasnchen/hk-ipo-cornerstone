@@ -1,0 +1,89 @@
+{
+  "offer_price_hkd": 15.6,
+  "offer_shares_total": 29894700,
+  "hk_public_offer_subscription_multiple": 17.74,
+  "international_offer_subscription_multiple": 2.45,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hongkong Valsun Technology Limited",
+      "shares_allocated": 3487500,
+      "pct_of_offer_shares": 11.67,
+      "pct_of_total_issued_shares_after": 0.84,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-07",
+      "source_page": 5
+    },
+    {
+      "name": "LC Logistics, Inc.",
+      "shares_allocated": 1602300,
+      "pct_of_offer_shares": 5.36,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-07",
+      "source_page": 5
+    },
+    {
+      "name": "Ms. Wong, Ka Wai Vivian",
+      "shares_allocated": 1923000,
+      "pct_of_offer_shares": 6.43,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-07",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 23.46,
+  "waiver_allottees": [
+    {
+      "name": "Hongkong Valsun Technology Limited",
+      "shares_allocated": 3487500,
+      "pct_of_offer_shares": 11.67,
+      "relationship": "Close associate of an existing shareholder (Sailvan Times)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "LC Logistics, Inc.",
+      "shares_allocated": 1602300,
+      "pct_of_offer_shares": 5.36,
+      "relationship": "Close associate of an existing shareholder (Ms. Li Yan)",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Ms. Yao Huiqiong",
+      "shares_allocated": 818100,
+      "pct_of_offer_shares": 2.74,
+      "relationship": "Existing shareholder of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 747300,
+      "pct_of_offer_shares": 2.5,
+      "relationship": "Connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 99000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.52,
+  "top25_placees_pct_of_offer_shares": 83.94,
+  "notes": "Cornerstone lock-up dates are from the lock-up table on page 19; percentages for total issued share capital use the share capital column, not the H Share column. Top 1 and top 25 placee figures use the allotment as percent of total Offer Shares assuming no over-allotment exercise."
+}

@@ -1,0 +1,269 @@
+{
+  "offer_price_hkd": 236.6,
+  "offer_shares_total": 15511200,
+  "hk_public_offer_subscription_multiple": 1899.49,
+  "international_offer_subscription_multiple": 44.44,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 306,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Tencent",
+      "shares_allocated": 1482400,
+      "pct_of_offer_shares": 9.56,
+      "pct_of_total_issued_shares_after": 0.69,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-27",
+      "source_page": 6
+    },
+    {
+      "name": "Temasek",
+      "shares_allocated": 1482400,
+      "pct_of_offer_shares": 9.56,
+      "pct_of_total_issued_shares_after": 0.69,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-27",
+      "source_page": 6
+    },
+    {
+      "name": "BlackRock",
+      "shares_allocated": 1153000,
+      "pct_of_offer_shares": 7.43,
+      "pct_of_total_issued_shares_after": 0.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-27",
+      "source_page": 6
+    },
+    {
+      "name": "FIL Investment",
+      "shares_allocated": 988200,
+      "pct_of_offer_shares": 6.37,
+      "pct_of_total_issued_shares_after": 0.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-27",
+      "source_page": 6
+    },
+    {
+      "name": "Bosera International",
+      "shares_allocated": 329400,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-27",
+      "source_page": 6
+    },
+    {
+      "name": "E Fund",
+      "shares_allocated": 329400,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-27",
+      "source_page": 6
+    },
+    {
+      "name": "Springs Capital (Hong Kong)",
+      "shares_allocated": 329400,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-27",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 329400,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-27",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 41.41,
+  "waiver_allottees": [
+    {
+      "name": "HongShan Growth VII Holdco, Ltd.",
+      "shares_allocated": 329500,
+      "pct_of_offer_shares": 2.12,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "HCEP Management Limited",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "5Y Capital GP Limited",
+      "shares_allocated": 164800,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Jindong Hong Kong",
+      "shares_allocated": 65900,
+      "pct_of_offer_shares": 0.42,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 1410000,
+      "pct_of_offer_shares": 9.09,
+      "relationship": "A connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 1600,
+      "pct_of_offer_shares": null,
+      "relationship": "A connected client of HTFH",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CSOP Asset Management Limited",
+      "shares_allocated": 400,
+      "pct_of_offer_shares": null,
+      "relationship": "A connected client of HTFH",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "shares_allocated": 164800,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "A connected client of Deutsche Bank AG, Hong Kong Branch",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Haitong International Asset Management (HK) Limited",
+      "shares_allocated": 100,
+      "pct_of_offer_shares": null,
+      "relationship": "A connected client of Haitong International Securities Company Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 89200,
+      "pct_of_offer_shares": 0.58,
+      "relationship": "A connected client of Haitong",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 75600,
+      "pct_of_offer_shares": 0.49,
+      "relationship": "A connected client of Haitong",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 49700,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "A connected client of Orient Securities (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Universal Asset Management Company Limited",
+      "shares_allocated": 116700,
+      "pct_of_offer_shares": 0.75,
+      "relationship": "A connected client of Orient Securities",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 6600,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "A connected client of CITIC Securities Brokerage (HK) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client of CITIC Securities Brokerage (HK) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Tencent",
+      "shares_allocated": 164800,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Taibai Investments Pte. Ltd.",
+      "shares_allocated": 164800,
+      "pct_of_offer_shares": 1.06,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 181000,
+      "pct_of_offer_shares": 1.17,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "BlackRock Asset Management North Asia Limited",
+      "shares_allocated": 98800,
+      "pct_of_offer_shares": 0.64,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "FIL Investment",
+      "shares_allocated": 98800,
+      "pct_of_offer_shares": 0.64,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.62,
+  "top25_placees_pct_of_offer_shares": 86.01,
+  "notes": "Cornerstone lock-up shown as July 27, 2026 (six-month period); other lock-ups are PRC Company Law dates of January 27, 2027. Percentages stated as less than 0.01% are recorded as null; top1/top25 use the no-over-allotment percentage of total Offer Shares."
+}

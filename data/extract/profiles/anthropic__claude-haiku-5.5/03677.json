@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiangsu Mixed Ownership Reform Fund",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiangsu Provincial People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders Suzhou Suchuang Energy Investment Partnership (L.P.) and Nanjing Konggang Hub Economic Zone Investment Development Co., Ltd., which together hold about 2.49% of the Company before the Global Offering.",
+      "investment_amount_text": "US$13.5 million",
+      "evidence": "Jiangsu Gaotou VC is wholly-owned by Jiangsu Hi-Tech Investment Group, a limited liability company controlled by Jiangsu Provincial People's Government. Partners include Jiangsu Gaotou subsidiaries.",
+      "source_page": 481
+    },
+    {
+      "name": "Suzhou High-end Equipment Fund",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Finance Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders Suzhou Suchuang Energy Investment Partnership (L.P.) and Nanjing Konggang Hub Economic Zone Investment Development Co., Ltd., which together hold about 2.49% of the Company before the Global Offering.",
+      "investment_amount_text": "US$27.6 million",
+      "evidence": "General partner Suzhou Zhanxin Fund is 75% held by Suzhou Innovation Investment, ultimately controlled by Suzhou Finance Bureau, and 25% by a Jiangsu Provincial Government controlled entity. LPs include state-owned vehicles.",
+      "source_page": 481
+    },
+    {
+      "name": "Southeast Investment Holding",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder and close associate of two other existing Shareholders, Changshu Southeast Industrial Investment Co., Ltd. and Changshu Southeast Xinneng Equity Investment Partnership (L.P.) (together the Changshu Entities).",
+      "investment_amount_text": "US$38.8 million",
+      "evidence": "Changshu Southeast Investment Holding Co., Ltd. is a limited liability company established under the laws of the PRC on October 14, 2022. The chapter does not state its business or controlling owner.",
+      "source_page": 482
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Classification of the two Jiangsu funds as local government vehicles is based on their state-controlled ownership described in the chapter. The chapter does not describe Southeast Investment Holding's business or ultimate owner, so its type is other_or_unclear. Amounts are from the table and exclude brokerage and levies."
+}

@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Water Live Wealth Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$20.0 million",
+      "evidence": "Listed in Cornerstone Placing table with HK$20.0 million investment; no business description in provided text.",
+      "source_page": 226
+    },
+    {
+      "name": "Vital Message",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$5.0 million",
+      "evidence": "Listed in Cornerstone Placing table with HK$5.0 million investment; no business description in provided text.",
+      "source_page": 226
+    },
+    {
+      "name": "Mr. Yuen Tsz Ho Ronald",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yuen Tsz Ho Ronald",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$3.0 million",
+      "evidence": "Individual investor 'Mr. Yuen Tsz Ho Ronald' subscribing HK$3.0 million in the Cornerstone Placing table.",
+      "source_page": 226
+    }
+  ],
+  "lockup_months": null,
+  "notes": "Page 225 (likely containing lock-up terms) and the individual investor descriptions are missing from the provided text; investor types for Water Live Wealth Limited and Vital Message cannot be determined. All cornerstone investors are stated to be Independent Third Parties. Aggregate HK$28.0 million."
+}

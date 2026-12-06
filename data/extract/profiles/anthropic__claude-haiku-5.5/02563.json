@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Novotech SG Holdings Pte. Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "TPG Inc. (NASDAQ: TPG)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; acquainted through business network and introduction by business partners.",
+      "investment_amount_text": "US$3,000,000 (HK$23,317,200)",
+      "evidence": "Mainly engaged in equity investment; majority owned by TPG Asia VI SF Pte Ltd, ultimately controlled by TPG Inc., which mainly manages investment funds in growth capital, venture capital, public equity and debt investments.",
+      "source_page": 447
+    },
+    {
+      "name": "Baheal Wellness Industry International Trading Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Qingdao Baheal Medical INC. (ChiNext: 301015)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; acquainted through business network and introduction by business partners.",
+      "investment_amount_text": "US$2,000,000 (HK$15,544,800)",
+      "evidence": "Mainly engaged in equity investment and medical equipment trading; ultimately wholly owned by Qingdao Baheal Medical INC., a pharmaceutical industrialization platform focused on medical innovation.",
+      "source_page": 447
+    },
+    {
+      "name": "SilkyWater Absolute Return LPF",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; acquainted through introduction by the Underwriters.",
+      "investment_amount_text": "US$8,000,000 (HK$62,179,200)",
+      "evidence": "Limited partnership fund focused on investment consultancy and customized asset allocation; manager SilkyWater Asset Management is held via Water Wealth by Independent Third Parties, none holding over 30% of partnership interests.",
+      "source_page": 447
+    },
+    {
+      "name": "Wealth Strategy Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Kung Hung Ka",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; acquainted through business network and introduction by business partners.",
+      "investment_amount_text": "US$10,000,000 (HK$77,724,000)",
+      "evidence": "Investment holding company with over US$100 million assets under management, wholly owned by Wealth Strategy Group Limited, which is wholly owned by Mr. Kung Hung Ka, an angel investor and entrepreneur.",
+      "source_page": 448
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Baheal Wellness classification as strategic_industry_corporate is an inference from its pharma/medical parent and the issuer's industry, which the chapter does not state explicitly; its domicile is recorded as mainland_china based on the ultimate parent though the vehicle is incorporated in Hong Kong. Wealth Strategy classified as family_office_or_individual as a holding vehicle of an individual. SilkyWater classified as hedge_fund based on its 'absolute return' name and the chapter's description. Investment amounts are as stated; Novotech and Baheal amounts are inclusive of fees, while Wealth Strategy's is exclusive of fees."
+}

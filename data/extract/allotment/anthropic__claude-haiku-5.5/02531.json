@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 4.7,
+  "offer_shares_total": 63600000,
+  "hk_public_offer_subscription_multiple": 2.49,
+  "international_offer_subscription_multiple": 1.06,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 112,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huizhou Guohuilian Equity Investment Fund Partnership Enterprise (Limited Partnership)",
+      "shares_allocated": 18723000,
+      "pct_of_offer_shares": 29.44,
+      "pct_of_total_issued_shares_after": 5.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-14",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.44,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 29.44,
+  "top25_placees_pct_of_offer_shares": 89.93,
+  "notes": "The placee concentration table gives top 1 as 32.71% of the International Offering and 29.44% of total Offer Shares; the latter is used. The document does not state any Stock Exchange waiver or consent allottees, so waiver_allottees is empty."
+}

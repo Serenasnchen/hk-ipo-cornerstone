@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "M&G Investments",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "M&G plc",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$60 million",
+      "evidence": "M&G Investments comprises management companies and/or investment managers whose ultimate holding company is M&G plc, an English public limited company, headquartered in London, United Kingdom.",
+      "source_page": 306
+    },
+    {
+      "name": "HongShan Growth",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Neil Nanpeng Shen",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$60 million",
+      "evidence": "HongShan Capital Growth Fund VI, L.P. is an investment fund whose primary purpose is to make equity investments in private companies. Neil Nanpeng Shen is the sole shareholder of SNP China Enterprises Limited.",
+      "source_page": 307
+    },
+    {
+      "name": "Persistence Growth Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40 million",
+      "evidence": "Boyu... provides growth and transformational capital for leading businesses and entrepreneurs... Boyu is 100% indirectly owned by Boyu Group, LLC, ultimately controlled by Mr. Xiaomeng Tong, an Independent Third Party.",
+      "source_page": 307
+    },
+    {
+      "name": "HHLR Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "HHLR Fund, L.P. is a limited partnership formed under the laws of the Cayman Islands and is managed by HHLR Advisors, Ltd., which is part of the Hillhouse Group.",
+      "source_page": 307
+    },
+    {
+      "name": "Long-Z Fund I, LP",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhu Yonghua",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of one of the existing Shareholders, per the chapter's disclosure.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Long-Z Fund I, LP... is an investment fund that mainly focuses on investing in growth-stage companies in the consumer and technology industries in the PRC.",
+      "source_page": 308
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "M&G Investments is described as a group of management companies, and the chapter also mentions Prudential Assurance Company Limited (an insurer) alongside M&G-managed funds; classification as asset manager is a judgment call. HHLR Fund classification as private equity/VC is also a judgment call. Parent of HHLR not stated beyond Hillhouse Group. Domicile of Cayman-incorporated vehicles recorded as other. Investor-level amounts are from the table on page 306."
+}

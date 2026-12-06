@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JSC Jun Sheng SP (segregated portfolio of JSC International Investment Fund SPC)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Beijing Municipal State-owned Assets Supervision and Administration Commission (via Beijing Financial Holdings Group Limited)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says the investor is not an existing Shareholder or close associate of the Group, and is independent of other cornerstone investors. Its controlling chain runs through a PRC equity fund to Beijing Financial Holdings.",
+      "investment_amount_text": "US$42.1 million",
+      "evidence": "JSC is wholly owned by Jing Quan Jun Sheng; Beijing Financial Holdings ultimately controls the GP; Beijing Financial Holdings is indirectly wholly owned by Beijing SASAC.",
+      "source_page": 372
+    },
+    {
+      "name": "Ningbo Xinzhi Industrial Investment Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Ningbo Gaoxin Technology Industry Development District Management Committee (Ningbo Yongjiang Science and Technology Innovation Zone Management Committee)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says the investor is not an existing Shareholder or close associate of the Group. It will subscribe through a QDII.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Ningbo Xinzhi was established in March 2024 in the Ningbo National Hi-Tech Zone; ultimately controlled and wholly owned by Ningbo Gaoxin Technology Industry Development District Management Committee.",
+      "source_page": 372
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says the investor is not an existing Shareholder or close associate of the Group. Part of Jump Trading Group, headquartered in Chicago; no ultimate beneficial owner holds 30% or more.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Jump Trading Pacific Pte. Ltd. is part of Jump Trading Group, one of the largest global financial trading groups; its Capital Markets Investment Team makes strategic investments via equity raisings.",
+      "source_page": 372
+    },
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says the investor is not an existing Shareholder or close associate of the Group. Wholly owned by Eastern Bell Capital Fund II, L.P. (Cayman); GP is Eastern Bell Capital II, Yan Li (an Independent Third Party) holds over 30% of it.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Eastern Bell Capital II is a leading investor focusing on early and growth stage investments; Eastern Bell Capital VIII is a wholly owned subsidiary of Eastern Bell Capital Fund II, L.P.",
+      "source_page": 373
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Shares held via GF Securities Asset Management (Guangdong), a QDII and fellow subsidiary of GF Securities, an Overall Coordinator, making it a connected client of GF Securities (Hong Kong) Brokerage. Chapter says the investor is independent of the Group.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "PSBC Wealth was established in 2019 with RMB8.0 billion registered capital; its business is public and non-public issuance of wealth management products and entrusted asset management.",
+      "source_page": 373
+    },
+    {
+      "name": "Vandi Investments Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Construction Bank Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Indirectly wholly owned by CCB International (Holdings) Limited, a CCB subsidiary. Chapter states Vandi and China Construction Bank are Independent Third Parties.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Vandi is an investment holding company indirectly wholly-owned by CCB International (Holdings) Limited, an indirect wholly-owned subsidiary of China Construction Bank Corporation.",
+      "source_page": 374
+    },
+    {
+      "name": "Fidelidade – Companhia de Seguros, S.A.",
+      "investor_type": "insurance",
+      "ultimate_parent": "Fosun International Limited (stock code 00656)",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Subsidiary of Fosun International Limited. Chapter does not describe any relationship with the Group. Its participation is on a proprietary investment basis.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Fidelidade is the leading insurance group in Portugal, with life and non-life insurance segments; it is a subsidiary of Fosun International Limited; participation is on a proprietary investment basis.",
+      "source_page": 374
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription amounts are taken from the cornerstone table (USD millions) at the maximum indicative price of HK$23.60. Related_to_issuer values of false reflect the chapter's general independence statement for all cornerstone investors. Domicile uses the investor's own location where stated (Jump Trading Pte. Ltd., Eastern Bell Capital VIII HK company, Fidelidade Portugal) and otherwise the ultimate parent's location (JSC, Ningbo Xinzhi, PSBC Wealth, Vandi). Jump Trading and Vandi classifications are judgment calls between broker/bank affiliate and other categories."
+}

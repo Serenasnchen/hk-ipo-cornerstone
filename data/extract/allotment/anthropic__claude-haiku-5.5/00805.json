@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 1.27,
+  "offer_shares_total": 240000000,
+  "hk_public_offer_subscription_multiple": 2.52,
+  "international_offer_subscription_multiple": 1.01,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 8514000,
+      "pct_of_offer_shares": 3.55,
+      "relationship": "Connected client of CLSA Limited (connected distributor); member of the same group as CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.48,
+  "top25_placees_pct_of_offer_shares": 89.92,
+  "notes": "No cornerstone investors are listed in the announcement. The only waiver/consent allottee is the connected client CSI under a paragraph 5(1) Placing Guidelines consent; its percentage is of the Offer Shares as stated in the document."
+}

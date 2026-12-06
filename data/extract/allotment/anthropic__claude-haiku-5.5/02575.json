@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 11.6,
+  "offer_shares_total": 67333500,
+  "hk_public_offer_subscription_multiple": 4908.33,
+  "international_offer_subscription_multiple": 10.15,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 105,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Beijing Denov Ruilang Phase XV Equity Investment Fund Center (Limited Partnership)",
+      "shares_allocated": 6603000,
+      "pct_of_offer_shares": 9.81,
+      "pct_of_total_issued_shares_after": 1.27,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-14",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 9.81,
+  "waiver_allottees": [
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd.",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 9.81,
+  "top25_placees_pct_of_offer_shares": 78.36,
+  "notes": "Offer shares total excludes the over-allotment option, which was not exercised (over-allocation shown as nil). The international subscription multiple of 10.15 excludes the 3,366,500 Reserved Shares under the Preferential Offering. The cornerstone lock-up end date comes from the Cornerstone Investment Agreement."
+}

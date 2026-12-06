@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 2.18,
+  "offer_shares_total": 333334000,
+  "hk_public_offer_subscription_multiple": 0.6,
+  "international_offer_subscription_multiple": 1.33,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 114,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Mingyang Smart Energy",
+      "shares_allocated": 72018000,
+      "pct_of_offer_shares": 21.61,
+      "pct_of_total_issued_shares_after": 5.4,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2026-11-22",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 15274000,
+      "pct_of_offer_shares": 4.58,
+      "relationship": "Connected client of Overall Coordinator Huatai Financial Holdings (Hong Kong) Limited; fellow subsidiary of Huatai Securities",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.61,
+  "top25_placees_pct_of_offer_shares": 108.89,
+  "notes": "Reallocation was from the Hong Kong Public Offering to the International Offering (the reverse of clawback), so the flag is set true as a reallocation was triggered. The top 25 placee figure of 108.89% exceeds 100% as stated in the document's concentration table, which appears to include cornerstone and overlapping holdings."
+}

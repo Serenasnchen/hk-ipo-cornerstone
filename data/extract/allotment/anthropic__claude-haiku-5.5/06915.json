@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 11.2,
+  "offer_shares_total": 36234500,
+  "hk_public_offer_subscription_multiple": 476.56,
+  "international_offer_subscription_multiple": 4.25,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 63,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Wealth Strategy Holding Limited",
+      "shares_allocated": 4464000,
+      "pct_of_offer_shares": 12.32,
+      "pct_of_total_issued_shares_after": 1.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 12.32,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 12.32,
+  "top25_placees_pct_of_offer_shares": 90.71,
+  "notes": "Cornerstone lock-up of December 29, 2026 is taken from the lock-up table on page 9 and matches the six-month free-float lock-up described on page 18. The placee concentration percentages are the 'allotment as % of total Offer Shares (no exercise of Over-allotment Option)' column. No waiver allottees are stated in the document."
+}

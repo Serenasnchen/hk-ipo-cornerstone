@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 18.0,
+  "offer_shares_total": 13000000,
+  "hk_public_offer_subscription_multiple": 198.72,
+  "international_offer_subscription_multiple": 0.92,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 108,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hong Kong Xinwei Electronic Co., Limited/香港欣威電子有限公司",
+      "shares_allocated": 2117400,
+      "pct_of_offer_shares": 16.29,
+      "pct_of_total_issued_shares_after": 0.56,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-06",
+      "source_page": 5
+    },
+    {
+      "name": "Changfeng Growth Equity Fund OFC/長風成長股票開放式基金型公司",
+      "shares_allocated": 1388800,
+      "pct_of_offer_shares": 10.68,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-02-06",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 26.97,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 18.15,
+  "top25_placees_pct_of_offer_shares": 79.87,
+  "notes": "Reallocation of 1,300,000 shares from the International Offering to the Hong Kong Public Offering occurred, although the HK section states Claw-back triggered as No; reallocation is recorded as true. No waiver allottees are explicitly listed in the document."
+}

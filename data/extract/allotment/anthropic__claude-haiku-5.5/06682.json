@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 55.6,
+  "offer_shares_total": 18396000,
+  "hk_public_offer_subscription_multiple": 11.4,
+  "international_offer_subscription_multiple": 1.57,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 180,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "New China Capital Management",
+      "shares_allocated": 6564700,
+      "pct_of_offer_shares": 35.69,
+      "pct_of_total_issued_shares_after": 1.41,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-27",
+      "source_page": 10
+    },
+    {
+      "name": "Beijing Zhongguancun",
+      "shares_allocated": 5592100,
+      "pct_of_offer_shares": 30.4,
+      "pct_of_total_issued_shares_after": 1.21,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-27",
+      "source_page": 10
+    },
+    {
+      "name": "Montage Holdings",
+      "shares_allocated": 1409500,
+      "pct_of_offer_shares": 7.66,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-03-27",
+      "source_page": 10
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 73.75,
+  "waiver_allottees": [
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 920100,
+      "pct_of_offer_shares": 5.0,
+      "relationship": "Connected client of the Connected Broker CICC (fellow subsidiary)",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 35.69,
+  "top25_placees_pct_of_offer_shares": 104.82,
+  "notes": "Top 25 placee percentage exceeds 100% as stated in the table, which appears to include cornerstone placees; values use the no-over-allotment column. Cornerstone lock-up is a single date per investor; the 5.00% waiver figure is stated as a percentage of H Shares initially available under the Global Offering."
+}

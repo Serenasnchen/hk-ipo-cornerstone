@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sparky International Company Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; Sparky is wholly-owned by Zhaojin Mining Industry Company Limited (HKEX: 1818), a PRC gold mining company.",
+      "investment_amount_text": "HK$144.32 million",
+      "evidence": "Sparky is incorporated in Hong Kong and wholly-owned by Zhaojin Mining Industry Company Limited (stock code 1818), primarily engaged in exploration, mining, ore processing and smelting of gold products.",
+      "source_page": 297
+    },
+    {
+      "name": "GIGA Industries Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (GBAHIL)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; wholly owned subsidiary of GBA Homeland Limited, which is wholly owned by GBAHIL.",
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "GIGA Industries is an investment holding company incorporated in the BVI... wholly owned subsidiary of GBA Homeland Limited, wholly owned by GBAHIL. GBAHIL's business includes establishing or managing private equity funds.",
+      "source_page": 297
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (GBAHIL)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an independent third party; wholly-controlled subsidiary of Greater Bay Area Fund, a private fund whose GP is ultimately wholly-owned by GBAHIL.",
+      "investment_amount_text": "HK$30.00 million",
+      "evidence": "Poly Platinum is a wholly-controlled subsidiary of Greater Bay Area Homeland Development Fund LP, a private fund in the Cayman Islands; GP ultimately wholly-owned by GBAHIL, a Hong Kong company.",
+      "source_page": 297
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not state the issuer's industry, so Sparky's strategic-corporate status cannot be confirmed and it is classified as other_or_unclear. GBAHIL-related investors are classified as private equity from the chapter's description of GBAHIL's private equity fund business. Ultimate beneficial owners of GBAHIL and Zhaojin's ultimate controller are not named. Investment amounts are at the HK$4.51 maximum offer price."
+}

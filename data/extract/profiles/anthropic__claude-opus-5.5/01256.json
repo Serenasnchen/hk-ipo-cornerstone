@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Beijing E-Town Shenghai Equity Investment Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance and State-Owned Assets Bureau of the Beijing Economic-Technological Development Area",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Under common control with existing shareholder E-Town Chuangxin Entrepreneurship Fund (both ultimately owned by E-Town Capital)",
+      "investment_amount_text": "HK$348 million",
+      "evidence": "E-Town Capital, which is a wholly-owned subsidiary of the Finance and State-Owned Assets Bureau of the Beijing Economic-Technological Development Area",
+      "source_page": 245
+    },
+    {
+      "name": "Hefei Construction Investment Emerging Industry Equity Investment Fund Partnership Enterprise (L.P.)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the Hefei Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$173 million",
+      "evidence": "Hefei Construction Investment Holding is wholly owned by the State-owned Assets Supervision and Administration Commission of the Hefei Municipal People's Government",
+      "source_page": 245
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tongfu Microelectronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "A subsidiary of Tongfu was a supplier of the Company during the Track Record Period",
+      "investment_amount_text": "HK$155 million",
+      "evidence": "Wholly owned subsidiary of Tongfu, an integrated circuit packaging and testing service provider",
+      "source_page": 245
+    },
+    {
+      "name": "Chipmore International Trading Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Hefei Chipmore Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "A controlling shareholder of Hefei Chipmore Technology is one of the five largest suppliers (Supplier C) of the Company",
+      "investment_amount_text": "HK$75 million",
+      "evidence": "Indirectly wholly owned by Hefei Chipmore Technology Co., Ltd., listed on Shanghai Stock Exchange; related to Supplier C",
+      "source_page": 246
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$118 million",
+      "evidence": "Business encompasses investment, investment holding and the establishment or management of private equity funds; subscribes via Mega Prime and Poly Platinum managed by GBADFML",
+      "source_page": 246
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder CITIC Securities Investment Co., Ltd.; connected client of CLSA Limited (Overall Coordinator); waiver granted",
+      "investment_amount_text": "HK$100 million",
+      "evidence": "CITIC Securities' international asset management platform; subscribing via fund 100% invested by Yuexiu Financial International Holdings Limited",
+      "source_page": 246
+    },
+    {
+      "name": "Direct Link Resources (Hong Kong) Company Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wang Zhaoyi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$100 million",
+      "evidence": "The company is wholly owned by Wang Zhaoyi, an Independent Third Party",
+      "source_page": 247
+    },
+    {
+      "name": "Eurus Holdings SPC (acting for and on behalf of OAAM Diversified Opportunities VI S.P.)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "ORIX Corporation",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$33 million",
+      "evidence": "Segregated portfolio of a mutual fund; ORIX Asia AM acts as discretionary investment manager, key investment management platform for ORIX Corporation",
+      "source_page": 247
+    },
+    {
+      "name": "Grit No.1 Family OFC-Grit No.1 Equity Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$60 million",
+      "evidence": "Private open-ended fund company primarily engaged in equity investment activities based on fundamental value; managed by Grit Asset Management",
+      "source_page": 248
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "GBAHIL subscribes through two vehicles, Mega Prime Development Limited (HK$59m) and Poly Platinum Enterprises Limited (HK$59m), both managed by GBADFML. Investment amounts exclude brokerage and levies; E-Town Shenghai, Hefei Construction Investment and Direct Link amounts inclusive of fees are HK$351m, HK$175m and HK$101m. Grit No.1 is a 'Family OFC' but is described as an equity fund managed by a third-party asset manager; classification ambiguous. CITIC AM HK fund is fully invested by Yuexiu Financial International (a Shenzhen-listed group subsidiary). General independence statement is subject to disclosures in 'Waivers'."
+}

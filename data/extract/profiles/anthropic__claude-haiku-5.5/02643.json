@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Mercedes-Benz Mobility Services GmbH",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mercedes-Benz Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Mercedes-Benz Group AG; chapter states all cornerstone investors are Independent Third Parties.",
+      "investment_amount_text": "HK$122.78 million",
+      "evidence": "Mercedes-Benz Mobility Services GmbH, a wholly-owned subsidiary of Mercedes-Benz Group AG (listed on the Frankfurt and Stuttgart stock exchanges), is holding and managing assets and investments in mobility and digital services.",
+      "source_page": 431
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes on behalf of discretionary fund Mirae Asset Visionary X Fund, whose investors are stated to be independent third parties; parent Mirae Asset Securities Co Ltd is a Korean investment bank.",
+      "investment_amount_text": "HK$274.66 million",
+      "evidence": "Mirae Asset Securities is the fund manager of, and subscribe for the Offer Shares on behalf of, a discretionary fund, Mirae Asset Visionary X Fund. Parent is one of the largest Korean investment banks.",
+      "source_page": 431
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Tony Chin",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Infini Capital Management Limited, which is wholly owned by Infini Capital Global; Tony Chin is ultimate beneficial owner of Infini Capital. Chapter states all cornerstone investors are Independent Third Parties.",
+      "investment_amount_text": "HK$251.12 million",
+      "evidence": "Infini Global Master Fund is managed by Infini Capital Management Limited, with dual headquarters in Hong Kong and Abu Dhabi, licensed by the SFC and ADGM FSRA. Ultimate beneficial owner is Tony Chin.",
+      "source_page": 432
+    },
+    {
+      "name": "GOTION HIGH-TECH (HK) LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Gotion High-tech Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Gotion High-tech Co., Ltd., a new energy battery enterprise; chapter states it is an Independent Third Party.",
+      "investment_amount_text": "HK$163.82 million",
+      "evidence": "Gotion HK is a wholly-owned subsidiary of Gotion High-tech Co., Ltd., a new energy battery enterprise and green energy solution provider headquartered in Hefei, Anhui Province.",
+      "source_page": 432
+    },
+    {
+      "name": "EVE Asia Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "EVE Energy Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of EVE Energy Co., Ltd. (Shenzhen-listed, stock code 300014), a lithium battery manufacturer; chapter states it is an Independent Third Party.",
+      "investment_amount_text": "HK$100.00 million",
+      "evidence": "EVE Asia Co., Limited is a wholly-owned subsidiary of EVE Energy Co., Ltd., a leading manufacturer of lithium battery products with headquarters in Guangdong.",
+      "source_page": 432
+    },
+    {
+      "name": "RoboSense HongKong Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "RoboSense Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Indirectly wholly-owned subsidiary of RoboSense Technology Co., Ltd. (Stock Exchange code 2498), a LiDAR company with services in the PRC; chapter states it is an Independent Third Party.",
+      "investment_amount_text": "HK$39.24 million",
+      "evidence": "RoboSense HK is an investment holding company and an indirectly wholly-owned subsidiary of RoboSense Technology Co., Ltd. (stock code 2498), principally engaged in developing and producing LiDAR products.",
+      "source_page": 432
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Infini Global Master Fund's strategy and fund type are not stated, so classified other_or_unclear. Domicile for Mirae Asset Securities (HK) and RoboSense HK reflects the ultimate parent's base (Korea and Cayman-incorporated with PRC operations respectively); the HK subsidiary location is an alternative reading. Subscription amounts are as stated in the table, converted at the chapter's exchange rate."
+}

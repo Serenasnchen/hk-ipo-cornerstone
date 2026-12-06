@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Baillie Gifford Overseas Limited and Baillie Gifford & Co",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party; the chapter says none of the cornerstone investors or their ultimate beneficial owners are existing Shareholders.",
+      "investment_amount_text": "US$60.0 million",
+      "evidence": "Discretionary investment managers authorised by the UK FCA, subscribing on behalf of several funds, trusts and sub-funds (Baillie Gifford Worldwide China Fund, Pacific Horizon Investment Trust plc, etc.).",
+      "source_page": 248
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter; subscription may be made through a QDII.",
+      "investment_amount_text": "US$40.0 million",
+      "evidence": "Taikang Life Insurance Co., Ltd is a wholly-owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate focused on insurance, asset management and health care.",
+      "source_page": 248
+    },
+    {
+      "name": "Invus Public Equities, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Raymond Debbane",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter. Investment adviser is The Invus Group, LLC.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "On the public side, Invus takes long-only positions in high-quality companies with strong fundamentals and management teams in which it has high conviction.",
+      "source_page": 248
+    },
+    {
+      "name": "Jane Street Asia Trading Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Jane Street Group, LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Jane Street Asia Trading Limited is a private company limited by shares formed in Hong Kong and engages in securities investment and trading activities. Ultimate controlling shareholder is Jane Street Group, LLC.",
+      "source_page": 249
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Michael Germino",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party of the Group per the chapter.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Ghisallo Fund Master Ltd is wholly owned by Ghisallo Master Fund LP, a pooled investment fund domiciled in the Cayman Islands. Michael Germino controls it and is its only 30%+ beneficial owner.",
+      "source_page": 249
+    },
+    {
+      "name": "Ruihua (International) Investment Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Jianbin",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Ruihua is a commercial company registered in the British Virgin Islands, ultimately wholly owned and solely controlled by Mr. Zhang Jianbin, an Independent Third Party; core business is securities market investment.",
+      "source_page": 249
+    },
+    {
+      "name": "NGS Super Pty Limited (trustee of NGS Super Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "NGS Super Pty Limited, incorporated in Australia, is trustee of NGS Super, a superannuation fund for education and community-based professionals providing retirement and pension benefits.",
+      "source_page": 249
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter; subscribes through QDII approval.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "E Fund Management is a leading comprehensive asset management company in the PRC and a QDII approved by the relevant PRC authority; it manages assets on behalf of underlying clients.",
+      "source_page": 249
+    },
+    {
+      "name": "Golden Link Worldwide Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "BYD Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "BYD, the ultimate parent, is one of the Company's customers.",
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "Golden Link is wholly owned by BYD (H.K.) Co., Limited, a wholly-owned subsidiary of BYD Company Limited, based in Shenzhen. BYD is one of our customers.",
+      "source_page": 250
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Classification of Jane Street (proprietary trading, mapped to broker_or_bank_affiliate), Ghisallo (pooled fund, not described as hedge fund, so other_or_unclear), Ruihua (investment holding vehicle, mapped to family_office_or_individual) and Invus (long-only public equities arm, mapped to asset_manager_long_only) involve judgement. Taikang Life and E Fund may subscribe through QDIIs. Domicile for Ghisallo and Ruihua is the offshore fund or BVI company location; ultimate individuals' locations are not stated."
+}

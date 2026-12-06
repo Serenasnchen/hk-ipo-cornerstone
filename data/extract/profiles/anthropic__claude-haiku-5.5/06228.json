@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Ping An of China Asset Management (Hong Kong) Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "Ping An Insurance (Group) Company of China, Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million (HK$235.10 million)",
+      "evidence": "Ping An AM is investment manager for Ping An Life Insurance on a fully discretionary basis and subscribes on its behalf; Ping An Life Insurance is a subsidiary of Ping An Insurance (Group) listed in HK and Shanghai.",
+      "source_page": 293
+    },
+    {
+      "name": "Wanguo Gold Group Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million (HK$156.73 million)",
+      "evidence": "Wanguo principally engages in mining, ore processing and sale of concentrates and gold products in China and Solomon Islands and invests in gold mines; listed on the Stock Exchange (3939); no shareholder holds 30% or more.",
+      "source_page": 294
+    },
+    {
+      "name": "Glencore International AG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Glencore plc",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million (HK$156.73 million)",
+      "evidence": "Glencore AG is a wholly-owned subsidiary of Glencore plc, one of the world's largest global diversified natural resource companies and a major producer and marketer of more than 60 commodities.",
+      "source_page": 294
+    },
+    {
+      "name": "Mercuria Holdings (Singapore) Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mercuria Energy Group Limited; ultimate controlling beneficial owners Marco Dunand and Daniel Jaeggi",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million (HK$156.73 million)",
+      "evidence": "Mercuria is a wholly-owned subsidiary of Mercuria Energy Group, a leading independent energy and commodity trading company headquartered in Geneva; ultimate owners are Marco Dunand and Daniel Jaeggi.",
+      "source_page": 294
+    },
+    {
+      "name": "Trafigura Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Trafigura Group Pte. Ltd.; no single ultimate beneficial owner holds 30% or more",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million (HK$156.73 million)",
+      "evidence": "Trafigura Pte. Ltd. is a wholly-owned subsidiary of Trafigura Group Pte. Ltd., a leading commodities group that moves oil, metals, minerals, gas and power.",
+      "source_page": 294
+    },
+    {
+      "name": "Intera Mining Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "JCHX Mining Management Co Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million (HK$78.37 million)",
+      "evidence": "Intera Mining is wholly-owned by JCHX Mining Management Co Ltd, listed on Shanghai Stock Exchange (603979), an international mining corporation in mine development, investment and services.",
+      "source_page": 294
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (holds 54.53% of GF Fund Management)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million (HK$78.37 million)",
+      "evidence": "GF Fund Management and GF Fund HK purchase as discretionary investment managers of certain funds under their management; each fund is an Independent Third Party. Assets under management exceeded RMB2 trillion.",
+      "source_page": 295
+    },
+    {
+      "name": "CNGR Hong Kong Material Science & Technology Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "CNGR Advanced Material Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing minority Shareholder of the Company, which together hold less than 5% of voting rights before Listing",
+      "investment_amount_text": "US$7 million (HK$54.86 million)",
+      "evidence": "CNGR is a wholly-owned subsidiary of CNGR Advanced Material Co., Ltd., a global leader in the new energy materials industry; its core products are precursor cathode active materials for lithium-ion batteries.",
+      "source_page": 295
+    },
+    {
+      "name": "Eurus Holdings SPC acting for OAAM Diversified Opportunities III S.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "ORIX Corporation",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Underlying investors of the segregated portfolio are stated to be independent third parties of the Company, its subsidiaries and substantial shareholders",
+      "investment_amount_text": "US$5 million (HK$39.18 million)",
+      "evidence": "OAAM DO III is a segregated portfolio of Eurus, a mutual fund registered with the CIMA; ORIX Asia AM is investment manager on a discretionary basis; controlling shareholder of Carnelian is ORIX Corporation.",
+      "source_page": 295
+    },
+    {
+      "name": "Wind Sabre Fund SPC acting for Wind Sabre Opportunities Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million (HK$39.18 million)",
+      "evidence": "WSOF is a fund holding securities on a discretionary basis for clients who are Independent Third Parties; Wind Sabre Capital Limited (Hong Kong, Type 9 licensed) is investment manager.",
+      "source_page": 296
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Dymon Asia Capital Ltd (controlled by Danny Yong)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million (HK$39.18 million)",
+      "evidence": "DAMSIMF is a Cayman multi-manager, multi-asset class fund seeking absolute consistent uncorrelated returns with minimal volatility, managed by Dymon Asia Capital (Singapore) Pte. Ltd.",
+      "source_page": 296
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter does not state the issuer's industry, so strategic classification of commodity, mining and battery-materials investors relies on their described businesses. Wanguo domicile is set to other because it is Cayman-incorporated; principal operations are in China. GF Fund is listed as one cornerstone with two entities combined. ORIX and Wind Sabre fund types are not explicitly stated and are marked other_or_unclear. Wind Sabre ultimate parent is unclear from the chapter. related_to_issuer is false for others based on the general statement that all cornerstone investors are Independent Third Parties."
+}

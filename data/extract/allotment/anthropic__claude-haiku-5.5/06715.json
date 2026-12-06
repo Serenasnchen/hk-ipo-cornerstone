@@ -1,0 +1,224 @@
+{
+  "offer_price_hkd": 75.5,
+  "offer_shares_total": 16332900,
+  "hk_public_offer_subscription_multiple": 2134.81,
+  "international_offer_subscription_multiple": 19.87,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 145,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "BlackRock Funds",
+      "shares_allocated": 3113300,
+      "pct_of_offer_shares": 19.06,
+      "pct_of_total_issued_shares_after": 2.86,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Barings",
+      "shares_allocated": 1037700,
+      "pct_of_offer_shares": 6.35,
+      "pct_of_total_issued_shares_after": 0.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 1037700,
+      "pct_of_offer_shares": 6.35,
+      "pct_of_total_issued_shares_after": 0.95,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Greenwoods and GTINV (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 778300,
+      "pct_of_offer_shares": 4.77,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Dacheng Investors",
+      "shares_allocated": 726400,
+      "pct_of_offer_shares": 4.45,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "ICBC Wealth",
+      "shares_allocated": 518800,
+      "pct_of_offer_shares": 3.18,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Nova Kerry Inc.",
+      "shares_allocated": 518800,
+      "pct_of_offer_shares": 3.18,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    },
+    {
+      "name": "Mirae Asset Securities HK",
+      "shares_allocated": 415100,
+      "pct_of_offer_shares": 2.54,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-29",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.88,
+  "waiver_allottees": [
+    {
+      "name": "BlackRock Funds",
+      "shares_allocated": 290500,
+      "pct_of_offer_shares": 1.78,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Barings",
+      "shares_allocated": 87100,
+      "pct_of_offer_shares": 0.53,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 42700,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Everbright Securities Asset Management Co., Ltd.",
+      "shares_allocated": 20800,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Close associate of a Cornerstone Investor (Taikang Life)",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "ICBC Wealth",
+      "shares_allocated": 21300,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Nova Kerry Inc.",
+      "shares_allocated": 21300,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Mirae Asset Securities HK",
+      "shares_allocated": 34800,
+      "pct_of_offer_shares": 0.21,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 3000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 1000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client of CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 3000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "A connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 6000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "A connected client of GTJAS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CSI Capital Management Limited",
+      "shares_allocated": 74000,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "A connected client of CLSA",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A connected client of HTFH",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Shanghai Greenwoods and GTINV (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 778300,
+      "pct_of_offer_shares": 4.77,
+      "relationship": "GTINV is a member of the same group of companies as GTJAS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC Wealth",
+      "shares_allocated": 518800,
+      "pct_of_offer_shares": 3.18,
+      "relationship": "Shanghai GTHT Securities and GTJAS are members of the same group of companies",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 20.84,
+  "top25_placees_pct_of_offer_shares": 92.63,
+  "notes": "Cornerstone lock-up end date 2026-12-29 taken from the cornerstone lock-up table; pre-IPO shareholders are locked up to 2027-06-29 under the PRC Company Law, which is not a cornerstone date. Cornerstone allocations in the waiver table are placee allocations in addition to the cornerstone allocations."
+}

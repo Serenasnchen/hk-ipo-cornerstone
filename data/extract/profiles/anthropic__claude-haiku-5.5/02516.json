@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Yang Yingwu",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced to Chairman Mr. Wang through Ms. Chen Yen, a friend of Mr. Wang; chapter states he is an Independent Third Party with no past or present relationship with the Company.",
+      "investment_amount_text": "HK$20 million",
+      "evidence": "Mr. Yang Yingwu (楊英武) is the deputy general manager of Zhongcheng Dayou (Shenzhen) Investment Co., Ltd., a company focusing on real estate development... Mr. Yang is an Independent Third Party.",
+      "source_page": 447
+    },
+    {
+      "name": "Liu Liyun",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through Mr. Liu Hang, a friend of Chairman Mr. Wang for over 10 years; chapter states she is an Independent Third Party with no past or present relationship with the Company.",
+      "investment_amount_text": "HK$15 million",
+      "evidence": "Ms. Liu Liyun is the marketing director of Shenzhen Wanmingsheng Industrial Co., Ltd... Ms. Liu is also an investor with more than 7 years' experience in investments in securities of listed companies in the PRC. Ms. Liu is an Independent Third Party.",
+      "source_page": 448
+    },
+    {
+      "name": "Guo Shaojun",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Met executive Director Mr. Zhu Jiong at a business event in 2022; approached directly by Chairman Mr. Wang in early 2023. Chapter states he is an Independent Third Party with no past or present relationship with the Company.",
+      "investment_amount_text": "HK$15 million",
+      "evidence": "Mr. Guo Shaojun worked in Hangzhou Vanwarm Holding Group Co., Ltd. for more than 15 years and now is its chief administrative officer... Mr. Guo is an Independent Third Party.",
+      "source_page": 448
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Cornerstone investors are individuals; investor_type set to family_office_or_individual. Domicile set to mainland_china inferred from employer and investment locations in the text; the chapter does not state domicile explicitly. Investment amounts are from the table on page 446 and the individual sections. Figures in the chapter are at the low-end, mid-point and high-end prices; the HK$ amounts are the same across prices. Lock-up is six months from the Listing Date."
+}

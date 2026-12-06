@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Beijing Yian and HTCI (in connection with the Beijing Yian OTC Swaps)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Yu Xinwei",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "HTCI (Huatai Securities subsidiary, connected client of Joint Sponsor Huatai) is an existing minority Shareholder or its close associate; holds shares via OTC swaps for Beijing Yian's scheme",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Beijing Yian is a company engaged in private fund management in the PRC... Huatai TRS Ultimate Client (Beijing Yian) is an investment scheme managed by Beijing Yian on a discretionary basis",
+      "source_page": 218
+    },
+    {
+      "name": "Luhua Daosheng and HTCI (in connection with the Luhua Daosheng OTC Swaps)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Sun Mengquan",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "HTCI is an existing minority Shareholder or its close associate and a connected client of Joint Sponsor Huatai; economic interest passes to Luhua Daosheng",
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "Luhua Daosheng is a wholly-owned subsidiary of, and serves as a core financial and investment platform under, Shandong Luhua Holding Group Co., Ltd.",
+      "source_page": 219
+    },
+    {
+      "name": "Aurora SF (in connection with the Arrangement)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Binzhou Municipal People's Government Asset Supervision and Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.9 million",
+      "evidence": "Aurora SF Ultimate Client is Binzhou Guotou... ultimately controlled by Binzhou Municipal People's Government Asset Supervision and Management Committee",
+      "source_page": 220
+    },
+    {
+      "name": "China Hongqiao Group Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.5 million",
+      "evidence": "listed on the Main Board of the Stock Exchange (1378.HK). It is primarily engaged in the manufacturing and sales of aluminum products.",
+      "source_page": 221
+    },
+    {
+      "name": "Hyperion Venture Capital Partners Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.9 million",
+      "evidence": "Hyperion Venture is primarily engaged in equity investments and global asset allocation as family private capital.",
+      "source_page": 221
+    },
+    {
+      "name": "Tianto Technology Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Xu Kecheng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Tianto is primarily engaged in provision of cloud services and supply of related hardware products in Southeast Asia.",
+      "source_page": 222
+    },
+    {
+      "name": "Safewell Equipment Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Zuo Lichen (55%) and Zhang Hongya (45%)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.5 million",
+      "evidence": "Safewell is primarily engaged in sales of safety boxes and financial investment.",
+      "source_page": 222
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The two HTCI entries are total return swap arrangements via Huatai Securities; classified by ultimate client (Beijing Yian private fund scheme ~80% owned by Yu Xinwei; Luhua Daosheng corporate investment platform). Aurora SF is legally owned by OCBC Singapore via swap but economic interest passes to Binzhou Guotou (local SOE). China Hongqiao classified as strategic on the assumption that aluminum is in the issuer's value chain; chapter does not state the issuer's business. Luhua Daosheng ultimate parent Sun Mengquan holds only ~30.81% of Luhua Holding."
+}

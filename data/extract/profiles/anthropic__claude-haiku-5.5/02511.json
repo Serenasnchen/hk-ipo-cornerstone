@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Cangzhou Chuangrong Equity Investment Fund Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Cangzhou Municipal People's Government State-owned Funds Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party of the Company; the Company became acquainted with it at a commercial event.",
+      "investment_amount_text": "RMB100.00 million (equivalent to HK$110.04 million)",
+      "evidence": "Wholly-owned by Hebei State-owned Nandagang Farm Group, which is 90% held by Hebei Cangzhou State-owned Assets Holding Group, wholly owned by Cangzhou Municipal People's Government SASAC. Independent Third Parties.",
+      "source_page": 439
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "The chapter describes a 12-month lock-up from the Listing Date, which differs from the usual 6 months. Cangzhou Chuangrong subscribes through a QDII engaged on its behalf; the chapter does not say the QDII is the beneficial owner. The chapter table lists only this one investor, which is shown at page 439 where its description begins."
+}

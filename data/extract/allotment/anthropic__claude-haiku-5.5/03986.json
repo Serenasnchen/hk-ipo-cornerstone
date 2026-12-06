@@ -1,0 +1,431 @@
+{
+  "offer_price_hkd": 162.0,
+  "offer_shares_total": 28915800,
+  "hk_public_offer_subscription_multiple": 542.22,
+  "international_offer_subscription_multiple": 18.52,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 177,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Beijing Yuanfeng Asset Management L.L.P.",
+      "shares_allocated": 886100,
+      "pct_of_offer_shares": 3.06,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 5
+    },
+    {
+      "name": "China Pinnacle Equity Management Limited",
+      "shares_allocated": 1035000,
+      "pct_of_offer_shares": 3.58,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd.",
+      "shares_allocated": 1426500,
+      "pct_of_offer_shares": 4.93,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 5
+    },
+    {
+      "name": "New Alternative Limited",
+      "shares_allocated": 1200700,
+      "pct_of_offer_shares": 4.15,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "New Golden Future Limited",
+      "shares_allocated": 1200700,
+      "pct_of_offer_shares": 4.15,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "shares_allocated": 1200700,
+      "pct_of_offer_shares": 4.15,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "shares_allocated": 960600,
+      "pct_of_offer_shares": 3.32,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 480300,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "HUAQIN TELECOM HONG KONG LIMITED",
+      "shares_allocated": 1440900,
+      "pct_of_offer_shares": 4.98,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "Metazone Link (HK) Limited",
+      "shares_allocated": 960600,
+      "pct_of_offer_shares": 3.32,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "Sky Royal Trading Limited",
+      "shares_allocated": 480300,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "Green Better Limited",
+      "shares_allocated": 480300,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 480300,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 480300,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "Summit Ridge Capital SP",
+      "shares_allocated": 480300,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 480300,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "Greater Bay Area Development Fund Management Limited",
+      "shares_allocated": 480300,
+      "pct_of_offer_shares": 1.66,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 6
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "shares_allocated": 240100,
+      "pct_of_offer_shares": 0.83,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-12",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.78,
+  "waiver_allottees": [
+    {
+      "name": "DAMSIMF",
+      "shares_allocated": 240000,
+      "pct_of_offer_shares": 0.83,
+      "relationship": "Cornerstone Investor; existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 96000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Cornerstone Investor; existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Yuanfeng Asset Management and HTCI (Yuanfeng Asset Management OTC Swaps)",
+      "shares_allocated": 472600,
+      "pct_of_offer_shares": 1.63,
+      "relationship": "HTCI is a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CPE",
+      "shares_allocated": 488000,
+      "pct_of_offer_shares": 1.69,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Greenwoods and HTCI (Greenwoods OTC Swaps)",
+      "shares_allocated": 676000,
+      "pct_of_offer_shares": 2.34,
+      "relationship": "HTCI is a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 284600,
+      "pct_of_offer_shares": 0.98,
+      "relationship": "Holds 24.9% of Shanghai Greenwoods, a Cornerstone Investor; close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "New Alternative Limited",
+      "shares_allocated": 220000,
+      "pct_of_offer_shares": 0.76,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "New Golden Future Limited",
+      "shares_allocated": 1230600,
+      "pct_of_offer_shares": 4.26,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "STRONG MEDIA LIMITED",
+      "shares_allocated": 950900,
+      "pct_of_offer_shares": 3.29,
+      "relationship": "Ultimately owned by Mr. Yu Feng; close associate of New Alternative Limited and New Golden Future Limited",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CloudAlpha Capital",
+      "shares_allocated": 192000,
+      "pct_of_offer_shares": 0.66,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 96000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "LI Dongsheng",
+      "shares_allocated": 476600,
+      "pct_of_offer_shares": 1.65,
+      "relationship": "Close associate of Cornerstone Investor Metazone (chairman of TCL, parent of Metazone)",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Sky Royal Trading Limited",
+      "shares_allocated": 144000,
+      "pct_of_offer_shares": 0.5,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "New China Asset Management",
+      "shares_allocated": 96000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Summit Nova Capital SP",
+      "shares_allocated": 192000,
+      "pct_of_offer_shares": 0.66,
+      "relationship": "Close associate of Cornerstone Investor Summit Ridge (same investment manager)",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC Wealth",
+      "shares_allocated": 96000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "GBAD Fund Management",
+      "shares_allocated": 96000,
+      "pct_of_offer_shares": 0.33,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Wind Sabre",
+      "shares_allocated": 48000,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 242800,
+      "pct_of_offer_shares": 0.84,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HTCI (Yuanfeng Asset Management OTC Swaps)",
+      "shares_allocated": 886100,
+      "pct_of_offer_shares": 3.06,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "HTCI (Greenwoods OTC Swaps)",
+      "shares_allocated": 1426500,
+      "pct_of_offer_shares": 4.93,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "HTCI",
+      "shares_allocated": 1187600,
+      "pct_of_offer_shares": 4.11,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 28800,
+      "pct_of_offer_shares": 0.1,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Asset Management Co. Ltd.",
+      "shares_allocated": 13000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 8000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "ICBC UBS Asset Management (International) Company Limited",
+      "shares_allocated": 1500,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., Ltd.",
+      "shares_allocated": 6500,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.61,
+  "top25_placees_pct_of_offer_shares": 88.94,
+  "notes": "Claw-back shown as N/A and final HK allocation equals initial, so treated as not triggered. Cornerstone lock-up is 2026-07-12 for all investors; the table percentages for waiver allottees are of total H Shares, which equal offer shares here."
+}

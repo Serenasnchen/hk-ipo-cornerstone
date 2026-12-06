@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one, per the chapter's statement on Taikang Life and ChinaAMC (HK).",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Taikang Life Insurance Co., Ltd is a wholly-owned subsidiary of Taikang Insurance Group Inc.; Taikang Insurance Group Inc. is an insurance and financial service conglomerate.",
+      "source_page": 265
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Wang Qiang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter's general statement; no specific relationship described.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Pinpoint is investment advisor of Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund; ultimately held as to 84.1% by Mr. Wang Qiang.",
+      "source_page": 266
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately wholly owned by an Independent Third Party (not named).",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth primarily through fundamental investment principle with value approach.",
+      "source_page": 266
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter; investment manager is Wind Sabre Capital Limited (HK).",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wind Sabre Fund SPC is a Cayman Islands segregated portfolio company and an Independent Third Party; controlled by Wind Sabre Capital Limited as investment manager.",
+      "source_page": 266
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one, per the chapter's statement on Taikang Life and ChinaAMC (HK).",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "ChinaAMC (HK) is a wholly-owned subsidiary of China Asset Management Co., Ltd., owned as to 62.2% by CITIC Securities; will hold Offer Shares on behalf of Independent Third Parties on a discretionary basis.",
+      "source_page": 267
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of GBA Homeland Limited, owned by Greater Bay Area Homeland Investments Limited, which is jointly owned by institutions each holding less than 15%.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "GBAHIL business encompasses investment holding and establishment or management of private equity funds; Mega Prime subscribes through an account managed by Greater Bay Area Development Fund Management Limited.",
+      "source_page": 267
+    },
+    {
+      "name": "Sanhua International Singapore Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zhejiang Sanhua Intelligent Controls Co., Ltd.",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per the chapter's general statement; no specific relationship described.",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Sanhua International Singapore principally engages in sales of refrigeration and air-conditioning product components and automotive components; wholly owned by Zhejiang Sanhua Intelligent Controls.",
+      "source_page": 267
+    },
+    {
+      "name": "Fourier Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately wholly owned by an Independent Third Party (not named).",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Fourier Global Master Fund is a long short equity fund that specializes in deep fundamental research, with a core focus on innovation-driven sectors.",
+      "source_page": 268
+    },
+    {
+      "name": "Torus Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Segregated portfolio of QRT Master Fund SPC; managed by Qube Research & Technologies Hong Kong Limited; no beneficial owner holds 30% or more.",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "QRT is a global investment manager and deploys a diverse range of investment strategies across geographies, asset classes and time frames, combining data, research, technology, and trading expertise.",
+      "source_page": 268
+    },
+    {
+      "name": "Intac Investment Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Cayman Islands exempted company; investment manager Intac Investment Management Limited held by Xilin Long (30.02%) and Ge Wang (30%).",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Intac adheres to the concept of value investment, combines top-down industry allocation and bottom-up stock selection, and adheres to a medium- to long-term holding strategy.",
+      "source_page": 268
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are in US$ as stated in the table; the chapter gives HK$ equivalents only in total. ChinaAMC (HK) domicile recorded as Hong Kong (investor's own base) while its ultimate parent is in mainland China. Investor types for Wind Sabre, Intac and Mega Prime are not stated explicitly in the chapter and are inferred or left as other_or_unclear. Related-party status for investors other than Taikang Life and ChinaAMC (HK) follows the chapter's general independence statement."
+}

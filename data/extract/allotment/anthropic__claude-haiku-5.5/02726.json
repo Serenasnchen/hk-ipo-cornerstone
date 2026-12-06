@@ -1,0 +1,35 @@
+{
+  "offer_price_hkd": 76.26,
+  "offer_shares_total": 21492050,
+  "hk_public_offer_subscription_multiple": 50.66,
+  "international_offer_subscription_multiple": 1.95,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Xiamen Advanced Intelligent Manufacturing Industry Investment Limited",
+      "shares_allocated": 10058500,
+      "pct_of_offer_shares": 46.8,
+      "pct_of_total_issued_shares_after": 2.36,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-09-29",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Xiamen Advanced Intelligent Manufacturing Industry Investment Limited",
+      "shares_allocated": 10058500,
+      "pct_of_offer_shares": 46.8,
+      "relationship": "A cornerstone investor and close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 46.801,
+  "top25_placees_pct_of_offer_shares": 78.5335,
+  "notes": "The cornerstone table gives no total row. The lock-up end date of 2027-09-29 is from the cornerstone lock-up table on page 10; the 'Approximate % of total issued share capital' column is used for pct_of_total_issued_shares_after."
+}

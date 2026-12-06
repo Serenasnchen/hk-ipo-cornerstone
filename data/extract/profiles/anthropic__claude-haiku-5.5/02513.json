@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Qizhi SP)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Beijing State-owned Assets Supervision and Administration Commission of the Beijing Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing Shareholder of the Company (Relevant Investor)",
+      "investment_amount_text": "US$179.0 million",
+      "evidence": "JSC International Investment Fund SPC is indirectly wholly owned by JSC Qizhi (Beijing), controlled by Beijing Financial Holdings Group, which is wholly owned by Beijing SASAC.",
+      "source_page": 302
+    },
+    {
+      "name": "JinYi Capital Multi-Strategy Fund SPC Ltd. (acting for and on behalf of Structured Credit SP Fund)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Fan Xiang (controls investment manager JinYi (Tianjin) Asset Management); funding from Tsinghua University Education Foundation",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing Shareholder of the Company (Relevant Investor)",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "JinYi Capital Multi-Strategy Fund SPC Ltd. is a Cayman Islands segregated portfolio company; its investment manager JinYi (Tianjin) is ultimately controlled by Fan Xiang.",
+      "source_page": 303
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; acts as discretionary investment advisor or manager for up to six funds and/or managed accounts",
+      "investment_amount_text": "US$29.0 million",
+      "evidence": "Perseverance Asset Management International (Singapore) Pte. Ltd. acts as investment advisor or investment manager on a discretionary basis of no more than six investment funds and/or separated managed accounts.",
+      "source_page": 303
+    },
+    {
+      "name": "Shanghai Gaoyi and CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "CICC FT is a wholly owned subsidiary of CICC; the chapter refers to it as a connected client; ultimate clients are Shanghai Gaoyi-managed funds stated to be Independent Third Parties",
+      "investment_amount_text": "US$9.0 million",
+      "evidence": "CICC Financial Trading Limited is a wholly owned subsidiary of China International Capital Corporation Limited and holds the Offer Shares on a non-discretionary basis to hedge Gaoyi OTC Swaps for ultimate clients.",
+      "source_page": 303
+    },
+    {
+      "name": "WT Asset Management",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; manages WT China Fund, WT China Focus Fund, WT Growth Fund and segregated accounts pursuing absolute return",
+      "investment_amount_text": "US$44.9 million",
+      "evidence": "The Funds pursue to achieve absolute return and long-term capital appreciation by investing primarily in the listed securities of companies which have great exposure or material impact by the PRC.",
+      "source_page": 304
+    },
+    {
+      "name": "Taikang Life",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter's general statement on non-Relevant Investors",
+      "investment_amount_text": "US$30.0 million",
+      "evidence": "Taikang Life Insurance Co., Ltd is a company incorporated in China and a wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate.",
+      "source_page": 305
+    },
+    {
+      "name": "GF Fund (GF Management Co., Ltd. and GF International Investment Management Limited)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (controlling shareholder holding 54.53% of GF Fund Management)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter; invests as discretionary manager of several discretionary accounts and a Global Absolute Return Fund",
+      "investment_amount_text": "US$42.0 million",
+      "evidence": "GF Fund Management is licensed as Qualified Investment Manager of Public Fund, NSSF manager, QDII, RQFII and QFII; its controlling shareholder is GF Securities with 54.53%.",
+      "source_page": 305
+    },
+    {
+      "name": "3W Fund Management Limited (3W Global Fund)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei WU",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; manages 3W Global Fund",
+      "investment_amount_text": "US$18.0 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth primarily through fundamental investment principle with value approach.",
+      "source_page": 306
+    },
+    {
+      "name": "RIME Capital Limited (RIME Selected Shares LPF)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "ZHUO Ying (owns 64% of RIME)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; discretionary investment manager of RIME Selected Shares LPF and other funds",
+      "investment_amount_text": "HK$75.0 million",
+      "evidence": "RIME is a discretionary investment manager of RIME Selected Shares LPF and certain funds and separated managed accounts; RIME has agreed to procure RIME LPF to subscribe for the Offer Shares.",
+      "source_page": 306
+    },
+    {
+      "name": "Optimas Capital Limited (on behalf of Optimas GCM Fund SPC)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Cai Yun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party per the chapter's general statement; invests through GCM Fund, a Cayman segregated portfolio company",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Optimas Capital Limited is an investment management company wholly owned by Ms. Cai Yun, entering into the agreement on behalf of Optimas GCM Fund SPC, which seeks returns by investing in high-growth companies globally.",
+      "source_page": 306
+    },
+    {
+      "name": "Luster LightTech International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Luster LightTech Co., Ltd. (Shanghai Stock Exchange: 688400)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Customer of the Group; close associate of an existing Shareholder (Relevant Investor)",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Luster is one of our customers. Our Group has entered into sales contracts with Luster in connection with our provision of services to Luster in the ordinary course of business.",
+      "source_page": 306
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Relevant Investors (JSC, JinYi, Luster) are close associates of existing Shareholders. Chapter says the other Cornerstone Investors are Independent Third Parties. Domicile for JinYi reflects Cayman fund vehicle. Classification of Perseverance, RIME, Optimas is unclear from the chapter. CICC FT is described under a heading referring to a connected client, but the chapter does not state the nature of that connection to the issuer."
+}

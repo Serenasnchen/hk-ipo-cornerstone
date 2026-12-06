@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GF Fund Management Co., Ltd. (廣發基金管理有限公司) and GF International Investment Management Limited (廣發國際資產管理有限公司)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (controlling shareholder of GF Fund Management, 54.53%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subscribes as discretionary investment manager of certain funds; chapter states each fund is an independent third party. Controlling shareholder is GF Securities, listed in Hong Kong and Shenzhen.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "GF Fund Management and GF Fund HK will subscribe for the Offer Shares as Cornerstone Investors in their capacity as the discretionary investment manager of certain funds under their management.",
+      "source_page": 272
+    },
+    {
+      "name": "Huatai Capital Investment Limited (華泰資本投資有限公司)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd. (華泰證券股份有限公司) (wholly-owned subsidiary parent)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Huatai Securities, a listed securities group in China. Chapter describes the company's independence from the issuer only through the general cornerstone statement.",
+      "investment_amount_text": "US$6.0 million",
+      "evidence": "HUATAI CAPITAL INVESTMENT LIMITED is a company incorporated in Hong Kong and is a wholly-owned subsidiary of Huatai Securities Co., Ltd.",
+      "source_page": 272
+    },
+    {
+      "name": "Beijing Financial Street Capital Operation Group Co., Ltd. (北京金融街資本運營集團有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of People's Government of Xicheng District, Beijing",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Investment to be made through Hwabao Trust Co., Ltd., a PRC QDII asset manager owned 92.90% by China Baowu Steel Group, itself wholly owned by SASAC of the State Council.",
+      "investment_amount_text": "RMB100.0 million",
+      "evidence": "Financial Street Capital is a state-owned capital operation platform wholly owned by State-owned Assets Supervision and Administration Commission of People's Government of Xicheng District, Beijing.",
+      "source_page": 272
+    },
+    {
+      "name": "Yishao Capital Management (HK) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Wang Ruxian",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately wholly controlled by Mr. Wang Ruxian, described as an independent third party.",
+      "investment_amount_text": "US$1.5 million",
+      "evidence": "Yishao Capital Management (HK) Limited is a company incorporated in Hong Kong on July 10, 2018. It is ultimately wholly controlled by Mr. Wang Ruxian, an independent third party.",
+      "source_page": 273
+    },
+    {
+      "name": "All View Focus Fund LPF (All View Fund)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Yang Wei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Hong Kong limited partnership fund managed by All View Management Limited, wholly owned by Yang Wei, described as an independent third party.",
+      "investment_amount_text": "US$7.9 million",
+      "evidence": "All View Focus Fund LPF is a limited partnership fund registered in Hong Kong and managed by its investment manager All View Management Limited, wholly owned by Yang Wei, an independent third party.",
+      "source_page": 273
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for Yishao Capital and All View Fund are unclear from the chapter (no explicit fund strategy classification); set to other_or_unclear. Huatai Capital domicile reflects its Hong Kong incorporation, with its parent based in mainland China. Related_to_issuer is false for all investors based on the chapter's general independence statement, not individual confirmations. Investor descriptions for Huatai Capital and Financial Street Capital start on page 272."
+}

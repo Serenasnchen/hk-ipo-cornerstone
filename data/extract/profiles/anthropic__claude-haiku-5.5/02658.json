@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Guangdong Primitive Forest and GF Global",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Liu Hong (劉鴻)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Guangdong Primitive Forest is a close associate of Guanshun Investment, Guanling Investment and Zhongshan Lianxin, existing Shareholders (Pre-IPO Investors from the December 2022 Capital Increase), all ultimately controlled by Mr. Liu.",
+      "investment_amount_text": "RMB120,000,000",
+      "evidence": "GF Global Ultimate Clients are two domestic private funds (Forest Boyuan and Forest Neptune) managed by Guangdong Primitive Forest, aiming for 'long term and stable absolute investment returns'. Mr. Liu holds ~82.50%.",
+      "source_page": 451
+    },
+    {
+      "name": "Glory Ocean Innovation Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Lam, Yeuk Yin (林若燕)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted with Glory Ocean through the Capital Markets Intermediaries; described as an independent investor in the chapter's general statements.",
+      "investment_amount_text": "HK$30,000,000",
+      "evidence": "Glory Ocean is a BVI company 100% held by Mrs. Lam, Yeuk Yin, a professional investor, mainly engaging in equity market investments focusing on IPO projects.",
+      "source_page": 453
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter presents Guangdong Primitive Forest and GF Global as a single combined entry with one aggregate amount; investor_type is inferred from the ultimate clients' private securities funds managed on a discretionary basis, which the chapter does not label explicitly. Glory Ocean's type is inferred from its single-owner holding structure; the chapter does not state its business as a family office. Lock-up of six months applies per the Restrictions section (page 455)."
+}

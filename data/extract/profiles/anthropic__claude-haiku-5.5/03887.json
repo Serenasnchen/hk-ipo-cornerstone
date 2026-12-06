@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "No relationship stated; described as independent of the Group, with no side arrangements.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Acts as investment manager for and on behalf of UBS (Lux) Equity Fund and other UBS funds and segregated accounts (long-only China equity funds).",
+      "source_page": 391
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fidelity International",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing minority Shareholder of the Company (Fidelity China Special Situations PLC / Fidelity Funds).",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Acts as fiduciary and agent for Fidelity China Special Situations PLC and sub-funds of Fidelity Funds, advised by FIL Investment Management (Hong Kong) and Fidelity International.",
+      "source_page": 402
+    },
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of an existing minority Shareholder (Black Shadows, L.P.). Ultimately held as 20.2% by Wu Shangzhi; no holder of 30% or more.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Managed by CDH Investments; invests across private equity, venture and growth, private credit, public equities and real estate; investment vehicle focusing on next-generation technology.",
+      "source_page": 402
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC - Bosideng Industry Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun (through Cithara Investment International Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager and ultimate beneficial owners described as Independent Third Parties.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Cayman segregated portfolio company whose objective is risk adjusted absolute return with a focus on long-term capital preservation; manager is HK-licensed Cithara.",
+      "source_page": 402
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Infini Capital Global",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "No relationship stated; no investor holds 30% or more of the fund or Infini Capital Global.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Multi-strategy discretionary investment fund managed by Infini Capital Management Limited, with dual headquarters in Hong Kong and Abu Dhabi.",
+      "source_page": 402
+    },
+    {
+      "name": "Deep Source Holdings Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "You Zhenhua",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "No relationship stated; listed on HKEX (stock code 990), owned about 60.8% by Mr. You Zhenhua.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Principally engaged in bulk commodities distribution, trading and processing, and securities, derivatives, margin financing and fund management in Hong Kong, Singapore and the PRC.",
+      "source_page": 403
+    },
+    {
+      "name": "Profit Channel Development Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Yang Bin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "No relationship stated; 100% beneficially owned by Mr. Yang Bin.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Incorporated in the British Virgin Islands; primarily engaged in investment as its core business; ultimately beneficially owned as to 100% by Mr. Yang Bin.",
+      "source_page": 403
+    },
+    {
+      "name": "Space Z PTE. LTD.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Long Zhifeng",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Investment holding company directly owned as to 100% by Long Zhifeng; backs transformative businesses and channels strategic capital into innovative ventures across technology and consumer sectors.",
+      "source_page": 403
+    },
+    {
+      "name": "Shining Light Grace Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Chen Ting",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "BVI company directly owned as to 100% by Chen Ting; principally engages in investment management.",
+      "source_page": 403
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for Deep Source, Profit Channel, Shining Light Grace and Space Z are inferred from limited business descriptions. CDH and Shining Light domicile not stated; related_to_issuer set false for investors described as independent without explicit statement. Individual nationalities are not stated, so domicile is unknown where unclear."
+}

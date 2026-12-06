@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Guangdong-Macao In-Depth Cooperation Zone In Hengqin Aoqin Heming Investment Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an independent third party of the Company. Connected client of CICCHKS, a joint sponsor and overall coordinator of the Global Offering, as its parent CICC is the indirect owner.",
+      "investment_amount_text": "RMB100 million (approximately HK$110.00 million)",
+      "evidence": "Aoqin Heming is held approximately 36.66% by Hengqin Industrial Investment Fund, whose sole limited partner (99.9999%) is Hengqin Guangdong-Macao In-Depth Cooperation Zone Finance Bureau; 63.33% via Dongrong No.1, whose sole LP Guia Fund LP is controlled by a Greater Bay Area government body.",
+      "source_page": 246
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Aoqin Heming is a PRC limited partnership managed by CICC Capital (wholly-owned by CICC), but the chapter states its underlying limited partners are government bodies (Hengqin Finance Bureau and a GBA government-controlled fund), so it is classified by the ultimate state client. Ultimate parent left null because the chapter does not name a single controlling entity for Aoqin Heming itself. Chapter describes the investor as an independent third party while also a connected client of CICCHKS. Amount is stated in RMB with an HK$ approximation."
+}

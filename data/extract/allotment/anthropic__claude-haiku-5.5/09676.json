@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 15.36,
+  "offer_shares_total": 53407500,
+  "hk_public_offer_subscription_multiple": 1.31,
+  "international_offer_subscription_multiple": 1.26,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 112,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Xinmin Tianshi",
+      "shares_allocated": 6632400,
+      "pct_of_offer_shares": 12.42,
+      "pct_of_total_issued_shares_after": 0.62,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-04-12",
+      "source_page": 11
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 22.9,
+  "top25_placees_pct_of_offer_shares": 89.95,
+  "notes": "The cornerstone table has no total row; the lock-up table on page 13 shows Xinmin Tianshi's lock-up ending 2024-04-12. The top1/top25 placee percentages use the 'subscription as % of total Offer Shares' column. No waiver allottees are named in the document."
+}

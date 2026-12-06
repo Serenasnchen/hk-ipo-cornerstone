@@ -1,0 +1,183 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Eli Lilly and Company",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Lilly is a customer of the Group",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Lilly discovers, develops, manufactures, and markets products in a single business segment–human pharmaceutical products... it is a customer of the Group",
+      "source_page": 371
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Wholly owned by Tencent, principally engaged in communication, social, digital content, games, marketing services, fintech and business services in the PRC",
+      "source_page": 371
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Investment manager of Oaktree Emerging Markets Equity Fund and accounts within its Emerging Markets Equity strategy; global investment management firm",
+      "source_page": 372
+    },
+    {
+      "name": "Schroder Investment Management (Singapore) Ltd and Schroder Investment Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Each acting as a discretionary investment manager for and on behalf of certain funds and/or segregated accounts with a focus on Asian Equities",
+      "source_page": 372
+    },
+    {
+      "name": "TAIBAI INVESTMENTS PTE. LTD.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Temasek Holdings (Private) Limited",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Palace Investments, an existing Shareholder",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Indirect wholly owned subsidiary of Temasek, a global investment company headquartered in Singapore with net portfolio value of S$434 billion",
+      "source_page": 372
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Delegate of the investment manager for and on behalf of UBS (Lux) Equity Fund — Greater China and other funds and segregated accounts",
+      "source_page": 373
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Participated for and on behalf of certain mutual funds and mandate accounts; China AMC is one of the largest asset managers in China",
+      "source_page": 373
+    },
+    {
+      "name": "Pacific Asset Management Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Primary external investment entity of China Pacific Insurance Group; manages proprietary funds and insurance funds",
+      "source_page": 374
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of GF Securities (Hong Kong) Brokerage, an Overall Coordinator; GF Securities holds 22.65%",
+      "investment_amount_text": "US$4 million",
+      "evidence": "Leading comprehensive asset management company; participating on behalf of E Fund Global Healthcare Sector Sponsored Hybrid Fund, a QDII",
+      "source_page": 374
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.34 million",
+      "evidence": "Relevant funds under management of Fullgoal HK are discretionary funds holding shares on behalf of Independent Third Parties",
+      "source_page": 375
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.66 million",
+      "evidence": "Fund management company; funds are open-ended publicly raised securities investment funds registered with the CSRC, via QDII",
+      "source_page": 375
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Licensed for asset management; participating on behalf of Harvest QDII funds and mandates; HFM one of the largest asset managers in China",
+      "source_page": 375
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 376
+    },
+    {
+      "name": "RTW Master Fund, Ltd., RTW Innovation Master Fund, Ltd. and RTW Biotech Opportunities Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Rod Wong",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4 million",
+      "evidence": "Private investment funds managed by RTW Investments, a healthcare and biotech investment management firm based in New York; full life cycle investment firm",
+      "source_page": 377
+    },
+    {
+      "name": "Emerging Markets Healthcare Partners LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Exome Holdco LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Delaware LLC fund held by more than 30 limited partners; investment manager is Exome Asset Management LLC",
+      "source_page": 377
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Infini Capital Global",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "A multi-strategy discretionary investment fund with wide investor base, managed by Infini Capital Management Limited",
+      "source_page": 377
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Fullgoal HK and Fullgoal Fund listed separately as table shows separate amounts (total US$5 million). RTW and Exome classification as hedge_fund is inferred (chapter describes them as private investment funds/investment managers); Exome could be other_or_unclear. Oaktree is a multi-asset manager; investing via Emerging Markets Equity strategy. Temasek classified as sovereign; Taibai is close associate of existing Shareholder Palace Investments. Tencent's investment rationale is not described as strategic; domicile assumed mainland China based on PRC business."
+}

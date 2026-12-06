@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 14.28,
+  "offer_shares_total": 35456000,
+  "hk_public_offer_subscription_multiple": 5426.27,
+  "international_offer_subscription_multiple": 6.11,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 54,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Horizon Splendor Limited",
+      "shares_allocated": 15129000,
+      "pct_of_offer_shares": 42.67,
+      "pct_of_total_issued_shares_after": 9.51,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-05-27",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Horizon Splendor Limited",
+      "shares_allocated": 15129000,
+      "pct_of_offer_shares": 42.67,
+      "relationship": "The Cornerstone Investor and a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 11000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 11000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Sungrow Power Supply Co., Ltd.",
+      "shares_allocated": 2240800,
+      "pct_of_offer_shares": 6.32,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Hong Tai International Z LPF",
+      "shares_allocated": 3466400,
+      "pct_of_offer_shares": 9.78,
+      "relationship": "Close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 42.67,
+  "top25_placees_pct_of_offer_shares": 102.99,
+  "notes": "The International multiple of 6.11 is stated before the Offer Size Adjustment Option; the Hong Kong clawback is shown as N/A and no reallocation is stated. Horizon Splendor's cornerstone lock-up ends May 27, 2026 (six months from listing), and no cornerstone total row is stated; placee concentration percentages assume no over-allotment exercise."
+}

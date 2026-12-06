@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 4.22,
+  "offer_shares_total": 133105800,
+  "hk_public_offer_subscription_multiple": 25.92,
+  "international_offer_subscription_multiple": 0.98,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 113,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "shares_allocated": 35317800,
+      "pct_of_offer_shares": 26.5,
+      "pct_of_total_issued_shares_after": 2.7,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-23",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 26.5,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 26.53,
+  "top25_placees_pct_of_offer_shares": 87.76,
+  "notes": "The public offer table shows Claw-back triggered as No, yet 2,927,400 shares were reallocated from the International Offer to the Public Offer, so reallocation is recorded as true. The cornerstone lock-up date is taken from the lock-up table (December 23, 2025); the document does not state a separate waiver allottee list."
+}

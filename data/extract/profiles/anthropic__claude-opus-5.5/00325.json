@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "private fund management company... one of the largest and earliest China-focused asset managers... subscription made as investment manager of Golden China Master Fund",
+      "source_page": 333
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "in its capacity as the delegate of the investment manager for and on behalf of UBS (Lux) Equity Fund — Greater China and other funds",
+      "source_page": 333
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "fund management company established in China in April 1999... relevant funds are all open-ended publicly raised securities investment funds registered with the CSRC",
+      "source_page": 334
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "wholly owned subsidiary of Fullgoal Fund with SFC Type 1, 4 and 9 licenses; subscribing as investment manager of certain funds under its management",
+      "source_page": 334
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Fullgoal Fund has no single controlling shareholder (Haitong Securities, Shenwan Hongyuan Securities and Bank of Montreal each 27.775%, Shandong Financial AMC 16.675%), so ultimate parent left null. Fullgoal HK is a wholly-owned subsidiary of Fullgoal Fund; the two are grouped as 'Fullgoal Investors'. Greenwoods: Mr. Jiang Jinzhi is described as chairman, a major shareholder and an ultimate beneficial owner, not explicitly sole controller."
+}

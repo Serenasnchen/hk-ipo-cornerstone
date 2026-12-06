@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 21.6,
+  "offer_shares_total": 50000000,
+  "hk_public_offer_subscription_multiple": 208.56,
+  "international_offer_subscription_multiple": 2.72,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 84,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HK Technology Innovation",
+      "shares_allocated": 13842500,
+      "pct_of_offer_shares": 27.69,
+      "pct_of_total_issued_shares_after": 3.75,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    },
+    {
+      "name": "JSC International (for and on behalf of Shenghai SP)",
+      "shares_allocated": 7929400,
+      "pct_of_offer_shares": 15.86,
+      "pct_of_total_issued_shares_after": 2.15,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-28",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 43.54,
+  "waiver_allottees": [
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 6990700,
+      "pct_of_offer_shares": 13.98,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "JSC International (for and on behalf of Shenghai SP)",
+      "shares_allocated": 7929400,
+      "pct_of_offer_shares": 15.86,
+      "relationship": "Cornerstone investor and close associate of existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Rockets Capital Advisor",
+      "shares_allocated": 231400,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Close associate of existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.69,
+  "top25_placees_pct_of_offer_shares": 79.79,
+  "notes": "Cornerstone lock-up end date taken from the Pre-IPO and cornerstone lock-up table on page 12 because the page 6 table does not state it. Orient AM is a connected client allocation under consent 1C(1), not a cornerstone."
+}

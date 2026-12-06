@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "part of the Hillhouse Group... acts as the investment manager of investment funds... manages capital for global institutions, including non-profit foundations, endowments, and pensions",
+      "source_page": 302
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Holds shares to hedge OTC swaps for Dream'ee Qibu Private Equity Securities Investment Fund (managed by Dream'ee Shenzhen)",
+      "investment_amount_text": "US$2.6 million",
+      "evidence": "indirectly wholly owned by Guotai Haitong Securities Co., Ltd., a leading securities firm in China; holds Offer Shares to hedge Dream'ee OTC Swaps for GTHT Ultimate Client",
+      "source_page": 303
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Lan Kun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.4 million",
+      "evidence": "private open-ended fund company... primarily engaged in cornerstone investment; manager focuses on investments in IPO placings and refinancing market",
+      "source_page": 303
+    },
+    {
+      "name": "Hong Kong Shengying Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Wang Zhao and Mr. Sha Hanghang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "engages in investment management; owners co-founded Fidenlity&Trust Capital, a private investment fund manager that led investments in 360 Security, Horizon Robotics",
+      "source_page": 304
+    },
+    {
+      "name": "Zeta Wisdom OFC",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhu Xuejun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "open-ended fund company... sub-fund LI Fund that will participate has one investor, Mr. Yang Xianjun",
+      "source_page": 304
+    },
+    {
+      "name": "Hai Di Lao Holdings Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Haidilao International Holding Ltd.",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "wholly-owned subsidiary of Haidilao International Holding Ltd.... principally engaged in hot pot restaurant business and other catering business",
+      "source_page": 304
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Issuer's industry not stated in chapter; Haidilao classified strategic assuming catering/food value chain. HHLRA (Hillhouse) classification between hedge fund and PE is ambiguous; domicile Cayman Islands. Zeta Fund classified as individual vehicle since its sub-fund has a single individual investor; could alternatively be asset manager. Dream'ee HK Fund economic exposure through GTINV passes to Dream'ee Qibu (67.9% held by Mr. Zhang Gangqiang). All investors stated as Independent Third Parties."
+}

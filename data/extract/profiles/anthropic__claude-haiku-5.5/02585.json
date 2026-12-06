@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Tianjin Haitai Capital Investment Management Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Tianjin Binhai Hi-Tech Industrial Development Zone management committee (owns 91.1522% of Tianjin Haitai Group); 8.8478% indirectly owned by Tianjin Finance Bureau",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Holding company of Tianjin Haikai Xinchuang, an existing Shareholder (pre-IPO investor); close associate of that Shareholder.",
+      "investment_amount_text": "RMB73,000,000.00",
+      "evidence": "Tianjin Haitai Group is owned as to 91.1522% by the management committee of Tianjin Binhai Hi-Tech Industrial Development Zone and 8.8478% indirectly owned by the Tianjin Finance Bureau; a large-scale state-owned enterprise.",
+      "source_page": 439
+    },
+    {
+      "name": "Matrix Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Liaw Lin-Hsiang (indirectly wholly owns Matrix Capital); Matrix Income SPC management shares owned by Income Capital Limited, wholly owned by Jin Lu",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party; introduced by the Sponsor-Overall Coordinator. Invests on behalf of Matrix Income SP, a segregated portfolio of Matrix Income SPC.",
+      "investment_amount_text": "RMB40,000,000.00",
+      "evidence": "Matrix Capital is a BVI company whose principal activity is investment holding and assets management, indirectly wholly owned by Liaw Lin-Hsiang, an Independent Third Party. Strategy of Matrix Income SP not stated.",
+      "source_page": 439
+    },
+    {
+      "name": "Solid Elegance International (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Beneficial owners are provincial dealers of the Company, and entities controlled by them; revenue contribution to the Company disclosed.",
+      "investment_amount_text": "RMB26,980,000.00",
+      "evidence": "Solid Elegance is a Hong Kong company whose principal activity is investment holding. The beneficial owners of Solid Elegance are provincial-dealers of our Company.",
+      "source_page": 440
+    },
+    {
+      "name": "Bright Ambition International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Beneficial owners are provincial dealers and/or franchisees of the Company and their family members.",
+      "investment_amount_text": "RMB39,980,000.00",
+      "evidence": "Bright Ambition is a Hong Kong company whose principal activity is investment holding. Beneficial owners consist of provincial-dealers and/or franchisees of our Company and family members of such dealers and franchisees.",
+      "source_page": 440
+    },
+    {
+      "name": "Swift Grace (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Beneficial owners are franchisees of the Company and their family members.",
+      "investment_amount_text": "RMB16,980,000.00",
+      "evidence": "Swift Grace is a Hong Kong company whose principal activity is investment holding. The beneficial owners of Swift Grace consist of franchisees of our Company and family members of such franchisees.",
+      "source_page": 440
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Matrix Capital's investment strategy (long-only, hedge or other) is not stated, so classified as other_or_unclear. The three Hong Kong vehicles (Solid Elegance, Bright Ambition, Swift Grace) are investment holding companies owned by the issuer's dealers/franchisees; classified as strategic_industry_corporate by judgement, with no ultimate parent identified. Tianjin Haitai Capital's subscription is described as RMB73,000,000 in the Cornerstone Placing table for the subscriber; the table's HK$ figure is 78,466,885."
+}

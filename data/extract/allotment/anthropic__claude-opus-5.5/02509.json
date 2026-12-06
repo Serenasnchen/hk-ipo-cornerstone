@@ -1,0 +1,62 @@
+{
+  "offer_price_hkd": 19.8,
+  "offer_shares_total": 12046400,
+  "hk_public_offer_subscription_multiple": 163.15,
+  "international_offer_subscription_multiple": 0.9965,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 109,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huadong Medicine Investment Holding (Hong Kong) Limited",
+      "shares_allocated": 1976800,
+      "pct_of_offer_shares": 16.41,
+      "pct_of_total_issued_shares_after": 0.89,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-09-19",
+      "source_page": 3
+    },
+    {
+      "name": "Beevest Capital Limited",
+      "shares_allocated": 1976800,
+      "pct_of_offer_shares": 16.41,
+      "pct_of_total_issued_shares_after": 0.89,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-09-19",
+      "source_page": 3
+    },
+    {
+      "name": "JianXin Medical Technology Limited",
+      "shares_allocated": 5930400,
+      "pct_of_offer_shares": 49.23,
+      "pct_of_total_issued_shares_after": 2.67,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-09-19",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 82.05,
+  "waiver_allottees": [
+    {
+      "name": "Huadong Medicine Investment Holding (Hong Kong) Limited",
+      "shares_allocated": 1976800,
+      "pct_of_offer_shares": 16.41,
+      "relationship": "core connected person and close associate of existing shareholder Zhongmei Huadong",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    },
+    {
+      "name": "JianXin Medical Technology Limited",
+      "shares_allocated": 5930400,
+      "pct_of_offer_shares": 49.23,
+      "relationship": "core connected person and close associate of existing shareholder Taizhou Jianxin",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 49.23,
+  "top25_placees_pct_of_offer_shares": 82.09,
+  "notes": "International offering was undersubscribed (0.9965 times) despite clawback of 936,000 shares to the Hong Kong public offering. Waiver allottees' relationship also described as core connected persons."
+}

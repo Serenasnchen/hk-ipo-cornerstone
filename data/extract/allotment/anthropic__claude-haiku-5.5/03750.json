@@ -1,0 +1,413 @@
+{
+  "offer_price_hkd": 263.0,
+  "offer_shares_total": 135578600,
+  "hk_public_offer_subscription_multiple": 151.15,
+  "international_offer_subscription_multiple": 15.17,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 428,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Sinopec (Hong Kong) Limited",
+      "shares_allocated": 14736800,
+      "pct_of_offer_shares": 10.87,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 4
+    },
+    {
+      "name": "Kuwait Investment Authority",
+      "shares_allocated": 14736800,
+      "pct_of_offer_shares": 10.87,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 4
+    },
+    {
+      "name": "HHLR CF, L.P.",
+      "shares_allocated": 5894700,
+      "pct_of_offer_shares": 4.35,
+      "pct_of_total_issued_shares_after": 0.13,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 4
+    },
+    {
+      "name": "Shanghai Gaoyi Asset Management Partnership (Limited Partnership) and CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps)",
+      "shares_allocated": 3536800,
+      "pct_of_offer_shares": 2.61,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 4
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "shares_allocated": 2357800,
+      "pct_of_offer_shares": 1.74,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Zenith Hop International Limited",
+      "shares_allocated": 3242000,
+      "pct_of_offer_shares": 2.39,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Abstract Enigma Limited",
+      "shares_allocated": 2947300,
+      "pct_of_offer_shares": 2.17,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd and CICC Financial Trading Limited (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 1473600,
+      "pct_of_offer_shares": 1.09,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 1473600,
+      "pct_of_offer_shares": 1.09,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "shares_allocated": 2947300,
+      "pct_of_offer_shares": 2.17,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Limited",
+      "shares_allocated": 2947300,
+      "pct_of_offer_shares": 2.17,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 6
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 2947300,
+      "pct_of_offer_shares": 2.17,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 6
+    },
+    {
+      "name": "CPE Redwood Investment Limited",
+      "shares_allocated": 2357800,
+      "pct_of_offer_shares": 1.74,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 6
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "shares_allocated": 2210500,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 6
+    },
+    {
+      "name": "MX Bright Charm (BVI) Limited",
+      "shares_allocated": 2063100,
+      "pct_of_offer_shares": 1.52,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 6
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd and Mirae Asset Global Investments Co., Ltd.",
+      "shares_allocated": 1768400,
+      "pct_of_offer_shares": 1.3,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 6
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "shares_allocated": 1562100,
+      "pct_of_offer_shares": 1.15,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 6
+    },
+    {
+      "name": "Pacific Asset Management Co., Limited and CPIC Investment Management (H.K.) Company Limited",
+      "shares_allocated": 1473600,
+      "pct_of_offer_shares": 1.09,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 7
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "shares_allocated": 1473600,
+      "pct_of_offer_shares": 1.09,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 7
+    },
+    {
+      "name": "Luoyang Science Technology Innovate Group, Ltd",
+      "shares_allocated": 1473600,
+      "pct_of_offer_shares": 1.09,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 7
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "shares_allocated": 1473600,
+      "pct_of_offer_shares": 1.09,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 7
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 1473600,
+      "pct_of_offer_shares": 1.09,
+      "pct_of_total_issued_shares_after": 0.03,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 7
+    },
+    {
+      "name": "Lingotto Innovation Master Fund",
+      "shares_allocated": 884200,
+      "pct_of_offer_shares": 0.65,
+      "pct_of_total_issued_shares_after": 0.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-19",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 57.13,
+  "waiver_allottees": [
+    {
+      "name": "HHLR CF, L.P.",
+      "shares_allocated": 7370000,
+      "pct_of_offer_shares": 5.44,
+      "relationship": "Existing Minority Shareholder or close associate and Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Hillhouse Capital Management Group",
+      "shares_allocated": 295000,
+      "pct_of_offer_shares": 0.22,
+      "relationship": "Close associate of HHLR CF, L.P.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Zenith Hop International Limited",
+      "shares_allocated": 60000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Abstract Enigma Limited",
+      "shares_allocated": 1470000,
+      "pct_of_offer_shares": 1.08,
+      "relationship": "Existing Minority Shareholder or close associate and Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 1092000,
+      "pct_of_offer_shares": 0.81,
+      "relationship": "Existing Minority Shareholder or close associate and Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "shares_allocated": 322100,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Existing Minority Shareholder or close associate and Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "RBC Global Asset Management (UK) Limited",
+      "shares_allocated": 707900,
+      "pct_of_offer_shares": 0.52,
+      "relationship": "Close associate of RBC Global Asset Management (Asia) Limited",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Mirae Investors",
+      "shares_allocated": 15000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Existing Minority Shareholders or close associates and Cornerstone Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Mirae Asset Global Investments (Hong Kong) Limited",
+      "shares_allocated": 44000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Close associate of Mirae Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited",
+      "shares_allocated": 176000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Close associate of Mirae Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CPIC Investors",
+      "shares_allocated": 35000,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "Existing Minority Shareholders or close associates and Cornerstone Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 101000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Existing Minority Shareholder or close associate and Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Taikang Asset Management (Hong Kong) Co., Ltd.",
+      "shares_allocated": 3000,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Close associate of Taikang Life",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps)",
+      "shares_allocated": 3536800,
+      "pct_of_offer_shares": 2.61,
+      "relationship": "Connected client; same group as CICC Hong Kong Securities Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CICC Financial Trading Limited (in connection with Greenwoods OTC Swaps)",
+      "shares_allocated": 1473600,
+      "pct_of_offer_shares": 1.09,
+      "relationship": "Connected client; same group as CICC Hong Kong Securities Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited and JPMorgan Asset Management (Taiwan) Limited",
+      "shares_allocated": 1780000,
+      "pct_of_offer_shares": 1.31,
+      "relationship": "Same group as J.P. Morgan Securities (Asia Pacific) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 4039300,
+      "pct_of_offer_shares": 2.98,
+      "relationship": "Same group as UBS AG Hong Kong Branch",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "First Sentier Investors (Hong Kong) Limited",
+      "shares_allocated": 235000,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Same group as Morgan Stanley via MUFG",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Guotai Junan Financial Products Limited",
+      "shares_allocated": 6000,
+      "pct_of_offer_shares": 0.0,
+      "relationship": "Same group as Guotai Junan Securities (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "BNP Paribas Asset Management UK Limited",
+      "shares_allocated": 530000,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "Same group as BNP Paribas",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 506300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Same group as CITICS Brokerage",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.75,
+  "top25_placees_pct_of_offer_shares": 86.6,
+  "notes": "Subscription multiples are stated before the Offer Size Adjustment Option; all cornerstone shares are locked up until 2025-11-19. Clawback is shown as N/A and the document states no reallocation of the additional shares between tranches, so false is recorded; UBS AM Singapore appears twice in the waiver table under different categories."
+}

@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Indigo Rainbow Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "CK Hutchison Holdings Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Member of Hutchison Ports Group (indirectly wholly owned by HPH, controlled by CKHH). Operating companies of certain Hutchison Ports terminals have arm's length terminal services arrangements with the issuer or its affiliates.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Indigo Rainbow is indirectly wholly-owned by Hutchison Port Holdings Limited, indirectly controlled by CK Hutchison Holdings Limited; the Hutchison Ports Group has terminal services arrangements with the Company.",
+      "source_page": 393
+    },
+    {
+      "name": "Ms. HUNG Chi-Li (洪綺勵)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Sister of existing Shareholder Mr. Hung; directors state she is not a close associate of Mr. Hung. Introduced to the Company by Mr. Hung. Director of Taiwan companies in logistics/investment.",
+      "investment_amount_text": "US$13.00 million",
+      "evidence": "Ms. Hung is an individual Cornerstone Investor and an Independent Third Party... is the sister, and is not a close associate, of Mr. Hung. Ms. Hung became acquainted with the Company through Mr. Hung.",
+      "source_page": 394
+    },
+    {
+      "name": "Worldwide Logistics Holding HK Limited (環世物流控股香港有限公司)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Lin Jie (林傑)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Global logistics services provider and freight forwarder; was one of the Company's customers during the Track Record Period.",
+      "investment_amount_text": "US$12.87 million (HK$99.99 million)",
+      "evidence": "WWL Group is a global logistics services provider and leading freight forwarding company headquartered in Shanghai. During the Track Record Period, WWL Group was one of our customers.",
+      "source_page": 394
+    },
+    {
+      "name": "Metro Shine Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Chang Shun-Chi (張順吉) and family",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Mr. Chang and family. Mr. Chang founded Maxmart Shipping & Trading, which was one of the Company's suppliers during the Track Record Period.",
+      "investment_amount_text": "US$9.00 million",
+      "evidence": "Metro Shine Group Limited is an investment holding company incorporated in the BVI, wholly owned by Mr. Chang Shun-Chi and his family members. During the Track Record Period, Maxmart was one of our suppliers.",
+      "source_page": 394
+    },
+    {
+      "name": "Ms. WANG Yi-Fen (王意分)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Sister-in-law of Mr. Hung (existing Shareholder), wife of Mr. Hung Chen-Yang; not a close associate of Mr. Hung per directors. Her husband's company Central Freight was a supplier of the Company. Introduced by Mr. Hung.",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "Ms. Wang is an individual Cornerstone Investor and an Independent Third Party... Central Freight was one of our suppliers. Ms. Wang became acquainted with our Company through the introduction of Mr. Hung.",
+      "source_page": 395
+    },
+    {
+      "name": "Crane Movement",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Hung",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder (approx. 2.12% as of Latest Practicable Date). Wholly owned by Mr. Hung, founder of United Logistics, which was a supplier of the Company.",
+      "investment_amount_text": "US$6.00 million",
+      "evidence": "Crane Movement is a company incorporated in the BVI, wholly owned by Mr. Hung... Crane Movement is an existing Shareholder holding approximate 2.12% Shares as of the Latest Practicable Date.",
+      "source_page": 395
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Ms. Wang's domicile is not stated in the chapter. Ms. Hung's and Mr. Hung's domicile is inferred from Taiwan-based companies named in the chapter. Chapter describes Mr. Hung and several investors as Independent Third Parties despite family or supplier links; related_to_issuer reflects the disclosed links. Crane Movement is classified as a holding vehicle of an individual. Mr. Hung's domicile is not explicitly stated."
+}

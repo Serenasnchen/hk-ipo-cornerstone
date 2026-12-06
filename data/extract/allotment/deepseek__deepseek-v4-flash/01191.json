@@ -1,0 +1,170 @@
+{
+  "offer_price_hkd": 114.0,
+  "offer_shares_total": 13431500,
+  "hk_public_offer_subscription_multiple": 1296.89,
+  "international_offer_subscription_multiple": 15.51,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 116,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP)",
+      "shares_allocated": 2192950,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 2.45,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Winwin Technology Investment Co., Limited / 雙贏科技投資有限公司 (“Winwin Technology”)",
+      "shares_allocated": 1754350,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.96,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Kingsoft Cloud Network Corporation Limited / 金山雲網絡有限公司 (“Kingsoft Cloud Network”)",
+      "shares_allocated": 343600,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd. (“UBS AM Singapore”)",
+      "shares_allocated": 1374450,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd. (“Perseverance Asset Management”)",
+      "shares_allocated": 687200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.77,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    },
+    {
+      "name": "E Fund",
+      "shares_allocated": 343600,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.38,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-28",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP)",
+      "shares_allocated": 2192950,
+      "pct_of_offer_shares": 16.33,
+      "relationship": "A cornerstone investor and close associate of existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 825000,
+      "pct_of_offer_shares": 6.14,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 156150,
+      "pct_of_offer_shares": 1.16,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (“CSI”)",
+      "shares_allocated": 187850,
+      "pct_of_offer_shares": 1.4,
+      "relationship": "Close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management Co., Ltd. (易方達基金管理有限公司) (“E Fund Management”)",
+      "shares_allocated": 17000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Ltd. (易方達資產管理(香港)有限公司) (“E Fund HK”)",
+      "shares_allocated": 154600,
+      "pct_of_offer_shares": 1.15,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Galaxy International Investment Company Limited (“CGII”)",
+      "shares_allocated": 80000,
+      "pct_of_offer_shares": 0.6,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (“GTJAI”)",
+      "shares_allocated": 156000,
+      "pct_of_offer_shares": 1.16,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd (“Bosera AM”)",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.15,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd. (“Fullgoal Fund”)",
+      "shares_allocated": 46000,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited (“Fullgoal HK”)",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected Client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.38,
+  "top25_placees_pct_of_offer_shares": 95.0,
+  "notes": "Cornerstone table does not include % of offer shares, only % of total issued shares. Clawback not triggered."
+}

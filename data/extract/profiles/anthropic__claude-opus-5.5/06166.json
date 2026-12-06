@@ -1,0 +1,183 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Baring Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "MassMutual",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "an over US$470 billion global asset management firm that partners with institutional, insurance, and intermediary clients",
+      "source_page": 394
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder or close associate of one",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Morgan Stanley is a global financial services firm... investment banking, sales and trading",
+      "source_page": 394
+    },
+    {
+      "name": "HCEP Master Fund and HCEP Long Only Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "HCEP Management Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "investment fund whose primary purpose is to make China-related equity investments; managed by HCEP Management",
+      "source_page": 394
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "fund management company incorporated in Singapore... primary focus on equity investment funds",
+      "source_page": 394
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "global-leading hedge fund manager... manages equity long-short hedge funds",
+      "source_page": 395
+    },
+    {
+      "name": "Funds managed by Weiss Asset Management LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Weiss Asset Management LP",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "WAM is a global, multi-strategy investment manager",
+      "source_page": 395
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC – Bosideng Industry Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "objective is to deliver risk adjusted absolute return",
+      "source_page": 395
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth",
+      "source_page": 396
+    },
+    {
+      "name": "Schonfeld Global Master Fund L.P. and Schonfeld IR Master Fund Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Schonfeld Strategic Partners Fund LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Schonfeld is a global, diversified alternative investment management firm",
+      "source_page": 396
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Tony Chin",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "multi-strategy discretionary investment fund with wide investor base",
+      "source_page": 396
+    },
+    {
+      "name": "Alpine Flagship Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Tony Tianyuan Song",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "exempted company fund managed by Alpine Investment Management Limited, SFC Type 9 licensed",
+      "source_page": 397
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Dymon Asia Capital Ltd (controlled by Danny Yong)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "multi-manager, multi-asset class fund which seeks to generate absolute consistent uncorrelated returns",
+      "source_page": 397
+    },
+    {
+      "name": "Aqua Ocean Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Boyu provides growth and transformational capital for leading companies",
+      "source_page": 397
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "focusing on healthcare, TMT and consumer industries investment; invested as pre-IPO and cornerstone investor",
+      "source_page": 398
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder or close associate of one",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 398
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "wholly-owned subsidiary of ICBC; issues wealth management products; subscribing through QDIIs",
+      "source_page": 398
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts from table (US$ million). HCEP, Alpine and 3W fund strategies are not explicitly described as hedge funds; classified as hedge_fund given absolute-return/fund structure (HCEP and Alpine could alternatively be long-only asset managers). DAMSIMF has an Australian sovereign wealth fund holding over 30%. ICBC WM is a bank wealth management subsidiary investing client money; could also be asset_manager_long_only."
+}

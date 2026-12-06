@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Fund Resources Investment Holding Group Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "Funde Sino Life Insurance Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Fund Resources is wholly owned by Funde Sino Life Insurance Company Limited... a national professional life insurance company based in Shenzhen.",
+      "source_page": 462
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Sage Partners Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.50 million",
+      "evidence": "Cayman exempted company managed by Sage Partners Limited, an SFC Type 9 licensed manager; a discretionary fund focusing on healthcare and emerging technologies.",
+      "source_page": 462
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of Haitong International Securities (an underwriter, sister subsidiary of GTHT); holds shares via OTC swaps for Kunyang New Pattern No. 1 Private Securities Investment Fund",
+      "investment_amount_text": "RMB10 million",
+      "evidence": "GTINV... indirectly wholly owned by GTHT, a leading securities firm in China; holds Offer Shares to hedge Kunyang OTC Swaps for GTHT Ultimate Client (Kunyang).",
+      "source_page": 462
+    },
+    {
+      "name": "TFI Investment Fund SPC (acting for and on behalf of its segregated portfolio, TFI Lakeside SP)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Tianfeng Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of TFI Securities, an underwriter wholly owned by Tianfeng Securities",
+      "investment_amount_text": "HK$10.00 million",
+      "evidence": "Investment manager TFI Asset Management Limited... indirectly wholly owned by Tianfeng Securities Co., Ltd.",
+      "source_page": 463
+    },
+    {
+      "name": "Main Source Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Xue Shouguang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10.00 million",
+      "evidence": "Investment company... wholly owned by Mr. Xue Shouguang, who is a veteran investor.",
+      "source_page": 464
+    },
+    {
+      "name": "YStem Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Deng Han",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "Investment company held 60% by Mr. Deng Han and 40% by Mr. Song Yibo.",
+      "source_page": 464
+    },
+    {
+      "name": "Awaken Thunder Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$4.00 million",
+      "evidence": "Investment company licensed by SFC for Type 1, 4 and 9 (asset management); owned 34% Ms. Zhou Yuan, 33% Mr. Wu Bo, 33% Mr. Zhang Wenzhen.",
+      "source_page": 464
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "GTINV's economic interest passes to Kunyang New Pattern No. 1 Private Securities Investment Fund (managed by Shanghai Kunyang, ultimately owned 75% by Zhou Kejun); classified as broker affiliate per instructions. Awaken Thunder type unclear (licensed asset manager owned by individuals). Sage Partners could be hedge fund or long-only discretionary fund. YStem ultimate parent given as majority holder Deng Han. Investors introduced via Company's business partners, but stated as Independent Third Parties."
+}

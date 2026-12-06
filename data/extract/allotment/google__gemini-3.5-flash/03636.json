@@ -1,0 +1,197 @@
+{
+  "offer_price_hkd": 30.0,
+  "offer_shares_total": 36765600,
+  "hk_public_offer_subscription_multiple": 143.46,
+  "international_offer_subscription_multiple": 12.78,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 96,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Glencore International AG",
+      "shares_allocated": 7780800,
+      "pct_of_offer_shares": 21.16,
+      "pct_of_total_issued_shares_after": 5.29,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "Stoneylake Global Alpha Fund",
+      "shares_allocated": 2593600,
+      "pct_of_offer_shares": 7.05,
+      "pct_of_total_issued_shares_after": 1.76,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "NR 1 SP",
+      "shares_allocated": 2074800,
+      "pct_of_offer_shares": 5.64,
+      "pct_of_total_issued_shares_after": 1.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited/華夏基金管理(香港)有限公司",
+      "shares_allocated": 778000,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "New Asia Ferrell Asset Management Limited/新亞洲富怡資產管理有限公司",
+      "shares_allocated": 778000,
+      "pct_of_offer_shares": 2.12,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "Bridge Zone Group Limited/聯域集團有限公司",
+      "shares_allocated": 770200,
+      "pct_of_offer_shares": 2.09,
+      "pct_of_total_issued_shares_after": 0.52,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "Zhengxin Group Investment Limited",
+      "shares_allocated": 518600,
+      "pct_of_offer_shares": 1.41,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-09",
+      "source_page": 6
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited/欣旺達財資(香港)有限公司",
+      "shares_allocated": 333200,
+      "pct_of_offer_shares": 0.91,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-09",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 42.5,
+  "waiver_allottees": [
+    {
+      "name": "Stoneylake Global Alpha Fund",
+      "shares_allocated": 2590000,
+      "pct_of_offer_shares": 7.04,
+      "relationship": "Allottees with consent under Chapter 4.15 of the Guide in relation to allocations of further H Shares to Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "NR 1 SP",
+      "shares_allocated": 778000,
+      "pct_of_offer_shares": 2.12,
+      "relationship": "Allottees with consent under Chapter 4.15 of the Guide in relation to allocations of further H Shares to Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 778000,
+      "pct_of_offer_shares": 2.12,
+      "relationship": "Allottees with consent under Chapter 4.15 of the Guide in relation to allocations of further H Shares to Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "New Asia Ferrell Asset Management Limited",
+      "shares_allocated": 753000,
+      "pct_of_offer_shares": 2.05,
+      "relationship": "Allottees with consent under Chapter 4.15 of the Guide in relation to allocations of further H Shares to Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Bridge Zone Group Limited",
+      "shares_allocated": 750000,
+      "pct_of_offer_shares": 2.04,
+      "relationship": "Allottees with consent under Chapter 4.15 of the Guide in relation to allocations of further H Shares to Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited (欣旺達財資(香港)有限公司)",
+      "shares_allocated": 333000,
+      "pct_of_offer_shares": 0.91,
+      "relationship": "Allottees with consent under Chapter 4.15 of the Guide in relation to allocations of further H Shares to Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited (“HTCI”)",
+      "shares_allocated": 403600,
+      "pct_of_offer_shares": 1.1,
+      "relationship": "HTCI and Huatai Financial Holdings (Hong Kong) Limited are group companies within the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CSOP Asset Management Limited (“CSOP AM”)",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "CSOP AM and Huatai are group companies within the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited (“CSI”)",
+      "shares_allocated": 182600,
+      "pct_of_offer_shares": 0.5,
+      "relationship": "CSI and CLSA Limited are group companies within the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited (“CITIC SAMC”)",
+      "shares_allocated": 36000,
+      "pct_of_offer_shares": 0.1,
+      "relationship": "CITIC AMC and CLSA are group companies within the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited (“China AMC (HK)”)",
+      "shares_allocated": 1556000,
+      "pct_of_offer_shares": 4.23,
+      "relationship": "China AMC (HK) and CLSA are group companies within the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "ABCI Asset Management Limited (“ABCI AM”)",
+      "shares_allocated": 1000,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "ABCI AM, ABCI Capital Limited and ABCI Securities Company Limited are group companies within the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.16,
+  "top25_placees_pct_of_offer_shares": 99.98,
+  "notes": "Glencore International AG has agreed to two lock-up tranches: 2,593,600 H Shares are locked up until 9 July 2026 and 5,187,200 H Shares are locked up until 9 January 2029."
+}

@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Jiantou International (Hong Kong) Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiande State-owned Assets Management Service Center",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted with the investor in ordinary course of operations; chapter states it is independent of the Group, connected persons and existing Shareholders.",
+      "investment_amount_text": "HK$30 million",
+      "evidence": "Jiantou International is a wholly-owned subsidiary of Jiande State-owned Assets Management Co., Ltd. and ultimately controlled by Jiande State-owned Assets Management Service Center (建德市國有資產管理服務中心).",
+      "source_page": 203
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Only one cornerstone investor. Investor description starts on page 196 in the chapter's own numbering; source page given as PDF page 203 where the cornerstone placing and investor are introduced. The chapter's investor section begins on PDF page 205. Domicile taken as Hong Kong-incorporated entity controlled from mainland China; domicile set to mainland_china based on ultimate parent location."
+}

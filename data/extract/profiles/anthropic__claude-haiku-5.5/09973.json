@@ -1,0 +1,150 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of ShanRui SP)",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "China State-Owned Enterprise Mixed-Ownership Reform Fund Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$1,480.00 million",
+      "evidence": "Owned 99.93% by China State-Owned Enterprise Mixed-Ownership Reform Fund Co., Ltd., a national fund approved by the State Council, entrusted by SASAC and initiated by China Chengtong Holdings.",
+      "source_page": 444
+    },
+    {
+      "name": "HHLR Advisors, Ltd. (on behalf of the HHLRA Funds)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$60.00 million",
+      "evidence": "HHLR Advisors, Ltd., part of the Hillhouse Group, is a Cayman Islands investment manager of investment funds; it collaborates with enterprises across industrial, consumer, healthcare and business services sectors.",
+      "source_page": 444
+    },
+    {
+      "name": "Shanghai Greenwoods and CICC Financial Trading Limited (in connection with Greenwoods OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China International Capital Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICCHKS holding securities non-discretionary for clients; ultimate clients are domestic private funds managed by Shanghai Greenwoods.",
+      "investment_amount_text": "US$55.00 million",
+      "evidence": "CICC FT is a wholly-owned subsidiary of China International Capital Corporation Limited, holding securities on a non-discretionary basis on behalf of independent third parties via Greenwoods OTC Swaps.",
+      "source_page": 444
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited (HK Greenwoods)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Affiliate of Shanghai Greenwoods; not an issuer relationship.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "HK Greenwoods is a private fund management company incorporated in Hong Kong, acting as investment manager of Greenwoods Value Income Fund; Mr. Jiang Jinzhi is an Independent Third Party.",
+      "source_page": 446
+    },
+    {
+      "name": "Huangshan Construction Investment (Hong Kong) International Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Huangshan Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders.",
+      "investment_amount_text": "US$41.00 million",
+      "evidence": "Wholly owned via Huangshan Construction Investment Group Co., Ltd., which is wholly owned by the State-owned Assets Supervision and Administration Commission of Huangshan Municipal People's Government.",
+      "source_page": 446
+    },
+    {
+      "name": "Jinghui Ruiying (Hong Kong) Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Hefei Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders; controlled through Nexchip Semiconductor Corporation (SSE: 688249).",
+      "investment_amount_text": "US$41.00 million",
+      "evidence": "Wholly owned by Hefei Jinghui Ruiying, 99.9667% owned by Nexchip, whose actual controller is the State-owned Assets Supervision and Administration Commission of Hefei Municipal People's Government.",
+      "source_page": 446
+    },
+    {
+      "name": "Horizon Together Holding Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Horizon Robotics",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$40.00 million",
+      "evidence": "Horizon Together is wholly owned by Horizon Robotics (Stock Exchange: 9660), a leading intelligent driving technology company providing core technologies for intelligent driving.",
+      "source_page": 447
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$33.00 million",
+      "evidence": "Dajia Life is a professional life insurance company, a subsidiary of Dajia Insurance Group ultimately controlled by China Insurance Security Fund Company Limited, wholly owned by the Ministry of Finance.",
+      "source_page": 447
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$33.00 million",
+      "evidence": "Exempted limited partnership in Cayman Islands focusing on healthcare, telecommunication, media, technology and consumer investment; GP ultimately controlled by Mr. Eric Li, an Independent Third Party; pre-IPO investor in several HK-listed companies.",
+      "source_page": 447
+    },
+    {
+      "name": "GOTION HIGH-TECH (HK) LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Gotion High-tech Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders.",
+      "investment_amount_text": "US$29.00 million",
+      "evidence": "Wholly-owned subsidiary of Gotion High-tech Co., Ltd., a new energy battery enterprise listed on the Shenzhen Stock Exchange (002074) and the Swiss Stock Exchange.",
+      "source_page": 448
+    },
+    {
+      "name": "Hefei Jianhui Zhanxin Cornerstone Investment Company Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Hefei Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders.",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Wholly owned by Jianhui Fund; general partner Hefei Jiantou Capital Management Co., Ltd. is actually controlled by the State-owned Assets Supervision and Administration Commission of Hefei Municipal People's Government.",
+      "source_page": 448
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Will subscribe through QDIIs.",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "PSBC Wealth, established December 18, 2019, is 100% held by Postal Savings Bank of China Co., Ltd. (stock code: 1658), ultimately controlled by China Post Group Corporation Limited; business includes wealth management products.",
+      "source_page": 448
+    },
+    {
+      "name": "Xingyu Automotive Lighting (Hong Kong) Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Changzhou Xingyu Automotive Lighting Systems Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned by Xingyu Co., Ltd., which is a supplier of lighting products to the Company.",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Xingyu Co., Ltd. is our supplier of lighting products, the procurement contract of which was entered into on an arm's length basis and in the ordinary course of business.",
+      "source_page": 449
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment type and domicile for HHLRA, Horizon Together, Martis Fund and HK Greenwoods were not fully specified in the chapter; 'other' used where Cayman or location not stated. Related-party status for non-close-associate investors follows the general independent third party statement. Investor order follows the chapter introduction and the price tables."
+}

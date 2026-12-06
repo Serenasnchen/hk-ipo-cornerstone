@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Guizhou New Industrialization Development Equity Investment Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Guizhou Provincial Department of Finance (via Guixin Ruihe) and Guizhou State-owned Assets Supervision and Administration Commission (via Guizhou Industrial Development)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder holding approximately 2.05% of issued share capital as of September 30, 2025; holds less than 5% as of prospectus date.",
+      "investment_amount_text": "US$97.8 million (RMB 700 million actual subscription amount)",
+      "evidence": "Owned by general partner Guixin Ruihe and limited partner Guizhou Industrial Development; ultimately controlled by Guizhou Provincial Department of Finance and Guizhou SASAC.",
+      "source_page": 282
+    },
+    {
+      "name": "Pointer Investment (Hong Kong) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Xiamen ITG Group Corp., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly owned by Xiamen ITG Group Corp., Ltd., a Shanghai-listed company in supply chain management and health technology; no relationship to issuer stated.",
+      "investment_amount_text": "US$27.9 million",
+      "evidence": "Pointer Investment is wholly owned by Xiamen ITG Group Corp., Ltd., a company whose shares are listed on the Shanghai Stock Exchange, primarily engaged in supply chain management and health technology businesses.",
+      "source_page": 282
+    },
+    {
+      "name": "CALB Group Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Listed on the Hong Kong Stock Exchange (stock code 03931); provides comprehensive product solutions for power and energy storage new energy market. No relationship to issuer stated.",
+      "investment_amount_text": "US$19.8 million",
+      "evidence": "CALB Group primarily provides comprehensive product solutions and full lifecycle management for the new energy full scenario application market represented by power and energy storage.",
+      "source_page": 283
+    },
+    {
+      "name": "Dongsheng Pulead Technology and Guotai Junan Investments (Hong Kong) Limited (in connection with Dongsheng Pulead OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Guotai Haitong Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "GTINV holds shares as hedge for OTC swaps with GTHT Ultimate Client (Dongsheng Pulead Technology), which GTINV states is an independent third party; ultimately controlled by Mr. Gao Li.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "GTINV, a broker's indirectly wholly owned subsidiary, will hold the Offer Shares on a non-discretionary basis to hedge OTC swaps; economic returns pass to GTHT Ultimate Client (Dongsheng Pulead Technology).",
+      "source_page": 283
+    },
+    {
+      "name": "NR 1 SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Segregated portfolio of North Rock SPC (Cayman Islands), managed by North Rock Capital Management, LLC; no ultimate beneficial owner with 30% or more beneficial ownership.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "NR 1 SP is a segregated portfolio of North Rock SPC, a Cayman Islands exempted company; managed by North Rock Capital Management, LLC, a multi-PM investment platform.",
+      "source_page": 283
+    },
+    {
+      "name": "Shanghai Gaoyi and Huatai Capital Investment Limited (in connection with Gaoyi OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI holds shares as single counterparty of back-to-back TRS for Ultimate Client (Gaoyi), a fund managed by Shanghai Gaoyi Asset Management Partnership; Ultimate Client stated to be independent third party of the Company.",
+      "investment_amount_text": "US$11.0 million",
+      "evidence": "HTCI will act as single counterparty of a back-to-back total return swap with Huatai Securities, fully funded by an ultimate client, the Ultimate Client (Gaoyi), an investment fund managed by Shanghai Gaoyi.",
+      "source_page": 284
+    },
+    {
+      "name": "Hunan Xingxiang Emerging Industry Investment Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Hunan Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder holding approximately 0.08% of issued share capital as of September 30, 2025; holds less than 1% as of prospectus date.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Private equity fund established in the PRC to support modern industrial system in Hunan Province; Hunan SASAC holds approximately 90% of Hunan Xingxiang Group, a sole provincial state-owned capital operation platform.",
+      "source_page": 285
+    },
+    {
+      "name": "Lens International (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Lens Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly-owned subsidiary of Lens Technology Co., Ltd. (Shenzhen ChiNext and HKEX listed), a precision manufacturing solution provider covering consumer electronics and smart vehicles. No relationship to issuer stated.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Lens International (HK) Limited is a wholly-owned subsidiary of Lens Technology Co., Ltd., an industry-leading integrated one-stop precision manufacturing solution provider.",
+      "source_page": 285
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder holding approximately 0.21% of issued share capital as of September 30, 2025; holds less than 1% as of prospectus date.",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Sunwoda Treasury was wholly owned by Sunwoda Electronic Co., Ltd., a Shenzhen-listed company primarily focusing on the lithium-ion battery industry.",
+      "source_page": 285
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Subscription amounts are as stated at the low-end offer price table; share numbers vary by offer price. Classification of Pointer Investment is uncertain as the chapter does not link its business to the issuer. Domicile for NR 1 SP is 'other' since the chapter gives no manager location beyond the Cayman vehicle. Investor-to-issuer relationships for several investors are not stated and set to null or false based on the general independence statement."
+}

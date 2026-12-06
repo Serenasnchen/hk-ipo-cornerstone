@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Chengdu High-tech Orinno Youchan Equity Investment Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Financial Bureau of State Capital of Chengdu Hi-Tech Zone",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$19,970,000 (approximately HK$156,736,542)",
+      "evidence": "Limited partnership managed by Chengdu High-tech New Economy Venture Capital Co., Ltd. and ultimately controlled and beneficially owned by Financial Bureau of State Capital of Chengdu Hi-Tech Zone",
+      "source_page": 273
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Shares subscribed and held via Caitong Fund High-tech New Orinno Overseas No. 191 (QDII) single asset management programme on behalf of Orinno Investment. Investor and QDII stated independent of the Company; acquainted through the Group's business network."
+}

@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 43.6,
+  "offer_shares_total": 5949700,
+  "hk_public_offer_subscription_multiple": 5.95,
+  "international_offer_subscription_multiple": 1.03,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 125,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "VH Nanchang Donghu Asset Capital LPF",
+      "shares_allocated": 448900,
+      "pct_of_offer_shares": 7.54,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-15",
+      "source_page": 4
+    },
+    {
+      "name": "BARJAI TRADING COMPANY LIMITED",
+      "shares_allocated": 455200,
+      "pct_of_offer_shares": 7.65,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-11-15",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 15.2,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 15.26,
+  "top25_placees_pct_of_offer_shares": 89.83,
+  "notes": "Cornerstone total of 904,100 shares (15.20%) matches the stated subtotal. The shareholder concentration table shows 3,904,100 shares allotted to top 25 shareholders, but the document does not name them, so no waiver allottees are listed."
+}

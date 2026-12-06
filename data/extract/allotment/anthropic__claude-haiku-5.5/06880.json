@@ -1,0 +1,449 @@
+{
+  "offer_price_hkd": 295.6,
+  "offer_shares_total": 19938300,
+  "hk_public_offer_subscription_multiple": 413.63,
+  "international_offer_subscription_multiple": 20.31,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 239,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GIC",
+      "shares_allocated": 2650760,
+      "pct_of_offer_shares": 13.29,
+      "pct_of_total_issued_shares_after": 1.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Fidelity International",
+      "shares_allocated": 2650760,
+      "pct_of_offer_shares": 13.29,
+      "pct_of_total_issued_shares_after": 1.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "BlackRock",
+      "shares_allocated": 662680,
+      "pct_of_offer_shares": 3.32,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Mercedes-Benz AG",
+      "shares_allocated": 662680,
+      "pct_of_offer_shares": 3.32,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Oaktree",
+      "shares_allocated": 530140,
+      "pct_of_offer_shares": 2.66,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Golden Link",
+      "shares_allocated": 397600,
+      "pct_of_offer_shares": 1.99,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Franklin Templeton",
+      "shares_allocated": 265060,
+      "pct_of_offer_shares": 1.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Boyu",
+      "shares_allocated": 265060,
+      "pct_of_offer_shares": 1.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Gaoyi Entities",
+      "shares_allocated": 265060,
+      "pct_of_offer_shares": 1.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "CPIC",
+      "shares_allocated": 265060,
+      "pct_of_offer_shares": 1.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 265060,
+      "pct_of_offer_shares": 1.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "ChinaAMC (HK)",
+      "shares_allocated": 265060,
+      "pct_of_offer_shares": 1.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "Suzhou Mosu",
+      "shares_allocated": 656060,
+      "pct_of_offer_shares": 3.29,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    },
+    {
+      "name": "GigaDevice",
+      "shares_allocated": 159040,
+      "pct_of_offer_shares": 0.8,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-07",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.95,
+  "waiver_allottees": [
+    {
+      "name": "Mercedes-Benz AG",
+      "shares_allocated": 662680,
+      "pct_of_offer_shares": 3.32,
+      "relationship": "A Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GIC",
+      "shares_allocated": 1060000,
+      "pct_of_offer_shares": 5.32,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Fidelity International",
+      "shares_allocated": 1060000,
+      "pct_of_offer_shares": 5.32,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "BlackRock Asset Management North Asia Limited",
+      "shares_allocated": 397600,
+      "pct_of_offer_shares": 1.99,
+      "relationship": "A close associate of BlackRock, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Golden Link",
+      "shares_allocated": 389600,
+      "pct_of_offer_shares": 1.95,
+      "relationship": "A Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "FRANKLIN TEMPLETON INVESTMENTS (ASIA) LIMITED",
+      "shares_allocated": 159000,
+      "pct_of_offer_shares": 0.8,
+      "relationship": "A close associate of Franklin Templeton, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Boyu Capital Management (Singapore) Pte. Ltd.",
+      "shares_allocated": 95400,
+      "pct_of_offer_shares": 0.48,
+      "relationship": "A close associate of Boyu, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Boyu Capital Investment Management Co Ltd",
+      "shares_allocated": 63600,
+      "pct_of_offer_shares": 0.32,
+      "relationship": "A close associate of Boyu, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 53000,
+      "pct_of_offer_shares": 0.27,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CPIC IMHK",
+      "shares_allocated": 10620,
+      "pct_of_offer_shares": 0.05,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Pacific Asset Management",
+      "shares_allocated": 42380,
+      "pct_of_offer_shares": 0.21,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 53000,
+      "pct_of_offer_shares": 0.27,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "ChinaAMC (HK)",
+      "shares_allocated": 47700,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 5300,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "A close associate of ChinaAMC (HK), a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CDH EMERGING MARKETS FUND II, L.P.",
+      "shares_allocated": 26500,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "A close associate of Cognitive Dynamics Limited and OG Blaze Dynamics Limited, existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "CDH Prime Growth, L.P.",
+      "shares_allocated": 106000,
+      "pct_of_offer_shares": 0.53,
+      "relationship": "A close associate of Cognitive Dynamics Limited and OG Blaze Dynamics Limited, existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Granite Asia IX VCC (acting for and in respect of GX Access)",
+      "shares_allocated": 13200,
+      "pct_of_offer_shares": 0.07,
+      "relationship": "An existing Shareholder and a close associate of GGV Capital VI L.P., GGV Capital VI Entrepreneurs Fund L.P. and GGV Capital VI Plus L.P., existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Infore Capital Management (Hong Kong) Limited",
+      "shares_allocated": 26500,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "A close associate of Wise Impact Asia Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "AEZ Capital Master Fund",
+      "shares_allocated": 2600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited",
+      "shares_allocated": 2600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A close associate of Eastern Bell International XXVIII Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "SMB Holding Corporation",
+      "shares_allocated": 397600,
+      "pct_of_offer_shares": 1.99,
+      "relationship": "An existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Oman Investment Authority",
+      "shares_allocated": 25000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "A close associate of Eagle Fixed Income Alternative Investments Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Jabal China AMC Loong Equity Fund",
+      "shares_allocated": 1500,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A close associate of Eagle Fixed Income Alternative Investments Limited, an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Taibai Investments Pte. Ltd",
+      "shares_allocated": 265000,
+      "pct_of_offer_shares": 1.33,
+      "relationship": "A close associate of Anderson Investments Pte. Ltd., an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "Blue Lake Capital Opportunity Fund I, L.P.",
+      "shares_allocated": 2600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A close associate of each of Blue Lake Capital Opportunity Fund I (HongKong) Limited and Blue Lake Fund, L.P., existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Mr. HU Lei",
+      "shares_allocated": 6560,
+      "pct_of_offer_shares": 0.03,
+      "relationship": "A close associate of each of Blue Lake Capital Opportunity Fund I (HongKong) Limited and Blue Lake Fund, L.P., existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 8000,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "A close associate of HTPE Explore L.P., an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Giga Industries Limited",
+      "shares_allocated": 2600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A close associate of each of Mega Prime Development Limited and GBA Equity Fund I LPF, existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "CICC FT (in connection with Gaoyi OTC Swaps)",
+      "shares_allocated": 143140,
+      "pct_of_offer_shares": 0.72,
+      "relationship": "A Cornerstone Investor and a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 14
+    },
+    {
+      "name": "DWS Investments Hong Kong Limited",
+      "shares_allocated": 7860,
+      "pct_of_offer_shares": 0.04,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "DWS Investment GmbH",
+      "shares_allocated": 177140,
+      "pct_of_offer_shares": 0.89,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "JP Morgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 265000,
+      "pct_of_offer_shares": 1.33,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 1300,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 1300,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 14
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 18.61,
+  "top25_placees_pct_of_offer_shares": 85.34,
+  "notes": "Pacific Asset Management is described as a cornerstone investor in the waiver table but is absent from the cornerstone table, and Golden Link appears with 389,600 shares in the waiver table versus 397,600 on page 10. Cornerstone lock-up is January 7, 2027 for all rows; Controlling Shareholder lock-up runs to July 7, 2027 but is not a cornerstone."
+}

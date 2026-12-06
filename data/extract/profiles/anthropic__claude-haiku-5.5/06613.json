@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Green Better Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation (HKEX: 1810)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of Xiaomi Corporation; chapter states no relationship with the Group beyond the cornerstone investment.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Green Better is a wholly-owned subsidiary of Xiaomi Corporation, listed on the Stock Exchange (stock code 1810), an investment holding company in smartphones, IoT and smart EVs.",
+      "source_page": 282
+    },
+    {
+      "name": "Olympic Country Company Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Bureau of Shunde District, Foshan City",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Parent is Olympic Circuit Technology (Shanghai-listed PCB maker); no relationship with the Group is stated.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Its parent company is Olympic Circuit Technology (603920.SH). The ultimate controlling entity of Olympic Circuit is the State-owned Assets Supervision and Administration Bureau of Shunde District, Foshan City.",
+      "source_page": 282
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG (SIX: UBSG; NYSE: UBS)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as delegate of investment manager for UBS China and Greater China equity funds; no relationship with the Group is stated.",
+      "investment_amount_text": "US$50 million",
+      "evidence": "UBS AM Singapore has entered into a cornerstone investment agreement as delegate of the investment manager for UBS (Lux) Equity Fund and other China-focused UBS funds and mandates.",
+      "source_page": 282
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Brookfield Corporation (NYSE/TSX: BN)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Investment manager of Oaktree Emerging Markets Equity Fund and separately managed accounts; no relationship with the Group is stated.",
+      "investment_amount_text": "US$25 million",
+      "evidence": "Oaktree Capital Management, L.P. is the investment manager of Oaktree Emerging Markets Equity Fund, L.P. and separately managed accounts within its Emerging Markets Equity strategy.",
+      "source_page": 282
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Benjamin Levine (only individual owning more than 30% of LMR Partners LLP)",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by LMR Partners LLP; no relationship with the Group is stated.",
+      "investment_amount_text": "US$30 million",
+      "evidence": "LMR Multi-Strategy Master Fund Limited is established in the Cayman Islands and managed by LMR Partners LLP, a global multi-strategy investment firm specializing in market-neutral trading strategies.",
+      "source_page": 283
+    },
+    {
+      "name": "Redwood Elite Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhao John Huan (ultimate controlling shareholder of Hony Capital, which controls Goldstream Investment Limited)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned investment holding of Goldstream Investment Limited (HKEX: 1328); Hony Capital is a PE platform with over 60% of GIL's interests.",
+      "investment_amount_text": "US$6 million",
+      "evidence": "Redwood Elite Limited invests on behalf of Goldstream Investment Limited (GIL), listed on HKEX (1328.HK), of which Hony Capital Group, L.P. is a controlling shareholder; Hony Capital is a private equity platform.",
+      "source_page": 283
+    },
+    {
+      "name": "QRT Master Fund SPC (Torus Fund SP)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Qube Research & Technologies Hong Kong Limited; no beneficial owner holds 30% or more.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Torus Fund SP is a segregated portfolio of QRT Master Fund SPC, managed by Qube Research & Technologies Hong Kong Limited, deploying diverse systematic investment strategies across geographies and asset classes.",
+      "source_page": 284
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly controlled by Greater Bay Area Homeland Development Fund LP; managed by Greater Bay Area Development Fund Management Limited (HK).",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Poly Platinum is wholly controlled by Greater Bay Area Homeland Development Fund LP, a private fund whose business encompasses private equity investment in the Greater Bay Area.",
+      "source_page": 284
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Tony Chin (ultimate beneficial owner of Infini Capital)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Infini Capital Management Limited, headquartered in Hong Kong and Abu Dhabi; no relationship with the Group is stated.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "Infini Global Master Fund is managed by Infini Capital Management Limited, with dual headquarters in Hong Kong and Abu Dhabi. The chapter does not state the fund's strategy.",
+      "source_page": 284
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Verition Fund Management NY, Inc. (no single natural person holds 30% or more)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Managed by Verition Fund Management LLC; no relationship with the Group is stated.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Verition Multi-Strategy Master Fund Ltd. is managed by Verition Fund Management LLC and is described as a multi-strategy, multi-manager hedge fund focused on global investment strategies.",
+      "source_page": 285
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "related_to_issuer is false for all investors based on the chapter's blanket statement that each cornerstone investor is independent of the Group and not an existing shareholder or close associate; no specific customer or supplier relationships are described. Xiaomi's and Brookfield's domiciles are not stated in the chapter. Domicile for Green Better uses its BVI incorporation. Infini's strategy is not described, so its type is other_or_unclear. The lock-up is six months from the Listing Date."
+}

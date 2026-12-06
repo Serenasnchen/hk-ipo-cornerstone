@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 31.62,
+  "offer_shares_total": 27386200,
+  "hk_public_offer_subscription_multiple": 4812.72,
+  "international_offer_subscription_multiple": 2.98,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 96,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities Asset Management Company Ltd",
+      "shares_allocated": 1400,
+      "pct_of_offer_shares": 0.0051,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.55,
+  "top25_placees_pct_of_offer_shares": 76.2,
+  "notes": "The announcement contains no cornerstone investor section. The placee concentration percentages are taken from the 'Allotment as % of total Offer Shares' column, assuming no over-allotment exercise."
+}

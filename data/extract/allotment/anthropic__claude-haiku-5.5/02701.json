@@ -1,0 +1,107 @@
+{
+  "offer_price_hkd": 10.8,
+  "offer_shares_total": 95000000,
+  "hk_public_offer_subscription_multiple": 131.83,
+  "international_offer_subscription_multiple": 2.51,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 59,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Guohua Life Insurance Co., Ltd.",
+      "shares_allocated": 4629600,
+      "pct_of_offer_shares": 4.9,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Harvest Oriental II SP",
+      "shares_allocated": 3703600,
+      "pct_of_offer_shares": 3.9,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Ms. Christine Tai",
+      "shares_allocated": 2777600,
+      "pct_of_offer_shares": 2.9,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Mr. An Jiangbo",
+      "shares_allocated": 925800,
+      "pct_of_offer_shares": 1.0,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "shares_allocated": 925800,
+      "pct_of_offer_shares": 1.0,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 13.6,
+  "waiver_allottees": [
+    {
+      "name": "Harvest Global Capital Investments Limited",
+      "shares_allocated": 2000000,
+      "pct_of_offer_shares": 2.11,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 7020000,
+      "pct_of_offer_shares": 7.39,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 6000000,
+      "pct_of_offer_shares": 6.32,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Private wealth management division of Huatai Financial Holdings (Hong Kong) Limited",
+      "shares_allocated": 5555400,
+      "pct_of_offer_shares": 5.85,
+      "relationship": "Connected client as a placee, with a cornerstone investor as one of its ultimate clients",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 7.39,
+  "top25_placees_pct_of_offer_shares": 80.19,
+  "notes": "Clawback not triggered; 9,500,000 HK and 85,500,000 international shares, no reallocation. Cornerstone lock-up ends 2026-09-22 for all five. The waiver list's Nil row for existing minority shareholders is omitted since no allocation was made; percentages in waiver table are of Offer Shares as stated."
+}

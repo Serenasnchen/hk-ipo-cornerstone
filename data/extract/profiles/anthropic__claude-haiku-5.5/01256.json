@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Beijing E-Town Shenghai Equity Investment Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Finance and State-Owned Assets Bureau of the Beijing Economic-Technological Development Area",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Ultimately under common control with E-Town Chuangxin Entrepreneurship Fund, which the chapter states is an existing shareholder of the Company.",
+      "investment_amount_text": "HK$348 million",
+      "evidence": "Held by E-Town Capital, a wholly-owned subsidiary of the Finance and State-Owned Assets Bureau of the Beijing Economic-Technological Development Area; a related fund is an existing shareholder.",
+      "source_page": 245
+    },
+    {
+      "name": "Hefei Construction Investment Emerging Industry Equity Investment Fund Partnership Enterprise (L.P.)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the Hefei Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "No specific relationship stated; covered only by the general independence statement in the chapter.",
+      "investment_amount_text": "HK$173 million",
+      "evidence": "Hefei City Construction Investment Holding is wholly owned by the State-owned Assets Supervision and Administration Commission of the Hefei Municipal People's Government.",
+      "source_page": 245
+    },
+    {
+      "name": "Ocean Fine Industrial Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tongfu Microelectronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly owned subsidiary of Tongfu, a Shenzhen-listed IC packaging and testing provider; a subsidiary of Tongfu was a supplier of the Company during the Track Record Period.",
+      "investment_amount_text": "HK$155 million",
+      "evidence": "Ocean Fine is a wholly owned subsidiary of Tongfu Microelectronics Co., Ltd., listed on Shenzhen Stock Exchange. A subsidiary of Tongfu was a supplier of the Company during the Track Record Period.",
+      "source_page": 245
+    },
+    {
+      "name": "Chipmore International Trading Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Hefei Chipmore Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Indirectly wholly owned by Hefei Chipmore Technology, whose controlling shareholder is one of the Company's five largest suppliers (Supplier C) in each period of the Track Record Period.",
+      "investment_amount_text": "HK$75 million",
+      "evidence": "Indirectly wholly owned by Hefei Chipmore Technology Co., Ltd., listed on Shanghai Stock Exchange. A controlling shareholder of Hefei Chipmore is one of the five largest suppliers, Supplier C.",
+      "source_page": 246
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Jointly owned by ten shareholders, none with 13% or more; no relationship stated beyond the general independence statement.",
+      "investment_amount_text": "HK$118 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and the establishment or management of private equity funds through its subsidiaries in the Greater Bay Area.",
+      "source_page": 246
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Connected client of CLSA Limited, an Overall Coordinator in the same group; close associate of existing Shareholder CITIC Securities Investment Co., Ltd.",
+      "investment_amount_text": "HK$100 million",
+      "evidence": "CITIC AM HK is a wholly-owned subsidiary of CITIC Securities International, itself wholly owned by CITIC Securities Company Limited, listed in Shanghai and Hong Kong; CITIC Securities' international asset management platform.",
+      "source_page": 246
+    },
+    {
+      "name": "Wang Zhaoyi holding vehicle: Direct Link Resources (Hong Kong) Company Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wang Zhaoyi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Wang Zhaoyi, described as an Independent Third Party.",
+      "investment_amount_text": "HK$100 million",
+      "evidence": "Direct Link Resources (Hong Kong) Company Limited is wholly owned by Wang Zhaoyi, an Independent Third Party. Its business covers investment management and high-end sports industry operations.",
+      "source_page": 247
+    },
+    {
+      "name": "Eurus Holdings SPC acting for OAAM Diversified Opportunities VI S.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "ORIX Corporation",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Management shares owned by Carnelian Hime Holding Limited, controlled by ORIX Corporation; investment manager ORIX Asia AM is 50% ORIX-controlled and 50% by an Independent Third Party.",
+      "investment_amount_text": "HK$33 million",
+      "evidence": "Eurus, a segregated portfolio company registered as a mutual fund with the Cayman Islands Monetary Authority, acts for OAAM DO VI. Carnelian's controlling shareholder is ORIX Corporation (TYO: 8591).",
+      "source_page": 247
+    },
+    {
+      "name": "Grit No.1 Equity Fund (sub-fund of Grit No.1 Family OFC)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "No party owns 30% or more of the fund or Grit No.1 Family OFC; investment manager Grit Asset Management is owned by individuals described as Independent Third Parties.",
+      "investment_amount_text": "HK$60 million",
+      "evidence": "Grit No.1 Equity Fund is a sub-fund of Grit No.1 Family OFC, a private open-ended fund company incorporated in Hong Kong in 2025, primarily engaged in equity investment based on fundamental value.",
+      "source_page": 248
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are the HK$ millions in the allocation table, excluding fees; E-Town Shenghai Fund, Hefei Construction Investment and Direct Link Resources have payable amounts of HK$351m, HK$175m and HK$101m including fees. GBAHIL's HK$118m covers two vehicles, Mega Prime (HK$59m) and Poly Platinum (HK$59m), managed by GBADFML; they are listed as one entry. CITIC AM HK's fund is CITIC Securities Asset Management (HK) Limited - Yuexiu, 100% invested by Yuexiu Financial International Holdings, a subsidiary of Guangzhou Yuexiu Capital Holdings (Shenzhen-listed). Investor types for Eurus/ORIX and Grit No.1 Equity Fund are not explicitly stated in the chapter and are judgment calls. Related_to_issuer is false where only the general independence statement applies."
+}

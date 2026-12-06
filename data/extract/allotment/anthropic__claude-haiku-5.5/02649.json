@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 11.0,
+  "offer_shares_total": 20336000,
+  "hk_public_offer_subscription_multiple": 5297.23,
+  "international_offer_subscription_multiple": 4.2,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 162,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Bosera Asset Management (International) Co., Limited",
+      "shares_allocated": 175000,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CHINA ASSET MANAGEMENT (HONG KONG) LIMITED",
+      "shares_allocated": 175000,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Value Partners Limited and Value Partners Hong Kong Limited",
+      "shares_allocated": 213000,
+      "pct_of_offer_shares": 1.05,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 17.7,
+  "top25_placees_pct_of_offer_shares": 77.39,
+  "notes": "The document has no cornerstone investor section. Value Partners' share of offer shares is 1.05% on page 6 but 3.93% in the connected client table on page 14, which appears inconsistent; the page 6 figure matches 213,000 of 20,336,000 shares."
+}

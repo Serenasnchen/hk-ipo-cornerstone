@@ -1,0 +1,251 @@
+{
+  "offer_price_hkd": 26.39,
+  "offer_shares_total": 65330000,
+  "hk_public_offer_subscription_multiple": 3764.63,
+  "international_offer_subscription_multiple": 30.46,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 104,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "shares_allocated": 6536200,
+      "pct_of_offer_shares": 10.0,
+      "pct_of_total_issued_shares_after": 1.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 5938500,
+      "pct_of_offer_shares": 9.09,
+      "pct_of_total_issued_shares_after": 1.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Boyu Capital Management (Singapore) Pte. Ltd.",
+      "shares_allocated": 4453900,
+      "pct_of_offer_shares": 6.82,
+      "pct_of_total_issued_shares_after": 1.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 2969200,
+      "pct_of_offer_shares": 4.54,
+      "pct_of_total_issued_shares_after": 0.73,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 2969200,
+      "pct_of_offer_shares": 4.54,
+      "pct_of_total_issued_shares_after": 0.73,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "shares_allocated": 2969200,
+      "pct_of_offer_shares": 4.54,
+      "pct_of_total_issued_shares_after": 0.73,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC – Disruptive Innovation Investment Fund SP",
+      "shares_allocated": 1484600,
+      "pct_of_offer_shares": 2.27,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 623500,
+      "pct_of_offer_shares": 0.95,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 267200,
+      "pct_of_offer_shares": 0.41,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "China Asset Management Co., Ltd.",
+      "shares_allocated": 890700,
+      "pct_of_offer_shares": 1.36,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Minhang Financial Investment Development Co., Ltd.",
+      "shares_allocated": 890700,
+      "pct_of_offer_shares": 1.36,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "TT International Asset Management Ltd",
+      "shares_allocated": 890700,
+      "pct_of_offer_shares": 1.36,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited",
+      "shares_allocated": 890700,
+      "pct_of_offer_shares": 1.36,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    },
+    {
+      "name": "Goldman Sachs Asset Management (Hong Kong) Limited",
+      "shares_allocated": 890700,
+      "pct_of_offer_shares": 1.36,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-19",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 50.0,
+  "waiver_allottees": [
+    {
+      "name": "RBC",
+      "shares_allocated": 3919400,
+      "pct_of_offer_shares": 6.0,
+      "relationship": "Same entity as Cornerstone Investor (double-dipping)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "3W",
+      "shares_allocated": 3563100,
+      "pct_of_offer_shares": 5.45,
+      "relationship": "Same entity as Cornerstone Investor (double-dipping)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Boyu",
+      "shares_allocated": 2375400,
+      "pct_of_offer_shares": 3.64,
+      "relationship": "Close associate of a Cornerstone Investor (double-dipping)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "HHLRA",
+      "shares_allocated": 1484600,
+      "pct_of_offer_shares": 2.27,
+      "relationship": "Same entity as Cornerstone Investor (double-dipping)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 1484600,
+      "pct_of_offer_shares": 2.27,
+      "relationship": "Same entity as Cornerstone Investor (double-dipping)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CDH",
+      "shares_allocated": 1484600,
+      "pct_of_offer_shares": 2.27,
+      "relationship": "Same entity as Cornerstone Investor (double-dipping)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Minhang",
+      "shares_allocated": 3700,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Same entity as Cornerstone Investor (double-dipping)",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 2075500,
+      "pct_of_offer_shares": 3.18,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Minhang (connected client placee)",
+      "shares_allocated": 3700,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "China Galaxy International Investment Co., Limited",
+      "shares_allocated": 742300,
+      "pct_of_offer_shares": 1.14,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 6600,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 7500,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.0,
+  "top25_placees_pct_of_offer_shares": 95.31,
+  "notes": "Percentages are from the table assuming the Over-allotment Option is not exercised. Shanghai Minhang appears in both the double-dipping and connected-client allotee tables, so it is listed twice; all cornerstone lock-ups end on the same date."
+}

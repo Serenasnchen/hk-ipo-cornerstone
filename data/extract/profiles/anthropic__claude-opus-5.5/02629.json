@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Beijing Xunrui Enterprise Management Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Jiujiang State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50,000,000",
+      "evidence": "99.9973% LP held by Jiujiang Modern Industry Guidance Fund; GP Dinghui Hongying held 55% by Jiujiang Industrial Investment, indirectly wholly-owned by Jiujiang SASAC",
+      "source_page": 488
+    },
+    {
+      "name": "Evergreen Gate Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Fosun International Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7,920,126",
+      "evidence": "Primarily engaged in external investment holdings; wholly-owned subsidiary of Fosun Wealth International Holdings Limited, indirectly wholly owned by Fosun Intl (656.HK)",
+      "source_page": 488
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Beijing Xunrui's GP Dinghui Hongying is a private equity fund manager, but the vehicle is controlled by Jiujiang SASAC via a local guidance fund, so it is classified as a local government/SOE platform. Evergreen Gate is an investment holding arm of Fosun Wealth/Fosun International, a conglomerate whose principal business is described as global consumer business. Its type is unclear: it could be read as a wealth/asset-management affiliate or as a corporate investment arm. Fosun International is listed in Hong Kong, but its controlling-shareholder domicile is not stated in the chapter."
+}

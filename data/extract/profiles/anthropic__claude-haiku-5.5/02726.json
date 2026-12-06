@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Xiamen Advanced Intelligent Manufacturing Industry Investment Limited (廈門先進智造產業投資有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Xiamen Municipal People's Government (Xiamen SASAC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter says the Cornerstone Investor is a close associate of existing minority Shareholders and the ultimate beneficial owner is an Independent Third Party; Xiamen SASAC-controlled fund chain described as wholly owned by Xiamen government bodies.",
+      "investment_amount_text": "US$99.1 million (approximately HK$774.8 million); HK$774,797,022.30",
+      "evidence": "Xiamen Advanced Manufacturing Fund is a PRC limited partnership whose general partners include CCRE, ultimately wholly owned and controlled by Xiamen SASAC; limited partners are wholly owned by Xiamen government bodies.",
+      "source_page": 217
+    }
+  ],
+  "lockup_months": 18,
+  "notes": "The chapter names the cornerstone investor as Xiamen Advanced Intelligent Manufacturing Industry Investment Limited (a Hong Kong company wholly owned by Xiamen Advanced Manufacturing Fund) and describes the investor's chain; the ultimate parent is stated as Xiamen SASAC, but the investor's related-party status is described inconsistently (close associate of existing minority shareholders vs. independent third party). Lock-up is 18 months per the Restrictions section. Investor type classified as local government/SOE platform based on Xiamen government ownership chain."
+}

@@ -1,0 +1,341 @@
+{
+  "offer_price_hkd": 41.6,
+  "offer_shares_total": 40000000,
+  "hk_public_offer_subscription_multiple": 1579.71,
+  "international_offer_subscription_multiple": 10.92,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 140,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hao Great China Focus Fund",
+      "shares_allocated": 3751900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.94,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 4
+    },
+    {
+      "name": "Great Holding Development Limited",
+      "shares_allocated": 2713900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.68,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 4
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 1875900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.47,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Caitong Funds SPC - Strategic Equity Fund III SP",
+      "shares_allocated": 1802800,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Shanghai Intewise Capital Investment Limited",
+      "shares_allocated": 1346100,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Foresight Capital Steady Growth LPF",
+      "shares_allocated": 1201900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "SCGC Capital Holding Company Limited",
+      "shares_allocated": 1201900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Aether Wave Fund L.P.",
+      "shares_allocated": 1125500,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 937900,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Shenzhen Kaifeng Investment Management Co., Ltd. and Changdu Kaifeng Investment Management Co., Ltd.",
+      "shares_allocated": 721000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 5
+    },
+    {
+      "name": "Wider Huge Group Limited",
+      "shares_allocated": 244100,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-09-22",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Hao Fund",
+      "shares_allocated": 1743500,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 1313000,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Caitong SEIII",
+      "shares_allocated": 1257000,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "SCGC Capital",
+      "shares_allocated": 1200000,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Aether Wave Fund L.P.",
+      "shares_allocated": 788000,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Intewise ultimate clients and CICC FT (in connection with Shanghai Intewise OTC Swaps)",
+      "shares_allocated": 5412500,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Shenzhen Kaifeng, Changdu Kaifeng and CICC FT (in connection with the Kaifeng OTC Swaps)",
+      "shares_allocated": 318500,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Longrising Ultimate Clients and CICC FT (in connection with the Longrising OTC Swaps)",
+      "shares_allocated": 63400,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Wider Huge",
+      "shares_allocated": 187500,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Foresight",
+      "shares_allocated": 825500,
+      "pct_of_offer_shares": null,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GF Fund HK",
+      "shares_allocated": 656500,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd. (acting as QDII for PSBC Wealth Management Co., Ltd.)",
+      "shares_allocated": 5000,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "GF Securities AM acting as a qualified domestic institutional investor for CIB-GFAM WANXIANG NO.1",
+      "shares_allocated": 2000,
+      "pct_of_offer_shares": null,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Shanghai Intewise ultimate clients and CICC FT (in connection with Shanghai Intewise OTC Swaps) - connected client",
+      "shares_allocated": 5412500,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Shenzhen Kaifeng and CICC FT (in connection with the Kaifeng OTC Swaps)",
+      "shares_allocated": 159200,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Changdu Kaifeng and CICC FT (in connection with the Changdu Kaifeng OTC Swaps)",
+      "shares_allocated": 159300,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Longrising Ultimate Clients and CICC FT (in connection with the Longrising OTC Swaps) - connected client",
+      "shares_allocated": 63400,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Bosera Asset Management (International) Co., Ltd",
+      "shares_allocated": 75000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 75000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CSI Panjing Ultimate Clients and CITIC Securities International Capital Management Limited",
+      "shares_allocated": 84500,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 10000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CSI HY Capital Ultimate Client and CITIC Securities International Capital Management Limited",
+      "shares_allocated": 150000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Haitong Global Investment SPC IV - Haitong Opportunity Fund II S.P.",
+      "shares_allocated": 10000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 5000,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Valuable Investment Limited",
+      "shares_allocated": 37500,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.9,
+  "top25_placees_pct_of_offer_shares": 94.82,
+  "notes": "Clawback set to false because the claw-back field reads N/A and the Hong Kong tranche stayed at its initial 4,000,000 shares. Cornerstone and waiver allottee percentages are only stated against total issued H shares or share capital, so per-offer-share percentages are null; the connected-client list is combined from pages 7 to 8."
+}

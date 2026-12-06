@@ -1,0 +1,125 @@
+{
+  "offer_price_hkd": 7.19,
+  "offer_shares_total": 168364000,
+  "hk_public_offer_subscription_multiple": 317.54,
+  "international_offer_subscription_multiple": 7.2,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 134,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Wuxi Zixian Food Co., Ltd.",
+      "shares_allocated": 33636400,
+      "pct_of_offer_shares": 19.98,
+      "pct_of_total_issued_shares_after": 4.99,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-15",
+      "source_page": 5
+    },
+    {
+      "name": "Anji Liangshan Rural Revitalization Equity Investment Partnership (Limited Partnership)",
+      "shares_allocated": 12493200,
+      "pct_of_offer_shares": 7.42,
+      "pct_of_total_issued_shares_after": 1.86,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-15",
+      "source_page": 5
+    },
+    {
+      "name": "Action Chain International Limited",
+      "shares_allocated": 12619600,
+      "pct_of_offer_shares": 7.5,
+      "pct_of_total_issued_shares_after": 1.87,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-15",
+      "source_page": 5
+    },
+    {
+      "name": "Chia Tai Food Investment Company Limited",
+      "shares_allocated": 6882000,
+      "pct_of_offer_shares": 4.09,
+      "pct_of_total_issued_shares_after": 1.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-15",
+      "source_page": 5
+    },
+    {
+      "name": "Sino Top Trading Limited",
+      "shares_allocated": 6057600,
+      "pct_of_offer_shares": 3.6,
+      "pct_of_total_issued_shares_after": 0.9,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-15",
+      "source_page": 5
+    },
+    {
+      "name": "Wuxi Hexiang Food Co., Ltd.",
+      "shares_allocated": 4805200,
+      "pct_of_offer_shares": 2.85,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-15",
+      "source_page": 5
+    },
+    {
+      "name": "Wuxi Lvlian Food Co., Ltd.",
+      "shares_allocated": 4805200,
+      "pct_of_offer_shares": 2.85,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-15",
+      "source_page": 5
+    },
+    {
+      "name": "Wuxi Qinyu Food Co., Ltd.",
+      "shares_allocated": 2882800,
+      "pct_of_offer_shares": 1.71,
+      "pct_of_total_issued_shares_after": 0.43,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-15",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 50.0,
+  "waiver_allottees": [
+    {
+      "name": "Anji Liangshan Rural Revitalization Equity Investment Partnership (Limited Partnership)",
+      "shares_allocated": 12493200,
+      "pct_of_offer_shares": 7.42,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 860000,
+      "pct_of_offer_shares": 0.51,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Wuxi Lvlian Food Co., Ltd.",
+      "shares_allocated": 4805200,
+      "pct_of_offer_shares": 2.85,
+      "relationship": "Supplier of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Wuxi Hexiang Food Co., Ltd.",
+      "shares_allocated": 4805200,
+      "pct_of_offer_shares": 2.85,
+      "relationship": "Supplier of the issuer",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 19.98,
+  "top25_placees_pct_of_offer_shares": 62.44,
+  "notes": "Cornerstone lock-up dates are all 15 November 2025 per the lock-up table. The customer/supplier and connected-client allottees are listed in separate tables; the two suppliers are included as waiver allottees on the assumption that they fall under the waivers/consents section, and the CITIC Capital placement is a connected client placement."
+}

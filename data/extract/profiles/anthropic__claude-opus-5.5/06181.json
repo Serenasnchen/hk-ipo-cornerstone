@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$35 million",
+      "evidence": "Wholly-owned by Tencent Holdings Limited, a leading provider of Internet value-added services in China, including communications, games, fintech and cloud services.",
+      "source_page": 279
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.5 million",
+      "evidence": "China Southern Asset Management Co., Ltd. established in the PRC approved by the CSRC, headquartered in Shenzhen; shareholders include Huatai Securities (41.16%).",
+      "source_page": 279
+    },
+    {
+      "name": "CPE Greater China Enterprises Growth Fund",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "China Pinnacle Equity Management Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.5 million",
+      "evidence": "Cayman exempted company managed by China Pinnacle Equity Management Limited (HK, Type 4/9 licensed), which controls the entire voting rights; investors include institutions and HNWIs.",
+      "source_page": 279
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Tencent Huang River classified as strategic corporate investment arm; the chapter does not state an industry relationship with the issuer. Tencent Huang River's allocation is not subject to reallocation clawback. CPE Fund is Cayman-incorporated but its manager is Hong Kong-based; its type (growth fund vs. long-only) is somewhat ambiguous. China Southern's largest shareholder is Huatai Securities (41.16%), but the chapter does not state an ultimate controller."
+}

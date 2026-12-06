@@ -1,0 +1,116 @@
+{
+  "offer_price_hkd": 20.6,
+  "offer_shares_total": 178446000,
+  "hk_public_offer_subscription_multiple": 49.96,
+  "international_offer_subscription_multiple": 19.6,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 170,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Invesco Advisers, Inc.",
+      "shares_allocated": 37970000,
+      "pct_of_offer_shares": 21.28,
+      "pct_of_total_issued_shares_after": 3.22,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-16",
+      "source_page": 13
+    },
+    {
+      "name": "General Atlantic Singapore SPV 64 Pte. Ltd.",
+      "shares_allocated": 18985000,
+      "pct_of_offer_shares": 10.64,
+      "pct_of_total_issued_shares_after": 1.61,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-16",
+      "source_page": 13
+    },
+    {
+      "name": "Al-Rayyan Holding LLC",
+      "shares_allocated": 17086500,
+      "pct_of_offer_shares": 9.58,
+      "pct_of_total_issued_shares_after": 1.45,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-16",
+      "source_page": 13
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 15188000,
+      "pct_of_offer_shares": 8.51,
+      "pct_of_total_issued_shares_after": 1.29,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-16",
+      "source_page": 13
+    },
+    {
+      "name": "HongShan Funds",
+      "shares_allocated": 11391000,
+      "pct_of_offer_shares": 6.38,
+      "pct_of_total_issued_shares_after": 0.97,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-16",
+      "source_page": 13
+    },
+    {
+      "name": "Novo Holdings A/S",
+      "shares_allocated": 9492500,
+      "pct_of_offer_shares": 5.32,
+      "pct_of_total_issued_shares_after": 0.81,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-16",
+      "source_page": 13
+    },
+    {
+      "name": "Lake Bleu Funds",
+      "shares_allocated": 3797000,
+      "pct_of_offer_shares": 2.13,
+      "pct_of_total_issued_shares_after": 0.32,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2024-05-16",
+      "source_page": 13
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 63.83,
+  "waiver_allottees": [
+    {
+      "name": "Goldman Sachs Asset Management (Singapore) Pte. Ltd.",
+      "shares_allocated": 25000,
+      "pct_of_offer_shares": 0.014,
+      "relationship": "Connected client of Goldman Sachs (Asia) L.L.C., an Overall Coordinator",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 760000,
+      "pct_of_offer_shares": 0.4259,
+      "relationship": "Connected client of Huatai Financial Holdings (Hong Kong) Limited, a Joint Global Coordinator",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 40000,
+      "pct_of_offer_shares": 0.0224,
+      "relationship": "Connected client of Huatai Financial Holdings (Hong Kong) Limited, a Joint Global Coordinator",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    },
+    {
+      "name": "Dr. Zhisheng Chen and Ms. Ming Shi and/or their close associates",
+      "shares_allocated": null,
+      "pct_of_offer_shares": null,
+      "relationship": "Directors (core connected persons) and/or their close associates, Preferential Offering reserved shares",
+      "relationship_category": "director_employee_or_connected_person",
+      "is_also_cornerstone": false,
+      "source_page": 2
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.28,
+  "top25_placees_pct_of_offer_shares": 73.8,
+  "notes": "Cornerstone lock-up is six months from listing (last day 2024-05-16) for all cornerstones. Directors' reserved-share allocation (about 78,815 and 6 shares) is not clearly mapped to each director, so share counts are left null."
+}

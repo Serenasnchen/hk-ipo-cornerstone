@@ -1,0 +1,117 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Global investment management firm managing credit, private equity, real assets and listed equities; investment manager of Oaktree Emerging Markets Equity Fund, L.P.",
+      "source_page": 355
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Qiang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Investment advisor of funds including Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund, discretionary investment funds",
+      "source_page": 355
+    },
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Li Ho Kei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$100 million",
+      "evidence": "Cayman mutual fund managed by Aspex Management (HK) Limited with discretionary investment management power",
+      "source_page": 355
+    },
+    {
+      "name": "MY Asian Opportunities Master Fund, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Masahiko Yamaguchi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Managed by MY.Alpha, a hedge fund manager with SFC Type 4 and Type 9 licenses",
+      "source_page": 356
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "europe",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority shareholder holding less than 1% as of the Latest Practicable Date",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Subsidiary of Morgan Stanley, global financial services firm; MSIP is trading on a principal basis",
+      "source_page": 356
+    },
+    {
+      "name": "Ovata Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. James Chen",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Deploys multiple public security strategies; discretionary investment manager of Ovata Equity Strategies Master Fund",
+      "source_page": 356
+    },
+    {
+      "name": "Qube Master Fund Ltd",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Discretionary investment fund sub-managed by QRT HK; QRT deploys diverse strategies across geographies, asset classes and time frames",
+      "source_page": 356
+    },
+    {
+      "name": "Wuxi Jinchou and GTHT (in connection with Wuxi Jinchou OTC Swaps)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Wuxi Municipal People's Government State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Ultimate client fund 99.17% held by Wuxi Jintou, indirectly controlled by Wuxi Municipal SASAC; GTINV holds shares via OTC swaps",
+      "source_page": 357
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Israel Englander",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Millennium is a global, diversified alternative investment management firm pursuing diverse strategies",
+      "source_page": 358
+    },
+    {
+      "name": "Rome Garden Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Family trust of Ms. Yan Yubo",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "BVI investment company ultimately wholly owned by a family trust with beneficiaries Ms. Yan Yubo and immediate family",
+      "source_page": 358
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Wuxi Jinchou entry: shares held legally by GTINV (Guotai Haitong subsidiary) via OTC swaps, economic interest with Wuxi Jinchou fund controlled by Wuxi SASAC; classified by ultimate client. Oaktree classified as asset manager though it is multi-strategy. Rome Garden domicile not stated (BVI vehicle)."
+}

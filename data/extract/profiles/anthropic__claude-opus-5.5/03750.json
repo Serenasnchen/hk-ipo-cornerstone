@@ -1,0 +1,260 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Sinopec (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "China Petrochemical Corporation (Sinopec Group)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$500 million",
+      "evidence": "Principally engaged in operation of petrol and gas stations, LPG supply, oil products trading; ultimate owner Sinopec Group, integrated energy and petrochemical company",
+      "source_page": 308
+    },
+    {
+      "name": "Kuwait Investment Authority",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "State of Kuwait",
+      "domicile": "middle_east",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$500 million",
+      "evidence": "State-owned sovereign wealth fund of the State of Kuwait, managing the General Reserve Fund and Future Generations Fund",
+      "source_page": 308
+    },
+    {
+      "name": "HHLR CF, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$200 million",
+      "evidence": "Cayman limited partnership managed by HHLR Advisors, part of Hillhouse Group; manages capital for global institutions",
+      "source_page": 308
+    },
+    {
+      "name": "Shanghai Gaoyi Asset Management Partnership (Limited Partnership) and CICC Financial Trading Limited (in connection with Gaoyi OTC Swaps)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Shanghai Gaoyi Investment Management Co., Ltd. (managing partner)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate; affiliate of Perseverance Asset Management; CICC FT is a connected client of CICCHKS",
+      "investment_amount_text": "US$120 million",
+      "evidence": "PRC private investment fund manager engaged in asset management with primary focus on secondary market; CICC FT holds shares via OTC swaps for Gaoyi funds",
+      "source_page": 309
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate; affiliate of Shanghai Gaoyi",
+      "investment_amount_text": "US$80 million",
+      "evidence": "Investment advisor/manager of four investment funds and a managed account; affiliate of Shanghai Gaoyi",
+      "source_page": 310
+    },
+    {
+      "name": "Zenith Hop International Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Ms. Lam Lai Ming (controlled by Mr. Li Gabriel)",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$110 million",
+      "evidence": "Managed by Orchid Asia, a private equity group with an investment focus on the PRC and Asia",
+      "source_page": 310
+    },
+    {
+      "name": "Abstract Enigma Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong (Boyu Group, LLC)",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$100 million",
+      "evidence": "Subsidiary of Boyu Capital Opportunities Master Fund; Boyu provides growth and transformational capital for leading businesses",
+      "source_page": 311
+    },
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd and CICC Financial Trading Limited (in connection with Greenwoods OTC Swaps)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate; affiliate of HK Greenwoods; CICC FT is a connected client of CICCHKS",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Private fund management company, one of the largest and earliest PRC domestic asset managers; fundamental research, value investments",
+      "source_page": 311
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate; affiliate of Shanghai Greenwoods",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Private fund management company, one of the largest China-focused asset managers; investing as manager of Golden China Master Fund",
+      "source_page": 312
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Qiang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$100 million",
+      "evidence": "Investment advisor of Cayman funds including Pinpoint China Fund and Pinpoint Multi-Strategy Master Fund",
+      "source_page": 313
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$100 million",
+      "evidence": "Delegate of investment manager on behalf of UBS equity funds (e.g. UBS (Lux) Equity Fund — Greater China)",
+      "source_page": 313
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$100 million",
+      "evidence": "WT Funds pursue to achieve absolute return and long-term capital appreciation by investing in listed securities",
+      "source_page": 313
+    },
+    {
+      "name": "CPE Redwood Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$80 million",
+      "evidence": "Wholly owned by CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership; investment holding",
+      "source_page": 314
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Brookfield Corporation",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$75 million",
+      "evidence": "Global alternative investment management firm; investment manager of Oaktree Emerging Markets Equity Fund and SMAs",
+      "source_page": 314
+    },
+    {
+      "name": "MX Bright Charm (BVI) Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhijian Peng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$70 million",
+      "evidence": "Wholly owned by Genesis Capital III LP, general partner Genesis Capital III Ltd",
+      "source_page": 315
+    },
+    {
+      "name": "Mirae Asset Securities Co., Ltd and Mirae Asset Global Investments Co., Ltd. (Mirae Investors)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Financial Group",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$60 million",
+      "evidence": "Mirae Securities is one of the largest investment banks in Korea; Mirae Asset is an asset management company",
+      "source_page": 315
+    },
+    {
+      "name": "RBC Global Asset Management (Asia) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Royal Bank of Canada",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$53 million",
+      "evidence": "Sub-advisor of RBC China Equity Fund and RBC Asia Pacific ex-Japan Equity Fund; member of RBC GAM, asset management division of Royal Bank of Canada",
+      "source_page": 316
+    },
+    {
+      "name": "Pacific Asset Management Co., Limited and CPIC Investment Management (H.K.) Company Limited (CPIC Investors)",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance (Group) (CPIC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Investment entities of CPIC, a composite insurance company; manage insurance funds and QDII accounts of China Pacific Property",
+      "source_page": 316
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "LMR Partners LLP",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50 million",
+      "evidence": "Managed by LMR Partners, a global multi-strategy investment firm specializing in liquid, market-neutral trading strategies",
+      "source_page": 317
+    },
+    {
+      "name": "Luoyang Science Technology lnnvate Group, Ltd",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the Luoyang Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50 million",
+      "evidence": "Subsidiary of Luoyang Industrial Group, wholly owned by Luoyang Municipal SASAC; implementing Luoyang City's innovation-driven strategy",
+      "source_page": 317
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Post Group Corporation Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50 million",
+      "evidence": "Wholly owned by Postal Savings Bank of China; issues wealth management products and manages entrusted assets",
+      "source_page": 317
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$50 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate",
+      "source_page": 318
+    },
+    {
+      "name": "Lingotto Innovation Master Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Exor NV",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30 million",
+      "evidence": "Private investment fund managed by Lingotto Investment Management LLP, a global asset management company; focuses on public equities",
+      "source_page": 318
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Mirae Investors and CPIC Investors each comprise two entities with a combined allocation; Mirae Securities is a broker while Mirae Asset is an asset manager. HHLR CF classification (PE vs hedge fund) is not specified in the chapter. Sinopec HK is an energy company; chapter does not state strategic rationale. Independence for non-shareholder investors inferred from general statement that investors other than listed existing minority shareholders are Independent Third Parties. PSBC Wealth and LUOYANG Sci-Tech Inv. subscribe via QDIIs."
+}

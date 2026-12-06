@@ -1,0 +1,34 @@
+{
+  "offer_price_hkd": 80.0,
+  "offer_shares_total": 3786600,
+  "hk_public_offer_subscription_multiple": 188.74,
+  "international_offer_subscription_multiple": 2.08,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 79,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 237550,
+      "pct_of_offer_shares": 6.27,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    },
+    {
+      "name": "HTI Financial Solutions Limited",
+      "shares_allocated": 100,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 8.58,
+  "top25_placees_pct_of_offer_shares": 85.81,
+  "notes": "No cornerstone investor section appears in the announcement; the lock-up tables cover controlling and existing shareholders only. Placee concentration figures use the 'Allotment as % of total Offer Shares' column."
+}

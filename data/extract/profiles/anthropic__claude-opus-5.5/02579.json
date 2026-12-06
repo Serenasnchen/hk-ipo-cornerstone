@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Guizhou New Industrialization Development Equity Investment Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Guizhou State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder holding approximately 2.05% as of September 30, 2025",
+      "investment_amount_text": "RMB 700 million (approximately US$97.8 million)",
+      "evidence": "LP Guizhou Industrial Development (99.9964%) ultimately controlled by Guizhou SASAC; GP controlled by Guizhou Provincial Department of Finance",
+      "source_page": 282
+    },
+    {
+      "name": "Pointer Investment (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiamen ITG Group Corp., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$27.9 million",
+      "evidence": "Engaged in commodities trading, investment, ship leasing and financial leasing; wholly owned by Xiamen ITG Group, listed, engaged in supply chain management",
+      "source_page": 282
+    },
+    {
+      "name": "CALB Group Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$19.8 million",
+      "evidence": "Provides comprehensive product solutions and full lifecycle management for new energy market represented by power and energy storage",
+      "source_page": 283
+    },
+    {
+      "name": "Dongsheng Pulead Technology and Guotai Junan Investments (Hong Kong) Limited (in connection with Dongsheng Pulead OTC Swaps)",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Gao Li",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "GTINV holds shares via OTC swaps for ultimate client Dongsheng Pulead Technology, an Independent Third Party",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "GTHT Ultimate Client (Dongsheng Pulead Technology) primarily focusing on the fields of power battery materials for new energy industry",
+      "source_page": 283
+    },
+    {
+      "name": "NR 1 SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Managed by North Rock, an investment management firm built upon a global multi-PM platform pursuing alpha with low dependence on market direction",
+      "source_page": 283
+    },
+    {
+      "name": "Shanghai Gaoyi and Huatai Capital Investment Limited (in connection with Gaoyi OTC Swaps)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Ultimate Client (Gaoyi) was an Existing Minority Shareholder holding approximately 2.29% as of September 30, 2025; HTCI holds shares via TRS",
+      "investment_amount_text": "US$11.0 million",
+      "evidence": "Ultimate Client is an investment fund managed by Shanghai Gaoyi, a private investment fund manager focused on secondary market investments",
+      "source_page": 284
+    },
+    {
+      "name": "Hunan Xingxiang Emerging Industry Investment Fund Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Hunan Province",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder holding approximately 0.08% as of September 30, 2025",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "99% held by Hunan Xingxiang Group, the sole provincial state-owned capital operation platform in Hunan, ~90% owned by Hunan SASAC",
+      "source_page": 285
+    },
+    {
+      "name": "Lens International (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Lens Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Wholly-owned subsidiary of Lens Technology, an integrated precision manufacturing solution provider for consumer electronics and smart vehicles",
+      "source_page": 285
+    },
+    {
+      "name": "Sunwoda Treasury (Hong Kong) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Minority Shareholder holding approximately 0.21% as of September 30, 2025",
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Wholly owned by Sunwoda Electronic, listed company primarily focusing on the lithium-ion battery industry",
+      "source_page": 285
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Pointer Investment classified as strategic corporate (supply chain/commodities trading arm of Xiamen ITG); chapter does not state its state ownership. Dongsheng Pulead entry is held by broker GTINV via OTC swaps; classified by the economic ultimate client (battery materials company). Gaoyi entry held by HTCI via TRS; Shanghai Gaoyi is a private securities fund manager, classified as hedge_fund though could be viewed as asset manager. NR 1 SP domicile set to Cayman (other); North Rock's location not stated."
+}

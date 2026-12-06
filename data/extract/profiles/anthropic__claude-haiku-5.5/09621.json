@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CDH Global Frontier Ventures Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Wu Shangzhi (22.56% of CDH Global); CDH Investments Management Company Limited is the holding company of the CDH Investments group",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the issuer became acquainted with it through a financing manager employee; no other relationship stated; described as independent third party",
+      "investment_amount_text": "US$4.0 million (approximately HK$31.4 million)",
+      "evidence": "CDH Investments ... alternative asset management platform covering private equity, venture and growth, private credit, public equities and real estate; CDH Global focuses on next-generation technology companies.",
+      "source_page": 278
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "CDH Global is a BVI business company, recognised as a Private Investment Fund by the SFC per the chapter; domicile set to other_asia on that basis, chapter does not state its place of business explicitly. Investor type inferred from described PE/VC/growth focus; the chapter does not use the exact word private equity for CDH Global itself. Share numbers vary by offer price scenario; the HK$31.4 million amount is the same across scenarios."
+}

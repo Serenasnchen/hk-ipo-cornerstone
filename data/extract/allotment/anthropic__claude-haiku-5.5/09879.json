@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 4.08,
+  "offer_shares_total": 225000000,
+  "hk_public_offer_subscription_multiple": 9.79,
+  "international_offer_subscription_multiple": 1.28,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 119,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "MEGA DYNAMIC GROUP LIMITED",
+      "shares_allocated": 19185000,
+      "pct_of_offer_shares": 8.53,
+      "pct_of_total_issued_shares_after": 2.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-09-20",
+      "source_page": 4
+    },
+    {
+      "name": "PIONEER TOP HOLDINGS LIMITED",
+      "shares_allocated": 4901000,
+      "pct_of_offer_shares": 2.18,
+      "pct_of_total_issued_shares_after": 0.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-03-20",
+      "source_page": 4
+    },
+    {
+      "name": "Harvest Global Capital Investments Limited",
+      "shares_allocated": 38371000,
+      "pct_of_offer_shares": 17.05,
+      "pct_of_total_issued_shares_after": 4.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-09-20",
+      "source_page": 4
+    },
+    {
+      "name": "Changsheng Fund Management Co., Ltd. - CHINA GF BANK-CHANGSHENG FUND -QDII1",
+      "shares_allocated": 40098000,
+      "pct_of_offer_shares": 17.82,
+      "pct_of_total_issued_shares_after": 4.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-03-20",
+      "source_page": 4
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 45.58,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 17.82,
+  "top25_placees_pct_of_offer_shares": 99.96,
+  "notes": "The lock-up tables name Harvest International Premium Value (Secondary Market) Fund SPC and Shenyang Xinchang Grain Trade Co., Ltd. for the 38,371,000 and 40,098,000 share rows, which differ from the cornerstone table names; the lock-up dates were matched by share count. Pioneer Top lock-up is 2025-03-20 in the cornerstone lock-up table, while Mega Dynamic is 2024-09-20."
+}

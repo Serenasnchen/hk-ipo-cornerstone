@@ -1,0 +1,323 @@
+{
+  "offer_price_hkd": 18.8,
+  "offer_shares_total": 73427550,
+  "hk_public_offer_subscription_multiple": 3829.42,
+  "international_offer_subscription_multiple": 26.8,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 183,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 8327250,
+      "pct_of_offer_shares": 11.34,
+      "pct_of_total_issued_shares_after": 1.78,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Industrial International Investment Limited",
+      "shares_allocated": 6245400,
+      "pct_of_offer_shares": 8.51,
+      "pct_of_total_issued_shares_after": 1.34,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "CPE Greater China Enterprises Growth Fund",
+      "shares_allocated": 4163550,
+      "pct_of_offer_shares": 5.67,
+      "pct_of_total_issued_shares_after": 0.89,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "shares_allocated": 3330900,
+      "pct_of_offer_shares": 4.54,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Hong Kong BoYue International Investment Fund Co., Limited",
+      "shares_allocated": 2081700,
+      "pct_of_offer_shares": 2.84,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited",
+      "shares_allocated": 2081700,
+      "pct_of_offer_shares": 2.84,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Apex Insight Investment L.P.",
+      "shares_allocated": 2081700,
+      "pct_of_offer_shares": 2.84,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Oasis Investments II Master Fund Ltd.",
+      "shares_allocated": 1665450,
+      "pct_of_offer_shares": 2.27,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 1665450,
+      "pct_of_offer_shares": 2.27,
+      "pct_of_total_issued_shares_after": 0.36,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Polymer Asia Fund LP",
+      "shares_allocated": 832650,
+      "pct_of_offer_shares": 1.13,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Dingxin (Securities) Limited",
+      "shares_allocated": 832650,
+      "pct_of_offer_shares": 1.13,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Colloway Group Limited",
+      "shares_allocated": 832650,
+      "pct_of_offer_shares": 1.13,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "shares_allocated": 832650,
+      "pct_of_offer_shares": 1.13,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 832650,
+      "pct_of_offer_shares": 1.13,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    },
+    {
+      "name": "Optimas Capital Limited",
+      "shares_allocated": 832650,
+      "pct_of_offer_shares": 1.13,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-28",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.9,
+  "waiver_allottees": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 2498100,
+      "pct_of_offer_shares": 3.4,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CITIC Industrial International, CITIC Securities Asset Management Company Limited, CITIC Securities International Capital Management Limited, CITIC Securities Asset Management (HK) Limited, and China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1921950,
+      "pct_of_offer_shares": 2.62,
+      "relationship": "A Cornerstone Investor and close associates of CITIC Industrial International, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "shares_allocated": 999150,
+      "pct_of_offer_shares": 1.36,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Hong Kong BoYue International Investment Fund Co., Limited",
+      "shares_allocated": 570000,
+      "pct_of_offer_shares": 0.78,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited (Mega Prime Development Limited, Poly Platinum Enterprises Limited and GIGA Industries Limited)",
+      "shares_allocated": 624450,
+      "pct_of_offer_shares": 0.85,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Apex Insight Investment L.P.",
+      "shares_allocated": 5229900,
+      "pct_of_offer_shares": 7.12,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Oasis Investments II Master Fund Ltd.",
+      "shares_allocated": 499500,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 499500,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Polymer Capital Management (HK) Limited and Pacific Alliance Investment Management (HK) Limited",
+      "shares_allocated": 262200,
+      "pct_of_offer_shares": 0.36,
+      "relationship": "Close associates of Polymer, a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Dingxin (Securities) Limited",
+      "shares_allocated": 83250,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Colloway Group Limited",
+      "shares_allocated": 249750,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Optimas Capital Limited, and Optimas Capital Management Pte. Ltd.",
+      "shares_allocated": 499500,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A Cornerstone Investor and the investment manager of ICSA, a Cornerstone Investor, through separately managed account structure",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "shares_allocated": 249750,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 15900,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 1950,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "shares_allocated": 12450,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 124800,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 41550,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Funde Ivy OFC-Funde Pioneers Equity Sub-Fund",
+      "shares_allocated": 1950,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.74,
+  "top25_placees_pct_of_offer_shares": 97.74,
+  "notes": "Cornerstone lock-up end date of 2026-11-28 taken from the cornerstone lock-up table on page 10; cornerstone rows on page 6 do not state lock-up dates. Top 1 and top 25 placee figures are the no-over-allotment-exercise column of the placee concentration table."
+}

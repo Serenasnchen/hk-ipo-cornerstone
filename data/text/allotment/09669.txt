@@ -1,0 +1,1398 @@
+
+##### part: Cover #####
+
+=== page 1 ===
+1
+Hong Kong Exchanges and Clearing Limited, The Stock Exchange of Hong Kong Limited (the “Stock Exchange”) and Hong 
+Kong Securities Clearing Company Limited (“HKSCC”) take no responsibility for the contents of this announcement, make no 
+representation as to its accuracy or completeness and expressly disclaim any liability whatsoever for any loss howsoever arising 
+from or in reliance upon the whole or any part of the contents of this announcement.
+Unless otherwise defined herein, capitalized terms used in this announcement shall have the same meanings as those defined in 
+the prospectus dated March 30, 2023 (the “Prospectus”) issued by Beisen Holding Limited (the “Company”).
+This announcement is for information purposes only and does not constitute an invitation or offer to acquire, purchase or 
+subscribe for securities. This announcement is not a prospectus. Potential investors should read the Prospectus for detailed 
+information about the Company and the Global Offering described below before deciding whether or not to invest in the Offer 
+Shares. Any investment decision in relation to the Shares should be taken solely in reliance on the information provided in the 
+Prospectus.
+This announcement does not constitute an offer to sell or the solicitation of an offer to buy nor shall there be any sale of Offer 
+Shares in any jurisdiction in which such offer, solicitation or sales would be unlawful. This announcement is not for release, 
+publication or distribution, directly or indirectly, in or into the United States (including its territories and possessions, any state 
+of the United States and the District of Columbia) or any other jurisdiction where such distribution is prohibited by law, nor is 
+this announcement an offer for sale or solicitation to purchase or subscribe for securities in the United States. The Offer Shares 
+have not been and will not be registered under the United States Securities Act of 1933, as amended from time to time (the “U.S. 
+Securities Act”) or any state securities law in the United States and may not be offered, sold, pledged or transferred within the 
+United States, except pursuant to an exemption from, or in a transaction not subject to, the registration requirements of the U.S. 
+Securities Act and applicable U.S. state securities laws. The Offer Shares are being offered and sold (i) solely to QIBs pursuant to 
+an exemption from registration under the U.S. Securities Act and (ii) outside the United States in offshore transactions in reliance 
+on Regulation S under the U.S. Securities Act and the applicable laws of each jurisdiction where those offers and sales occur. 
+There will not be and is not currently intended to be any public offering of securities of our Company in the United States.
+In connection with the Global Offering, Morgan Stanley Asia Limited, as the stabilizing manager (the “Stabilizing Manager”), or 
+any of its affiliates or any persons acting for it, on behalf of the Underwriters, may effect transactions with a view to stabilizing 
+or supporting the market price of the Shares at a level higher than that which might otherwise prevail for a limited period after 
+the Listing Date. However, there is no obligation on the Stabilizing Manager, or any of its affiliates or any person acting for it, 
+to conduct any such stabilizing action, which, if commenced, will be done at the absolute discretion of the Stabilizing Manager, 
+its affiliates or any person acting for it, and may be discontinued at any time. Any such stabilizing activity is required to be 
+brought to an end on the 30th day after the last date for the lodging of applications under the Hong Kong Public Offering, being 
+Thursday, May 4, 2023. Such stabilization action, if commenced, may be effected in all jurisdictions where it is permissible to do 
+so, in each case in compliance with all applicable laws, rules and regulatory requirements, including the Securities and Futures 
+(Price Stabilizing) Rules (Cap. 571W of the Laws of Hong Kong), as amended, made under the Securities and Futures Ordinance 
+(Chapter 571 of the Laws of Hong Kong).
+Potential investors should be aware that stabilizing action cannot be taken to support the price of the Shares for longer than the 
+stabilization period which begins on the Listing Date and is expected to expire on Thursday, May 4, 2023, being the 30th day 
+after the last date for the lodging of applications under the Hong Kong Public Offering. After this date when no further stabilizing 
+action may be taken, demand for the Shares, and therefore the price of the Shares, could fall.
+Potential investors of the Offer Shares should note that the Overall Coordinators and the Joint Global Coordinators (for 
+themselves and on behalf of the Hong Kong Underwriters) shall be entitled to terminate the Hong Kong Underwriting Agreement 
+with immediate effect upon the occurrence of any of the events set out in the section headed “Underwriting — Underwriting 
+Arrangements and Expenses — Hong Kong Public Offering — Grounds for Termination” in the Prospectus at any time prior to 
+8:00 a.m. (Hong Kong time) on the Listing Date (which is currently expected to be on Thursday, April 13, 2023).
+Unless otherwise specified, all dates and time in this announcement refer to Hong Kong dates and time.
+
+=== page 2 ===
+2
+Beisen Holding Limited
+北森控股有限公司
+*
+(A company incorporated in the Cayman Islands with limited liability)
+GLOBAL OFFERING
+Number of Offer Shares under 
+the Global Offering
+:
+8,044,000 Shares (subject to the 
+Over-allotment Option)
+Number of Hong Kong Offer Shares
+:
+2,413,200 Shares (as adjusted after 
+re-allocation)
+Number of International Offer Shares
+:
+5,630,800 Shares (as adjusted after 
+re-allocation and subject to the 
+Over-allotment Option)
+Offer Price
+:
+HK$29.70 per Offer Share plus brokerage 
+of 1%, SFC transaction levy of 0.0027%, 
+the Stock Exchange trading fee of 0.00565% 
+and AFRC Transaction Levy of 0.00015% 
+(payable in full on application in
+Hong Kong dollars, subject to refund)
+Nominal value
+:
+US$0.00001 per Share
+Stock code
+:
+9669
+Overall Coordinators, Joint Sponsors, Joint Global Coordinators, Joint Bookrunners and 
+Joint Lead Managers
+Joint Bookrunners
+
+##### part: Summary #####
+
+=== page 1 ===
+3
+ANNOUNCEMENT OF OFFER PRICE AND ALLOTMENT RESULTS
+SUMMARY
+OFFER PRICE
+•	
+The Offer Price is HK$29.70 per Offer Share (exclusive of brokerage of 1%, SFC transaction 
+levy of 0.0027%, the Stock Exchange trading fee of 0.00565% and AFRC transaction levy of 
+0.00015%).
+NET PROCEEDS FROM THE GLOBAL OFFERING
+•	
+Based on the Offer Price of HK$29.70 per Offer Share, the net proceeds from the Global 
+Offering to be received by the Company, after deduction of the underwriting commissions, 
+fees and estimated expenses payable by the Company in connection with the Global Offering, 
+are estimated to be approximately HK$155.0 million. The Company intends to apply such net 
+proceeds in accordance with the purposes as set out in the section headed “Net Proceeds from 
+the Global Offering” in this announcement.
+•	
+If the Over-allotment Option is exercised in full, the Company will receive additional net 
+proceeds of approximately HK$34.2 million for 1,206,600 additional Offer Shares to be 
+allotted and issued upon the exercise of the Over-allotment Option. The Company intends to 
+apply the additional net proceeds to the purposes in the proportions as stated in the section 
+headed “Net Proceeds from the Global Offering” in this announcement.
+APPLICATIONS AND INDICATIONS OF INTEREST RECEIVED
+Hong Kong Public Offering
+•	
+The Hong Kong Offer Shares initially offered under the Hong Kong Public Offering have 
+been moderately over-subscribed. A total of 9,481 valid applications have been received 
+pursuant to the Hong Kong Public Offering through the White Form eIPO service and 
+through the CCASS EIPO service for a total of 13,327,200 Hong Kong Offer Shares, 
+representing approximately 16.57 times of the total number of 804,400 Hong Kong Offer 
+Shares initially available for subscription under the Hong Kong Public Offering.
+
+=== page 2 ===
+4
+•	
+As the over-subscription in the Hong Kong Public Offering is more than 15 times but less 
+than 50 times of the total number of Offer Shares initially available under the Hong Kong 
+Public Offering, the reallocation procedure as disclosed in the section headed “Structure of 
+the Global Offering — The Hong Kong Public Offering — Reallocation” in the Prospectus 
+has been applied. The final number of Offer Shares under the Hong Kong Public Offering 
+is 2,413,200 Offer Shares, representing 30% of the total number of Offer Shares initially 
+available under the Global Offering, and being allocated to 4,599 successful applicants under 
+the Hong Kong Public Offering. A total number of 3,999 applicants have been allotted with 
+one board lot of Hong Kong Offer Shares.
+INTERNATIONAL OFFERING
+•	
+The Offer Shares initially offered under the International Offering have been slightly 
+oversubscribed, representing approximately 1.51 times of the total number of 7,239,600 Offer 
+Shares initially available under the International Offering. The final number of Offer Shares 
+under the International Offering is 5,630,800 Offer Shares, representing 70% of the total 
+number of Offer Shares initially available under the Global Offering.
+•	
+There has been an over-allocation of 1,206,600 Shares in the International Offering and there 
+are a total of 108 placees under the International Offering. A total of 83 placees have been 
+allotted five board lots of the International Offer Shares or less, representing approximately 
+76.9% of the total number of 108 placees under the International Offering. These placees 
+have been allotted 19,600 Offer Shares, representing approximately 0.27% of the 7,239,600 
+Offer Shares initially available under the International Offering. A total of 73 placees have 
+been allotted one board lot of the International Offer Shares, representing approximately 
+67.6% of the total number of 108 placees under the International Offering. These placees 
+have been allotted 14,600 Offer Shares, representing approximately 0.20% of the 7,239,600 
+Offer Shares initially available under the International Offering.
+•	
+To the best knowledge, information and belief of the Directors, no Offer Shares placed by 
+or through the Overall Coordinators, the Joint Global Coordinators, the Joint Bookrunners, 
+the Joint Lead Managers, the Co-manager or the Underwriters under the Global Offering 
+have been placed with applicants and their respective ultimate beneficial owners who are 
+core connected persons (as defined in the Listing Rules) of the Company or Directors of the 
+Company, or to any connected clients (as set out in paragraph 5(1) of the Placing Guidelines), 
+or persons set out in paragraph 5(2) of the Placing Guidelines, whether in their own names or 
+through nominees. The International Offering is in compliance with the Placing Guidelines 
+for Equity Securities as set out in Appendix 6 to the Listing Rules.
+
+=== page 3 ===
+5
+•	
+To the best knowledge of the Company, (i) none of the Offer Shares subscribed by public 
+Shareholders in the Hong Kong Public Offering and placees in the International Offering has 
+been financed directly or indirectly by the Company, any of the Directors, chief executive 
+of the Company, the substantial Shareholders of the Company, the existing Shareholders 
+of the Company or any of their subsidiaries or their respective close associates; (ii) none of 
+the public Shareholders in the Hong Kong Public Offering and placees in the International 
+Offering who has subscribed for the Offer Shares is accustomed to taking instructions 
+from the Company, any of the Directors, chief executive of the Company, the substantial 
+Shareholders of the Company, the existing Shareholders of the Company or any of their 
+subsidiaries or their respective close associates in relation to the acquisition, disposal, 
+voting or other disposition of the Shares registered in their name or otherwise held by them; 
+(iii) no rebate has been, directly or indirectly, provided by the Company, the Directors, 
+chief executive of the Company, the substantial Shareholders of the Company, the existing 
+Shareholders of the Company or any of their subsidiaries, or their respective close associates, 
+or syndicate members or any brokers or underwriters to any public Shareholders in the Hong 
+Kong Public Offering or placees in the International Placing; (iv) the consideration payable 
+by the public Shareholders in the Hong Kong Public Offering and placees in the International 
+Placing for each Share subscribed for or purchased by them is the same as the final Offer 
+Price as determined by the Company, in additional to brokerage of 1%, SFC transaction levy 
+of 0.0027%, the Stock Exchange trading fee of 0.00565% and AFRC transaction levy of 
+0.00015%; and (v) there is no side agreement or arrangement between the Company, any of 
+the Directors, chief executive of the Company, the substantial Shareholders of the Company, 
+the existing Shareholders of the Company or any of their subsidiaries or their respective close 
+associates, on one hand, and the public subscribers or the placee who has subscribed for the 
+Offer Shares, on the other hand.
+•	
+None of the Joint Sponsors, the Overall Coordinators, the Joint Global Coordinators, the Joint 
+Bookrunners, the Joint Lead Managers, the Co-manager, Underwriters, and their respective 
+affiliated companies and connected clients of the lead broker or of any distributors (as 
+defined in the Placing Guidelines) has taken up any Offer Shares for its own benefit under the 
+Global Offering.
+•	
+The Directors confirm that none of the placees under the International Offering was 
+placed more than 10% of the enlarged issued share capital of the Company immediately 
+after completion of the Global Offering. Accordingly, the Directors confirm that none of 
+the placees will become a substantial shareholder (as defined under the Listing Rules) of 
+the Company after the completion of the Global Offering, and there will not be any new 
+substantial shareholder (as defined under the Listing Rules) of the Company immediately 
+after completion of the Global Offering.
+Over-allotment Option
+•	
+In connection with the Global Offering, the Company has granted to the International 
+Underwriters, exercisable in whole or in part by the Overall Coordinators and the Joint 
+Global Coordinators at their sole and absolute discretion (on behalf of the International 
+Underwriters), the Over-allotment Option, which will be exercisable from the Listing 
+Date until Thursday, May 4, 2023, being the 30th day after the last day for the lodging of 
+applications under the Hong Kong Public Offering, to require our Company to allot and issue, 
+up to an aggregate of 1,206,600 Shares, representing no more than 15% of the Offer Shares 
+initially available under the Global Offering, at the Offer Price, to cover over-allocations in 
+the International Offering, if any. 
+
+=== page 4 ===
+6
+•	
+There has been an over-allocation of 1,206,600 Shares in the International Placing. Such 
+over-allocation will be settled by using Shares to be borrowed under the Stock Borrowing 
+Agreement. Such borrowed Shares will be covered by exercising the Over-allotment Option 
+or by using Shares purchased by the Stabilization Manager (or through its affiliates or any 
+person acting for it) in the secondary market at prices that do not exceed the Offer Price 
+or a combination of these means. In the event the Over-allotment Option is exercised, an 
+announcement will be made on the Stock Exchange’s website at www.hkexnews.hk and 
+the Company’s website at www.beisen.com. As of the date of this announcement, the Over-
+allotment Option has not been exercised.
+LOCK -UP UNDERTAKINGS
+•	
+The Company, certain of the existing Shareholders and pre-IPO investors are subject to 
+certain lock-up undertakings as set out in the section headed “Lock-up Undertakings” in this 
+announcement.
+RESULTS OF ALLOCATIONS
+•	
+The Offer Price, level of indications of interests in the International Offering, the level 
+of applications in the Hong Kong Public Offering and the basis of allocation of the Hong 
+Kong Offer Shares are also made available on the Company’s website at www.beisen.com 
+and the website of the Stock Exchange at www.hkexnews.hk by no later than 9:00 a.m. on 
+Wednesday, April 12, 2023.
+•	
+The results of allocations of the Hong Kong Offer Shares under the Hong Kong Public 
+Offering successfully applied for by giving electronic application instructions to HKSCC 
+or through the designated White Form eIPO service, including the Hong Kong identity 
+card numbers, passport numbers, Hong Kong business registration numbers, certificate of 
+incorporation numbers or beneficial owner identification codes of successful applicants 
+(where supplied) and the number of the Hong Kong Offer Shares successfully applied for, 
+will be made available at the times and dates and in the manner specified below:
+•	
+in the announcement to be posted on the Company’s website at www.beisen.com and 
+the Stock Exchange’s website at www.hkexnews.hk by no later than 9:00 a.m. on 
+Wednesday, April 12, 2023. Please note that the list of identification document numbers 
+in this announcement may not be a complete list of successful applicants since only 
+successful applicants whose identification document numbers are provided by CCASS 
+are disclosed. Applicants with beneficial names only but not identification document 
+numbers are not disclosed due to personal privacy issue as elaborated below. Applicants 
+who applied for the Shares through their brokers can consult their brokers to enquire 
+about their application results;
+
+=== page 5 ===
+7
+•	
+from the designated results of allocations website at www.iporesults.com.hk 
+(alternatively: 
+English 
+https://www.eipo.com.hk/en/Allotment; 
+Chinese 
+https://www.eipo.com.hk/zh-hk/Allotment) with a “search by ID” function on a 24-
+hour basis from 8:00 a.m. on Wednesday, April 12, 2023 to 12:00 midnight on Tuesday, 
+April 18, 2023; and
+•	
+by telephone enquiry line by calling +852 2862 8555 between 9:00 a.m. and 6:00 p.m. 
+on Wednesday, April 12, 2023, Thursday, April 13, 2023, Friday, April 14, 2023 and 
+Monday, April 17, 2023 on a business day (excluding Saturday, Sunday or public holiday 
+in Hong Kong).
+•	
+This announcement contains a list of identification document numbers. Identification 
+document numbers shown in the section headed “Results of Applications Made by White 
+Form eIPO” refer to Hong Kong identity card numbers/passport numbers/Hong Kong 
+business registration numbers/certificate of incorporation numbers/beneficial owner 
+identification codes (if such applications are made by nominees as agent for the benefit of 
+another person) whereas those displayed in the section headed “Results of Applications Made 
+by Giving Electronic Application Instructions to HKSCC via CCASS” are provided by 
+CCASS Participants via CCASS. Therefore, the identification document numbers shown in 
+the two sections are different in nature.
+•	
+Since applications are subject to personal information collection statements, beneficial owner 
+identification codes displayed in the sections headed “Results of Applications Made by 
+White Form eIPO” and “Results of Applications Made by Giving Electronic Application 
+Instructions to HKSCC via CCASS” are redacted and not all details of applications are 
+disclosed in this announcement.
+DESPATCH/COLLECTION OF SHARE CERTIFICATES/e-REFUND 
+PAYMENT INSTRUCTIONS/REFUND CHECKS
+•	
+Applicants who have applied for more than 250,000 Hong Kong Offer Shares through the 
+White Form eIPO service and who have been successfully or partially successfully allocated 
+Hong Kong Offer Shares and are eligible to collect share certificates in person may collect 
+their share certificate(s) (where applicable) from Computershare Hong Kong Investor 
+Services Limited at Shops 1712-1716, 17th Floor, Hopewell Centre, 183 Queen’s Road East, 
+Wan Chai, Hong Kong from 9:00 a.m. to 1:00 p.m. on Wednesday, April 12, 2023 or any 
+other place or date notified by the Company as the place or date of despatch/collection of 
+Share certificates/e- Refund payment instructions/refund checks.
+
+=== page 6 ===
+8
+•	
+Applicants being individuals who are eligible for personal collection cannot authorise any 
+other person to make collection on their behalf. Corporate applicants which are eligible 
+for personal collection must attend by their authorised representatives bearing letters of 
+authorisation from their corporations stamped with the corporations’ chops. Both individuals 
+and authorised representatives (if applicable) must produce, at the time of collection, 
+evidence of identity acceptable to Computershare Hong Kong Investor Services Limited.
+•	
+Applicants who apply for less than 250,000 Hong Kong Offer Shares through the White 
+Form eIPO service, will have their Share certificate(s) (where applicable) sent to the 
+address specified in their application instructions on or before Wednesday, April 12, 2023 by 
+ordinary post and at their own risk.
+•	
+Share certificates for Hong Kong Offer Shares allotted to applicants who applied through the 
+White Form eIPO service, which are either not available for personal collection, or which 
+are available but are not collected in person within the time specified for collection, are 
+expected to be despatched by ordinary post to those entitled to the addresses specified in the 
+relevant applications at their own risk on or before Wednesday, April 12, 2023.
+•	
+Wholly or partially successful applicants who applied by giving electronic application 
+instructions to HKSCC will have their share certificate(s) issued in the name of HKSCC 
+Nominees Limited and deposited directly into CCASS for credit to their CCASS Investor 
+Participant stock accounts or the stock accounts of their designated CCASS Participant who 
+gave electronic application instructions on their behalf on Wednesday, April 12, 2023.
+•	
+Applicants who applied through a designated CCASS Participant (other than a CCASS 
+Investor Participant) should check the number of Hong Kong Offer Shares allocated to them 
+and the amount of refund monies payable to them with that CCASS Participant.
+•	
+For applicants who applied as a CCASS Investor Participant by giving electronic application 
+instructions to HKSCC via CCASS should check and report any discrepancies to HKSCC 
+before 5:00 p.m. on Wednesday, April 12, 2023 or such other date as shall be determined 
+by HKSCC or HKSCC Nominees. Applicants who applied as a CCASS Investor Participant 
+by giving electronic application instructions to HKSCC via CCASS may also check the 
+results of their applications and the amount of refund monies payable to them via the CCASS 
+Phone System and the CCASS Internet System (under the procedures contained in HKSCC’s 
+“An Operating Guide for Investor Participants” in effect from time to time). Immediately 
+following the credit of the Hong Kong Offer Shares to the CCASS Investor Participants 
+stock accounts and the credit of the refund monies to their respective designated bank 
+account (if any), HKSCC will also make available to the CCASS Investor Participants an 
+activity statement showing the number of the Hong Kong Offer Shares credited to their stock 
+accounts and the amount of refund monies (if any) credited to their respective designated 
+bank account.
+
+=== page 7 ===
+9
+•	
+For applicants who have applied for the Hong Kong Offer Shares through the White Form 
+eIPO service and paid the application monies through a single bank account, refund monies 
+(if any) will be despatched to their application payment bank account in the form of e-Refund 
+payment instructions on Wednesday, April 12, 2023. For applicants who have applied for 
+the Hong Kong Offer Shares through the White Form eIPO service and paid the application 
+monies through multiple bank accounts, refund monies (if any) will be despatched to the 
+addresses specified on the White Form eIPO applications in the form of refund check(s) in 
+favour of the applicant (or, in the case of joint applications, the first-named applicant), by 
+ordinary post and at their own risk on or before Wednesday, April 12, 2023.
+•	
+Refund monies (if any) for applicants who applied by giving electronic application 
+instructions to HKSCC via CCASS are expected to be credited to the relevant applicants’ 
+designated bank accounts or the designated bank accounts of their broker or custodian on 
+Wednesday, April 12, 2023.
+•	
+Share certificates will only become valid evidence of title at 8:00 a.m. on Thursday, April 13, 
+2023 provided that the Global Offering has become unconditional in all respects at or before 
+that time and the right of termination as described in the section headed “Underwriting — 
+Underwriting Arrangements and Expenses — Hong Kong Public Offering — Grounds for 
+Termination” in the Prospectus has not been exercised.
+•	
+The Company will not issue any temporary documents of title in respect of the Hong Kong 
+Offer Shares. No receipt will be issued for application monies received.
+PUBLIC FLOAT
+•	
+The Directors confirm that (i) immediately following the completion of the Global Offering, 
+no less than 25% of the total issued share capital of the Company will be held by the public 
+in compliance with the requirements under Rule 8.08 of the Listing Rules; (ii) no placee will, 
+individually, be placed more than 10% of the enlarged issued share capital of the Company 
+immediately following completion of the Global Offering; (iii) there will not be any new 
+substantial shareholder (as defined in the Listing Rules) of the Company immediately after 
+the Global Offering; (iv) the three largest public shareholders of the Company do not hold 
+more than 50% of the Shares in public hands at the time of Listing in compliance with Rules 
+8.08(3) and 8.24 of the Listing Rules; and (v) there will be at least 300 Shareholders at the 
+time of Listing in compliance with Rule 8.08(2) of the Listing Rules.
+
+=== page 8 ===
+10
+COMMENCEMENT OF DEALINGS
+•	
+Assuming that the Global Offering becomes unconditional in all aspects at or before 8:00 
+a.m. on Thursday, April 13, 2023, dealings in the Shares on the Main Board of the Stock 
+Exchange are expected to commence at 9:00 a.m. on Thursday, April 13, 2023. The Shares 
+will be traded in board lots of 200 Shares each. The stock code of the Shares is 9669.
+In view of the high concentration of shareholding in a small number of Shareholders, 
+Shareholders and prospective investors should be aware that the price of the Shares could 
+move substantially even with a small number of Shares traded, and should exercise extreme 
+caution when dealing in Shares.
+
+=== page 9 ===
+11
+OFFER PRICE
+The Offer Price is HK$29.70 per Offer Share (exclusive of brokerage of 1%, SFC transaction 
+levy of 0.0027%, the Stock Exchange trading fee of 0.00565% and AFRC transaction levy of 
+0.00015%).
+NET PROCEEDS FROM THE GLOBAL OFFERING
+Based on the Offer Price of HK$29.70 per Offer Share, the net proceeds from the Global Offering to 
+be received by the Company, after deduction of the underwriting commissions, fees and estimated 
+expenses payable by the Company in connection with the Global Offering, are estimated to be 
+approximately HK$155.0 million (assuming the Over-allotment Option is not exercised). The 
+Company intends to apply such net proceeds for the following purposes:
+•	
+approximately 35% of the net proceeds, or approximately HK$54.3 million, is expected to be 
+allocated over the next five years to further upgrade the Company’s integrated cloud-based 
+HCM solutions;
+•	
+approximately 30% of the net proceeds, or approximately HK$46.5 million, is expected 
+to be allocated over the next five years to continue to enhance the Company’s technology 
+development capabilities;
+•	
+approximately 15% of the net proceeds, or approximately HK$23.3 million, is expected to be 
+invested over the next five years to strengthen the Company’s sales and marketing efforts;
+•	
+approximately 10% of the net proceeds, or approximately HK$15.5 million, is expected to 
+be allocated over the next five years to enhance the Company’s customer success and service 
+capabilities; and
+•	
+approximately 10% of the net proceeds, or approximately HK$15.5 million, is expected to be 
+used for working capital and other general corporate purposes.
+If the Over-allotment Option is exercised in full, the Company will receive additional net proceeds 
+of approximately HK$34.2 million for 1,206,600 additional Offer Shares to be allotted and issued 
+upon the exercise of the Over-allotment Option. In the event that the Over-allotment Option is 
+exercised in full, the Company intends to apply the additional net proceeds to the above purposes in 
+the proportions stated above.
+For further information, please refer to the section headed “Future Plans and Use of Proceeds” in 
+the Prospectus.
+
+=== page 10 ===
+12
+APPLICATIONS AND INDICATIONS OF INTEREST RECEIVED
+Hong Kong Public Offering
+The Hong Kong Offer Shares initially offered under the Hong Kong Public Offering have been 
+moderately over-subscribed. A total of 9,481 valid applications have been received pursuant to the 
+Hong Kong Public Offering through the White Form eIPO service and through the CCASS EIPO 
+service for a total of 13,327,200 Hong Kong Offer Shares, representing approximately 16.57 times 
+of the total number of 804,400 Hong Kong Offer Shares initially available for subscription under 
+the Hong Kong Public Offering, among which:
+•	
+9,472 valid applications in respect of a total of 11,577,200 Hong Kong Offer Shares were for 
+the Hong Kong Public Offering with an aggregate subscription amount based on the Offer Price 
+of HK$29.70 per Offer Share (excluding brokerage of 1%, SFC transaction levy of 0.0027%, 
+the Stock Exchange trading fee of 0.00565% and AFRC transaction levy of 0.00015%) of 
+HK$5 million or less, representing approximately 28.78 times of the 402,200 Hong Kong Offer 
+Shares initially comprised in Pool A of the Hong Kong Public Offering; and
+•	
+9 valid applications in respect of a total of 1,750,000 Hong Kong Offer Shares were for the 
+Hong Kong Public Offering with an aggregate subscription amount based on the Offer Price of 
+HK$29.70 per Offer Share (excluding brokerage of 1%, SFC transaction levy of 0.0027%, the 
+Stock Exchange trading fee of 0.00565% and AFRC transaction levy of 0.00015%) of more 
+than HK$5 million, representing 4.35 times of the 402,200 Hong Kong Offer Shares initially 
+comprised in Pool B of the Hong Kong Public Offering.
+Six multiple or suspected multiple application has been identified and rejected. No application 
+has been rejected due to dishonored payments. No application has been rejected due to invalid 
+application. No application for more than 402,200 Hong Kong Offer Shares (being approximately 
+50% of the 804,400 Hong Kong Offer Shares initially available under the Hong Kong Public 
+Offering) has been identified.
+As the over-subscription in the Hong Kong Public Offering is more than 15 times but less than 50 
+times of the total number of Offer Shares initially available under the Hong Kong Public Offering, 
+the reallocation procedure as disclosed in the section headed “Structure of the Global Offering 
+— The Hong Kong Public Offering — Reallocation” in the Prospectus has been applied. The 
+final number of Offer Shares under the Hong Kong Public Offering is 2,413,200 Offer Shares, 
+representing 30% of the total number of Offer Shares initially available under the Global Offering, 
+and being allocated to 4,599 successful applicants under the Hong Kong Public Offering. A total 
+number of 3,999 applicants have been allotted with one board lot of Hong Kong Offer Shares.
+The Offer Shares offered in the Hong Kong Public Offering were conditionally allocated on the 
+basis set out in the paragraph headed “Basis of Allocation under the Hong Kong Public Offering” 
+below.
+
+=== page 11 ===
+13
+INTERNATIONAL OFFERING
+The Offer Shares initially offered under the International Offering have been slightly 
+oversubscribed, representing approximately 1.51 times of the total number of 7,239,600 Offer 
+Shares initially available under the International Offering. The final number of Offer Shares under 
+the International Offering is 5,630,800 Offer Shares, representing 70% of the total number of Offer 
+Shares initially available under the Global Offering.
+There has been an over-allocation of 1,206,600 Shares in the International Offering and there are a 
+total of 108 placees under the International Offering. A total of 83 placees have been allotted five 
+board lots of the International Offer Shares or less, representing approximately 76.9% of the total 
+number of 108 placees under the International Offering. These placees have been allotted 19,600 Offer 
+Shares, representing approximately 0.27% of the 7,239,600 Offer Shares initially available under the 
+International Offering. A total of 73 placees have been allotted one board lot of the International Offer 
+Shares, representing approximately 67.6% of the total number of 108 placees under the International 
+Offering. These placees have been allotted 14,600 Offer Shares, representing approximately 0.20% of 
+the 7,239,600 Offer Shares initially available under the International Offering.
+To the best knowledge, information and belief of the Directors, no Offer Shares placed by or 
+through the Overall Coordinators, the Joint Global Coordinators, the Joint Bookrunners, the Joint 
+Lead Managers, the Co-manager or the Underwriters under the Global Offering have been placed 
+with applicants and their respective ultimate beneficial owners who are core connected persons (as 
+defined in the Listing Rules) of the Company or Directors of the Company, or to any connected 
+clients (as set out in paragraph 5(1) of the Placing Guidelines), or persons set out in paragraph 
+5(2) of the Placing Guidelines, whether in their own names or through nominees. The International 
+Offering is in compliance with the Placing Guidelines for Equity Securities as set out in Appendix 6 
+to the Listing Rules.
+To the best knowledge of the Company, (i) none of the Offer Shares subscribed by public 
+Shareholders in the Hong Kong Public Offering and placees in the International Offering has 
+been financed directly or indirectly by the Company, any of the Directors, chief executive of the 
+Company, the substantial Shareholders of the Company, the existing Shareholders of the Company 
+or any of their subsidiaries or their respective close associates; (ii) none of the public Shareholders 
+in the Hong Kong Public Offering and placees in the International Offering who has subscribed for 
+the Offer Shares is accustomed to taking instructions from the Company, any of the Directors, chief 
+executive of the Company, the substantial Shareholders of the Company, the existing Shareholders 
+of the Company or any of their subsidiaries or their respective close associates in relation to 
+the acquisition, disposal, voting or other disposition of the Shares registered in their name or 
+otherwise held by them; (iii) no rebate has been, directly or indirectly, provided by the Company, 
+the Directors, chief executive of the Company, the substantial Shareholders of the Company, 
+the existing Shareholders of the Company or any of their subsidiaries, or their respective close 
+associates, or syndicate members or any brokers or underwriters to any public Shareholders in the 
+Hong Kong Public Offering or placees in the International Placing; (iv) the consideration payable 
+by the public Shareholders in the Hong Kong Public Offering and placees in the International 
+Placing for each Share subscribed for or purchased by them is the same as the final Offer Price as 
+determined by the Company, in additional to brokerage of 1%, SFC transaction levy of 0.0027%, 
+the Stock Exchange trading fee of 0.00565% and AFRC transaction levy of 0.00015%; and (v) there 
+is no side agreement or arrangement between the Company, any of the Directors, chief executive 
+of the Company, the substantial Shareholders of the Company, the existing Shareholders of the 
+Company or any of their subsidiaries or their respective close associates, on one hand, and the 
+public subscribers or the placee who has subscribed for the Offer Shares, on the other hand.
+
+=== page 12 ===
+14
+None of the Joint Sponsors, the Overall Coordinators, the Joint Global Coordinators, the Joint 
+Bookrunners, the Joint Lead Managers, the Co-manager, Underwriters, and their respective 
+affiliated companies and connected clients of the lead broker or of any distributors (as defined in the 
+Placing Guidelines) has taken up any Offer Shares for its own benefit under the Global Offering.
+Over-allotment Option
+In connection with the Global Offering, the Company has granted to the International Underwriters, 
+exercisable in whole or in part by the Overall Coordinators and the Joint Global Coordinators at 
+their sole and absolute discretion (on behalf of the International Underwriters), the Over-allotment 
+Option, which will be exercisable from the Listing Date until Thursday, May 4, 2023, being the 
+30th day after the last day for the lodging of applications under the Hong Kong Public Offering, 
+to require our Company to allot and issue, up to an aggregate of 1,206,600 Shares, representing no 
+more than 15% of the Offer Shares initially available under the Global Offering, at the Offer Price, 
+to cover over-allocations in the International Offering, if any.
+There has been an over-allocation of 1,206,600 Shares in the International Placing. Such over-
+allocation will be settled by using Shares to be borrowed under the Stock Borrowing Agreement. 
+Such borrowed Shares will be covered by exercising the Over-allotment Option or by using Shares 
+purchased by the Stabilization Manager (or through its affiliates or any person acting for it) in the 
+secondary market at prices that do not exceed the Offer Price or a combination of these means. 
+In the event the Over-allotment Option is exercised, an announcement will be made on the Stock 
+Exchange’s website at www.hkexnews.hk and the Company’s website at www.beisen.com. As of 
+the date of this announcement, the Over-allotment Option has not been exercised.
+LOCK-UP UNDERTAKINGS
+The Company, certain of the existing Shareholders and Pre-IPO investors have provided certain 
+lock-up undertakings (the “Lock-up Undertakings”) in respect of the Shares. The Lock-up 
+Undertakings, except that required by the Listing Rules, have been provided on a voluntary basis 
+pursuant to commercial negotiations. The major terms of the Lock-up Undertakings are set out as 
+follows.
+Name
+Number of 
+Shares subject 
+to the Lock-up 
+Undertakings 
+after Listing
+Approximate 
+percentage of 
+the total issued 
+share capital of 
+the Company 
+following the 
+completion 
+of the Global 
+Offering which 
+are subject to 
+the Lock-up 
+Undertakings 
+after 
+Listing
+(Note 1)
+Last day of the 
+lock-up period
+The Company
+  (subject to lock-up obligations 
+  pursuant to the Listing Rules and 
+  the Hong Kong Underwriting 
+  Agreement)
+N/A
+N/A October 12, 2023
+(Note 2)
+
+=== page 13 ===
+15
+Name
+Number of 
+Shares subject 
+to the Lock-up 
+Undertakings 
+after Listing
+Approximate 
+percentage of 
+the total issued 
+share capital of 
+the Company 
+following the 
+completion 
+of the Global 
+Offering which 
+are subject to 
+the Lock-up 
+Undertakings 
+after 
+Listing
+(Note 1)
+Last day of the 
+lock-up period
+Zhaosen Holding Limited
+  (subject to lock-up obligations 
+  pursuant to the Hong Kong 
+  Underwriting Agreement)
+81,054,370
+11.33%
+October 12, 2023
+Weisen Holding Limited
+  (subject to lock-up obligations 
+  pursuant to the Hong Kong 
+  Underwriting Agreement)
+80,644,370
+11.27%
+October 12, 2023
+Senyan International L.P.
+  (subject to lock-up obligations 
+  pursuant to the Hong Kong 
+  Underwriting Agreement)
+30,670,350
+4.29%
+October 12, 2023
+Lotusleaf Limited
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+1,396,090
+0.20%
+October 12, 2023
+Oakridge Beisen Limited
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+7,016,040
+0.98%
+October 12, 2023
+Healthy GHY Limited
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+1,800,000
+0.25%
+October 12, 2023
+
+=== page 14 ===
+16
+Name
+Number of 
+Shares subject 
+to the Lock-up 
+Undertakings 
+after Listing
+Approximate 
+percentage of 
+the total issued 
+share capital of 
+the Company 
+following the 
+completion 
+of the Global 
+Offering which 
+are subject to 
+the Lock-up 
+Undertakings 
+after 
+Listing
+(Note 1)
+Last day of the 
+lock-up period
+Xinyin Holdings Limited
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+24,999,980
+3.50%
+October 12, 2023
+Matrix Partners China V, L.P.
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+32,892,050
+4.60%
+October 12, 2023
+Matrix Partners China V-A, L.P.
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+3,420,660
+0.48%
+October 12, 2023
+Jingwei Chuangda (Hangzhou) 
+  Venture Capital Partnership 
+  (Limited Partnership)
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+55,913,990
+7.82%
+October 12, 2023
+Shanghai Chuangji Investment 
+  Center (Limited Partnership)
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+50,286,670
+7.03%
+October 12, 2023
+Space Trek L.P.
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+8,208,230
+1.15%
+October 12, 2023
+Max Woods Limited
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+64,039,900
+8.95%
+October 12, 2023
+SCC Venture VII Holdco, Ltd.
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+12,434,430
+1.72%
+October 12, 2023
+
+=== page 15 ===
+17
+Name
+Number of 
+Shares subject 
+to the Lock-up 
+Undertakings 
+after Listing
+Approximate 
+percentage of 
+the total issued 
+share capital of 
+the Company 
+following the 
+completion 
+of the Global 
+Offering which 
+are subject to 
+the Lock-up 
+Undertakings 
+after 
+Listing
+(Note 1)
+Last day of the 
+lock-up period
+SCC Growth VI Holdco E, Ltd.
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+6,976,990
+0.98%
+October 12, 2023
+Genesis Capital I L.P.
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+56,509,000
+7.90%
+October 12, 2023
+Beis Investment (BVI) Ltd.
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+24,420,020
+3.41%
+October 12, 2023
+Zhide One Investment Co. Limited
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+2,875,000
+0.40%
+October 12, 2023
+SCGC Capital Holding Company 
+  Limited (“SCGC”)
+  (subject to lock-up obligations 
+  pursuant to a deed of 
+  lock-up undertaking)
+50,515,520
+(Note 3) 
+7.06%
+October 12, 2023
+
+=== page 16 ===
+18
+Name
+Number of 
+Shares subject 
+to the Lock-up 
+Undertakings 
+after Listing
+Approximate 
+percentage of 
+the total issued 
+share capital of 
+the Company 
+following the 
+completion 
+of the Global 
+Offering which 
+are subject to 
+the Lock-up 
+Undertakings 
+after 
+Listing
+(Note 1)
+Last day of the 
+lock-up period
+Chunsen Holding Limited
+  (Ms. Zhou is subject to lock-up 
+  obligations pursuant to the Hong
+  Kong Underwriting Agreement, 
+  in which she will procure any 
+  company, entity, nominees or 
+  trustees holding or controlling
+  the Shares or any such other 
+  securities on her behalf to be 
+  subject to such lock-up obligations 
+  pursuant to the Hong Kong 
+  Underwriting Agreement, which
+  includes Chunsen Holding Limited, 
+  as Ms. Zhou has exercised 783,410 
+  options (out of the 2,060,570 options
+  (the approximate percentage of 
+  interest in the Company immediately 
+  after the completion of the Global 
+  Offering and the Share Subdivision 
+  is 0.29%) granted to her under 
+  the Pre-IPO Share Option Plan of
+  the Company), and Shares of 
+  the same number of the forgoing
+  exercised options will be issued to 
+  Chunsen Holding Limited)
+783,410
+0.11%
+October 12, 2023
+TOTAL
+596,857,070
+83.93%
+Notes:
+1.	
+Assuming that the Over-allotment Option is not exercised.
+2.	
+The Company may not issue Shares on or before the indicated date except otherwise permitted by the Listing Rules.
+3.	
+An aggregate of 4,104,110 Shares, being the number of the Series F Preferred Shares that SCGC subscribed for at the Series 
+F Investment, is not subject to the lock-up undertaking.
+
+=== page 17 ===
+19
+BASIS OF ALLOCATION UNDER THE HONG KONG PUBLIC 
+OFFERING
+Subject to the satisfaction of the conditions set out in the paragraph headed “Structure of the 
+Global Offering — Conditions of the Global Offering” in the Prospectus, 9,481 valid applications 
+made by the public through the White Form eIPO service and the CCASS EIPO service will be 
+conditionally allocated on the basis set out below:
+NO. OF 
+SHARES
+APPLIED FOR
+NO. OF 
+VALID 
+APPLICATIONS
+BASIS OF ALLOTMENT/BALLOT
+APPROXIMATE
+PERCENTAGE 
+ALLOTTED OF 
+THE TOTAL
+NO. OF SHARES 
+APPLIED FOR
+POOL A
+200
+5,671
+1,418 out of 5,671 to receive 200 Shares
+25.00%
+400
+470
+140 out of 470 to receive 200 Shares
+14.89%
+600
+213
+89 out of 213 to receive 200 Shares
+13.93%
+800
+117
+61 out of 117 to receive 200 Shares
+13.03%
+1,000
+273
+176 out of 273 to receive 200 Shares
+12.89%
+1,200
+59
+45 out of 59 to receive 200 Shares
+12.71%
+1,400
+71
+63 out of 71 to receive 200 Shares
+12.68%
+1,600
+1,588
+200 Shares
+12.50%
+1,800
+42
+200 Shares plus 1 out of 42 to receive additional 200 Shares
+11.38%
+2,000
+249
+200 Shares plus 22 out of 249 to receive additional 200 Shares
+10.88%
+3,000
+225
+200 Shares plus 89 out of 225 to receive additional 200 Shares
+9.30%
+4,000
+74
+200 Shares plus 59 out of 74 to receive additional 200 Shares
+8.99%
+5,000
+41
+400 Shares
+8.00%
+6,000
+182
+400 Shares plus 67 out of 182 to receive additional 200 Shares
+7.89%
+7,000
+21
+400 Shares plus 15 out of 21 to receive additional 200 Shares
+7.76%
+8,000
+23
+600 Shares
+7.50%
+9,000
+3
+600 Shares plus 1 out of 3 to receive additional 200 Shares
+7.41%
+10,000
+45
+600 Shares plus 29 out of 45 to receive additional 200 Shares
+7.29%
+15,000
+29
+1,000 Shares
+6.67%
+20,000
+21
+1,200 Shares
+6.00%
+25,000
+7
+1,400 Shares
+5.60%
+30,000
+8
+1,600 Shares
+5.33%
+35,000
+10
+1,800 Shares
+5.14%
+40,000
+11
+2,000 Shares
+5.00%
+50,000
+8
+2,400 Shares
+4.80%
+60,000
+3
+2,800 Shares
+4.67%
+70,000
+3
+3,200 Shares
+4.57%
+100,000
+4
+4,000 Shares
+4.00%
+150,000
+1
+5,800 Shares
+3.87%
+ 
+9,472
+Total number of Pool A successful applicants: 4,590
+ 
+
+=== page 18 ===
+20
+NO. OF 
+SHARES
+APPLIED FOR
+NO. OF 
+VALID 
+APPLICATIONS
+BASIS OF ALLOTMENT/BALLOT
+APPROXIMATE
+PERCENTAGE 
+ALLOTTED OF 
+THE TOTAL
+NO. OF SHARES 
+APPLIED FOR
+POOL B
+175,000
+6
+121,800 Shares
+69.60%
+200,000
+2
+136,400 Shares
+68.20%
+300,000
+1
+203,000 Shares
+67.67%
+ 
+9
+Total number of Pool B successful applicants: 9
+ 
+The final number of Offer Shares comprising the Hong Kong Public Offering is 2,413,200 Offer 
+Shares, representing 30% of the total number of the Offer Shares initially available under the Global 
+Offering (before any exercise of the Over-allotment Option).
+The final number of Offer Shares available in the International Offering is 5,630,800 Offer Shares, 
+representing 70% of the Offer Shares in the Global Offering (before any exercise of the Over-
+allotment Option).
+RESULTS OF ALLOCATIONS
+The Offer Price, results of allocations of the Hong Kong Offer Shares under the Hong Kong 
+Public Offering successfully applied for through the White Form eIPO service or through the 
+CCASS EIPO service, including the Hong Kong identity card numbers, passport numbers, Hong 
+Kong business registration numbers, certificate of incorporation numbers or beneficial owner 
+identification codes of successful applicants (where supplied) and the number of the Hong Kong 
+Offer Shares successfully applied for, will be made available at the times and dates and in the 
+manner specified below:
+•	
+in the announcement to be posted on the Company’s website at www.beisen.com and the Stock 
+Exchange’s website at www.hkexnews.hk by no later than 9:00 a.m. on Wednesday, April 
+12, 2023. Please note that the list of identification document numbers in this announcement 
+may not be a complete list of successful applicants since only successful applicants whose 
+identification document numbers are provided by CCASS are disclosed. Applicants with 
+beneficial names only but not identification document numbers are not disclosed due to 
+personal privacy issue as elaborated below. Applicants who applied for the Shares through their 
+brokers can consult their brokers to enquire about their application results;
+•	
+from the designated results of allocations website at www.iporesults.com.hk (alternatively: English 
+https://www.eipo.com.hk/en/Allotment; Chinese https://www.eipo.com.hk/zh-hk/Allotment) 
+with a “search by ID” function on a 24-hour basis from 8:00 a.m. on Wednesday, April 12, 2023 to 
+12:00 midnight on Tuesday, April 18, 2023; and
+
+=== page 19 ===
+21
+•	
+by telephone enquiry line by calling +852 2862 8555 between 9:00 a.m. and 6:00 p.m. on 
+Wednesday, April 12, 2023, Thursday, April 13, 2023, Friday, April 14, 2023 and Monday, 
+April 17, 2023 on a business day (excluding Saturday, Sunday or public holiday in Hong 
+Kong).
+This announcement contains a list of identification document numbers. Identification document 
+numbers shown in the section headed “Results of Applications Made by White Form eIPO” refer 
+to Hong Kong identity card numbers/passport numbers/Hong Kong business registration numbers/
+certificate of incorporation numbers/beneficial owner identification codes (if such applications 
+are made by nominees as agent for the benefit of another person) whereas those displayed in the 
+section headed “Results of Applications Made by Giving Electronic Application Instructions to 
+HKSCC via CCASS” are provided by CCASS Participants via CCASS. Therefore, the identification 
+document numbers shown in the two sections are different in nature.
+Since applications are subject to personal information collection statements, beneficial owner 
+identification codes displayed in the sections headed “Results of Applications Made by White 
+Form eIPO” and “Results of Applications Made by Giving Electronic Application Instructions 
+to HKSCC via CCASS” are redacted and not all details of applications are disclosed in this 
+announcement.
+SHAREHOLDING CONCENTRATION ANALYSIS
+Set out below is a summary of the allotments results under the Global Offering:
+•	
+the number of Offer Shares subscribed for by the top 1, 5, 10, 20 and 25 placees under the 
+International Offering, their subscription percentages in the International Offering, and their 
+shareholding percentages upon Listing are as follows:
+Placee
+Number of 
+shares 
+subscribed 
+for
+Number of 
+Shares held 
+upon Listing
+Number 
+of Shares 
+subscribed 
+for as 
+percentage 
+of the total 
+number of the 
+International 
+Offer Shares 
+(assuming 
+no exercise 
+of the Over-
+allotment 
+Option)
+Number 
+of Shares 
+subscribed 
+for as 
+percentage 
+of the total 
+number of the 
+International 
+Offer Shares 
+(assuming 
+the Over-
+allotment 
+Option is 
+exercised in 
+full)
+Number 
+of Shares 
+subscribed 
+for as 
+percentage 
+of the total 
+number of the 
+Offer Shares 
+(assuming 
+no exercise 
+of the Over-
+allotment 
+Option)
+Number 
+of Shares 
+subscribed 
+for as 
+percentage 
+of the total 
+number of the 
+Offer Shares 
+(assuming 
+the Over-
+allotment 
+Option is 
+exercised in 
+full)
+Number of 
+Shares held 
+upon Listing 
+as percentage 
+of the total 
+issued share 
+capital upon 
+Listing 
+(assuming 
+no exercise 
+of the Over-
+allotment 
+Option)
+Number of 
+Shares held 
+upon Listing 
+as percentage 
+of the total 
+issued share 
+capital upon 
+Listing 
+(assuming 
+the Over-
+allotment 
+Option is 
+exercised in 
+full)
+Top 1
+6,600,000 
+6,600,000 
+117.2125%
+96.5279%
+82.0487%
+71.3467%
+0.9227%
+0.9211%
+Top 5
+6,768,400 
+6,768,400 
+120.2032%
+98.9908%
+84.1422%
+73.1671%
+0.9462%
+0.9446%
+Top 10
+6,799,800 
+6,799,800 
+120.7608%
+99.4501%
+84.5326%
+73.5066%
+0.9506%
+0.9490%
+Top 20
+6,811,800 
+6,811,800 
+120.9739%
+99.6256%
+84.6818%
+73.6363%
+0.9523%
+0.9507%
+Top 25
+6,817,800 
+6,817,800 
+121.0805%
+99.7133%
+84.7563%
+73.7012%
+0.9531%
+0.9515%
+
+=== page 20 ===
+22
+•	
+Top 1, 5, 10, 20 and 25 Shareholders upon Listing, their subscription percentages in the 
+Offering, and their shareholding percentages upon Listing are as follows:
+Shareholders
+Number of 
+shares 
+subscribed for 
+under the 
+International 
+Offering
+Number of 
+shares 
+subscribed for 
+under the 
+Hong Kong 
+Public 
+Offering
+Number of 
+Shares 
+held upon 
+Listing
+Number 
+of Shares 
+subscribed for 
+as percentage 
+of the total 
+number of the 
+International 
+Offer Shares 
+(assuming 
+no exercise 
+of the Over-
+allotment 
+Option)
+Number 
+of Shares 
+subscribed for 
+as percentage 
+of the total 
+number of the 
+International 
+Offer Shares 
+(assuming 
+the Over-
+allotment 
+Option is 
+exercised in 
+full)
+Number 
+of Shares 
+subscribed for 
+as percentage 
+of the total 
+number of the 
+Offer Shares 
+(assuming 
+no exercise 
+of the Over-
+allotment 
+Option)
+Number 
+of Shares 
+subscribed for 
+as percentage 
+of the total 
+number of the 
+Offer Shares 
+(assuming 
+the Over-
+allotment 
+Option is 
+exercised in 
+full)
+Number of 
+Shares held 
+upon Listing 
+as percentage 
+of the total 
+issued share 
+capital upon 
+Listing 
+(assuming 
+no exercise 
+of the Over-
+allotment 
+Option)
+Number of 
+Shares held 
+upon Listing 
+as percentage 
+of the total 
+issued share 
+capital upon 
+Listing 
+(assuming 
+the Over-
+allotment 
+Option is 
+exercised in 
+full)
+Top 1
+—
+—
+192,369,090
+—
+—
+—
+—
+26.8936%
+26.8483%
+Top 5
+—
+—
+473,738,280
+—
+—
+—
+—
+66.2296%
+66.1181%
+Top 10
+—
+—
+619,923,540
+—
+—
+—
+—
+86.6666%
+86.5206%
+Top 20
+6,600,000
+—
+708,604,910
+117.2125%
+96.5279%
+82.0487%
+71.3467%
+99.0644%
+98.8976%
+Top 25
+6,600,000
+339,400
+714,192,460
+117.2125%
+96.5279%
+86.2680%
+75.0157%
+99.8456%
+99.6774%
+In view of the high concentration of shareholding in a small number of Shareholders, 
+Shareholders and prospective investors should be aware that the price of the Shares could 
+move substantially even with a small number of Shares traded, and should exercise extreme 
+caution when dealing in the Shares.

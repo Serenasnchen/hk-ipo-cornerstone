@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CPE Investment XV Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$35 million",
+      "evidence": "Wholly owned by CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership; investor base of corporate and entrepreneurial investors.",
+      "source_page": 329
+    },
+    {
+      "name": "Loyal Valley Capital",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lijun Lin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "LVC is a private equity firm that mainly focuses on new consumer, healthcare and advanced manufacturing.",
+      "source_page": 329
+    },
+    {
+      "name": "Seraphim Advantage Inc.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Dr. Jun Wang",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Wholly-owned subsidiary of Advantage China Consumer Fund, 90% owned via JW New Energy by Dr. Jun Wang, an experienced PE investor in Asian consumer space.",
+      "source_page": 329
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Yong HUANG",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "SFC type 9 licensed discretionary investment manager of commingled funds pursuing long-term capital appreciation in listed Greater China securities.",
+      "source_page": 330
+    },
+    {
+      "name": "Brilliant Partners Fund LP and China Core Fund",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Pooled investment funds with many external investors established in the Cayman Islands, investing in China A, Hong Kong and US ADRs.",
+      "source_page": 330
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and establishment or management of private equity funds for the Greater Bay Area.",
+      "source_page": 330
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Brilliant Partners Fund LP and China Core Fund are presented jointly as one cornerstone investor; the chapter calls them pooled investment funds without specifying strategy (could be long-only or hedge fund), and their controlling individual is unnamed. GBAHIL is jointly owned by multiple institutions each holding <15%, so it has no single controller. CPE domicile is BVI/Cayman (other). All investors are stated as independent of the Group."
+}

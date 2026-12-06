@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Xiongan Intelligent Robot Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Hebei Xiongan New Area Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$41.3 million",
+      "evidence": "Wholly owned by Xiongan Future Robot, whose GP Xiongan Fund is controlled by Hebei Xiongan New Area Administrative Committee; all LPs ultimately controlled by the same committee.",
+      "source_page": 380
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Fund management company incorporated in Singapore regulated by MAS... specializes in asset management, with a primary focus on equity investment funds.",
+      "source_page": 380
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "A Prudential plc company headquartered in Singapore managing US$256 billion; acting as discretionary investment manager for an open-end mutual fund and a segregated mandate.",
+      "source_page": 381
+    },
+    {
+      "name": "Etarget Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Wang Zuan",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Principally engaged in general trade, investment, international logistics and warehousing; wholly owned by Shenzhen YKD Technology, in turn owned by Fujian Zongteng Network.",
+      "source_page": 381
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Arc Avenue's funds' 30%+ beneficial owner is an unnamed global institutional investor; classified as asset manager. Etarget is an operating-company subsidiary (Zongteng Network, logistics/e-commerce); the chapter does not state it is in the issuer's value chain, so the strategic_industry_corporate classification is uncertain. Mr. Wang Zuan holds more than 30% of Zongteng Network but is not explicitly stated as the controller. All investors are stated to be Independent Third Parties."
+}

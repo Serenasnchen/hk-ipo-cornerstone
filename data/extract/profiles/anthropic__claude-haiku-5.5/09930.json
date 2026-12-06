@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HK Dongbin Joint Victory Development Co. Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Tianjin Dongjiang Bonded Port Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through the business network of the Group; directors confirm it is an Independent Third Party.",
+      "investment_amount_text": "HK$386,000,000",
+      "evidence": "HK Dongbin is wholly owned by Tianjin Binjiang LLP, whose limited partner Tianjin Dongjiang Capital is wholly owned by Tianjin Dongjiang Bonded Port Zone Management Committee.",
+      "source_page": 426
+    },
+    {
+      "name": "Zoomlion International Trading (H.K.) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zoomlion Heavy Industry Science and Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder and Pre-IPO Investor; a subsidiary of its parent was a top five supplier in 2022 supplying aerial work platforms.",
+      "investment_amount_text": "US$30,000,000 (equivalent to approximately HK$235,494,000)",
+      "evidence": "Zoomlion is an indirect wholly-owned subsidiary of Zoomlion Heavy Industry... A subsidiary ... was among our top five suppliers in 2022 and primarily supplied aerial work platforms to us.",
+      "source_page": 426
+    },
+    {
+      "name": "Zhejiang Dingli Machinery Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder and Pre-IPO Investor; top five supplier during the Track Record Period supplying aerial work platforms. Invests via a Haitong QDII single asset management plan.",
+      "investment_amount_text": "US$25,000,000 (equivalent to approximately HK$196,245,000)",
+      "evidence": "Zhejiang Dingli was among our top five suppliers during the Track Record Period and primarily supplied aerial work platforms to us.",
+      "source_page": 426
+    },
+    {
+      "name": "LGMG International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Wang Zhizhong",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder and Pre-IPO Investor; its ultimate parent Linyi Lingong Machinery Group was a top five supplier during the Track Record Period.",
+      "investment_amount_text": "US$15,000,000 (equivalent to approximately HK$117,747,000)",
+      "evidence": "LGMG is an indirect wholly-owned subsidiary of Linyi Lingong Machinery Group Co., Ltd., controlled as to approximately 88.39% by Mr. Wang Zhizhong... among our top five suppliers.",
+      "source_page": 427
+    },
+    {
+      "name": "Xinheng Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Qian Peixin and her immediate family member",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted through the business network of the Group; directors confirm it is an Independent Third Party. Its controllers also control Jiangsu Hengli Hydraulic Co., Ltd., a listed company.",
+      "investment_amount_text": "US$15,000,000 (equivalent to approximately HK$117,747,000)",
+      "evidence": "Xinheng is ultimately wholly owned by Ms. Qian Peixin and her immediate family member, the actual controllers of Jiangsu Hengli Hydraulic Co., Ltd.",
+      "source_page": 427
+    },
+    {
+      "name": "Shanghai Putuo Science and Technology Investment Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Putuo State-owned Assets Supervision and Administration Commission",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by Controlling Shareholder Far East Horizon; directors confirm it is an Independent Third Party. Invests via a Haitong QDII single asset management plan.",
+      "investment_amount_text": "RMB28,000,000 (equivalent to approximately HK$31,735,237)",
+      "evidence": "Putuo Investment is approved by the Putuo District Government of Shanghai and wholly owned by Putuo State-owned Assets Supervision and Administration Commission.",
+      "source_page": 427
+    },
+    {
+      "name": "Shanghai Gold Ring Enterprise Group Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government of Taopu Town",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced by Controlling Shareholder Far East Horizon; directors confirm it is an Independent Third Party. Invests via a Haitong QDII single asset management plan.",
+      "investment_amount_text": "RMB19,070,000 (equivalent to approximately HK$21,613,964)",
+      "evidence": "Gold Ring is owned as to 85% and 15% by Taopu Industrial and Chunguang Industrial; the People's Government of Taopu Town holds 90% of Taopu Industrial and 10% of Chunguang Industrial.",
+      "source_page": 428
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Xinheng's domicile is not stated beyond BVI incorporation and the ultimate individuals' location is not given, so domicile is set to other. Gold Ring's ultimate parent is taken as the Taopu Town government, which holds 90% of Taopu Industrial (85% owner of Gold Ring) and 10% of Chunguang Industrial; the Villagers Committee holds the other 90% of Chunguang Industrial. Related-party status for HK Dongbin, Xinheng, Putuo Investment and Gold Ring is set to false based on the directors' confirmation of independence, despite business-network or controlling-shareholder introductions."
+}

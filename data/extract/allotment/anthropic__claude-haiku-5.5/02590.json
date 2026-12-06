@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 16.8,
+  "offer_shares_total": 161405800,
+  "hk_public_offer_subscription_multiple": 133.62,
+  "international_offer_subscription_multiple": 30.17,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 132,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Xiongan Intelligent Robot Limited / 雄安智能機器人有限公司",
+      "shares_allocated": 19300000,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.46,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 11681200,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.88,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "shares_allocated": 7008600,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.53,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    },
+    {
+      "name": "Etarget Limited / 香港億格有限公司",
+      "shares_allocated": 4672400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-01-08",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Granite Genesis Partners LLC",
+      "shares_allocated": 465000,
+      "pct_of_offer_shares": null,
+      "relationship": "close associate of existing shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "shares_allocated": 6541000,
+      "pct_of_offer_shares": null,
+      "relationship": "cornerstone investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.96,
+  "top25_placees_pct_of_offer_shares": 63.47,
+  "notes": "Cornerstone table gives only percentages of H-shares and total share capital, so offer-share percentages are null; the cornerstone subtotal is likewise only stated as a share of H-shares. Waiver table percentages are of H-shares and shareholding, not offer shares, so they are not used."
+}

@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huang River Investment Limited (Tencent Huang River)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor and its ultimate beneficial owners is an Independent Third Party; wholly-owned by Tencent Holdings Limited, listed on Main Board (stock code 0700).",
+      "investment_amount_text": "US$35 million",
+      "evidence": "Huang River Investment Limited (\"Tencent Huang River\") is a company incorporated in the British Virgin Islands, and is wholly-owned by Tencent Holdings Limited, a company listed on the Main Board of the Stock Exchange",
+      "source_page": 279
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd. (南方基金管理股份有限公司)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party. Shareholders include Huatai Securities (41.16%) and Industrial Securities (9.15%); no controlling party stated.",
+      "investment_amount_text": "US$10.5 million",
+      "evidence": "China Southern Asset Management Co., Ltd. ... established in the PRC on March 6, 1998 approved by the CSRC ... China Southern is headquartered in Shenzhen.",
+      "source_page": 279
+    },
+    {
+      "name": "CPE Greater China Enterprises Growth Fund (CPE Fund)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "China Pinnacle Equity Management Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party. Cayman Islands exempted company managed by China Pinnacle Equity Management Limited, which holds 100 management shares and controls all voting rights.",
+      "investment_amount_text": "US$10.5 million",
+      "evidence": "CPE Greater China Enterprises Growth Fund (\"CPE Fund\") is a exempted company incorporated ... under the laws of the Cayman Islands ... managed by China Pinnacle Equity Management Limited",
+      "source_page": 279
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter does not state the issuer's industry, so Tencent Huang River's strategic status cannot be confirmed and it is classified as other_or_unclear. Tencent's headquarters are not stated in the chapter; domicile for Tencent Huang River reflects BVI incorporation. CPE Fund's investor type is inferred from its growth fund name and manager's advisory and asset management licences. Ultimate parent for CPE Fund is taken as its manager, which controls voting rights."
+}

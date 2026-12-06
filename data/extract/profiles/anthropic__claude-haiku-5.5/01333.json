@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HongKong Xinwei Electronic Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sunwoda Electronic Co., Ltd. (listed on Shenzhen Stock Exchange, stock code 300207)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the investor is an Independent Third Party. The Company became acquainted with it in its ordinary course of business through its business network.",
+      "investment_amount_text": "HK$38.5 million (inclusive of brokerage, SFC transaction levy, AFRC transaction levy and Stock Exchange trading fee)",
+      "evidence": "HK Xinwei is a Hong Kong company primarily engaged in sales of electronic products and procurement of raw materials, wholly owned by Sunwoda Electronic, focusing on the lithium-ion battery industry.",
+      "source_page": 407
+    },
+    {
+      "name": "Changfeng Growth Equity Fund OFC",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Changfeng Financial Holdings Limited (parent of investment manager Changfeng Asset Management Limited); no ultimate individual controller stated beyond a >30% sub-fund interest held via Yanlin Co., Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party with no prior relationship with the Company; introduced through the Underwriters.",
+      "investment_amount_text": "HK$25.0 million (exclusive of brokerage, SFC transaction levy, AFRC transaction levy and Stock Exchange trading fee)",
+      "evidence": "Changfeng Fund is a private open-ended fund company established in Hong Kong in August 2024, primarily engaged in equity investment; a growth equity fund managed by Changfeng Asset Management Limited.",
+      "source_page": 408
+    }
+  ],
+  "lockup_months": 9,
+  "notes": "Only two cornerstone investors. Aggregate subscription per table is HK$63.5 million (fee-inclusive for HK Xinwei) versus HK$63.11 million aggregate ex-fees stated in the text. Classification of HK Xinwei as strategic corporate is inferred from its parent's lithium-ion battery business; the chapter does not explicitly state the issuer's industry. Changfeng Fund type is based on its 'Growth Equity Fund' name and equity investment description."
+}

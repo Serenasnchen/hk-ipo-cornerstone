@@ -1,0 +1,161 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "ADIA",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Government of the Emirate of Abu Dhabi",
+      "domicile": "middle_east",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$65 million",
+      "evidence": "Abu Dhabi Investment Authority (ADIA) is a public institution established by the Government of the Emirate of Abu Dhabi in 1976 as an independent investment institution.",
+      "source_page": 395
+    },
+    {
+      "name": "Alisoft China",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Alibaba Group Holding Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of an existing Shareholder, as disclosed in the chapter.",
+      "investment_amount_text": "US$30 million",
+      "evidence": "Alisoft China Holding Limited is an indirect wholly-owned subsidiary of Alibaba Group Holding Limited, holding company of PRC subsidiaries primarily involved in cloud computing business.",
+      "source_page": 395
+    },
+    {
+      "name": "Aspex Master Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Li Ho Kei",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of an existing Shareholder, as disclosed in the chapter.",
+      "investment_amount_text": "US$35 million",
+      "evidence": "Aspex Master Fund is incorporated and registered as a mutual fund in the Cayman Islands, managed by Aspex Management (HK) Limited, licensed for type 9 asset management activities.",
+      "source_page": 395
+    },
+    {
+      "name": "Boyu",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of an existing Shareholder, as disclosed in the chapter (chapter refers to Abstract Enigma Limited, a controlled subsidiary of Boyu Capital Offshore Fund).",
+      "investment_amount_text": "US$35 million",
+      "evidence": "Boyu Capital Management (Singapore) Pte. Ltd. manages Boyu Capital Offshore Fund, providing catalytic capital and strategic support for leading companies; ultimately controlled by Mr. Xiaomeng Tong.",
+      "source_page": 396
+    },
+    {
+      "name": "China Universal (HK)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Universal Asset Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "China Universal (HK) subscribes in its capacity as investment manager on a discretionary basis for Better Supply Chain (HK) Holdings Co., Limited and Seraphim Advantage Inc.; manages investment funds and discretionary accounts.",
+      "source_page": 396
+    },
+    {
+      "name": "Eastspring",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Eastspring, as discretionary investment manager for ESI Managed Funds (an open-end mutual fund and a segregated mandate), has agreed to invest as Cornerstone Investor; ultimately 100% held by Prudential plc.",
+      "source_page": 396
+    },
+    {
+      "name": "E Fund Management",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "E Fund Management Co., Ltd. is a leading comprehensive asset management company in the PRC and a QDII; shareholders each hold 22.65% and none holds 30% or more.",
+      "source_page": 397
+    },
+    {
+      "name": "IDG Breyer Fund",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Chi Sing HO and Fei YANG",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of an existing Shareholder, as disclosed in the chapter.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "IDG Breyer Capital Fund L.P. is an exempted limited partnership in Cayman Islands, a capital fund making equity investments in next-generation technology sectors; controlled by Chi Sing HO and Fei YANG.",
+      "source_page": 397
+    },
+    {
+      "name": "Janchor Funds",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of an existing Shareholder, as disclosed in the chapter.",
+      "investment_amount_text": "US$35 million",
+      "evidence": "Janchor Partners is a long-term industrialist investor partnering with companies with superior business models; Janchor Funds are investment funds established in the Cayman Islands.",
+      "source_page": 397
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Martis Fund, L.P. is an exempted limited partnership in Cayman Islands focusing on healthcare, telecommunication, media, technology and consumer investment; GP ultimately controlled by Mr. Eric Li.",
+      "source_page": 398
+    },
+    {
+      "name": "Mirae Asset Securities",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Mirae Asset Securities Co., Ltd. is one of the largest investment banks in the Republic of Korea, providing brokerage, wealth management, investment banking and principal investments; ultimately controlled by Mirae Asset Capital Co., Ltd.",
+      "source_page": 398
+    },
+    {
+      "name": "MPC VII",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "David Su",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder or close associate of an existing Shareholder, as disclosed in the chapter.",
+      "investment_amount_text": "US$15 million",
+      "evidence": "MPC VII Pte. Ltd. is incorporated and domiciled in Singapore, owned by MPC VII L.P. and MPC VII-A L.P.; David Su is the controlling shareholder of MPC GPGP VII Ltd.",
+      "source_page": 398
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25 million",
+      "evidence": "Perseverance Asset Management acts as investment advisor or investment manager on a discretionary basis of no more than six investment funds; wholly owned by Perseverance Asset Management International, an Independent Third Party.",
+      "source_page": 399
+    },
+    {
+      "name": "Taikang Life",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20 million",
+      "evidence": "Taikang Life Insurance Co., Ltd, a company incorporated in China, is a wholly owned subsidiary of Taikang Insurance Group Inc., an insurance and financial service conglomerate.",
+      "source_page": 399
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor names taken from the cornerstone table. The chapter's narrative calls the Boyu entity Abstract Enigma Limited, and the table name is Boyu. Alisoft China's domicile is Hong Kong (incorporated), with ultimate parent Alibaba (Cayman Islands). Aspex Master Fund is described as a mutual fund; hedge fund status not stated. Perseverance's strategy is not stated, so it is classed as other_or_unclear. Janchor Partners' domicile is not stated. Investment amounts are the US$ amounts in the table, and the total is US$350 million."
+}

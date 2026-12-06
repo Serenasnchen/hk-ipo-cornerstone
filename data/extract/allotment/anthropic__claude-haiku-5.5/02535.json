@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 0.25,
+  "offer_shares_total": 500000000,
+  "hk_public_offer_subscription_multiple": 70.48,
+  "international_offer_subscription_multiple": 0.98,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 147,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 8.41,
+  "top25_placees_pct_of_offer_shares": 52.33,
+  "notes": "Public Offer shares rose from 50,000,000 to 100,000,000 via reallocation from the Placing, yet the document states Claw-back triggered as No; reallocation is set to true on the share movement. The document lists no cornerstone investors; the only lock-up table covers Controlling Shareholders. Placee concentration percentages use the 'of total Offer Shares' column."
+}

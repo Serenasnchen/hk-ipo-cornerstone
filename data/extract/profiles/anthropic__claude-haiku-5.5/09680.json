@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "GAIG",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Guangzhou SASAC and Guangdong Provincial Finance Department (90% and 10%)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder; upon completion GAIG, GAC and China Lounge become Controlling Shareholders.",
+      "investment_amount_text": "RMB350,000,000 equivalent (HK$359.10 million at HK$34.00 offer price; HK$380.38 million at HK$39.70 and HK$45.40)",
+      "evidence": "GAIG is a Chinese state-owned joint stock holding company... principally engaged in the design and manufacture of automotive vehicles and components... GAIG is an existing Shareholder.",
+      "source_page": 535
+    },
+    {
+      "name": "Pony AI",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Peng Jun (controls Pony AI Inc., which wholly owns Pony AI)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of an existing shareholder.",
+      "investment_amount_text": "HK$53.11 million",
+      "evidence": "Pony AI is a global leading autonomous driving company... wholly owned by Pony AI Inc., a Cayman Islands company controlled by Mr. Peng Jun.",
+      "source_page": 535
+    },
+    {
+      "name": "Voyager",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "DiDi Global Inc.",
+      "domicile": "unknown",
+      "related_to_issuer": true,
+      "relationship_note": "Existing shareholder or close associate of an existing shareholder.",
+      "investment_amount_text": "HK$231.97 million",
+      "evidence": "Voyager is a company incorporated in the Cayman Islands and is principally engaged in development and commercialization of autonomous vehicles. As of the Latest Practicable Date, Voyager is controlled by DiDi Global Inc.",
+      "source_page": 536
+    },
+    {
+      "name": "WeRide",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tony Xu Han",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Acquainted with the issuer through prior business occasions; chapter states it is an Independent Third Party.",
+      "investment_amount_text": "HK$154.65 million",
+      "evidence": "WeRide is a company incorporated in the Cayman Islands, and is ultimately controlled by Tony Xu Han... WeRide provides autonomous driving products and services from L2 to L4.",
+      "source_page": 536
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Subscription amounts vary with offer price; figures shown are at HK$34.00 low end where specified. Voyager's and WeRide's domicile not stated in the chapter. Chapter says all Cornerstone Investors except GAIG are Independent Third Parties, but also says Pony AI and Voyager are existing shareholders or close associates; related_to_issuer for WeRide is set false on that basis. Lock-up is twelve months from Listing Date."
+}

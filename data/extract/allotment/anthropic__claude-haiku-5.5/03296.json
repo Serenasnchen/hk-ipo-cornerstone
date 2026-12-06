@@ -1,0 +1,440 @@
+{
+  "offer_price_hkd": 77.7,
+  "offer_shares_total": 58548200,
+  "hk_public_offer_subscription_multiple": 531.33,
+  "international_offer_subscription_multiple": 13.34,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 171,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "JPMAMAPL",
+      "shares_allocated": 6858800,
+      "pct_of_offer_shares": 11.71,
+      "pct_of_total_issued_shares_after": 0.64,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Gaoyi and CICC FT (in connection with Gaoyi OTC Swaps)",
+      "shares_allocated": 1230500,
+      "pct_of_offer_shares": 2.1,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 786700,
+      "pct_of_offer_shares": 1.34,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "Cloud Map",
+      "shares_allocated": 2017300,
+      "pct_of_offer_shares": 3.45,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 2017300,
+      "pct_of_offer_shares": 3.45,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 1512900,
+      "pct_of_offer_shares": 2.58,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "New China Asset Management",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "Everbright Wealth",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "IvyRock",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "Aurora SF (in connection with the Arrangement)",
+      "shares_allocated": 2521600,
+      "pct_of_offer_shares": 4.31,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 6
+    },
+    {
+      "name": "KIL",
+      "shares_allocated": 2521600,
+      "pct_of_offer_shares": 4.31,
+      "pct_of_total_issued_shares_after": 0.23,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 7
+    },
+    {
+      "name": "OmniVision HK",
+      "shares_allocated": 1512900,
+      "pct_of_offer_shares": 2.58,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 7
+    },
+    {
+      "name": "Green Better",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 7
+    },
+    {
+      "name": "Hongxing International",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 7
+    },
+    {
+      "name": "Ingenic Semiconductor HK",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 7
+    },
+    {
+      "name": "Awinic Technology Limited",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 7
+    },
+    {
+      "name": "JinYi Capital (acting for and on behalf of Structured Credit SP Fund)",
+      "shares_allocated": 201700,
+      "pct_of_offer_shares": 0.34,
+      "pct_of_total_issued_shares_after": 0.02,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-10-22",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.96,
+  "waiver_allottees": [
+    {
+      "name": "JPMAMAPL",
+      "shares_allocated": 8270900,
+      "pct_of_offer_shares": 14.13,
+      "relationship": "Existing Minority Shareholder and/or its close associates, and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Everbright Wealth",
+      "shares_allocated": 201700,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 806900,
+      "pct_of_offer_shares": 1.38,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "IvyRock",
+      "shares_allocated": 201700,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Awinic Technology Limited",
+      "shares_allocated": 201700,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 217700,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor and an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Shanghai Gaoyi and CICC FT (in connection with Gaoyi OTC Swaps)",
+      "shares_allocated": 286600,
+      "pct_of_offer_shares": 0.49,
+      "relationship": "A Cornerstone Investor and an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Ingenic Semiconductor HK",
+      "shares_allocated": 201700,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Cloud Map",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "KIL",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 1008600,
+      "pct_of_offer_shares": 1.72,
+      "relationship": "A Cornerstone Investor and an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "OmniVision HK",
+      "shares_allocated": 504300,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Taikang AM",
+      "shares_allocated": 4300,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "A close associate of Taikang Life, a Cornerstone Investor and an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 500000,
+      "pct_of_offer_shares": 0.85,
+      "relationship": "A Cornerstone Investor and an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "New China Asset Management",
+      "shares_allocated": 201700,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "JPMAMAPL",
+      "shares_allocated": 1412100,
+      "pct_of_offer_shares": 2.41,
+      "relationship": "A Cornerstone Investor and an existing shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Shanghai Gaoyi and CICC FT (in connection with Gaoyi OTC Swaps)",
+      "shares_allocated": 286600,
+      "pct_of_offer_shares": 0.49,
+      "relationship": "CICC FT is a member of the same group as CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Beijing Hengde and CICC FT (in connection with Beijing Hengde OTC Swaps)",
+      "shares_allocated": 201700,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "CICC FT is a member of the same group as CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Longyan Huasheng and CICC FT (in connection with Longyan Huasheng OTC Swaps)",
+      "shares_allocated": 504300,
+      "pct_of_offer_shares": 0.86,
+      "relationship": "CICC FT is a member of the same group as CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Shenwan Hongyuan and CICC FT (in connection with SWHY OTC Swaps)",
+      "shares_allocated": 201700,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "CICC FT is a member of the same group as CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Yuanlesheng AM and CICC FT (in connection with Yuanlesheng OTC Swaps)",
+      "shares_allocated": 50400,
+      "pct_of_offer_shares": 0.09,
+      "relationship": "CICC FT is a member of the same group as CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 348100,
+      "pct_of_offer_shares": 0.59,
+      "relationship": "Member of same group as Guotai Junan Securities (Hong Kong) Limited and Haitong International Securities Company Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 2017200,
+      "pct_of_offer_shares": 3.44,
+      "relationship": "UBS AG Hong Kong Branch and UBS AM Singapore are members of the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 200000,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "Fullgoal HK, Fullgoal Fund, Haitong Securities and GTJA Securities are members of the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "shares_allocated": 606900,
+      "pct_of_offer_shares": 1.04,
+      "relationship": "Fullgoal HK, Fullgoal Fund, Haitong Securities and GTJA Securities are members of the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HSBC Broking Securities (Asia) Limited",
+      "shares_allocated": 253200,
+      "pct_of_offer_shares": 0.43,
+      "relationship": "HSBC, HSBC GAM and HSBC Broking are members of the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 806900,
+      "pct_of_offer_shares": 1.38,
+      "relationship": "HSBC, HSBC GAM and HSBC Broking are members of the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "HuaAn Fund Management Co., Ltd",
+      "shares_allocated": 10000,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "HuaAn Fund, Haitong Securities and GTJA Securities are members of the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "CITIC-Prudential Fund Management Company Ltd.",
+      "shares_allocated": 151200,
+      "pct_of_offer_shares": 0.26,
+      "relationship": "CITIC-Prudential Fund and CLSA are members of the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.1267,
+  "top25_placees_pct_of_offer_shares": 79.2451,
+  "notes": "All cornerstone lock-ups end on 2026-10-22. Waiver allottee table includes placees that are also cornerstones and connected clients; JPMAMAPL and Shanghai Gaoyi and CICC FT appear twice under different categories."
+}

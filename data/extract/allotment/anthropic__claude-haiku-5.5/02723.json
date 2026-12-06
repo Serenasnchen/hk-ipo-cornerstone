@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 55.5,
+  "offer_shares_total": 9068000,
+  "hk_public_offer_subscription_multiple": 5480.23,
+  "international_offer_subscription_multiple": 3.41,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 78,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "CITIC Securities International Capital Management Limited (CSICM)",
+      "shares_allocated": 39200,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "Connected client of CITIC Securities Brokerage (HK) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.02,
+  "top25_placees_pct_of_offer_shares": 82.39,
+  "notes": "No cornerstone investor section is present; lock-up tables cover Controlling Shareholders and pre-IPO existing shareholders, not cornerstones. The International Offering subscription multiple is 3.41 times as stated."
+}

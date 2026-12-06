@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Cithara Global Multi-Strategy SPC - Bosideng Industry Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun (ultimately wholly owns investment manager Cithara Investment International Limited); Song Yan holds more than 30% beneficial interest in the fund",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an independent third party with no stated relationship to the issuer",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Exempted segregated portfolio company in Cayman Islands; objective is risk adjusted absolute return with focus on long-term capital preservation. Investment manager Cithara is licensed for Type 4 and Type 9 activities.",
+      "source_page": 310
+    },
+    {
+      "name": "Shanghai Tongyi and HTCI (in connection with the Tongyi OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Company Limited (HTSC); ultimate clients are two domestic private securities investment funds managed by Shanghai Tongyi Investment Management Co., Ltd; Mr. Chu Yibo is chairman of Shanghai Tongyi",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI is an indirect wholly-owned subsidiary of HTSC and a connected client of Huatai, an intermediary of the Global Offering; HTCI holds shares on a non-discretionary basis for independent third-party ultimate clients",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "HTCI will hold the Offer Shares on a non-discretionary basis to hedge the Tongyi OTC Swaps; economic returns passed to HTCI Ultimate Clients (Tongyi), which are domestic private funds managed by Shanghai Tongyi.",
+      "source_page": 310
+    },
+    {
+      "name": "Great Praise Investment SPC - Selected AI Fund SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Hu Chao (80%) and Mr. Wong Chiu (20%)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Described as management shareholders who are independent third parties with extensive investment experience",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Great Praise Investment SPC is a company incorporated in the Cayman Islands. It primarily engages in investments. Ultimate controlling shareholders are Mr. Hu Chao and Mr. Wong Chiu, independent third parties.",
+      "source_page": 311
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor type for Shanghai Tongyi and HTCI is ambiguous: the subscriber is HTCI (broker affiliate) acting for private securities funds managed by Shanghai Tongyi, which the chapter does not classify further. Great Praise's business is described only as investments, so its type is unclear. Domicile for Cayman vehicles is set to other since the chapter does not state the ultimate owners' domicile."
+}

@@ -1,0 +1,5 @@
+code,field,gold,pred
+00600,reallocation_or_clawback_triggered,False,
+01191,cornerstone.pct_of_offer_shares,JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP): 16.33,
+02460,waiver_allottee_not_invented (precision),,UBS Asset Management (Singapore) Ltd.
+06883,waiver_allottee_found (recall),INTERPARFUMS,

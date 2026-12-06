@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Gold Mountains (H.K.) International Mining Company Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "US$40.00 million",
+      "evidence": "Listed in the Cornerstone Placing table as 'Gold Mountains (H.K.) International Mining Company Limited' subscribing US$40.00 million (HK$311.08 million).",
+      "source_page": 598
+    },
+    {
+      "name": "Sparky International Company Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": null,
+      "investment_amount_text": "RMB400.00 million",
+      "evidence": "Listed in the Cornerstone Placing table as subscribing RMB400.00 million (HK$433.79 million); no business description in the provided text.",
+      "source_page": 598
+    }
+  ],
+  "lockup_months": null,
+  "notes": "The provided excerpt has only the summary tables (pp. 593 and 598). The investor description pages and lock-up terms are missing. Gold Mountains' classification as a strategic mining corporate rests only on 'Mining' in its name, and its Hong Kong domicile only on '(H.K.)' in its name. Sparky International's business, parent and domicile are not stated. Ultimate parents, relationships to the issuer and the lock-up period are not given in the text. Aggregate subscription is HK$744.87 million, equal to 47,054,200 Offer Shares at HK$15.83."
+}

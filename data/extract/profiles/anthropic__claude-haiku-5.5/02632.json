@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Yingke No. 1 (Hongkong) Limited (盈科壹號(香港)有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Shunyi District People's Government, Beijing (Beijing Shunyi SASAC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Treated as a close associate of existing Shareholders Shunyi Fund and Yingke Fund for the Cornerstone Placing; wholly owned by Beijing Yingke Industrial Equity Investment Fund (Limited Partnership), ultimately controlled by Beijing Shunyi SASAC.",
+      "investment_amount_text": "HK$55.00 million (at assumed Offer Price of HK$42.00)",
+      "evidence": "Yingke No. 1 is wholly owned by Yingke Investment Fund, which is ultimately controlled by the State-owned Assets Supervision and Administration Commission of Shunyi District People's Government, Beijing.",
+      "source_page": 369
+    },
+    {
+      "name": "Hongkong High Tech Industrial (Beijing) Development Investment Co., Limited (香港高精尖產業(北京)發展投資有限公司)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government of Beijing Municipality (Beijing Municipality Government)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Treated as a close associate of existing Shareholders Shunyi Fund and Yingke Fund for the Cornerstone Placing; wholly owned by Beijing Gaojingjian, whose partners are ultimately controlled by Beijing Municipality, Beijing Shunyi SASAC and Beijing SASAC.",
+      "investment_amount_text": "HK$54.95 million (at assumed Offer Price of HK$42.00)",
+      "evidence": "Hongkong High Tech is wholly owned by Beijing Gaojingjian whose general partners and limited partners are ultimately controlled by the People's Government of Beijing Municipality.",
+      "source_page": 369
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Both cornerstone investors are Hong Kong incorporated vehicles ultimately controlled by Beijing government bodies; amounts shown are at the low-end Offer Price of HK$42.00 and the stated aggregate is approximately HK$109.95 million. Ultimate parent for Hongkong High Tech is taken as the Beijing Municipality government, with Beijing SASAC and Beijing Shunyi SASAC also named as controllers."
+}

@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Xiamen Advanced Intelligent Manufacturing Industry Investment Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Xiamen Municipal People's Government (Xiamen SASAC) and other Xiamen government bodies",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing minority Shareholders; waiver granted under Rule 10.04 and paragraph 1C of Appendix F1",
+      "investment_amount_text": "US$99.1 million (approximately HK$774.8 million)",
+      "evidence": "Wholly owned by Xiamen Advanced Manufacturing Fund, whose GPs and LPs are wholly owned by government bodies in Xiamen including Xiamen SASAC, Xiamen Municipal Finance Bureau",
+      "source_page": 217
+    }
+  ],
+  "lockup_months": 18,
+  "notes": "Single cornerstone investor; HK-incorporated vehicle wholly owned by a PRC limited partnership fund managed by Xiamen SASAC-controlled CCRE subsidiary and Golden Brics (51% held by an Independent Third Party). Lock-up is 18 months rather than the usual 6. Ultimate parent given as Xiamen SASAC since LPs and main GP are Xiamen government-owned, though control is shared among several Xiamen government bodies."
+}

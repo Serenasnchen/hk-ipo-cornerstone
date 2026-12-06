@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Xiongan Intelligent Robot Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Hebei Xiongan New Area Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party and not a connected person of the Company; wholly owned by Hebei Xiongan Xiongji Future Intelligent Robot Industry Investment Partnership, controlled ultimately by Hebei Xiongan New Area Administrative Committee.",
+      "investment_amount_text": "US$41.3 million",
+      "evidence": "Xiongan Robot is a Hong Kong company principally engaged in investment, wholly owned by Hebei Xiongan Xiongji Future Robot partnership whose GP Xiongan Fund is controlled by Hebei Xiongan New Area Administrative Committee.",
+      "source_page": 380
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "A global institutional investor (not named) for Enreal China Master Fund and Forreal China Value Fund",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; discretionary investment manager of Enreal China Master Fund and Forreal China Value Fund.",
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Arc Avenue is a fund management company incorporated in Singapore, regulated by MAS, holding an A/I LFMC licence, specialising in asset management with a primary focus on equity investment funds.",
+      "source_page": 380
+    },
+    {
+      "name": "Eastspring Investments (Singapore) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Prudential plc",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party in respect of ESI Managed Funds; acts as discretionary investment manager for an open-end mutual fund and a segregated mandate.",
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "Eastspring Investments, a Prudential plc company, headquartered in Singapore, manages US$256 billion in assets; acts as discretionary investment manager for ESI Managed Funds including an open-end mutual fund.",
+      "source_page": 381
+    },
+    {
+      "name": "Etarget Limited (香港億格有限公司)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Wang Zuan (王鑽), holding more than 30% interest in Zongteng Network",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; wholly owned by Shenzhen YKD Technology, which is wholly owned by Fujian Zongteng Network.",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Etarget is a Hong Kong company principally engaged in general trade, investment, international logistics and warehousing; wholly owned by Shenzhen YKD Technology Co., Ltd., which is wholly owned by Fujian Zongteng Network Co., Ltd.",
+      "source_page": 381
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for Arc Avenue and Eastspring are inferred from asset-management descriptions; Etarget's business (general trade, investment, logistics) does not clearly fit a listed category and is classed as other_or_unclear. The Xiongan Robot cornerstone investor's name is given in the chapter as Xiongan Intelligent Robot Limited (雄安智能機器人有限公司) and it is a Hong Kong-incorporated vehicle; its domicile is recorded as mainland_china based on the controlling government entity. Lock-up is six months from the Listing Date."
+}

@@ -1,0 +1,51 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Nayuki Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Zhao Lin and Ms. Peng Xin",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$61.91 million",
+      "evidence": "Nayuki and its subsidiaries are principally engaged in the sales of freshly-made tea products, baked goods and other tea products and services in the PRC; listed on HKEX (2150).",
+      "source_page": 379
+    },
+    {
+      "name": "SensePower Management Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "SenseTime Group Inc. (ultimate beneficial owner Dr. Tang Xiao'ou)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$27.22 million",
+      "evidence": "Investment holding company, indirect wholly-owned subsidiary of SenseTime, which is primarily engaged in developing innovative AI technologies.",
+      "source_page": 380
+    },
+    {
+      "name": "Mr. Wei Jinbing",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Wei Jinbing",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$15.63 million",
+      "evidence": "Individual investor; director of DigCom (medical electric equipment) with over 20 years of experience in equity investments.",
+      "source_page": 380
+    },
+    {
+      "name": "Shenzhen Maliujia Network Technology Co., Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10.78 million",
+      "evidence": "PRC company principally engaged in the provision of information technology and e-commerce marketing services; subscribing via Caitong Fund Management QDII.",
+      "source_page": 380
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Nayuki, SensePower and MLJ are operating companies (or their investment arm) but the chapter does not state a strategic/business relationship with the issuer; classified as strategic_industry_corporate tentatively. MLJ is owned by several individuals (largest Mr. Xu Jincan) with no single controller; subscribes through Caitong Fund Management Co., Ltd. as QDII. Amounts are in HK$ millions converted from other currencies per prospectus exchange rate. SenseTime domicile not explicitly stated; Hong Kong assumed from listing."
+}

@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hua Yuan International Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Oriza Holdings",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned by Zhongxin Venture Investment, an existing Shareholder; a close associate of Zhongxin Venture Investment and IC Growth Fund.",
+      "investment_amount_text": "RMB300,000,000",
+      "evidence": "Hua Yuan is a company incorporated in Hong Kong and wholly-owned by Zhongxin Venture Investment directly. Zhongxin Venture Investment is one of our existing Shareholders.",
+      "source_page": 234
+    },
+    {
+      "name": "Sky Giant Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tongfu Microelectronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Indirect wholly-owned subsidiary of Tongfu, a Shenzhen-listed supplier of IC packaging and testing services; both stated to be Independent Third Parties.",
+      "investment_amount_text": "RMB200,000,000",
+      "evidence": "It is a wholly-owned subsidiary indirectly held by Tongfu Microelectronics Co., Ltd., a company listed on the Shenzhen Stock Exchange... Tongfu is a supplier of packaging and testing services for integrated circuits.",
+      "source_page": 234
+    },
+    {
+      "name": "Suzhou Chinese Consortium Holding Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "People's Government of Jiangsu Province (governmental bodies within Jiangsu Province)",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Ultimately controlled by governmental bodies within Jiangsu Province; the chapter excludes it from the independent third party confirmation, but does not state a specific relationship to the issuer.",
+      "investment_amount_text": "RMB30,000,000",
+      "evidence": "Chinese Consortium is an investment group based in the Suzhou Industrial Park... all of which are wholly owned by the People's Government of Jiangsu.",
+      "source_page": 234
+    },
+    {
+      "name": "ZGD Capital Investments Pte. Ltd.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhu Guodong",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Sole shareholder is Mr. Zhu Guodong, co-founder and former director of Suzhou TFC Optical Communication (listed in Shenzhen); treated as an Independent Third Party.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "ZGD Capital Investments Pte. Ltd. is an exempt private company... principally engaged in investment holding. Its sole shareholder is Mr. Zhu Guodong.",
+      "source_page": 235
+    },
+    {
+      "name": "Everbright Wealth Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Everbright Bank Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly-owned subsidiary of China Everbright Bank (listed in Shanghai and Hong Kong); treated as an Independent Third Party.",
+      "investment_amount_text": "US$1,800,000",
+      "evidence": "Everbright Wealth Management is a wholly-owned subsidiary of China Everbright Bank Company Limited... offering wealth management products to the general public.",
+      "source_page": 235
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Hua Yuan's ultimate parent is not fully stated; Oriza Holdings is only the direct owner of Zhongxin Venture Investment. Hua Yuan and Chinese Consortium are excluded from the independent third party confirmation. Chinese Consortium's related_to_issuer is unclear. Everbright Wealth Management's classification as asset manager is inferred from its wealth management business. Lock-up of six months applies to the Cornerstone Investors generally."
+}

@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Shanghai Greenwoods Asset Management Co., Ltd. and Huatai Capital Investment Limited (HTCI, in connection with the Greenwoods OTC Swaps)",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Huatai Securities Company Limited (HTSC) for HTCI; Mr. Jiang Jinzhi is chairman, major shareholder and UBO of Shanghai Greenwoods",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the ultimate clients are independent third parties. HTCI is a connected client of Huatai, a Joint Bookrunner, holding shares on a non-discretionary basis for clients.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "HTCI will hold the Offer Shares on a non-discretionary basis to hedge the Greenwoods OTC Swaps; economic risks and returns are passed to the HTCI Ultimate Clients (Greenwoods), which are domestic private funds managed by Shanghai Greenwoods.",
+      "source_page": 353
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited (HK Greenwoods)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi (chairman, major shareholder and UBO)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Affiliate of Shanghai Greenwoods; acts as investment manager of Golden China Master Fund. Chapter says Mr. Jiang is an Independent Third Party.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Greenwoods Asset Management Hong Kong Limited is a private fund management company incorporated in Hong Kong. It focuses on fundamental research and value investments; investing in Greater China companies.",
+      "source_page": 354
+    },
+    {
+      "name": "Hosen Capital (HT Investment Limited)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Wang Hang and Alex Tianli Zhang (through Hosen Private Equity III GP, LTD.)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter. Wholly owned by Hosen Private Equity III, L.P., a Cayman limited partnership focused on food and consumer sectors.",
+      "investment_amount_text": "US$20 million",
+      "evidence": "Hosen Private Equity III, L.P. primarily focuses on investment in food and other consumer sectors relating to PRC and PRC consumers. Ultimately controlled by Wang Hang and Alex Tianli Zhang, Independent Third Parties.",
+      "source_page": 344
+    },
+    {
+      "name": "Torus Fund SP (QRT Master Fund SPC segregated portfolio, managed by Qube Research & Technologies Hong Kong Limited)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "No beneficial owner holds 30% or more. Managed by QRT HK, licensed for Type 9 asset management.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "QRT deploys a diverse range of investment strategies across geographies, asset classes and time frames, combining data, research, technology, and trading expertise.",
+      "source_page": 345
+    },
+    {
+      "name": "FCP Domains Co., Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Gao Feng via Fengshion Capital Partners, Ltd.",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party per chapter. Wholly owned subsidiary of Fengshion Capital Partners, Ltd., itself wholly owned by Mr. Gao Feng.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "FCP Domains Co., Ltd. was incorporated as an exempted company in the Cayman Islands and is principally engaged in equity investment.",
+      "source_page": 345
+    },
+    {
+      "name": "NonaVerse (Hong Kong) Limited (for NonaVerse Master Fund, Ltd, NonaVerse Concentration Fund, Ltd. and NonaVerse Variable Fund, Ltd.)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Ye Guofu holds 30% or more of two funds; no UBO of 30% or more in the Master Fund",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Acts as investment manager for and on behalf of the three funds. Licensed by SFC for Type 9 asset management.",
+      "investment_amount_text": "US$10 million",
+      "evidence": "NonaVerse invests globally with an Asia investment viewpoint... deploys an investment approach based on deep fundamental analysis with a partnership framework.",
+      "source_page": 345
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Chapter lists Shanghai Greenwoods and HTCI together in one table row; the subscriber is HTCI acting for ultimate clients (domestic private funds managed by Shanghai Greenwoods), so classification as broker_or_bank_affiliate is a judgment call; the underlying manager is an asset manager. Investor types for Hosen, FCP Domains, QRT and NonaVerse are inferred from described business and are not explicit labels. Domicile for FCP Domains is not stated. Total investment is US$90 million."
+}

@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fidelity International",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states all Cornerstone Investors are independent third parties; subscribes as fiduciary and agent for Fidelity China Special Situations PLC and Fidelity Funds sub-funds.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "FIL Investment has entered into a Cornerstone Investment Agreement ... as fiduciary and agent for ... Fidelity China Special Situations PLC, a sub-fund of Fidelity Funds - China Consumer ... advised or sub-advised by FIL Investment Management (Hong Kong) Limited",
+      "source_page": 363
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states independent third party status; GBAHIL is jointly owned by ten shareholders, none holding 13% or more.",
+      "investment_amount_text": "US$12.00 million",
+      "evidence": "GBAHIL's business encompasses investment ... and the establishment or management of private equity funds through its subsidiaries to grasp the historical opportunities of the development of Guangdong-Hong Kong-Macao Greater Bay Area",
+      "source_page": 364
+    },
+    {
+      "name": "Loyal Valley Capital (LVC)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lijun Lin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately controlled by Lijun Lin, described as an Independent Third Party; chapter states LVC is a private equity firm.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Loyal Valley Capital (\"LVC\") is a private equity firm that mainly focuses on the following segments: tech&consumer, healthcare and advanced manufacturing. LVC is ultimately controlled by Lijun Lin",
+      "source_page": 364
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Eric Li (李浩良)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "General partner Grandiflora Hook GP Limited ultimately controlled by Eric Li, an Independent Third Party.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Duckling Fund, L.P., an exempted limited partnership registered under the laws of Cayman Islands, whose general partner is Grandiflora Hook GP Limited and ultimately controlled by Mr. Eric Li",
+      "source_page": 364
+    },
+    {
+      "name": "SynerSuccess Capital Ltd. (SS Capital)",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ju Xinghai (鞠興海)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Ultimately controlled by Ju Xinghai, an Independent Third Party; subscribes through SS Capital Exponential Ascent Strategy Ltd.",
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "SS Capital ... is ultimately controlled by Mr. Ju Xinghai ... committed to establishing a multi-family office dedicated to global asset allocation. SS Capital serves the actual controllers and their families",
+      "source_page": 365
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Subsidiary of Dajia Insurance Group, ultimately controlled by China Insurance Company, which is wholly owned by the Ministry of Finance of the PRC.",
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Dajia Life Insurance Co., Ltd. is a professional life insurance company which is a subsidiary of Dajia Insurance Group, which is ultimately controlled by China Insurance Security Fund Company Limited",
+      "source_page": 365
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Chang Hongna (常紅娜)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Gallantlion Resources PTE. LTD., which is wholly owned by Chang Hongna, an Independent Third Party.",
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "The company is primarily engaged in international commodity trading and conducts global capital market investments ... Yield Royal Investment ... is wholly owned by Gallantlion Resources PTE. LTD.",
+      "source_page": 365
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor types for Mega Prime (ownership not stated as governmental), Duckling Fund (fund type not explicitly stated), and Yield Royal (mixed business) are inferred from chapter descriptions and are ambiguous. LVC domicile not stated. Amounts are from the table and text; table gives USD figures in millions. Chapter states all Cornerstone Investors are Independent Third Parties."
+}

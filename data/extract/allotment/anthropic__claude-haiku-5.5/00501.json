@@ -1,0 +1,206 @@
+{
+  "offer_price_hkd": 104.8,
+  "offer_shares_total": 45800000,
+  "hk_public_offer_subscription_multiple": 9.28,
+  "international_offer_subscription_multiple": 9.73,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 127,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Wildlife Willow Limited",
+      "shares_allocated": 5196600,
+      "pct_of_offer_shares": 11.35,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 2969500,
+      "pct_of_offer_shares": 6.48,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "Formosa Opportunity Limited",
+      "shares_allocated": 2500000,
+      "pct_of_offer_shares": 5.46,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "Huaqin Telecom Hong Kong Limited",
+      "shares_allocated": 2227100,
+      "pct_of_offer_shares": 4.86,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "SKY ROYAL TRADING LIMITED",
+      "shares_allocated": 1908300,
+      "pct_of_offer_shares": 4.17,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "Pudong Science and Technology (Cayman) Co., Ltd.",
+      "shares_allocated": 1855900,
+      "pct_of_offer_shares": 4.05,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Yongxin I SP)",
+      "shares_allocated": 1484700,
+      "pct_of_offer_shares": 3.24,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "shares_allocated": 1113500,
+      "pct_of_offer_shares": 2.43,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "shares_allocated": 742300,
+      "pct_of_offer_shares": 1.62,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "shares_allocated": 742300,
+      "pct_of_offer_shares": 1.62,
+      "pct_of_total_issued_shares_after": 0.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-07-11",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 45.28,
+  "waiver_allottees": [
+    {
+      "name": "Wildlife Willow Limited",
+      "shares_allocated": 2128000,
+      "pct_of_offer_shares": 4.65,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 2128000,
+      "pct_of_offer_shares": 4.65,
+      "relationship": "Same entity as the Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Pudong Science and Technology (Cayman) Co., Ltd.",
+      "shares_allocated": 558000,
+      "pct_of_offer_shares": 1.22,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Formosa Opportunity Limited",
+      "shares_allocated": 758000,
+      "pct_of_offer_shares": 1.66,
+      "relationship": "Same entity as the Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "SKY ROYAL TRADING LIMITED",
+      "shares_allocated": 1880000,
+      "pct_of_offer_shares": 4.1,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "shares_allocated": 333800,
+      "pct_of_offer_shares": 0.73,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "shares_allocated": 222800,
+      "pct_of_offer_shares": 0.49,
+      "relationship": "Same entity as the Cornerstone Investor and an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd. (through GF Securities Asset Management (Guangdong) Co., Ltd.)",
+      "shares_allocated": 222800,
+      "pct_of_offer_shares": 0.49,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "shares_allocated": 9700,
+      "pct_of_offer_shares": 0.02,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities Asset Management (HK) Limited",
+      "shares_allocated": 74400,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 556700,
+      "pct_of_offer_shares": 1.22,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.99,
+  "top25_placees_pct_of_offer_shares": 98.66,
+  "notes": "All cornerstone lock-ups end 2026-07-11 with no tranches. The waiver section's UBS AM Singapore and PSBC Wealth placee rows duplicate figures on page 9 and are listed once; the 127 placee count and top-25 concentration are as stated, with the international-tranche top-25 figure (109.62%) exceeding 100 and not used."
+}

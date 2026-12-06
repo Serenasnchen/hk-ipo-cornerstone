@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CPIC Investment Management (H.K.) Company Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Pacific Insurance (Group) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,500,000 (equivalent to approximately HK$27,351,000) at the low-end offer price",
+      "evidence": "CPIC (HK) is principally engaged in asset management and investment advisory services. It is owned 12.25% by China Pacific Insurance (Group) Co., Ltd. (CPIC), a PRC composite insurer, and 87.75% by Pacific Asset Management Co., Ltd., a subsidiary of CPIC.",
+      "source_page": 325
+    },
+    {
+      "name": "The Reynold Lemkins Group (Asia) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Liu Haoran",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party of the Group; wholly owned by Mr. Liu Haoran, who is executive director and China head of Reynold Lemkins.",
+      "investment_amount_text": "HK$23,500,000",
+      "evidence": "Established in Hong Kong in 2020, principally engaged in investment activities in capital markets, committed to providing long-term value to and industrialization of invested companies. Wholly owned by Mr. Liu Haoran.",
+      "source_page": 325
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter does not state an explicit investor type for Reynold Lemkins; it is classed as other_or_unclear because its description (capital market investment, long-term value to invested companies) does not clearly fit a listed category. Reynold Lemkins' domicile is inferred from its Hong Kong establishment; Mr. Liu Haoran's domicile is not stated. The investment amounts are given at the low-end price of HK$2.28; the chapter also gives figures at the mid and high prices. Investor descriptions are on page 325, while the subscription tables appear on pages 322-324."
+}

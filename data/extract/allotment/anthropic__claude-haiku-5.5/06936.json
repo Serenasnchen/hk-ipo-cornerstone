@@ -1,0 +1,260 @@
+{
+  "offer_price_hkd": 34.3,
+  "offer_shares_total": 170000000,
+  "hk_public_offer_subscription_multiple": 79.07,
+  "international_offer_subscription_multiple": 10.1,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 153,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "shares_allocated": 5665000,
+      "pct_of_offer_shares": 3.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "Wise Honest Limited",
+      "shares_allocated": 5665000,
+      "pct_of_offer_shares": 3.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 5665000,
+      "pct_of_offer_shares": 3.33,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "China Pacific Insurance (Group) Co., Ltd.",
+      "shares_allocated": 4532000,
+      "pct_of_offer_shares": 2.67,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "Green Better Limited",
+      "shares_allocated": 4532000,
+      "pct_of_offer_shares": 2.67,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 4532000,
+      "pct_of_offer_shares": 2.67,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "shares_allocated": 4532000,
+      "pct_of_offer_shares": 2.67,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 4486600,
+      "pct_of_offer_shares": 2.64,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "shares_allocated": 3399000,
+      "pct_of_offer_shares": 2.0,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    },
+    {
+      "name": "Wisdomshire Asset Management Co., Ltd",
+      "shares_allocated": 3399000,
+      "pct_of_offer_shares": 2.0,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-26",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 27.3,
+  "waiver_allottees": [
+    {
+      "name": "China Pacific Insurance (Group) Co., Ltd.",
+      "shares_allocated": 7282000,
+      "pct_of_offer_shares": 4.28,
+      "relationship": "A Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 6766600,
+      "pct_of_offer_shares": 3.98,
+      "relationship": "A Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Wisdomshire Asset Management Co., Ltd",
+      "shares_allocated": 5694000,
+      "pct_of_offer_shares": 3.35,
+      "relationship": "A Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Norges Bank",
+      "shares_allocated": 2940000,
+      "pct_of_offer_shares": 1.73,
+      "relationship": "A Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Pacific Insurance (Group) Co., Ltd.",
+      "shares_allocated": 2750000,
+      "pct_of_offer_shares": 1.62,
+      "relationship": "A Permitted Existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "shares_allocated": 2280000,
+      "pct_of_offer_shares": 1.34,
+      "relationship": "A Permitted Existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Wisdomshire Asset Management Co., Ltd",
+      "shares_allocated": 2295000,
+      "pct_of_offer_shares": 1.35,
+      "relationship": "A Permitted Existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 2050000,
+      "pct_of_offer_shares": 1.21,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "shares_allocated": 2050000,
+      "pct_of_offer_shares": 1.21,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "shares_allocated": 1150000,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Wisdomshire Asset Management Co., Ltd (through GF Securities Asset Management (Guangdong) Co., Ltd. as asset manager)",
+      "shares_allocated": 3399000,
+      "pct_of_offer_shares": 2.0,
+      "relationship": "The asset manager of the investor is a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 3420000,
+      "pct_of_offer_shares": 2.01,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 1125000,
+      "pct_of_offer_shares": 0.66,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 5000,
+      "pct_of_offer_shares": 0.003,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Aranda Investments Pte. Ltd",
+      "shares_allocated": 4417000,
+      "pct_of_offer_shares": 2.6,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "BOCHK Asset Management Limited",
+      "shares_allocated": 23000,
+      "pct_of_offer_shares": 0.014,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Zhejiang Great Shengda Packaging Co.,Ltd. (through GF Securities AM as asset manager)",
+      "shares_allocated": 225000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "The asset manager of the investor is a connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 7.71,
+  "top25_placees_pct_of_offer_shares": 76.04,
+  "notes": "Wisdomshire AM appears both as a cornerstone (3,399,000 via GF Securities AM) and as a placee via HTCI (2,295,000) plus a waiver placee allocation (5,694,000 total); waiver list rows are per-tranche. Lock-up for all cornerstones ends 2025-05-26 per the lock-up table; top1/top25 figures are the total-offer-share percentages assuming no over-allotment exercise."
+}

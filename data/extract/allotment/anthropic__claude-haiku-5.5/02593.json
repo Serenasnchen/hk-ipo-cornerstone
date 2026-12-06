@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 3.75,
+  "offer_shares_total": 33333600,
+  "hk_public_offer_subscription_multiple": 6083.63,
+  "international_offer_subscription_multiple": 1.79,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 206,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Water Live Wealth Limited",
+      "shares_allocated": 5332800,
+      "pct_of_offer_shares": 16.0,
+      "pct_of_total_issued_shares_after": 4.0,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-18",
+      "source_page": 3
+    },
+    {
+      "name": "Vital Message Medical Health Care Centre Limited",
+      "shares_allocated": 1332800,
+      "pct_of_offer_shares": 4.0,
+      "pct_of_total_issued_shares_after": 1.0,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-18",
+      "source_page": 3
+    },
+    {
+      "name": "Mr. Yuen Tsz Ho Ronald",
+      "shares_allocated": 800000,
+      "pct_of_offer_shares": 2.4,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-18",
+      "source_page": 3
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 22.4,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 16.0,
+  "top25_placees_pct_of_offer_shares": 49.38,
+  "notes": "Cornerstone lock-up dates are from the page 5 table (18 June 2025); the placee concentration figures are from page 6 and the top-1 figure is the allotment as % of total Offer Shares. The document does not mention any waiver or consent allottees, so that list is empty."
+}

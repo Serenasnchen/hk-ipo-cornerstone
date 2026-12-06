@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 10.2,
+  "offer_shares_total": 15000000,
+  "hk_public_offer_subscription_multiple": 433.34,
+  "international_offer_subscription_multiple": 0.98,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 148,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Independent Placees (two placees managed by Fosun AM, aggregate)",
+      "shares_allocated": 9706800,
+      "pct_of_offer_shares": 64.71,
+      "relationship": "Fosun-managed independent placees; placed under consent under paragraph 8 of Chapter 4.15 of the Guide for New Listing Applicants",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 34.85,
+  "top25_placees_pct_of_offer_shares": 79.77,
+  "notes": "No cornerstone investor section appears in the announcement. The 64.71% for the Independent Placees is stated against initially available Global Offering shares; the figure is aggregated across two unnamed placees."
+}

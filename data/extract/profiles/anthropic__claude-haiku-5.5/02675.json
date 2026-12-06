@@ -1,0 +1,161 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Abu Dhabi Investment Authority",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "Government of the Emirate of Abu Dhabi",
+      "domicile": "middle_east",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "ADIA is a public institution established by the Government of the Emirate of Abu Dhabi in 1976; its objective is to receive and invest funds of the Government of Abu Dhabi.",
+      "source_page": 501
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "UBS AM Singapore, as investment manager for UBS (Lux) Equity Fund and other UBS China-focused funds and mandates, subscribes on their behalf; wholly owned subsidiary of UBS Asset Management AG.",
+      "source_page": 501
+    },
+    {
+      "name": "OrbiMed Genesis Master Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "OrbiMed Advisors LLC",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Existing Shareholder (0.17%); close associate of OrbiMed New Horizons Master Fund, L.P., also an existing Shareholder (0.17%).",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "OrbiMed Genesis is an exempted limited partnership in the Cayman Islands that invests primarily in innovative life sciences companies engaged in discovery and development of novel products.",
+      "source_page": 502
+    },
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "Huang River Investment Limited is wholly owned by Tencent Holdings Limited, a company listed on the Stock Exchange; Tencent is principally engaged in communication, social, games, fintech and business services in the PRC.",
+      "source_page": 502
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "China Asset Management Co., Ltd. (62.2% owned by CITIC Securities Company Limited)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of CLSA Limited (an Overall Coordinator and Underwriter) as a member of the same group as CLSA's holding company CITIC Securities.",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "ChinaAMC (HK) will hold the Offer Shares as discretionary fund manager on behalf of underlying clients; it is a wholly-owned subsidiary of China Asset Management Co., Ltd.",
+      "source_page": 502
+    },
+    {
+      "name": "LYFE Capital Fund IV (Dragon), L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Zhao Jin",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Guadalupe Peak Limited, an existing Shareholder (5.27%).",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "LYFE Capital Fund IV is a limited partnership private equity fund registered under the laws of the Cayman Islands, controlled by LYFE Capital Global Partner Limited, ultimately controlled by Mr. Zhao Jin.",
+      "source_page": 503
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited (GBAHIL)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of GBA Fund, an existing Shareholder (0.33%); the chapter names it GBA Fund Investment Limited in one place.",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "Mega Prime is a BVI company and wholly-owned subsidiary of GBA Homeland Limited, which is wholly owned by GBAHIL; GBAHIL's business encompasses private equity investment.",
+      "source_page": 503
+    },
+    {
+      "name": "Poly Platinum Enterprises Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Development Fund LP (GBA Fund)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of GBA Fund, an existing Shareholder (0.33%).",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Poly Platinum is a BVI company wholly-controlled by GBA Fund, a private fund established in the Cayman Islands, managed under discretion of GBADFML in Hong Kong.",
+      "source_page": 503
+    },
+    {
+      "name": "China Alpha Fund Management (HK) Ltd",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Junyan Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "China Alpha is an asset management company holding SFC Type 4 and Type 9 licences; it procures China Alpha Multi-Joy Value Fund and Global Integrity Fund Ltd to subscribe. Ultimately wholly owned by Mr. Junyan Wang.",
+      "source_page": 504
+    },
+    {
+      "name": "Tekful Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Cai Dong Chen",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Tekful Limited is a BVI company primarily engaged in investment and holding businesses, wholly-owned by Mr. Cai Dong Chen, an Independent Third Party; value investing in healthcare and pharmaceutical sectors.",
+      "source_page": 505
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Millennium Capital, principal investment manager of ICSA, is one of the investment management entities in the Millennium Group, a global, diversified alternative investment management firm.",
+      "source_page": 505
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Fei",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Sage Partners Alpha 1 L.P., an existing Shareholder (0.20%).",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Sage Partners Master Fund is an exempted company in the Cayman Islands, a discretionary fund managed by Sage Partners Limited, primarily focusing on healthcare and emerging technologies.",
+      "source_page": 505
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "XIAO Jian",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Panjing Fund, a Cayman Islands exempted company managed by Harbourview Investment Pte. Ltd., pursues a long-short investment strategy in global listed equities.",
+      "source_page": 506
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Infini Capital Global",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Infini Global Master Fund is a multi-strategy discretionary investment fund managed by Infini Capital Management Limited, with dual headquarters in Hong Kong and Abu Dhabi.",
+      "source_page": 506
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Mega Prime and Poly Platinum are listed separately in the table as sub-entries of GBAHIL (combined US$5.0 million); they are shown as separate entries here. Investor types for Sage Partners, Panjing and Infini are inferred from the fund strategy descriptions. Domicile is inferred where the chapter gives only a fund's Cayman incorporation or ultimate owner location. Related_to_issuer is false for investors without a stated relationship, based on the chapter's general independence statement. The chapter refers to GBA Fund both as Greater Bay Area Homeland Development Fund LP and as GBA Fund Investment Limited."
+}

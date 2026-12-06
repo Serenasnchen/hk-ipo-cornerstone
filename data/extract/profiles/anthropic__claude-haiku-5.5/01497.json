@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "PT. Anugerah Citra Walet Indonesia",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Rudy Foniaty (99% shareholder; Chia Enyanto holds 1%)",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "One of the issuer's major suppliers during the Track Record Period; the chapter also describes it as an Independent Third Party",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "ACWI is mainly engaged in bird's nest processing and exporting business. ACWI is controlled as to 99% by Rudy Foniaty... ACWI is one of our major suppliers during the Track Record Period",
+      "source_page": 265
+    },
+    {
+      "name": "PT Niaga Cakrawala Sukses",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Hendromartono Hartanto (99% controlled; Nelly Hartanto holds 1%)",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "An affiliate is one of the issuer's major suppliers during the Track Record Period; Hendromartono Hartanto is founder and former chairman of that supplier",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "PNCS is an investment holding company established for holding investment in bird's nest industry and related business... An affiliate of PNCS is one of our major suppliers",
+      "source_page": 265
+    },
+    {
+      "name": "PT Esta Indonesia",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Hoo Anton Siswanto (99.9%; Djoko Hartanto holds 0.1%)",
+      "domicile": "other_asia",
+      "related_to_issuer": true,
+      "relationship_note": "Long-term relationship with the issuer and one of its major suppliers during the Track Record Period",
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "PEI is mainly engaged in EBN trading and industrial business... PEI has a long-term relationship with the Company and is one of our major suppliers during the Track Record Period",
+      "source_page": 265
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited (listed on the Stock Exchange, stock code 806)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party introduced by the relevant Underwriters; no other relationship stated",
+      "investment_amount_text": "approximately US$1.44 million",
+      "evidence": "Value Partners Hong Kong Limited and Value Partners Limited each act as investment manager or investment advisor to certain investment funds. Subscription is for funds it has discretionary management power over",
+      "source_page": 265
+    },
+    {
+      "name": "Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited (listed on the Stock Exchange, stock code 806)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party introduced by the relevant Underwriters; no other relationship stated",
+      "investment_amount_text": "approximately US$0.56 million",
+      "evidence": "Value Partners Limited (incorporated in the British Virgin Islands in 1991) acts as investment manager or investment advisor to certain investment funds; headquartered in Hong Kong",
+      "source_page": 265
+    },
+    {
+      "name": "WU Chen",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party introduced by the relevant Underwriters",
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "WU Chen, an Independent Third Party, is an experienced individual investor with nearly twenty years of investment experience. Ms. Wu currently focuses mainly on secondary market equity and fund investments",
+      "source_page": 265
+    },
+    {
+      "name": "WONG Sing Kwong Cyrus",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Independent third party; introduced through the issuer's business network or a business contact of the group",
+      "investment_amount_text": "US$1.0 million",
+      "evidence": "Mr. Wong, an Independent Third Party, is the chief executive officer of Skypro Medical Supplies Company... Mr. Wong is also an individual investor focusing on investment in Singapore and Hong Kong listed companies",
+      "source_page": 266
+    }
+  ],
+  "lockup_months": 12,
+  "notes": "Lock-up: general restriction is one year from Listing Date; Value Partners Hong Kong Limited, Value Partners Limited and WU Chen are subject to six months. lockup_months set to 12 for the general rule. Value Partners entities are listed in the chapter as one combined row in the table at US$2.0 million total; separate amounts are given in the text (US$1.44m and US$0.56m). Domicile for WU Chen and WONG Sing Kwong Cyrus is not stated. Indonesian investors are coded other_asia since the enum has no Indonesia option. Chapter describes three Indonesian investors as Independent Third Parties while also calling them major suppliers; related_to_issuer set to true based on the supplier relationship."
+}

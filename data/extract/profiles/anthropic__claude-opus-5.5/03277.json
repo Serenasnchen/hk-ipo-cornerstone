@@ -1,0 +1,271 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "CPE Peepal Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Investment holding subsidiary of CPE Global Opportunities Fund II, L.P., a Cayman exempted limited partnership with corporate and entrepreneurial LPs",
+      "source_page": 224
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Hillhouse Group",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Part of the Hillhouse Group; investment manager of HHLRA Funds; manages capital for global institutions incl. foundations, endowments and pensions",
+      "source_page": 224
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15 million",
+      "evidence": "Investment manager for and on behalf of underlying clients of UBS equity funds; wholly owned by UBS Asset Management AG",
+      "source_page": 224
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "MAS-regulated fund management company focused on equity investment funds; discretionary manager of Enreal China Master Fund and Forreal China Value Fund",
+      "source_page": 225
+    },
+    {
+      "name": "Supercluster Universe Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Xiaomeng Tong",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Subsidiary of Boyu Capital Opportunities Master Fund managed by Boyu, which provides catalytic capital and strategic support for leading companies",
+      "source_page": 225
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited / Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of GTJA Securities (Overall Coordinator) as Guotai Haitong holds 27.775% of Fullgoal Fund",
+      "investment_amount_text": "US$10 million",
+      "evidence": "Fund management company; relevant funds are open-ended publicly raised securities investment funds registered with the CSRC; QDII",
+      "source_page": 225
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. / GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "AUM exceeding RMB2 trillion; subscribing as discretionary investment managers of 13 funds",
+      "source_page": 226
+    },
+    {
+      "name": "Huatai Capital Investment Limited (for Shanghai Greenwoods Asset Management Co., Ltd.) / Greenwoods Asset Management Hong Kong Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Greenwoods is one of the largest PRC/China-focused asset managers, focusing on fundamental research and value investments; HTCI holds via OTC swaps",
+      "source_page": 227
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Subsidiary of Mirae Asset Securities, a large Korean investment bank; fund manager of discretionary Mirae Asset Visionary X Fund",
+      "source_page": 228
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million",
+      "evidence": "Investment advisor/manager on a discretionary basis of investment funds and separately managed accounts; MAS CMS licence for fund management",
+      "source_page": 228
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Chang Hongna",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.5 million",
+      "evidence": "Engaged in commodity trading and global capital market investments; wholly owned via Gallantlion Resources by individual Chang Hongna",
+      "source_page": 229
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. WU Weiwei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and long-term capital growth",
+      "source_page": 229
+    },
+    {
+      "name": "Eastern Bell Capital VIII Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Subsidiary of Eastern Bell Capital Fund II; GP is a leading investor focusing on early and growth stage investments",
+      "source_page": 229
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Wholly-owned subsidiary of ICBC; issues wealth management products and manages entrusted assets for investors",
+      "source_page": 229
+    },
+    {
+      "name": "Protium Capital Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Lu Ning",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "Investment management firm focused on Greater China equities; acts as investment manager on behalf of underlying clients",
+      "source_page": 230
+    },
+    {
+      "name": "Voyage42 Master Fund / SCC Foresight Ventures Ltd. (Source Code Capital)",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Enlightenment Trust (Mr. Charlie Cao and family)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Mr. Charlie Cao's controlled entity holds ~35.99% LP interest in Guoce Xiangchi, an existing Shareholder, but he cannot control it; not considered a close associate",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Source Code Capital, founded 2014, invests in AI, robotics, manufacturing etc. and has invested in over 300 startup companies",
+      "source_page": 230
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Tongshu Wang",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5 million",
+      "evidence": "WT Funds pursue absolute return and long-term capital appreciation investing in PRC-exposed listed securities",
+      "source_page": 230
+    },
+    {
+      "name": "E Fund Management Co., Ltd. / E Fund Management (Hong Kong) Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3 million",
+      "evidence": "Leading comprehensive PRC asset management company, QDII, fund manager managing assets on behalf of underlying clients",
+      "source_page": 231
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of CLSA Limited (Overall Coordinator), both under CITIC Securities",
+      "investment_amount_text": "US$2 million",
+      "evidence": "Top Chinese fund management company; will hold Offer Shares on behalf of funds managed by it on a discretionary basis",
+      "source_page": 231
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC – Disruptive Innovation Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Multi-strategy SPC whose objective is to deliver risk adjusted absolute return",
+      "source_page": 232
+    },
+    {
+      "name": "Panjing Harbourview Investment Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "XIAO Jian",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Harbourview Investment pursues a long-short investment strategy in managing the assets of Panjing Fund",
+      "source_page": 232
+    },
+    {
+      "name": "Value Partners Hong Kong Limited / Value Partners Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Value Partners Group Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2 million",
+      "evidence": "Major independent Asian asset manager; procuring investment funds under its discretionary management",
+      "source_page": 232
+    },
+    {
+      "name": "China Orient International Asset Management Limited — China Orient Multi-Strategy Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Central Huijin Investment Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1,731,168",
+      "evidence": "Multi-strategy master fund managed by China Orient International Asset Management; ultimately controlled by Central Huijin",
+      "source_page": 233
+    },
+    {
+      "name": "China Merchants Securities Investment Management (Hong Kong) Company Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "China Merchants Securities Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$1 million",
+      "evidence": "Business scope primarily proprietary investment; primary platform for CMSI's overseas proprietary investment business",
+      "source_page": 233
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Groups with multiple subscribing entities (Fullgoal, GF Fund, Greenwoods, Source Code Capital, E Fund, Value Partners) are listed as one entry each per the table. HHLRA classified as hedge_fund though the chapter only describes it as an investment manager for institutional capital. China Orient Multi-Strategy Master Fund is ultimately controlled by Central Huijin (state) and China Orient AM (International) holds 30%+ of the fund; could alternatively be classified as state-related. Domiciles for offshore vehicles (CPE Peepal, HHLRA, Source Code) given as 'other' since chapter only states Cayman/BVI incorporation. Fullgoal and China AMC are connected clients of underwriters, not related to issuer."
+}

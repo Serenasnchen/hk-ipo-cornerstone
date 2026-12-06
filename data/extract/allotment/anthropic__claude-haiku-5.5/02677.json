@@ -1,0 +1,71 @@
+{
+  "offer_price_hkd": 59.9,
+  "offer_shares_total": 4750000,
+  "hk_public_offer_subscription_multiple": 2730.73,
+  "international_offer_subscription_multiple": 5.79,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 211,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Health Vision Hong Kong Limited",
+      "shares_allocated": 727200,
+      "pct_of_offer_shares": 15.31,
+      "pct_of_total_issued_shares_after": 1.13,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "KingMed Diagnostics (Hong Kong) Limited",
+      "shares_allocated": 386600,
+      "pct_of_offer_shares": 8.14,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "Mininglamp Technology",
+      "shares_allocated": 257750,
+      "pct_of_offer_shares": 5.43,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    },
+    {
+      "name": "Galaxy Dynasty Limited",
+      "shares_allocated": 128850,
+      "pct_of_offer_shares": 2.71,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-08-05",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.59,
+  "waiver_allottees": [
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 257700,
+      "pct_of_offer_shares": 5.43,
+      "relationship": "A connected client of Haitong International Securities Company Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "KingMed Diagnostics (Hong Kong) Limited",
+      "shares_allocated": 386600,
+      "pct_of_offer_shares": 8.14,
+      "relationship": "A wholly owned subsidiary of a supplier of the Group",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.93,
+  "top25_placees_pct_of_offer_shares": 100.62,
+  "notes": "Placee concentration percentages use the total Offer Shares column assuming no over-allotment exercise; the Top 25 figure as stated exceeds 100% of the international offering column too. Cornerstone lock-up end dates are all 2026-08-05 per page 11."
+}

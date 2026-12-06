@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "KCH International Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Kangchengheng",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Ultimately controlled by Kangchengheng, an existing pre-IPO shareholder that will become a substantial shareholder; KCH is a close associate of Kangchengheng and is a special purpose vehicle for the Cornerstone Placing. Kangchengheng is principally engaged in equity investment.",
+      "investment_amount_text": "HK$528,577,600 (at the low-end offer price of HK$17.00)",
+      "evidence": "KCH International Investment Limited is a company incorporated under the laws of Hong Kong on November 15, 2024... ultimately controlled by Kangchengheng... Kangchengheng is principally engaged in equity investment.",
+      "source_page": 374
+    },
+    {
+      "name": "Horizon Together Holding Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Horizon Robotics (HKEX: 9660)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states the other Cornerstone Investors and their ultimate beneficial owners are Independent Third Parties; no other relationship stated.",
+      "investment_amount_text": "HK$11,658,600 (at the low-end offer price of HK$17.00)",
+      "evidence": "Horizon Together Holding Ltd. is an exempted company... wholly owned by Horizon Robotics, a company listed on the Stock Exchange (stock code: 9660) and a leading provider of advanced driver assistance systems and autonomous driving solutions...",
+      "source_page": 364
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Domicile for Horizon Together is set to other because the chapter only gives Cayman Islands incorporation and does not state where Horizon Robotics is based. Kangchengheng's place of business is not stated; mainland_china is inferred from the Tianjin and Zhuji partnership structure. Investment amounts are the low-end figures; mid-point and high-end amounts differ (HK$528,578,520 and HK$11,658,480 at HK$18.60; HK$528,577,440 and HK$11,659,440 at HK$20.20). Chapter does not state the issuer's industry, so the strategic classification of Horizon Together rests only on its ownership by a listed ADAS company."
+}

@@ -1,0 +1,139 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hongxing International Technology Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Victory Giant Technology (HuiZhou) Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$60.0 million",
+      "evidence": "Wholly owned by Victory Giant Technology (HuiZhou) Co., Ltd., a PRC company whose A Shares are listed on the Shenzhen Stock Exchange (300476)",
+      "source_page": 319
+    },
+    {
+      "name": "GIC Private Limited",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$90.0 million",
+      "evidence": "Global investment firm established in 1981 to secure Singapore's financial future; manager of Singapore's foreign reserves",
+      "source_page": 319
+    },
+    {
+      "name": "Schroder Investment Management (Singapore) Ltd",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$75.0 million (combined Schroders, with SIMHK)",
+      "evidence": "Acting as a discretionary investment manager for and on behalf of certain funds and/or segregated accounts with a focus on Asian Equities",
+      "source_page": 320
+    },
+    {
+      "name": "Schroder Investment Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Schroders plc",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$75.0 million (combined Schroders, with SIMSL)",
+      "evidence": "Acting as a discretionary investment manager for and on behalf of certain funds and/or segregated accounts with a focus on Asian Equities",
+      "source_page": 320
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Cayman investment manager subscribing on behalf of HHLRA Funds (Cayman limited partnerships); manages capital for global institutions, endowments and pensions",
+      "source_page": 320
+    },
+    {
+      "name": "Morgan Stanley & Co. International plc",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Morgan Stanley",
+      "domicile": "north_america",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the Company",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Subscribes on a principal basis; Morgan Stanley Group provides investment banking, sales and trading and other financial services",
+      "source_page": 321
+    },
+    {
+      "name": "Fullgoal Asset Management (HK) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fullgoal Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3.0 million",
+      "evidence": "Subscribes on a proprietary basis and on behalf of clients; holds SFC Type 1, 4 and 9 licenses; subsidiary of Fullgoal Fund",
+      "source_page": 321
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.0 million",
+      "evidence": "Fund management company established in China in 1999; QDII; funds are open-ended publicly raised securities investment funds registered with the CSRC",
+      "source_page": 321
+    },
+    {
+      "name": "Tibet Longrising and CICC Financial Trading Limited (in connection with Tibet Longrising OTC Swaps)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zeng Xiaojie (61.75% of Tibet Longrising)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "CICC FT is a connected client of CICCHKS (underwriter group); no stated relationship with issuer",
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Ultimate clients are five private securities investment funds managed by Tibet Longrising, a PRC private fund manager with AUM over RMB20 billion; CICC FT holds via OTC swaps",
+      "source_page": 322
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Wholly-owned subsidiary of ICBC; subscribes as investment manager of wealth management products under discretionary management",
+      "source_page": 324
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Wind Sabre Capital Limited (investment manager)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "Cayman fund holding securities on a discretionary basis for clients; may use prime broker financing; managed by HK Type 9 licensed Wind Sabre Capital",
+      "source_page": 324
+    },
+    {
+      "name": "WILL Semiconductor Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "OmniVision Integrated Circuits Group, Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$9.8 million",
+      "evidence": "Engaged in semiconductor design and sales; wholly-owned subsidiary of OmniVision, third largest digital image sensor provider globally",
+      "source_page": 325
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Schroders (SIMSL and SIMHK) share a combined US$75.0 million allocation with no split disclosed. Fullgoal table shows HK US$3.0m with 569,800 shares and Fund US$7.0m with 244,200 shares, which appears inconsistent. HHLRA classified as hedge fund based on manager structure; chapter does not explicitly describe strategy. Hongxing International's parent business is not described in the chapter; classified as strategic corporate as a listed operating company. Domicile for Schroders entities set to parent (UK); MSIP to parent Morgan Stanley (US). Wind Sabre is the only investor that may use external (prime broker) financing; Chow Tai Fook (Nominee) Limited via Well Smart holds 30%+ of the fund."
+}

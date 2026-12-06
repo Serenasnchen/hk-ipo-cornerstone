@@ -1,0 +1,15 @@
+{
+  "offer_price_hkd": 0.68,
+  "offer_shares_total": 200000000,
+  "hk_public_offer_subscription_multiple": 18.28,
+  "international_offer_subscription_multiple": 1.33,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 184,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 6.6,
+  "top25_placees_pct_of_offer_shares": 67.3,
+  "notes": ""
+}

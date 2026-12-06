@@ -1,0 +1,43 @@
+{
+  "offer_price_hkd": 1.05,
+  "offer_shares_total": 125000000,
+  "hk_public_offer_subscription_multiple": 19.24,
+  "international_offer_subscription_multiple": 0.97,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 142,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Huangshan City Investment Private Equity Fund Management Co., Ltd.",
+      "shares_allocated": 28570000,
+      "pct_of_offer_shares": 22.86,
+      "pct_of_total_issued_shares_after": 5.71,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Huangshan Chenghe Xinye Equity Investment Partnership (Limited Partnership)",
+      "shares_allocated": 19047500,
+      "pct_of_offer_shares": 15.24,
+      "pct_of_total_issued_shares_after": 3.81,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Emsdom Limited",
+      "shares_allocated": 7427500,
+      "pct_of_offer_shares": 5.94,
+      "pct_of_total_issued_shares_after": 1.49,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-01-09",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 44.04,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 38.09,
+  "top25_placees_pct_of_offer_shares": 87.03,
+  "notes": "Cornerstone lock-up end date of 9 January 2025 is taken from the page 7 cornerstone lock-up table. The top 1 and top 25 placee figures aggregate the two Huangshan entities per the page 8 note, and no waiver allottees are listed in the document."
+}

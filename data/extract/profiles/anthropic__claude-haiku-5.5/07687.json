@@ -1,0 +1,128 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "ZIJINNING Limited Partnership",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Zijin Mining (HK 2899 / SSE 601899)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Zijin Mining, an existing Shareholder; permitted to participate under Appendix F1 para 1C(2) and a Rule 9.09(b) waiver",
+      "investment_amount_text": "US$18.54 million (at HK$81.16 low-end)",
+      "evidence": "ZIJINNING is a BVI limited partnership ultimately wholly owned by Zijin Mining, a sizeable multinational mining group dedicated to exploration and development of copper, gold, zinc, lithium and other metals.",
+      "source_page": 260
+    },
+    {
+      "name": "Aurora SF (in connection with the Arrangement)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Shanghai Jingshi Investment Management Center (Limited Partnership) is the Aurora SF Ultimate Client; it is held by Xuzhou XCMG IM, which is 99.99% held by XCMG Construction Machinery Co., Ltd. (000425.SZ)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Aurora SF Ultimate Client stated to be an independent third party of Aurora SF; OCBC Singapore/OCBC China swap arrangement",
+      "investment_amount_text": "US$13.90 million (at HK$81.16 low-end)",
+      "evidence": "Aurora SF is a sub-fund of EasternGate Investments VCC managed by Fairshore; Aurora SF Ultimate Client is an institution specializing in investment and asset management, established 2015.",
+      "source_page": 260
+    },
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited (for Fidelity China Special Situations PLC and other Fidelity funds)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Tianjin Eight Roads, an existing Shareholder; permitted under Appendix F1 para 1C(2) and a Rule 9.09(b) waiver",
+      "investment_amount_text": "US$27.81 million (at HK$81.16 low-end)",
+      "evidence": "FIL Investment Management (Hong Kong) Limited acts as fiduciary and agent for Fidelity funds advised or sub-advised by Fidelity International.",
+      "source_page": 261
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited (JPMAMAPL)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "JPMorgan Chase & Co. (NYSE: JPM)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$23.17 million (at HK$81.16 low-end)",
+      "evidence": "JPMAMAPL acts as investment advisor or manager for JPMorgan China, JPMorgan China Growth and Income, JPMorgan Asian Smaller Companies Fund and other pooled funds and mandates.",
+      "source_page": 261
+    },
+    {
+      "name": "Baring Asset Management (Asia) Limited (Barings)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Massachusetts Mutual Life Insurance Company (82%) and MS&AD Insurance Group Holdings, Inc. (18%) via Barings LLC",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$13.90 million (at HK$81.16 low-end)",
+      "evidence": "Barings, as discretionary investment manager, participates for a SFC-authorized fund (Barings Hong Kong China Fund) and one investment account held for a pension fund.",
+      "source_page": 261
+    },
+    {
+      "name": "Indus Select Master Fund, Ltd. and Vitruvius SICAV-Asian Equity (managed by Indus Capital Partners, LLC)",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10 million (at the Offer Price)",
+      "evidence": "Indus offers hedged and long-only strategies; Indus Select Master Fund and Vitruvius SICAV-Asian Equity have agreed to acquire Offer Shares purchasable with US$10 million.",
+      "source_page": 262
+    },
+    {
+      "name": "Jain Global Master Fund Ltd (managed by Jain Global LLC)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Robert Jain (controls Jain Global via Jain Holdings LLC)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$9.27 million (at HK$81.16 low-end)",
+      "evidence": "Jain Global Master Fund Ltd deploys capital across fundamental equities, rates and macro, equity arbitrage, credit, systematic and commodities strategies.",
+      "source_page": 262
+    },
+    {
+      "name": "Regal Partners Holdings Pty Limited (as trustee for Regal Partners Private Fund and Regal Tactical Opportunities Fund)",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Regal Partners Limited (ASX: RPL)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7.42 million (at HK$81.16 low-end)",
+      "evidence": "Regal Tactical Opportunities Fund aims to deliver strong risk adjusted absolute returns over the medium to long term regardless of market movements.",
+      "source_page": 262
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited (GF Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd. (HK 1776 / SZSE 000776), holding 54.53% of GF Fund Management",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.63 million (at HK$81.16 low-end)",
+      "evidence": "GF Fund Management offers active equity, bonds, money market, overseas, passive, FOF and quantitative hedging products; subscribes as discretionary investment manager of funds.",
+      "source_page": 262
+    },
+    {
+      "name": "CDH Golden River, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.63 million (at HK$81.16 low-end)",
+      "evidence": "CDH Investments invests in private equity, venture and growth, private credit, public equities and real estate; CDH is an investment vehicle focusing on next-generation technology companies.",
+      "source_page": 263
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Chris Fahy (99%)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.78 million (at HK$81.16 low-end)",
+      "evidence": "Seven Grand focuses on opportunistic and event-driven strategies across global public and private markets, acting as discretionary investment adviser to private funds and accounts.",
+      "source_page": 263
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts are the low-end figures from the table unless stated otherwise; the Indus amount is the text figure of US$10 million. Domicile for ZIJINNING and Zijin Mining is inferred from the Shanghai listing and not explicitly stated. CDH's ultimate parent is not clearly controlled (Wu Shangzhi holds 20.23% indirect interests), so it is null. GF Fund is listed as two entities under one entry. Indus and Aurora SF investor types are unclear from the chapter."
+}

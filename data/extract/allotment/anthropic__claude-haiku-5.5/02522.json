@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 14.98,
+  "offer_shares_total": 17816000,
+  "hk_public_offer_subscription_multiple": 336.33,
+  "international_offer_subscription_multiple": 1.24,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 111,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Excellent Investment Enterprise Management (Hong Kong) Co., Limited",
+      "shares_allocated": 6410500,
+      "pct_of_offer_shares": 35.98,
+      "pct_of_total_issued_shares_after": 1.8,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-12-06",
+      "source_page": 5
+    },
+    {
+      "name": "China New Rich Medicine Holding Co. Limited",
+      "shares_allocated": 801000,
+      "pct_of_offer_shares": 4.5,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-06",
+      "source_page": 5
+    },
+    {
+      "name": "United Imaging Healthcare Hong Kong Limited",
+      "shares_allocated": 801000,
+      "pct_of_offer_shares": 4.5,
+      "pct_of_total_issued_shares_after": 0.22,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-06-06",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 44.97,
+  "waiver_allottees": [
+    {
+      "name": "Excellent Investment Enterprise Management (Hong Kong) Co., Limited",
+      "shares_allocated": 6410500,
+      "pct_of_offer_shares": 35.98,
+      "relationship": "Existing shareholder/Director or its close associate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 35.98,
+  "top25_placees_pct_of_offer_shares": 49.67,
+  "notes": "The lock-up table (page 8) names the cornerstone as Excellent Investment Management with a lock-up to 6 December 2024, while other cornerstones are locked up to 6 June 2025; the earliest date is used. The cornerstone lock-up dates are from the lock-up table, not the cornerstone table itself."
+}

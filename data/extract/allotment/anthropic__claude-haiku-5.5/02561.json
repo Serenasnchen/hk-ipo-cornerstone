@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 68.8,
+  "offer_shares_total": 11385000,
+  "hk_public_offer_subscription_multiple": 72.64,
+  "international_offer_subscription_multiple": 1.65,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 178,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "AnkeBio (HongKong) Co., Limited",
+      "shares_allocated": 3092000,
+      "pct_of_offer_shares": 27.2,
+      "pct_of_total_issued_shares_after": 2.7,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-20",
+      "source_page": 5
+    },
+    {
+      "name": "Suzhou Harvest International Co., Limited",
+      "shares_allocated": 1836700,
+      "pct_of_offer_shares": 16.1,
+      "pct_of_total_issued_shares_after": 1.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-20",
+      "source_page": 5
+    },
+    {
+      "name": "Vivo Plenilune IX Limited",
+      "shares_allocated": 1030700,
+      "pct_of_offer_shares": 9.1,
+      "pct_of_total_issued_shares_after": 0.9,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-09-20",
+      "source_page": 5
+    },
+    {
+      "name": "WuXi Biologics HealthCare Venture",
+      "shares_allocated": 1030700,
+      "pct_of_offer_shares": 9.1,
+      "pct_of_total_issued_shares_after": 0.9,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-20",
+      "source_page": 5
+    },
+    {
+      "name": "Reynold Lemkins Group (Asia) Limited",
+      "shares_allocated": 412200,
+      "pct_of_offer_shares": 3.6,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-09-20",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 65.0,
+  "waiver_allottees": [
+    {
+      "name": "Vivo Plenilune IX Limited",
+      "shares_allocated": 1030700,
+      "pct_of_offer_shares": 9.1,
+      "relationship": "An Existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "Sofinnova Venture Partners IX, L.P.",
+      "shares_allocated": 282500,
+      "pct_of_offer_shares": 2.48,
+      "relationship": "An Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "HSG Growth VI Holdco F LTD.",
+      "shares_allocated": 33900,
+      "pct_of_offer_shares": 0.3,
+      "relationship": "An Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "WuXi Biologics HealthCare Venture",
+      "shares_allocated": 1030700,
+      "pct_of_offer_shares": 9.1,
+      "relationship": "Supplier of the Company",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.16,
+  "top25_placees_pct_of_offer_shares": 74.61,
+  "notes": "Cornerstone lock-up dates taken from the lock-up table on page 8 (September 20, 2025); other existing shareholders are locked up until September 17, 2025. Percentages for placee concentration are based on total Offer Shares with the Over-allotment Option not exercised."
+}

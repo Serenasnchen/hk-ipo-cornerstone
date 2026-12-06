@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party; subscribes via HACF, L.P. as investment manager for HHLRA Funds.",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "HHLRA is an exempted company incorporated in the Cayman Islands that acts as the investment manager of investment funds (HHLRA Funds), which are limited partnerships. Collaborates with industry-defining enterprises.",
+      "source_page": 221
+    },
+    {
+      "name": "Suzhou High-tech Zone (Suzhou Investors, via Taihu Golden Valley and Kefa Group)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou National High-tech Industrial Development Zone Management Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party; subscribes through QDII.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Taihu Golden Valley is ultimately controlled by the Suzhou National High-tech Industrial Development Zone Management Committee (Suzhou High-tech Zone). Kefa Group is ultimately controlled by Suzhou High-tech Zone.",
+      "source_page": 222
+    },
+    {
+      "name": "Hua Yuan International Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "Suzhou Industrial Park Administrative Committee",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party; wholly owned via Zhongxin VC and Oriza Holdings, which are owned by Suzhou Industrial Park entities.",
+      "investment_amount_text": "US$7.00 million",
+      "evidence": "Hua Yuan is a Hong Kong company directly and wholly owned by China Singapore Suzhou Industrial Park Ventures Co., Ltd., owned by Suzhou Oriza Holdings, which is owned by Suzhou Industrial Park state-owned entities.",
+      "source_page": 222
+    },
+    {
+      "name": "Sungrow Power (Hong Kong) Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Sungrow Power Supply Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned subsidiary of Sungrow Power Supply Co., Ltd. (Shenzhen-listed, 300274). Chapter states it is an Independent Third Party; no specific business relationship with issuer stated.",
+      "investment_amount_text": "US$4.00 million",
+      "evidence": "Sungrow Power HK is principally engaged in sale of photovoltaic (PV) inverter and energy storage systems. It is a wholly owned subsidiary of Sungrow Power Supply Co., Ltd., listed on Shenzhen Stock Exchange.",
+      "source_page": 222
+    },
+    {
+      "name": "Panglin Group",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Yu Pang Lin Charitable Trust (trustee: Mr. Pang Chi Ping)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Subscriber named in table is Panglin Group; the description is of Purple Diamond Ltd (BVI), ultimately wholly owned by Panglin Group Limited. Chapter states it is an Independent Third Party.",
+      "investment_amount_text": "US$1.00 million",
+      "evidence": "Purple Diamond Ltd is incorporated in the British Virgin Islands and is a leading asset management and strategic investment company, focusing on capital operations in global financial markets.",
+      "source_page": 222
+    },
+    {
+      "name": "CITIC Prudential Fund",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder of the issuer, as stated in the chapter. Shareholders: Citic Trust Co., Ltd 49%, Prudential Corporation Holdings Limited 49%, China-Singapore Suzhou Industrial Park Venture Co., Ltd 2%.",
+      "investment_amount_text": "US$1.78 million",
+      "evidence": "CITIC Prudential Fund is a QDII and fund manager managing assets on behalf of underlying clients, which consist of individuals and corporate entities. It holds Offer Shares as discretionary fund manager of a QDII product.",
+      "source_page": 223
+    },
+    {
+      "name": "CPE Hemlock Investment Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states it is an Independent Third Party. Subsidiary of CPE Global Opportunities Fund II, L.P. (Cayman); no limited partner holds 30% or more.",
+      "investment_amount_text": "US$12.50 million",
+      "evidence": "CPE Hemlock is a BVI company whose primary business activity is investment holding. It is a subsidiary of CPE Global Opportunities Fund II, L.P., an exempted limited partnership under Cayman law.",
+      "source_page": 223
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Table lists Suzhou Investors (Suzhou High-tech Zone) as subtotal with Hua Yuan (US$17.00 million combined); Suzhou entity combined into one row as the chapter groups them as Suzhou Investors. Classification of HHLR Advisors and Panglin/Purple Diamond is judgment based on limited description. Chapter states all Cornerstone Investors except CITIC Prudential Fund are Independent Third Parties. Sungrow Power HK customer/supplier relationship is not stated."
+}

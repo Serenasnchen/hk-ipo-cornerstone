@@ -1,0 +1,260 @@
+{
+  "offer_price_hkd": 44.05,
+  "offer_shares_total": 224519800,
+  "hk_public_offer_subscription_multiple": 454.85,
+  "international_offer_subscription_multiple": 17.09,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 204,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 47150800,
+      "pct_of_offer_shares": 21.0,
+      "pct_of_total_issued_shares_after": 0.71,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-22",
+      "source_page": 6
+    },
+    {
+      "name": "Invesco Advisers, Inc.",
+      "shares_allocated": 13195200,
+      "pct_of_offer_shares": 5.88,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-22",
+      "source_page": 6
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 10556000,
+      "pct_of_offer_shares": 4.7,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-22",
+      "source_page": 6
+    },
+    {
+      "name": "Cordial Solar Limited",
+      "shares_allocated": 7037400,
+      "pct_of_offer_shares": 3.13,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-11-22",
+      "source_page": 6
+    },
+    {
+      "name": "HHLR CF, L.P.",
+      "shares_allocated": 7037400,
+      "pct_of_offer_shares": 3.13,
+      "pct_of_total_issued_shares_after": 0.11,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-22",
+      "source_page": 6
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "shares_allocated": 5278000,
+      "pct_of_offer_shares": 2.35,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-22",
+      "source_page": 6
+    },
+    {
+      "name": "Oaktree Capital Management, L.P.",
+      "shares_allocated": 3518600,
+      "pct_of_offer_shares": 1.57,
+      "pct_of_total_issued_shares_after": 0.05,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-11-22",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 41.77,
+  "waiver_allottees": [
+    {
+      "name": "GIC Private Limited",
+      "shares_allocated": 47150800,
+      "pct_of_offer_shares": 21.0,
+      "relationship": "Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Invesco Advisers, Inc.",
+      "shares_allocated": 13195200,
+      "pct_of_offer_shares": 5.88,
+      "relationship": "Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "UBS AM Singapore",
+      "shares_allocated": 10556000,
+      "pct_of_offer_shares": 4.7,
+      "relationship": "Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Cordial Solar Limited",
+      "shares_allocated": 7037400,
+      "pct_of_offer_shares": 3.13,
+      "relationship": "Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 1750000,
+      "pct_of_offer_shares": 0.78,
+      "relationship": "Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": null,
+      "pct_of_offer_shares": null,
+      "relationship": "Permitted Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Boyu Capital Management (Singapore) Pte. Ltd.",
+      "shares_allocated": 7037400,
+      "pct_of_offer_shares": 3.13,
+      "relationship": "Close associate of Cordial Solar, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "UBS AM Singapore (placee)",
+      "shares_allocated": 7194400,
+      "pct_of_offer_shares": 3.2,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Invesco Hong Kong Limited",
+      "shares_allocated": 352000,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Affiliate of Invesco Advisers, Inc. (Cornerstone Investor), both indirect subsidiaries of Invesco Ltd.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Invesco Advisers, Inc. (placee)",
+      "shares_allocated": 13195200,
+      "pct_of_offer_shares": 5.88,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "HHLR CF, L.P. (placee)",
+      "shares_allocated": 4398400,
+      "pct_of_offer_shares": 1.96,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd. (placee)",
+      "shares_allocated": 359000,
+      "pct_of_offer_shares": 0.16,
+      "relationship": "Same entity as Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "UBS AM Singapore (connected client as Cornerstone Investor)",
+      "shares_allocated": 10556000,
+      "pct_of_offer_shares": 4.7,
+      "relationship": "Connected client as a Cornerstone Investor",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "UBS AM Singapore (connected client as placee)",
+      "shares_allocated": 7194400,
+      "pct_of_offer_shares": 3.2,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 249600,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 306000,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 35000,
+      "pct_of_offer_shares": 0.016,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund (connected client)",
+      "shares_allocated": 1750000,
+      "pct_of_offer_shares": 0.78,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited (connected client)",
+      "shares_allocated": null,
+      "pct_of_offer_shares": null,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "Value Partners Hong Kong Limited",
+      "shares_allocated": 87800,
+      "pct_of_offer_shares": 0.039,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 21.0,
+  "top25_placees_pct_of_offer_shares": 84.75,
+  "notes": "All cornerstone shares are locked up until November 22, 2025. Shares allocated to E Fund Management (Hong Kong) are not stated in the document, and the 1,750,000 E Fund figure appears to cover both E Fund entities. Some investors appear in more than one table (waiver and connected-client sections), so they are listed in each section."
+}

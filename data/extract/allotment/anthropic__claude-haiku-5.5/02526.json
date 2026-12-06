@@ -1,0 +1,25 @@
+{
+  "offer_price_hkd": 99.0,
+  "offer_shares_total": 7999200,
+  "hk_public_offer_subscription_multiple": 1073.37,
+  "international_offer_subscription_multiple": 3.45,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 120,
+  "has_cornerstone_investors": false,
+  "cornerstones": [],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 31350,
+      "pct_of_offer_shares": 0.39,
+      "relationship": "HTCI and Huatai Financial Holdings (Hong Kong) Limited are group companies within the same group",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 10.99,
+  "top25_placees_pct_of_offer_shares": 68.65,
+  "notes": "No cornerstone investor section appears in the announcement; the lock-up tables relate to existing shareholders, not cornerstones. Reallocation was 0 in both directions."
+}

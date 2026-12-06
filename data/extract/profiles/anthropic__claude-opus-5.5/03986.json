@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Yuanfeng Asset Management and HTCI (in connection with the Yuanfeng Asset Management OTC Swaps)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI is a connected client of Huatai (a Joint Sponsor/Overall Coordinator); ultimate client is independent third party",
+      "investment_amount_text": "US$18.45 million",
+      "evidence": "Domestic private fund managed by Beijing Yuanfeng Asset Management L.L.P., a private securities investment fund manager registered with AMAC, via OTC swaps with HTCI",
+      "source_page": 334
+    },
+    {
+      "name": "CPE",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$21.55 million",
+      "evidence": "CPE Greater China Enterprises Growth Fund and CPE Growth Fund #1 managed by China Pinnacle Equity Management Limited, engaged in fund management",
+      "source_page": 335
+    },
+    {
+      "name": "Shanghai Greenwoods and HTCI (in connection with the Greenwoods OTC Swaps)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Jiang Jinzhi",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "HTCI is a connected client of Huatai (a Joint Sponsor/Overall Coordinator); ultimate clients are independent third parties",
+      "investment_amount_text": "US$29.70 million",
+      "evidence": "Domestic private funds managed by Shanghai Greenwoods, one of the largest and earliest PRC domestic asset managers, focusing on fundamental research and value investments",
+      "source_page": 336
+    },
+    {
+      "name": "New Alternative Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Yu Feng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Wholly-owned by Yunfeng Capital Limited, majority-owned and controlled by Mr. Yu Feng, co-founder and chairman of Yunfeng Capital",
+      "source_page": 337
+    },
+    {
+      "name": "New Golden Future Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Yu Feng",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "BVI company wholly owned by Yunfeng Capital, majority-owned and controlled by Mr. Yu Feng",
+      "source_page": 337
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Dymon Asia Capital Ltd (controlled by Danny Yong)",
+      "domicile": "singapore",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$25.00 million",
+      "evidence": "Multi-manager, multi-asset class fund which seeks to generate absolute consistent uncorrelated returns",
+      "source_page": 337
+    },
+    {
+      "name": "CloudAlpha Capital Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Yang Jin, Wang Yen Kang and Yan Peide",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Global-leading hedge fund manager focusing on technologies, managing equity long-short hedge funds with AUM of approximately US$2 billion",
+      "source_page": 338
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Weiwei Wu",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "3W Global Fund pursues to maximize absolute return and seek long-term capital growth through fundamental value investment",
+      "source_page": 338
+    },
+    {
+      "name": "HUAQIN TELECOM HONG KONG LIMITED",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Huaqin Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30.00 million",
+      "evidence": "Wholly-owned subsidiary of Huaqin Technology, a globally leading intelligent product company",
+      "source_page": 338
+    },
+    {
+      "name": "Metazone Link (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "TCL Industries Holdings Co., Ltd. (Mr. Li Dongsheng)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Wholly owned subsidiary of TCL Industries Holdings, a major home appliance and consumer electronics conglomerate",
+      "source_page": 338
+    },
+    {
+      "name": "Sky Royal Trading Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Chen Mingyong",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Private Hong Kong company controlled by Mr. Chen Mingyong, founder and CEO of OPPO",
+      "source_page": 339
+    },
+    {
+      "name": "Green Better Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Xiaomi Corporation",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wholly-owned subsidiary of Xiaomi Corporation, engaged in smartphones, IoT and lifestyle products",
+      "source_page": 339
+    },
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "investor_type": "insurance",
+      "ultimate_parent": "New China Life Insurance Company Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Investment manager acting on behalf of discretionary accounts owned by New China Life Insurance; held 99.4% by New China Life Insurance",
+      "source_page": 339
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Existing minority Shareholder or close associate of one",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wholly owned subsidiary of Taikang Insurance Group, an insurance and financial service conglomerate",
+      "source_page": 339
+    },
+    {
+      "name": "Summit Ridge Capital SP",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Ding Zhijun (controlling shareholder of investment manager S Harmony)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Segregated portfolio of S Harmony Investment Fund SPC, managed on a discretionary basis by S Harmony Asset Management Limited",
+      "source_page": 340
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Wholly-owned subsidiary of ICBC; invests on behalf of 14 wealth management products managed on a discretionary basis",
+      "source_page": 340
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and the establishment or management of private equity funds focused on Greater Bay Area",
+      "source_page": 341
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Cayman fund holding securities on a discretionary basis for clients, managed by Wind Sabre Capital; may obtain financing from a prime broker",
+      "source_page": 341
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investment amounts given at high-end Offer Price (HK$162.00); amounts vary with price. Chapter states all cornerstones are Independent Third Parties, but DAMSIMF and Taikang Life are existing minority Shareholders or close associates. GBAD Fund Management is the table label; subscribing entity is Mega Prime Development Limited. Summit Ridge, Wind Sabre, CPE and 3W fund type classifications are judgment-based; Wind Sabre's major investor is linked to Chow Tai Fook (Nominee) Limited. Yuanfeng/Greenwoods subscribe via HTCI total return swaps."
+}

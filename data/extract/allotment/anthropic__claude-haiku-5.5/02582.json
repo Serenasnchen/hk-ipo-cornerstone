@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 65.0,
+  "offer_shares_total": 6000000,
+  "hk_public_offer_subscription_multiple": 21.07,
+  "international_offer_subscription_multiple": 0.99,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 164,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hongkong Frontier Tanzhonghe",
+      "shares_allocated": 1656600,
+      "pct_of_offer_shares": 27.61,
+      "pct_of_total_issued_shares_after": 1.58,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-05-14",
+      "source_page": 5
+    },
+    {
+      "name": "Yuechuang New Energy HK",
+      "shares_allocated": 1523100,
+      "pct_of_offer_shares": 25.39,
+      "pct_of_total_issued_shares_after": 1.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-14",
+      "source_page": 5
+    },
+    {
+      "name": "Zhixin Qingzhuang",
+      "shares_allocated": 1663200,
+      "pct_of_offer_shares": 27.72,
+      "pct_of_total_issued_shares_after": 1.59,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-05-14",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 80.72,
+  "waiver_allottees": [
+    {
+      "name": "Hongkong Frontier Tanzhonghe",
+      "shares_allocated": 1656600,
+      "pct_of_offer_shares": 27.61,
+      "relationship": "Close associate of an existing shareholder of the Company",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 27.72,
+  "top25_placees_pct_of_offer_shares": 87.6,
+  "notes": "Cornerstone lock-up dates are all May 14, 2025 per the cornerstone lock-up table; the Single Largest Group and Pre-IPO investors are locked up until November 14, 2025 under PRC Company Law and are not cornerstone entries. Cornerstone names are taken from the allotment table without the Chinese names."
+}

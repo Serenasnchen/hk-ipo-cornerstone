@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Electronic Channel Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "IEIT SYSTEMS Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly owned subsidiary of IEIT SYSTEMS Co., Ltd. (Shenzhen-listed IT products and solutions provider, indirectly over 30% owned by Shandong Provincial SASAC). During the Track Record Period the Company supplied certain companies controlled by Shandong Provincial SASAC with AI infrastructure software and related technical services; the chapter does not state that the investor itself is a customer.",
+      "investment_amount_text": "HK$35,000,000",
+      "evidence": "Electronic Channel Limited is a limited company incorporated in Hong Kong, and is a wholly owned subsidiary of IEIT SYSTEMS Co., Ltd., a joint stock company listed on the Shenzhen Stock Exchange... a provider of innovative IT products and solutions in cloud computing, big data, artificial intelligence",
+      "source_page": 200
+    },
+    {
+      "name": "LUOYANG Sci-Tech Inv.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of Luoyang Municipal People's Government",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,950,000",
+      "evidence": "Luoyang Science Technology Innovate Group, Ltd. was established to implement the innovation-driven development strategy of Luoyang City... wholly-owned subsidiary of Luoyang Guohong Investment Holding Group Co., Ltd.",
+      "source_page": 200
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Electronic Channel Limited's ultimate controlling entity is not explicitly stated; IEIT SYSTEMS Co., Ltd. is given as the parent and its indirect SASAC ownership is described as over 30% collectively. LUOYANG Sci-Tech Inv. subscribes through Hwabao Trust Co., Ltd., a QDII asset manager owned 92.90% by China Baowu Steel Group (ultimately SASAC of the State Council); the investor itself is classified as the Luoyang municipal SOE platform as it is the named Cornerstone Investor. Subscription amounts for the 1,210,100 to 1,506,500 share scenarios are as shown in the tables. Lock-up period is six months from the Listing Date."
+}

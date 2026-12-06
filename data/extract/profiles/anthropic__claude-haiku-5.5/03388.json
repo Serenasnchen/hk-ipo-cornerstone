@@ -1,0 +1,172 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "investor_type": "insurance",
+      "ultimate_parent": "Taikang Insurance Group Inc.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; wholly owned subsidiary of Taikang Insurance Group Inc.",
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Taikang Life is a wholly owned subsidiary of Taikang Insurance Group Inc. Taikang Life is investing on a proprietary basis. Insurance and financial service conglomerate.",
+      "source_page": 272
+    },
+    {
+      "name": "CITIC Industrial International Investment Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "CITIC Limited (stock code 0267)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; indirectly wholly owned by CITIC Limited via CITIC Industrial Investment Group.",
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "CITIC Industrial International is wholly owned by CITIC Industrial Investment Group, an indirectly wholly-owned subsidiary of CITIC Limited, listed on the Stock Exchange. Invests on a proprietary investment basis.",
+      "source_page": 272
+    },
+    {
+      "name": "CPE Greater China Enterprises Growth Fund",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; managed by China Pinnacle Equity Management Limited (Hong Kong); no ultimate beneficial owner holds 30% or more.",
+      "investment_amount_text": "US$10,000,000",
+      "evidence": "CPE Greater China is an exempted company under Cayman Islands law managed by China Pinnacle Equity Management Limited, licensed for Type 4 and Type 9 activities; fund management and investment advisory services.",
+      "source_page": 273
+    },
+    {
+      "name": "Martis Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li (李浩良), via Pulsating Star GP Limited",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; Mr. Eric Li is described as an Independent Third Party.",
+      "investment_amount_text": "US$8,000,000",
+      "evidence": "Martis Fund, L.P. is an exempted limited partnership registered under Cayman Islands law, focusing on healthcare, telecommunication, media, technology and consumer industries investment.",
+      "source_page": 273
+    },
+    {
+      "name": "Hong Kong BoYue International Investment Fund Co., Limited",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Shenzhen Municipality (controls investment manager); Shenzhen BoYue Fund owned about 43.69% by Infore Group",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; wholly owned by Shenzhen BoYue International Investment Fund Co., Ltd.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Investment manager of BoYue Fund was ultimately controlled by the Shenzhen SASAC as of the Latest Practicable Date. BoYue Fund is a wholly-owned subsidiary of Shenzhen BoYue Fund, a RMB international investment and loan fund.",
+      "source_page": 273
+    },
+    {
+      "name": "Greater Bay Area Homeland Investments Limited (GBAHIL), via Mega Prime Development Limited, Poly Platinum Enterprises Limited and GIGA Industries Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; GBAHIL jointly owned by ten shareholders each holding less than 13%.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "GBAHIL business encompasses investment, investment holding and the establishment or management of private equity funds through its subsidiaries in the Greater Bay Area.",
+      "source_page": 274
+    },
+    {
+      "name": "Apex Insight Investment L.P.",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Zhu Ying (80% owner of general partner Crestline Yield Holdings Limited)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; no limited partner holds 30% or more.",
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Apex Insight Investment L.P. is a limited partnership established in the British Virgin Islands on October 28, 2025, managed by general partner Crestline Yield Holdings Limited. Business type not stated.",
+      "source_page": 275
+    },
+    {
+      "name": "Oasis Investments II Master Fund Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Seth Fischer",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; managed by Oasis Management Company Limited.",
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "Oasis Fund is an exempted company in the Cayman Islands managed by Oasis Management Company Limited; invests globally across capital structures with a focus on Asia. Hedge fund label inferred from strategy.",
+      "source_page": 275
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; controlled by two revocable trusts with no ultimate beneficial owner holding 30% or more.",
+      "investment_amount_text": "US$4,000,000",
+      "evidence": "Jump Trading is a Singapore-based regional investment arm operated as part of Jump Trading Group, a global financial trading group. Invests on a proprietary investment basis.",
+      "source_page": 275
+    },
+    {
+      "name": "Polymer Asia Fund LP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; managed by Polymer Capital Management (HK) Limited.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Polymer is an investment fund established as an exempted limited partnership under Cayman Islands law, managed by Polymer Capital Management (HK) Limited, a registered commodity pool operator in the US.",
+      "source_page": 276
+    },
+    {
+      "name": "Dingxin (Securities) Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mr. Tong Wa Cheung (69.59%) and Mr. Cheung Brian (30.41%), via Dingxin Enterprise Management Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; Dingxin Securities is an SFO-licensed securities firm.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Dingxin Securities is licensed under the SFO for dealing in securities, advising on securities and asset management. Seeks to invest in the Company on a proprietary investment basis.",
+      "source_page": 276
+    },
+    {
+      "name": "Colloway Group Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Wang Xuning",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; one of the investment vehicles under the CJ Wang Family Office.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Colloway Group Limited is an investment holding company incorporated in the British Virgin Islands and one of the investment vehicles under the CJ Wang Family Office; wholly owned by Mr. Wang Xuning.",
+      "source_page": 276
+    },
+    {
+      "name": "Seven Grand Managers, LLC",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Chris Fahy (99%)",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Seven Grand is an investment management firm incorporated in Delaware focusing on opportunistic and event-driven strategies across global public and private markets, through private funds and managed accounts.",
+      "source_page": 277
+    },
+    {
+      "name": "Integrated Core Strategies (Asia) Pte. Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; principal investment manager is Millennium Capital Management (Singapore) Pte. Ltd.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Millennium Capital is the principal investment manager of ICSA. Millennium is a global, diversified alternative investment management firm pursuing a diverse range of investment strategies.",
+      "source_page": 277
+    },
+    {
+      "name": "Optimas Capital Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Ms. Cai Yun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is an Independent Third Party; subscribes on behalf of Optimas ACM Fund LP as sub-manager.",
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "Optimas Capital is an investment management company incorporated in Hong Kong and wholly owned by Ms. Cai Yun; it has entered the cornerstone agreement on behalf of ACM Fund as its sub-manager.",
+      "source_page": 278
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Table lists 15 cornerstone investors totalling US$88,000,000. GBAHIL is shown as one line item but subscription is via Mega Prime, Poly Platinum and GIGA. Chapter states a blanket Independent Third Party confirmation for each investor. Investor types for Oasis, Polymer, Seven Grand, ICSA, Martis, Apex, CITIC and Optimas are inferred from business descriptions and may be ambiguous. Lock-up is six months from the Listing Date. Investment amounts are the USD figures from the table."
+}

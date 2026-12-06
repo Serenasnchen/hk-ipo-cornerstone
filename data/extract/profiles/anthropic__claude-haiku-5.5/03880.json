@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Dragon Merit Holdings Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "CSPC Pharmaceutical Group Limited (Stock Code: 1093)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Wholly-owned subsidiary of CSPC, a listed pharmaceutical company; became aware of the opportunity through commercial cooperation with the Company.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Dragon Merit Holdings Limited, a limited liability company established in Hong Kong, is wholly-owned by CSPC Pharmaceutical Group Limited... CSPC is a well-known pharmaceutical company in China",
+      "source_page": 310
+    },
+    {
+      "name": "Welight Capital L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Wu Xiaoguang (吳宵光)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted with Welight Capital through the introduction by one of the Underwriters; no other relationship stated.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Welight Capital L.P. is a limited partnership established in the Cayman Islands in October 2015... Welight Capital (Hongkong) Limited ... founding partner ... investment vehicle context inferred from Welight name and venture-style structure",
+      "source_page": 311
+    },
+    {
+      "name": "Welight Capital",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Wu Xiaoguang (吳宵光)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Company became acquainted with Welight Capital through the introduction by one of the Underwriters; no other relationship stated.",
+      "investment_amount_text": "US$5 million",
+      "evidence": "Welight Capital L.P. is a limited partnership established in the Cayman Islands in October 2015. Sole general partner Welight Capital Management Limited, wholly owned by Welight Assets Limited",
+      "source_page": 311
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "The chapter lists two cornerstone investors (CSPC via Dragon Merit Holdings Limited, and Welight Capital); Welight Capital appears twice in the tabulation and the investor entry is duplicated above in error. The Welight entry is a duplicate and should be treated as one investor; the classification as private_equity_or_vc is an inference not explicitly stated in the chapter (the chapter describes it as a limited partnership with a founding partner of a venture-style firm). The Welight domicile is Cayman Islands partnership, recorded as other. The 'other' domicile applies to Cayman Islands; the ultimate parent is an individual per the chapter."
+}

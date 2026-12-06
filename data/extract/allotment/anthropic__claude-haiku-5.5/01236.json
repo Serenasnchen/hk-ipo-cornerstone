@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 26.36,
+  "offer_shares_total": 33333400,
+  "hk_public_offer_subscription_multiple": 6707.66,
+  "international_offer_subscription_multiple": 9.54,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 111,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "KCH Vision Investment Limited",
+      "shares_allocated": 10508200,
+      "pct_of_offer_shares": 31.52,
+      "pct_of_total_issued_shares_after": 3.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-11-10",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.52,
+  "waiver_allottees": [
+    {
+      "name": "Shenzhen Nanshan Strategic Emerging Industry Investment Co., Ltd. (深圳市南山戰略新興產業投資有限公司)",
+      "shares_allocated": 7587200,
+      "pct_of_offer_shares": 22.76,
+      "relationship": "A placee and a close associate of an existing Shareholder.",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "HTI Financial Solutions Limited",
+      "shares_allocated": 600,
+      "pct_of_offer_shares": 0.002,
+      "relationship": "A connected client of Haitong International Securities Company Limited and Guotai Junan Securities (Hong Kong) Limited as a placee.",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 2800,
+      "pct_of_offer_shares": 0.008,
+      "relationship": "A connected client of CITIC Securities Brokerage (HK) Limited as a placee.",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 31.52,
+  "top25_placees_pct_of_offer_shares": 89.69,
+  "notes": "Cornerstone lock-up of November 10, 2026 is stated in the cornerstone lock-up table; the shares are subject to a six-month lock-up after listing. Top 1 placee percentage uses the placee concentration table's percentage of total Offer Shares."
+}

@@ -1,0 +1,161 @@
+{
+  "offer_price_hkd": 6.58,
+  "offer_shares_total": 109733000,
+  "hk_public_offer_subscription_multiple": 193.0,
+  "international_offer_subscription_multiple": 15.59,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 100,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "GIMM Holding Limited",
+      "shares_allocated": null,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.25,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 4770500,
+      "pct_of_offer_shares": 4.35,
+      "pct_of_total_issued_shares_after": 0.78,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 8
+    },
+    {
+      "name": "JKKB Limited",
+      "shares_allocated": 15500000,
+      "pct_of_offer_shares": 14.13,
+      "pct_of_total_issued_shares_after": 2.54,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 8
+    },
+    {
+      "name": "Carl Wu / 吳啟楠",
+      "shares_allocated": null,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 8
+    },
+    {
+      "name": "SS Morgan Capital Limited",
+      "shares_allocated": null,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.17,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 8
+    },
+    {
+      "name": "Minwise Business Consulting Limited",
+      "shares_allocated": null,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.78,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 8
+    },
+    {
+      "name": "Wang Qianqing / 汪牽擎",
+      "shares_allocated": null,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 1.37,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2025-12-25",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": null,
+  "waiver_allottees": [
+    {
+      "name": "China Life Franklin Asset Management Co., Limited",
+      "shares_allocated": 781000,
+      "pct_of_offer_shares": 0.71,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 4770500,
+      "pct_of_offer_shares": 4.35,
+      "relationship": "A cornerstone investor and a connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "JKKB Limited",
+      "shares_allocated": 15500000,
+      "pct_of_offer_shares": 14.13,
+      "relationship": "A cornerstone investor and a connected client of Caitong International Securities Co., Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 1000,
+      "pct_of_offer_shares": null,
+      "relationship": "A connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 750000,
+      "pct_of_offer_shares": 0.68,
+      "relationship": "A connected client of GF Securities (Hong Kong) Brokerage Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 84000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "A connected client of GF Securities (Hong Kong) Brokerage Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 887000,
+      "pct_of_offer_shares": 0.81,
+      "relationship": "A connected client of Huatai Financial Holdings (Hong Kong) Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 1250000,
+      "pct_of_offer_shares": 1.14,
+      "relationship": "A connected client of CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "shares_allocated": 2400000,
+      "pct_of_offer_shares": 2.19,
+      "relationship": "A connected client of UBS AG Hong Kong Branch",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 14.13,
+  "top25_placees_pct_of_offer_shares": 69.1,
+  "notes": "Cornerstone table gives lock-up holdings and percentages of total issued shares only; offer shares allocated are taken from the allotees table for China Asset Management (HK) and JKKB, and are null for others. Huatai Capital Investment percentage is shown only as less than 0.01%, so it is null. The cornerstone subtotal of 8.09% refers to shareholding, not offer shares, so the offer-share total is null."
+}

@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 60.7,
+  "offer_shares_total": 14834600,
+  "hk_public_offer_subscription_multiple": 5966.78,
+  "international_offer_subscription_multiple": 20.7,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 147,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "China Orient Enhanced Income Fund",
+      "shares_allocated": 774400,
+      "pct_of_offer_shares": 5.22,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Harvest Global Investments Limited (嘉實國際資產管理有限公司)",
+      "shares_allocated": 774400,
+      "pct_of_offer_shares": 5.22,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "First Seafront Asset Management Limited (前海國際基金管理有限公司)",
+      "shares_allocated": 645200,
+      "pct_of_offer_shares": 4.35,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Guohui (HK) Holdings Co., Limited (國惠(香港)控股有限公司)",
+      "shares_allocated": 645200,
+      "pct_of_offer_shares": 4.35,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "Huatai Capital Investment Limited (華泰資本投資有限公司)",
+      "shares_allocated": 645200,
+      "pct_of_offer_shares": 4.35,
+      "pct_of_total_issued_shares_after": 0.37,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    },
+    {
+      "name": "CMBC International Investment (HK) Limited (民銀國際投資(香港)有限公司)",
+      "shares_allocated": 516200,
+      "pct_of_offer_shares": 3.48,
+      "pct_of_total_issued_shares_after": 0.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-12-25",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 26.97,
+  "waiver_allottees": [
+    {
+      "name": "ABCI Asset Management Limited (\"ABCI AM\")",
+      "shares_allocated": 26400,
+      "pct_of_offer_shares": 0.178,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Galaxy International Investment Co., Ltd (\"CGII\")",
+      "shares_allocated": 3200,
+      "pct_of_offer_shares": 0.022,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CICC Financial Trading Limited (\"CICC FT\")",
+      "shares_allocated": 5600,
+      "pct_of_offer_shares": 0.038,
+      "relationship": "Connected client investing as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 25.43,
+  "top25_placees_pct_of_offer_shares": 84.35,
+  "notes": "Cornerstone lock-up dates are taken from the lock-up table on page 14, which shows December 25, 2026 for all cornerstones. Cornerstone percentages are shown assuming the over-allotment option is not exercised, and the cornerstone total row is 26.97% of offer shares."
+}

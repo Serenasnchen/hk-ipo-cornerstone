@@ -1,0 +1,386 @@
+{
+  "offer_price_hkd": 86.8,
+  "offer_shares_total": 113783200,
+  "hk_public_offer_subscription_multiple": 0.52,
+  "international_offer_subscription_multiple": 3.17,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 81,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Aurora SF",
+      "shares_allocated": 13562000,
+      "pct_of_offer_shares": 11.92,
+      "pct_of_total_issued_shares_after": 0.7,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "HK Yonglian Investment Development Co., Limited",
+      "shares_allocated": 3366700,
+      "pct_of_offer_shares": 2.96,
+      "pct_of_total_issued_shares_after": 0.17,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 6781000,
+      "pct_of_offer_shares": 5.96,
+      "pct_of_total_issued_shares_after": 0.35,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "Alibaba Investment Limited",
+      "shares_allocated": 4068600,
+      "pct_of_offer_shares": 3.58,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "CPE Bodhi Investment Limited",
+      "shares_allocated": 3435700,
+      "pct_of_offer_shares": 3.02,
+      "pct_of_total_issued_shares_after": 0.18,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "shares_allocated": 2712400,
+      "pct_of_offer_shares": 2.38,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "Foresight Global Superior Choice SPC (Global Superior Choice Fund 1 SP, Vision Fund 1 SP, Vision Fund 3 SP, Horizon Fund 1 SP and Horizon Next Fund SP), together the Foresight Funds",
+      "shares_allocated": 2712400,
+      "pct_of_offer_shares": 2.38,
+      "pct_of_total_issued_shares_after": 0.14,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "Montage Hong Kong Holdings Company Limited",
+      "shares_allocated": 2260300,
+      "pct_of_offer_shares": 1.99,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1808200,
+      "pct_of_offer_shares": 1.59,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 7
+    },
+    {
+      "name": "Spring River Greater China Fund",
+      "shares_allocated": 1808200,
+      "pct_of_offer_shares": 1.59,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "Jane Street Singapore Pte. Limited",
+      "shares_allocated": 1808200,
+      "pct_of_offer_shares": 1.59,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "Nexchip Semiconductor Hong Kong Corporation Limited",
+      "shares_allocated": 1717800,
+      "pct_of_offer_shares": 1.51,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "shares_allocated": 1356200,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "FS.COM HK LIMITED",
+      "shares_allocated": 1356200,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "Tianhong Asset Management Co., Ltd.",
+      "shares_allocated": 1356200,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1356200,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "shares_allocated": 1356200,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 1356200,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "V-Capital International Holding Co., Limited",
+      "shares_allocated": 1356200,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    },
+    {
+      "name": "Mr. LUO Zhongli",
+      "shares_allocated": 1356200,
+      "pct_of_offer_shares": 1.19,
+      "pct_of_total_issued_shares_after": 0.07,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-04-27",
+      "source_page": 8
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 50.0,
+  "waiver_allottees": [
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 525000,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Existing minority shareholder group; also manages other fund products holding more than 1% in aggregate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 15000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Wholly-owned by E Fund Management, which also manages other fund products holding more than 1% in aggregate",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Yonglian Investment",
+      "shares_allocated": 10100600,
+      "pct_of_offer_shares": 8.88,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "shares_allocated": 4245200,
+      "pct_of_offer_shares": 3.73,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "JP Morgan Securities Plc",
+      "shares_allocated": 9000,
+      "pct_of_offer_shares": 0.008,
+      "relationship": "Close associate of JPMAMAPL, one of the Cornerstone Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Alibaba Investment Limited",
+      "shares_allocated": 3054000,
+      "pct_of_offer_shares": 2.68,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "LMR Multi-Strategy Master Fund Limited",
+      "shares_allocated": 896000,
+      "pct_of_offer_shares": 0.79,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Foresight Funds",
+      "shares_allocated": 270000,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Montage Hong Kong Holdings Company Limited",
+      "shares_allocated": 1670000,
+      "pct_of_offer_shares": 1.47,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Orient Asset Management (Hong Kong) Limited",
+      "shares_allocated": 1103000,
+      "pct_of_offer_shares": 0.97,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "Jane Street Financial Limited",
+      "shares_allocated": 896000,
+      "pct_of_offer_shares": 0.79,
+      "relationship": "Close associate of Jane Street, one of the Cornerstone Investors",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 11
+    },
+    {
+      "name": "Tianhong Fund",
+      "shares_allocated": 450000,
+      "pct_of_offer_shares": 0.4,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 11
+    },
+    {
+      "name": "New China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 535000,
+      "pct_of_offer_shares": 0.47,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Ghisallo Fund Master Ltd",
+      "shares_allocated": 162000,
+      "pct_of_offer_shares": 0.14,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Jump Trading Pacific Pte. Ltd.",
+      "shares_allocated": 767000,
+      "pct_of_offer_shares": 0.67,
+      "relationship": "Same entity as the Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 12
+    },
+    {
+      "name": "Oversea-Chinese Banking Corporation Limited",
+      "shares_allocated": 896000,
+      "pct_of_offer_shares": 0.79,
+      "relationship": "Swap provider in relation to the anchor investment by a member of the same group as V-Capital, one of the Cornerstone Investors",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "E Fund Management Co., Ltd.",
+      "shares_allocated": 525000,
+      "pct_of_offer_shares": 0.46,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "E Fund Management (Hong Kong) Co., Limited",
+      "shares_allocated": 15000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 12
+    },
+    {
+      "name": "GF Securities Asset Management (Guangdong) Co., Ltd. (QDII for PSBC Wealth Management Co., Ltd.)",
+      "shares_allocated": 720000,
+      "pct_of_offer_shares": 0.63,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "GF International Investment Management Limited",
+      "shares_allocated": 90000,
+      "pct_of_offer_shares": 0.08,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    },
+    {
+      "name": "China Southern Asset Management Co., Ltd.",
+      "shares_allocated": 9000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 13
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.92,
+  "top25_placees_pct_of_offer_shares": 98.76,
+  "notes": "Clawback was not triggered (stated N/A); instead 5,472,900 shares were reallocated from the Hong Kong public offering to the International Offering. Cornerstone lock-ups all end 2027-04-27; the placee-level top1/top25 figures are taken from the placee concentration table."
+}

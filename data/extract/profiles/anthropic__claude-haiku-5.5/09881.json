@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Hongkong Linktech Technology Co., Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Mao Zhili",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": null,
+      "relationship_note": "Wholly owned by Ms. Mao Zhili, who owns 20% of Xiamen Xinheda New Energy Co., Ltd., whose other 80% shareholder is Xiamen Xinheda Electronics, a top five supplier in FY2023. The chapter describes the investor as an Independent Third Party.",
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Hongkong Linktech ... is principally engaged in investments. Hongkong Linktech is wholly owned by Ms. Mao Zhili (茅志理), an Independent Third Party.",
+      "source_page": 308
+    },
+    {
+      "name": "Mr. Cao Ke",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": null,
+      "relationship_note": "Chief executive officer of Hunan Dajing Power Technology Co., Ltd., which is one of the issuer's top five suppliers for FY2022, FY2023 and FY2024. The chapter describes him as an Independent Third Party.",
+      "investment_amount_text": "HK$5,000,000",
+      "evidence": "Mr. Cao Ke is an individual investor and an Independent Third Party. He is the chief executive officer of Hunan Dajing Power Technology Co., Ltd., one of our top five suppliers.",
+      "source_page": 319
+    },
+    {
+      "name": "Mr. Lin Xiaojian",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$20,000,000",
+      "evidence": "Mr. Lin Xiaojian is an individual investor, a businessman and an Independent Third Party. Mr. Lin has over a decade of experience in logistics and building materials industries.",
+      "source_page": 319
+    },
+    {
+      "name": "Sinos Group Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Zhong Huafeng (75%) and Zhong Huawei (25%), via Fujian Zhongsheng Group Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$10,000,000",
+      "evidence": "Sinos Group Limited ... incorporated in Hong Kong ... principally engaged in trading and import, export and manufacturing of construction material. Owned 100% by Zhongsheng Strait Construction Co., Ltd.",
+      "source_page": 319
+    },
+    {
+      "name": "Ms. Li Shuhan",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$2,000,000",
+      "evidence": "Ms. Li Shuhan is an individual investor and an Independent Third Party. She is the assistant to the chairman of the board of Xiamen Longstar Lighting Co., Ltd.",
+      "source_page": 319
+    },
+    {
+      "name": "Main Achieve Holdings Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Wang Xun",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Introduced through one of the Underwriters; the chapter describes it as an Independent Third Party.",
+      "investment_amount_text": "HK$30,000,000",
+      "evidence": "Main Achieve Holdings Limited ... incorporated in the British Virgin Islands ... principally engaged in investments. Main Achieve is owned as to 100% by Wang Xun (王迅), an Independent Third Party.",
+      "source_page": 320
+    },
+    {
+      "name": "Mr. Ng Chi Fat",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": null,
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$3,300,000",
+      "evidence": "Mr. Ng Chi Fat is an individual investor, a businessman and an Independent Third Party. Mr. Ng is mainly focused in the jewellery industry and also had experience in investment in funds and stocks.",
+      "source_page": 320
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Aggregate cornerstone subscription is HK$80,300,000 (sum of the seven individual amounts at the HK$10.0 low end). Share numbers vary by offer price and exchange rate, so no share counts are stated. Sinos Group's investor_type is other_or_unclear because the chapter does not link its construction-material business to the issuer's industry. Hongkong Linktech and Cao Ke have supplier-linked connections to the issuer, which the chapter does not treat as a relationship; related_to_issuer is null for both. Domicile is unknown for individuals where the chapter gives no location."
+}

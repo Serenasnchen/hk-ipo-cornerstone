@@ -1,0 +1,53 @@
+{
+  "offer_price_hkd": 43.58,
+  "offer_shares_total": 11464100,
+  "hk_public_offer_subscription_multiple": 6586.73,
+  "international_offer_subscription_multiple": 2.64,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 64,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Fanchang Revitalization",
+      "shares_allocated": 1610000,
+      "pct_of_offer_shares": 14.04,
+      "pct_of_total_issued_shares_after": 2.04,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-03-14",
+      "source_page": 5
+    },
+    {
+      "name": "Top New",
+      "shares_allocated": 1777100,
+      "pct_of_offer_shares": 15.5,
+      "pct_of_total_issued_shares_after": 2.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-03-14",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 29.55,
+  "waiver_allottees": [
+    {
+      "name": "CSI Capital Management Limited",
+      "shares_allocated": 520000,
+      "pct_of_offer_shares": 4.54,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities Asset Management Company Limited",
+      "shares_allocated": 20000,
+      "pct_of_offer_shares": 0.17,
+      "relationship": "Connected client as a placee",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 15.5,
+  "top25_placees_pct_of_offer_shares": 82.18,
+  "notes": "Clawback shown as N/A with final HK shares equal to initial 10% allocation, so treated as not triggered. Cornerstone lock-up of March 14, 2027 is stated on page 8 and the total row is absent from the cornerstone table page 5; the pct of total issued shares column is the 'approximate % of total issued share capital after the Global Offering'."
+}

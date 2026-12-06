@@ -1,0 +1,106 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "HACF, L.P.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "HHLR Advisors, Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$30,000,000",
+      "evidence": "Cayman limited partnership managed by HHLR Advisors, Ltd., which manages capital for global institutions, including non-profit foundations, endowments, and pensions.",
+      "source_page": 376
+    },
+    {
+      "name": "Cithara Global Multi-Strategy SPC — Bosideng Industry Investment Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Zhang Jun (manager); Song Yan (>30% beneficial owner of fund)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$20,000,000",
+      "evidence": "Cithara Fund's objective is to deliver risk adjusted absolute return with a focus on long-term capital preservation.",
+      "source_page": 377
+    },
+    {
+      "name": "Infini Global Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Infini Capital Global",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15,000,000",
+      "evidence": "a multi-strategy discretionary investment fund with wide investor base, managed by Infini Capital Management Limited",
+      "source_page": 377
+    },
+    {
+      "name": "China Orient Enhanced Income Fund",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Central Huijin Investment Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$7,000,000",
+      "evidence": "Managed by China Orient International Asset Management; parent China Orient Asset Management (International) Holding ultimately controlled by Central Huijin Investment Ltd.",
+      "source_page": 377
+    },
+    {
+      "name": "China Orient Multi-Strategy Master Fund",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Central Huijin Investment Ltd",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "Managed by China Orient International Asset Management; parent China Orient Asset Management (International) Holding ultimately controlled by Central Huijin Investment Ltd.",
+      "source_page": 377
+    },
+    {
+      "name": "Wind Sabre Fund SPC on behalf of Wind Sabre Opportunities Fund SP",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Chow Tai Fook (Nominee) Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5,000,000",
+      "evidence": "Cayman SPC fund controlled by Wind Sabre Capital Limited as investment manager (SFC Type 9); may use prime broker financing.",
+      "source_page": 378
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Ms. Chang Hongna",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4,980,000",
+      "evidence": "Singapore company engaged in international commodity trading and global capital market investments; wholly owned via Gallantlion Resources by Ms. Chang Hongna.",
+      "source_page": 378
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Fei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$3,000,000",
+      "evidence": "a discretionary fund investing in emerging technologies with a long-term fundamental-based approach, managed by Sage Partners Limited",
+      "source_page": 378
+    },
+    {
+      "name": "Sage Sunshine 1 Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Wang Fei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2,000,000",
+      "evidence": "BVI investment vehicle to invest in emerging technologies; ultimate beneficial owner is Mr. Wang Fei.",
+      "source_page": 379
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "China Orient funds are managed by the overseas arm of China Orient Asset Management (a state-owned asset management company) ultimately controlled by Central Huijin; classified as broker/bank affiliate but could be viewed as sovereign/state. HACF (HHLR, Hillhouse-related) and Sage Partners Master Fund classification as hedge_fund vs long-only is ambiguous. Domicile of Sage Sunshine (BVI) assumed Hong Kong via the Sage Partners manager, which is not stated. Sage Sunshine classified as family_office_or_individual since it is owned by Mr. Wang Fei. Yield Royal classified as family_office_or_individual based on individual ownership, despite its commodity trading business. HACF manager domicile not stated in chapter; assumed Hong Kong."
+}

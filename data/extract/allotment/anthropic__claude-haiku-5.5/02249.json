@@ -1,0 +1,458 @@
+{
+  "offer_price_hkd": 32.3,
+  "offer_shares_total": 216167000,
+  "hk_public_offer_subscription_multiple": 344.26,
+  "international_offer_subscription_multiple": 14.62,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 170,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Hefei Chipone (Hong Kong) Co., Limited and Chipone (Hong Kong) Co., Limited",
+      "shares_allocated": 12460800,
+      "pct_of_offer_shares": 5.76,
+      "pct_of_total_issued_shares_after": 0.56,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Puxin Technology Limited",
+      "shares_allocated": 12213000,
+      "pct_of_offer_shares": 5.65,
+      "pct_of_total_issued_shares_after": 0.55,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Smartsens Technology (HK) Co., Limited",
+      "shares_allocated": 12010400,
+      "pct_of_offer_shares": 5.56,
+      "pct_of_total_issued_shares_after": 0.54,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Chery Automobile HongKong Trade Co., Limited",
+      "shares_allocated": 10569100,
+      "pct_of_offer_shares": 4.89,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Goertek (HongKong) Co., Limited",
+      "shares_allocated": 7278900,
+      "pct_of_offer_shares": 3.37,
+      "pct_of_total_issued_shares_after": 0.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 8734700,
+      "pct_of_offer_shares": 4.04,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "shares_allocated": 8734700,
+      "pct_of_offer_shares": 4.04,
+      "pct_of_total_issued_shares_after": 0.39,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 6
+    },
+    {
+      "name": "Shanghai Gaoyi Asset Management Partnership (Limited Partnership) and CICC Financial Trading Limited",
+      "shares_allocated": 2668900,
+      "pct_of_offer_shares": 1.23,
+      "pct_of_total_issued_shares_after": 0.12,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "shares_allocated": 1698400,
+      "pct_of_offer_shares": 0.79,
+      "pct_of_total_issued_shares_after": 0.08,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 6
+    },
+    {
+      "name": "China Universal Asset Management (Hong Kong) Company Limited",
+      "shares_allocated": 4367300,
+      "pct_of_offer_shares": 2.02,
+      "pct_of_total_issued_shares_after": 0.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 6
+    },
+    {
+      "name": "NGS Super Pty Limited, as trustee of NGS Super",
+      "shares_allocated": 3639400,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 6
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 3639400,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 6
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 3639400,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 6
+    },
+    {
+      "name": "IvyRock Asset Management (HK) Limited",
+      "shares_allocated": 3639400,
+      "pct_of_offer_shares": 1.68,
+      "pct_of_total_issued_shares_after": 0.16,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 6
+    },
+    {
+      "name": "Verition Multi-Strategy Master Fund Ltd.",
+      "shares_allocated": 3396800,
+      "pct_of_offer_shares": 1.57,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 7
+    },
+    {
+      "name": "Pinpoint Asset Management Limited",
+      "shares_allocated": 3396800,
+      "pct_of_offer_shares": 1.57,
+      "pct_of_total_issued_shares_after": 0.15,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 7
+    },
+    {
+      "name": "Da Cheng International Asset Management Company Limited",
+      "shares_allocated": 1941000,
+      "pct_of_offer_shares": 0.9,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 7
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "shares_allocated": 1941000,
+      "pct_of_offer_shares": 0.9,
+      "pct_of_total_issued_shares_after": 0.09,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 7
+    },
+    {
+      "name": "PSBC Wealth Management Co., Ltd.",
+      "shares_allocated": 970500,
+      "pct_of_offer_shares": 0.45,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 7
+    },
+    {
+      "name": "Harvest Global Investments Limited",
+      "shares_allocated": 970500,
+      "pct_of_offer_shares": 0.45,
+      "pct_of_total_issued_shares_after": 0.04,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 7
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 49.92,
+  "waiver_allottees": [
+    {
+      "name": "Chipone",
+      "shares_allocated": 5393800,
+      "pct_of_offer_shares": 2.5,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Puxin Technology",
+      "shares_allocated": 532200,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Cornerstone Investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Xu Chen",
+      "shares_allocated": 1179900,
+      "pct_of_offer_shares": 0.55,
+      "relationship": "Ultimate beneficial owner of Smartsens (HK), a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Chery Automobile HongKong",
+      "shares_allocated": 3238400,
+      "pct_of_offer_shares": 1.5,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Taikang Life",
+      "shares_allocated": 2038000,
+      "pct_of_offer_shares": 0.94,
+      "relationship": "Cornerstone Investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GF Fund",
+      "shares_allocated": 3639000,
+      "pct_of_offer_shares": 1.68,
+      "relationship": "Cornerstone Investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 1698400,
+      "pct_of_offer_shares": 0.79,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "China Universal (HK)",
+      "shares_allocated": 1698400,
+      "pct_of_offer_shares": 0.79,
+      "relationship": "Cornerstone Investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "NGS Super",
+      "shares_allocated": 1091000,
+      "pct_of_offer_shares": 0.5,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "HHLRA",
+      "shares_allocated": 1091000,
+      "pct_of_offer_shares": 0.5,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "WT Asset Management",
+      "shares_allocated": 1091000,
+      "pct_of_offer_shares": 0.5,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "IvyRock",
+      "shares_allocated": 1045700,
+      "pct_of_offer_shares": 0.48,
+      "relationship": "Cornerstone Investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Verition",
+      "shares_allocated": 970500,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Pinpoint",
+      "shares_allocated": 970500,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "Cornerstone Investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "Da Cheng International",
+      "shares_allocated": 582000,
+      "pct_of_offer_shares": 0.27,
+      "relationship": "Cornerstone Investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC Wealth",
+      "shares_allocated": 582000,
+      "pct_of_offer_shares": 0.27,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "PSBC Wealth",
+      "shares_allocated": 291000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "HGI",
+      "shares_allocated": 291000,
+      "pct_of_offer_shares": 0.13,
+      "relationship": "Cornerstone Investor and close associate of existing Shareholders",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "CITIC Asset Management (as a placee)",
+      "shares_allocated": 2400,
+      "pct_of_offer_shares": 0.001,
+      "relationship": "Connected client of CLSA and CSB",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China AMC (as a placee)",
+      "shares_allocated": 242600,
+      "pct_of_offer_shares": 0.11,
+      "relationship": "",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "China Southern (as a placee)",
+      "shares_allocated": 1213000,
+      "pct_of_offer_shares": 0.56,
+      "relationship": "Connected client of HTFH",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC Wealth (as a cornerstone investor)",
+      "shares_allocated": 1941000,
+      "pct_of_offer_shares": 0.9,
+      "relationship": "Connected client of ICBC ISL",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC Wealth (as a placee)",
+      "shares_allocated": 582000,
+      "pct_of_offer_shares": 0.27,
+      "relationship": "Connected client of ICBC ISL",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 9
+    },
+    {
+      "name": "ICBC UBS (as a placee)",
+      "shares_allocated": 121000,
+      "pct_of_offer_shares": 0.06,
+      "relationship": "Connected client of ICBC ISL and UBS AG Hong Kong",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "UBS AM Singapore (as a placee)",
+      "shares_allocated": 4367000,
+      "pct_of_offer_shares": 2.02,
+      "relationship": "Connected client of UBS AG Hong Kong",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "China Universal (HK) (as a cornerstone investor)",
+      "shares_allocated": 4367300,
+      "pct_of_offer_shares": 2.02,
+      "relationship": "Connected client of Orient",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "China Universal (HK) (as a placee)",
+      "shares_allocated": 727000,
+      "pct_of_offer_shares": 0.34,
+      "relationship": "Connected client of Orient",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    },
+    {
+      "name": "CUAM (as a placee)",
+      "shares_allocated": 971400,
+      "pct_of_offer_shares": 0.45,
+      "relationship": "Connected client of Orient",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 10
+    },
+    {
+      "name": "Shanghai Gaoyi and CICC FT (as a cornerstone investor)",
+      "shares_allocated": 2668900,
+      "pct_of_offer_shares": 1.23,
+      "relationship": "Connected client of CICCHKS",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 10
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 8.26,
+  "top25_placees_pct_of_offer_shares": 82.11,
+  "notes": "Claw-back shown as N/A and HK public offering stayed at 10% of Global Offering, so reallocation set to false. Cornerstone lock-up ends 2027-01-09 for all cornerstones; cornerstone total is the stated 49.92% row. Placee concentration percentages are assuming no exercise of the Over-allotment Option."
+}

@@ -1,0 +1,98 @@
+{
+  "offer_price_hkd": 60.6,
+  "offer_shares_total": 22446100,
+  "hk_public_offer_subscription_multiple": 1.27,
+  "international_offer_subscription_multiple": 3.4,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 126,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "RTW Funds",
+      "shares_allocated": 1934400,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.9,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-01-11",
+      "source_page": 10
+    },
+    {
+      "name": "Laurion Capital Master Fund",
+      "shares_allocated": 939600,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-01-11",
+      "source_page": 10
+    },
+    {
+      "name": "TruMed",
+      "shares_allocated": 939600,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-01-11",
+      "source_page": 10
+    },
+    {
+      "name": "CUAM",
+      "shares_allocated": 1080700,
+      "pct_of_offer_shares": null,
+      "pct_of_total_issued_shares_after": 0.5,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2024-01-11",
+      "source_page": 10
+    },
+    {
+      "name": "Kelun International",
+      "shares_allocated": 3782700,
+      "pct_of_offer_shares": 16.9,
+      "pct_of_total_issued_shares_after": 1.8,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2024-01-11",
+      "source_page": 10
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 38.7,
+  "waiver_allottees": [
+    {
+      "name": "Kelun International",
+      "shares_allocated": 3782700,
+      "pct_of_offer_shares": 16.9,
+      "relationship": "Wholly-owned subsidiary of Kelun Pharmaceutical, Controlling Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 2
+    },
+    {
+      "name": "LAV",
+      "shares_allocated": 480000,
+      "pct_of_offer_shares": 2.14,
+      "relationship": "Close associates of existing Shareholders LAV Kecheng and Suzhou Likang",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 2
+    },
+    {
+      "name": "Gygnus Real",
+      "shares_allocated": 480000,
+      "pct_of_offer_shares": 2.14,
+      "relationship": "Existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    },
+    {
+      "name": "CSI Capital Management Limited",
+      "shares_allocated": 1690300,
+      "pct_of_offer_shares": 7.53,
+      "relationship": "Connected client of Overall Coordinator CLSA Limited",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 3
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 17.37,
+  "top25_placees_pct_of_offer_shares": 102.12,
+  "notes": "Cornerstone pct of offer shares is stated only for Kelun International, so other cornerstones are null; existing-shareholder flag is false for others per the statement that cornerstones are independent third parties. The Top 25 placee figure of 102.12% is as printed in the table and exceeds 100%, likely due to overlapping holdings."
+}

@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "FIL Investment Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Fidelity International",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Acting as fiduciary and agent for Fidelity China Special Situations PLC, Fidelity Funds sub-funds, advised by Fidelity International",
+      "source_page": 363
+    },
+    {
+      "name": "Mega Prime Development Limited",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Greater Bay Area Homeland Investments Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$12.00 million",
+      "evidence": "GBAHIL's business encompasses investment, investment holding and the establishment or management of private equity funds",
+      "source_page": 364
+    },
+    {
+      "name": "Loyal Valley Capital",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lijun Lin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "LVC is a private equity firm that mainly focuses on tech&consumer, healthcare and advanced manufacturing",
+      "source_page": 364
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Cayman exempted limited partnership; sole LP Lionet Fund, L.P. focuses on logistics, healthcare, TMT and consumer investment",
+      "source_page": 364
+    },
+    {
+      "name": "SynerSuccess Capital Ltd.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Ju Xinghai",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.00 million",
+      "evidence": "SS Capital serves the actual controllers and their families... committed to establishing a multi-family office dedicated to global asset allocation",
+      "source_page": 365
+    },
+    {
+      "name": "Dajia Life Insurance Co., Ltd.",
+      "investor_type": "insurance",
+      "ultimate_parent": "China Insurance Security Fund Company Limited (wholly owned by the Ministry of Finance of the PRC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.00 million",
+      "evidence": "Dajia Life is a professional life insurance company which is a subsidiary of Dajia Insurance Group",
+      "source_page": 365
+    },
+    {
+      "name": "Yield Royal Investment Holding (Singapore) PTE. LTD.",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Chang Hongna",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.00 million",
+      "evidence": "Engaged in international commodity trading and global capital market investments; wholly owned via Gallantlion Resources by individual Chang Hongna",
+      "source_page": 365
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Duckling Fund and LVC domicile not stated (vehicles in Cayman/unspecified). SS Capital is a BVI vehicle describing itself as a multi-family office but also manages a fund; classified as family office. Yield Royal is an individual-owned commodity trading/investment company; classification as family office/individual holding vehicle is a judgment."
+}

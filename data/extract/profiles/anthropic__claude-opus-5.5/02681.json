@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Flourish Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Chen Li-Shun",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$126.74 million",
+      "evidence": "BVI company primarily engaged in investment; ultimate beneficial owner is Mr. Chen Li-Shun, an Independent Third Party, director at MagiCapital (a private equity firm)",
+      "source_page": 270
+    },
+    {
+      "name": "Pine Vigor Capital Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "WEI, Chun-chieh",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholder Future Pafi (~7.60%), whose fund's general partner is wholly owned by W&W Capital Limited",
+      "investment_amount_text": "HK$78.50 million",
+      "evidence": "HK company primarily engaged in investment; indirectly wholly owned by W&W Capital Limited, wholly owned by WEI, Chun-chieh",
+      "source_page": 270
+    },
+    {
+      "name": "Transsion International Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen Transsion Holdings Co., Ltd. (ultimate controller Mr. Zhu Zhaojiang)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Shenzhen Transsion is an existing customer; issuer's subsidiary Hosin HK was a cornerstone investor in Shenzhen Transsion's IPO",
+      "investment_amount_text": "HK$78.48 million",
+      "evidence": "Shenzhen Transsion is primarily engaged in the design, R&D, production, sale and brand operation of smartphones; an existing customer of the Group",
+      "source_page": 271
+    },
+    {
+      "name": "Longsys Investment Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Shenzhen Longsys Electronics Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Issuer's subsidiary Hosin HK was a cornerstone investor in Shenzhen Longsys's IPO; strategic cooperation/patent licensing arrangements with Shenzhen Longsys and Shenzhen MTL",
+      "investment_amount_text": "HK$62.78 million",
+      "evidence": "Wholly owned by Shenzhen Longsys, principally engaged in design, development, backend manufacturing and sale of storage products",
+      "source_page": 271
+    },
+    {
+      "name": "Gottfried (HK) Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Ms. Liu Ling",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$50.00 million",
+      "evidence": "Primarily engaged in the trading and processing of integrated circuits and electronic components",
+      "source_page": 272
+    },
+    {
+      "name": "STRONG LION LIMITED",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Yeh, Pei-Chen",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$35.32 million",
+      "evidence": "Seychelles company primarily engaged in investment, wholly owned by Mr. Yeh, Pei-Chen, an Independent Third Party",
+      "source_page": 272
+    },
+    {
+      "name": "Mr. Chen Chun-Cheng",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Chen Chun-Cheng",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$23.50 million",
+      "evidence": "Mr. Chen Chun-Cheng is an individual Cornerstone Investor and an Independent Third Party",
+      "source_page": 272
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Gottfried classified as strategic given IC/electronic components trading business, though no explicit strategic or customer relationship is stated. Flourish could alternatively be seen as PE-linked (owner is director of MagiCapital), but the vehicle is owned by an individual. Domiciles for Flourish (BVI) and Mr. Chen Chun-Cheng are not stated explicitly; Taiwan links are suggested but not confirmed. Strong Lion is incorporated in Seychelles. Pine Vigor's amount excludes fees; others include fees."
+}

@@ -1,0 +1,205 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "BlackRock Funds (managed by investment management subsidiaries of BlackRock, Inc.)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "BlackRock, Inc.",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$50.0 million",
+      "evidence": "Investment management subsidiaries of BlackRock, Inc. have discretionary investment management authority over BlackRock Health Sciences Term Trust... managed approximately US$13.9 trillion",
+      "source_page": 242
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "europe",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "delegate of the investment manager on a discretionary basis for and on behalf of UBS (Lux) Equity Fund — Greater China and other funds",
+      "source_page": 242
+    },
+    {
+      "name": "China Venture Capital Innovation Investment Fund Co., Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "China Reform Holdings Corporation Ltd. (State Council of the PRC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$10.0 million",
+      "evidence": "held 50% by China State-owned Capital Venture Capital Fund; all four shareholders state-owned; ultimately linked to China Reform Holdings, wholly owned by State Council",
+      "source_page": 242
+    },
+    {
+      "name": "Mirae Asset Securities (HK) Limited and Mirae Asset Securities Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mirae Asset Capital Co., Ltd.",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Mirae Asset Securities is one of the largest investment banks in Korea... conducts this transaction on a proprietary basis",
+      "source_page": 243
+    },
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Cayman exempted company acting as investment manager of HHLRA Funds; manages capital for global institutions incl. endowments and pensions",
+      "source_page": 243
+    },
+    {
+      "name": "Deerfield Management Company, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "James E. Flynn",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "investment manager to Deerfield Healthcare Innovations Funds and Deerfield Private Design Fund V; dedicated healthcare-focused investment manager since 1994",
+      "source_page": 243
+    },
+    {
+      "name": "RTW Master Fund, Ltd., RTW Innovation Master Fund, Ltd. and RTW Biotech Opportunities Ltd.",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Rod Wong",
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "private investment funds managed by RTW Investments, a healthcare and biotech investment management firm based in New York",
+      "source_page": 244
+    },
+    {
+      "name": "Arc Avenue Asset Management Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "fund management company in Singapore; discretionary investment manager of Enreal China Master Fund and Forreal China Value Fund",
+      "source_page": 244
+    },
+    {
+      "name": "Huadeng Technology Piovt Ventures Ltd",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "BVI company; it and its affiliates have a solid industrial and investment background in the semiconductor and AI industries",
+      "source_page": 244
+    },
+    {
+      "name": "Isometry Global Master Fund, L.P.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": null,
+      "domicile": "north_america",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "private fund managed by Isometry Capital; only UBO holding 30%+ of Isometry Global is a large sovereign wealth fund",
+      "source_page": 245
+    },
+    {
+      "name": "GF Fund Management Co., Ltd. and GF International Investment Management Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "GF Securities Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "AUM exceeded RMB2 trillion; subscribe as discretionary investment managers of certain funds under their management",
+      "source_page": 245
+    },
+    {
+      "name": "ICBC UBS Asset Management Co., Ltd. and ICBC UBS Asset Management (International) Company Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Industrial and Commercial Bank of China",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "joint-venture fund management company; subscribing via QDII funds ICBCUBS New Economy Fund and Hongkong Mid/Small-Cap Equity Fund",
+      "source_page": 245
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "CITIC Securities Company Limited",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Connected client of CLSA Limited (Overall Coordinator), both under CITIC Securities; Stock Exchange consent obtained",
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "will hold the Offer Shares on behalf of funds managed by it on a discretionary basis; China AMC one of the largest asset managers in China",
+      "source_page": 246
+    },
+    {
+      "name": "Fullgoal Fund Management Co., Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$5.0 million",
+      "evidence": "fund management company; relevant funds are open-ended publicly raised securities investment funds registered with the CSRC",
+      "source_page": 247
+    },
+    {
+      "name": "Lake Bleu Prime Healthcare Master Fund Limited, Lake Bleu Innovation Healthcare Master Fund Limited and LBC HK Opportunity Fund Limited",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Bin LI",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "long-bias public equity funds managed by Lake Bleu Capital (Hong Kong) Limited on a discretionary basis",
+      "source_page": 247
+    },
+    {
+      "name": "Sage Partners Master Fund",
+      "investor_type": "hedge_fund",
+      "ultimate_parent": "Mr. Wang Fei",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$4.0 million",
+      "evidence": "Cayman exempted discretionary fund managed by Sage Partners Limited, an HK SFC Type 9 licensed investment manager",
+      "source_page": 247
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd.",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Industrial and Commercial Bank of China Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "wholly-owned subsidiary of ICBC; subscribes as investment manager of wealth management products under its discretionary management",
+      "source_page": 248
+    },
+    {
+      "name": "Lazurite Hime L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "ORIX Corporation",
+      "domicile": "other_asia",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$2.0 million",
+      "evidence": "Cayman private fund; general partner controlled by ORIX Corporation; ORIX Asia AM is discretionary investment manager",
+      "source_page": 248
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Amounts from table in US$ millions. Several entries are groups of funds/entities treated as one investor. Isometry Global classified as sovereign due to SWF being the 30%+ UBO; Deerfield Fund III-A also has SWF >30% LP but other funds do not. Hedge fund vs long-only classification for HHLRA, RTW, Lake Bleu, Sage is judgement-based. Huadeng Technology type unclear. Lazurite Hime classification (private fund) uncertain."
+}

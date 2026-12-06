@@ -1,0 +1,107 @@
+{
+  "offer_price_hkd": 13.15,
+  "offer_shares_total": 15281000,
+  "hk_public_offer_subscription_multiple": 3419.87,
+  "international_offer_subscription_multiple": 0.97,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 123,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Jiangbei Pharmaceutical Technology (Hong Kong) Limited",
+      "shares_allocated": 5740500,
+      "pct_of_offer_shares": 37.57,
+      "pct_of_total_issued_shares_after": 1.45,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 4
+    },
+    {
+      "name": "Sinohsc Honest Limited",
+      "shares_allocated": 1642000,
+      "pct_of_offer_shares": 10.75,
+      "pct_of_total_issued_shares_after": 0.41,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "Pharmablock Horizon Capital Limited",
+      "shares_allocated": 821500,
+      "pct_of_offer_shares": 5.38,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "Kelingan (Hong Kong) Technology Co., Limited",
+      "shares_allocated": 817500,
+      "pct_of_offer_shares": 5.35,
+      "pct_of_total_issued_shares_after": 0.21,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 5
+    },
+    {
+      "name": "AKESO,INC.",
+      "shares_allocated": 752500,
+      "pct_of_offer_shares": 4.92,
+      "pct_of_total_issued_shares_after": 0.19,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-12-22",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 63.96,
+  "waiver_allottees": [
+    {
+      "name": "Jiangbei Pharmaceutical Technology Hong Kong Limited",
+      "shares_allocated": 5740500,
+      "pct_of_offer_shares": 37.57,
+      "relationship": "A close associate of existing Shareholders and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Sinohsc Honest Limited",
+      "shares_allocated": 1642000,
+      "pct_of_offer_shares": 10.75,
+      "relationship": "A close associate of existing Shareholders and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Pharmablock Horizon Capital Limited",
+      "shares_allocated": 821500,
+      "pct_of_offer_shares": 5.38,
+      "relationship": "A wholly-owned subsidiary of an existing Shareholder and a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 5
+    },
+    {
+      "name": "Huatai Capital Investment Limited",
+      "shares_allocated": 596500,
+      "pct_of_offer_shares": 3.9,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "AKESO,INC.",
+      "shares_allocated": 752500,
+      "pct_of_offer_shares": 4.92,
+      "relationship": "Supplier of the Company and a Cornerstone Investor",
+      "relationship_category": "customer_or_supplier",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 37.57,
+  "top25_placees_pct_of_offer_shares": 79.49,
+  "notes": "The 'Claw-back triggered' field says No, but 1,528,500 shares were reallocated from the International Offering to the Hong Kong Public Offering, so reallocation is treated as true. Huatai Capital Investment's 3.90% of offer shares is taken from the reallocation section on page 20, not the waiver table."
+}

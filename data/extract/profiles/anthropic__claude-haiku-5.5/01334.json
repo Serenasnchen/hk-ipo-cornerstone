@@ -1,0 +1,40 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huangshan City Investment Private Equity Fund Management Co., Ltd.",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Huangshan City",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is independent of the Group; no other relationship stated.",
+      "investment_amount_text": "HK$30.0 million",
+      "evidence": "Wholly-owned subsidiary of Huangshan City Construction Investment Group Co., Ltd., which is wholly owned by the SASAC of the People's Government of Huangshan City; an investment arm of that group.",
+      "source_page": 259
+    },
+    {
+      "name": "Huangshan Chenghe Xinye Equity Investment Partnership (Limited Partnership)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the People's Government of Huizhou District, Huangshan City",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is independent of the Group; no other relationship stated.",
+      "investment_amount_text": "HK$20.0 million",
+      "evidence": "Held 99% by Huangshan City Huizhou State-owned Investment Group Co., Ltd., wholly owned by SASAC of the Huizhou District government; described as the investment arm of that state-owned group.",
+      "source_page": 259
+    },
+    {
+      "name": "Emsdom Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Zhang Xinyu",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Chapter states each Cornerstone Investor is independent of the Group; Mr. Zhang is a director and deputy general manager of Shanghai Supezet, a separately listed company, with no relationship to the issuer stated.",
+      "investment_amount_text": "USD1.0 million (equivalent to approximately HK$7.8 million)",
+      "evidence": "Seychelles-incorporated investment holding company wholly owned by Mr. Zhang Xinyu, an individual with petrochemical equipment experience.",
+      "source_page": 260
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Investor domicile for Emsdom's ultimate owner is not stated; Seychelles incorporation recorded as 'other'. related_to_issuer values are false based on the chapter's general independence confirmation covering all Cornerstone Investors. Investment amounts are illustrative at the low-end price in the chapter's tables and the stated exchange rate of USD1:HK$7.8."
+}

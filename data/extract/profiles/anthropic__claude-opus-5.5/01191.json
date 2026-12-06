@@ -1,0 +1,73 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "JSC International Investment Fund SPC (acting for and on behalf of Jingxin SP)",
+      "investor_type": "local_government_or_soe_platform",
+      "ultimate_parent": "State-owned Assets Supervision and Administration Commission of the Beijing Municipal People's Government (Beijing SASAC)",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of existing Shareholders Beijing InfoDev Fund and Beijing ETDA Upgrade Fund II; Stock Exchange waiver granted; its shares not counted towards public float and it will become a substantial Shareholder",
+      "investment_amount_text": "HK$250,000,000",
+      "evidence": "GP controlled by Beijing Financial Holdings Group, wholly owned by Beijing State Owned Capital Operation and Management Co., in turn wholly owned by Beijing SASAC",
+      "source_page": 213
+    },
+    {
+      "name": "Winwin Technology Investment Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Biwin Storage Technology Co., Ltd.",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Parent Biwin Storage entered into a strategic cooperation agreement with the Company in Q2 2026 on CPO/NPO solutions for AI computing infrastructure",
+      "investment_amount_text": "HK$200,000,000",
+      "evidence": "Wholly owned by Biwin Storage (SSE: 688525); strategic cooperation with the Company on development and commercialization of CPO/NPO solutions",
+      "source_page": 213
+    },
+    {
+      "name": "Kingsoft Cloud Network Corporation Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Kingsoft Cloud Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": true,
+      "relationship_note": "Not stated as independent third party: Kingsoft Cloud Holdings is ~10.29% beneficially owned by Lei Jun, ultimate controlling shareholder of Pre-IPO Investor Xiaomi Zhizao, via Xiaomi Corporation",
+      "investment_amount_text": "HK$39,172,500",
+      "evidence": "Subsidiary of Kingsoft Cloud Holdings Limited (HKEX: 3896; NASDAQ: KC), principally engaged in the provision of cloud services",
+      "source_page": 214
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "UBS Group AG",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$156,690,000",
+      "evidence": "Entered into agreement as delegate of the investment manager for and on behalf of UBS (Lux) Equity Fund and other funds/mandates",
+      "source_page": 214
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Perseverance Asset Management International",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$78,345,000",
+      "evidence": "Acts as investment advisor or investment manager of certain investment funds and/or separately managed accounts; holds MAS Capital Markets Services License for fund management",
+      "source_page": 214
+    },
+    {
+      "name": "E Fund Management Co., Ltd. / E Fund Management (Hong Kong) Co., Ltd. (E Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "HK$39,172,500",
+      "evidence": "Leading comprehensive asset management company in the PRC; QDII; fund manager managing assets on behalf of underlying clients",
+      "source_page": 215
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "USD-denominated subscriptions (Kingsoft Cloud Network, UBS AM Singapore, Perseverance, E Fund) are shown as HK$ converted amounts. Kingsoft Cloud Network is excluded from the independent third party confirmation due to Lei Jun/Xiaomi link to a Pre-IPO Investor; classified as related on that basis. UBS AM Singapore's ultimate parent UBS Group AG is Swiss. E Fund has no controlling shareholder (three shareholders at 22.65% each)."
+}

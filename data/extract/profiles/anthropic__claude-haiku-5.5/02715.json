@@ -1,0 +1,84 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Described as an Independent Third Party. Fund manager HGCI is a Hong Kong asset manager; its parent HFM is owned by China CREDIT Trust, Lixin Investment and DWS Investments Singapore, none with a 30%+ ultimate holder.",
+      "investment_amount_text": "US$20.00 million",
+      "evidence": "Harvest Oriental SP is a fund launched in October 2024... HGCI, the fund manager of Harvest Oriental on a discretionary basis, is licensed for type 9 (asset management) regulated activities by the SFC.",
+      "source_page": 385
+    },
+    {
+      "name": "Hengtong Optic-electric International Co., Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Cui Genliang and Mr. Cui Wei",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Hengtong Optic-electric Co., Ltd (Shanghai listed), ultimately controlled by Mr. Cui Genliang and Mr. Cui Wei, described as Independent Third Parties.",
+      "investment_amount_text": "US$15.00 million",
+      "evidence": "Hengtong Optic-electric International... is primarily engaged in the trading of fiber optic cables, power cables, power supply materials and accessories... wholly owned by Hengtong Optic-electric Co., Ltd.",
+      "source_page": 386
+    },
+    {
+      "name": "Dream'ee (Hong Kong) Open-ended Fund Company – Dream'ee JuneBeast Fund (Dream'ee HK Fund)",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Mr. Lan Kun",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "Independent Third Party. Investment manager Dream'ee Capital is wholly owned by Mr. Lan Kun. Ms. Zhang Jingruo holds about 56.85% of the Sub-fund.",
+      "investment_amount_text": "US$10.24 million",
+      "evidence": "Dream'ee HK Fund... primarily engaged in equity investment. Dream'ee Capital... wholly owned by Mr. Lan Kun and licensed by the SFC to conduct Type 9 (Asset Management) regulated activities.",
+      "source_page": 386
+    },
+    {
+      "name": "Deep Source Holdings Limited",
+      "investor_type": "broker_or_bank_affiliate",
+      "ultimate_parent": "Mr. You Zhenhua",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "HKEX-listed (990); owned about 58.9% by Mr. You Zhenhua. Chapter does not state a relationship with the issuer.",
+      "investment_amount_text": "US$10.00 million",
+      "evidence": "Deep Source... is principally engaged in... provision of securities and derivatives financial services, margin financing and fund management in Hong Kong and Singapore.",
+      "source_page": 387
+    },
+    {
+      "name": "Haitian Huayuan (Singapore) Pte. Ltd.",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Mr. Zhang Jianming and Mr. Zhang Jingzhang (via Haitian International Holdings Limited)",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Haitian International Holdings Limited (HKEX 1882). Ultimate owners Mr. Zhang Jianming and Mr. Zhang Jingzhang are Independent Third Parties.",
+      "investment_amount_text": "US$4.88 million",
+      "evidence": "Haitian Huayuan... is primarily engaged in wholesale of machinery and equipment and manufacture and repair of plastic processing machinery. Haitian Huayuan is wholly owned by Haitian International Holdings Limited.",
+      "source_page": 387
+    },
+    {
+      "name": "New Fortune Holdings Group Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Sang Kangqiao (about 28.83% of Net-A-Go Technology Company Limited; no holder of 30% or more)",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": "BVI investment holding company wholly owned by Net-A-Go Technology Company Limited (HKEX 1483). Mr. Sang Kangqiao is an Independent Third Party.",
+      "investment_amount_text": "US$3.80 million",
+      "evidence": "New Fortune Holdings Group Limited is an investment holding company incorporated in British Virgin Islands on November 17, 2016 and is wholly owned by Net-A-Go Technology Company Limited.",
+      "source_page": 387
+    },
+    {
+      "name": "Qianhai Hezhong Investment Holding Limited",
+      "investor_type": "family_office_or_individual",
+      "ultimate_parent": "Mr. Tan Xiaolong",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": "Wholly owned by Mr. Tan Xiaolong, described as an Independent Third Party with rich experience in equity investment.",
+      "investment_amount_text": "US$3.00 million",
+      "evidence": "Qianhai Hezhong Investment Holding Limited... is primarily engaged in investment and management. It is wholly owned by Mr. Tan Xiaolong, an Independent Third Party.",
+      "source_page": 387
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Classifications for Harvest Oriental (fund managed by HK asset manager), Dream'ee HK Fund and New Fortune are based on limited business description and may be unclear. Qianhai domicile not stated. Chapter says some cornerstone investors may also participate as placees, but that is not an individual investor description. Subscription amounts are as stated in the table at US$ millions."
+}

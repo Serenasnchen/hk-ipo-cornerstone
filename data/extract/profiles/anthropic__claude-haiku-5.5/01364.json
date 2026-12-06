@@ -1,0 +1,62 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Huang River Investment Limited",
+      "investor_type": "strategic_industry_corporate",
+      "ultimate_parent": "Tencent Holdings Limited",
+      "domicile": "mainland_china",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$25.0 million",
+      "evidence": "Huang River Investment Limited is wholly owned by Tencent Holdings Limited (\"Tencent\"), a company listed on the Stock Exchange of Hong Kong. Tencent is principally engaged in communication, social, digital content, games, marketing, fintech and business services in the PRC.",
+      "source_page": 382
+    },
+    {
+      "name": "GM Charm Yield (BVI) Limited",
+      "investor_type": "other_or_unclear",
+      "ultimate_parent": "Mr. Zhijian Peng (via Yuan Capital III Ltd and Genesis Capital III LP; chapter says the ultimate beneficial owner holding 30% or more of Genesis Capital III LP is a global institutional investor)",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "GM Charm Yield (BVI) Limited is a company incorporated in the British Virgin Islands, wholly owned by Genesis Capital III LP, whose general partner is Genesis Capital III Ltd, wholly-owned by Yuan Capital III Ltd, owned by Mr. Zhijian Peng.",
+      "source_page": 382
+    },
+    {
+      "name": "LVC",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Lijun Lin",
+      "domicile": "unknown",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$15.0 million",
+      "evidence": "LVC is a private equity firm that mainly focuses on consumer (media, entertainment and education), healthcare and advanced manufacturing. LVC is ultimately controlled by Lijun Lin.",
+      "source_page": 382
+    },
+    {
+      "name": "Long-Z Fund I, LP",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Yonghua Zhu",
+      "domicile": "other",
+      "related_to_issuer": true,
+      "relationship_note": "Close associate of Beijing Meiming Enterprise Management Consulting Partnership (Limited Partnership) and Beijing Meiyan Enterprise Management Consulting Partnership (Limited Partnership), existing Shareholders; ultimately controlled by Mr. Yonghua Zhu. Subscribes under Long-Z Anti-dilution Option.",
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Long-Z Fund I, LP, a Cayman Islands limited partnership, is an investment fund that mainly focuses on investing in growth-stage companies in the consumer and technology industries in the PRC.",
+      "source_page": 383
+    },
+    {
+      "name": "Duckling Fund, L.P.",
+      "investor_type": "private_equity_or_vc",
+      "ultimate_parent": "Mr. Eric Li",
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$8.0 million",
+      "evidence": "Duckling Fund, L.P., an exempted limited partnership under Cayman Islands law, whose general partner is Grandiflora Hook GP Limited and ultimately controlled by Mr. Eric Li. Only limited partner is Lionet Fund, L.P.",
+      "source_page": 383
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Golden Valley Global Limited and Golden Valley Value Select Master Fund are investment vehicles of LVC and are treated as part of LVC, not separate investors. Investor types for GM Charm Yield and Duckling Fund are not clearly stated in the chapter; Huang River's classification is inferred from its Tencent parentage. Domicile for several investors is inferred from incorporation jurisdiction. Long-Z Fund I, LP is the only investor the chapter describes as related to an existing shareholder; others are stated as independent third parties."
+}

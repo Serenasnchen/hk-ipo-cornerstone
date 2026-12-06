@@ -1,0 +1,29 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Astonish Investment Pte. Ltd.",
+      "investor_type": "sovereign_or_national_state_fund",
+      "ultimate_parent": "GIC Private Limited",
+      "domicile": "singapore",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party and not a connected person of the Company; indirectly wholly-owned by GIC (Ventures) Pte. Ltd., managed by GIC Special Investments Private Limited.",
+      "investment_amount_text": "HK$232,000,000",
+      "evidence": "Astonish Investment Pte. Ltd. is indirectly wholly-owned by GIC (Ventures) Pte. Ltd. ... GIC is a global investment management company established in 1981 to manage Singapore's foreign reserves.",
+      "source_page": 296
+    },
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Great Bay Investment SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": null,
+      "domicile": "other",
+      "related_to_issuer": false,
+      "relationship_note": "Stated to be an Independent Third Party; 91% of management shares held by Harvest Global Investments Limited (wholly-owned subsidiary of Harvest Fund Management Co., Ltd), 9% by Harvest Global Capital Investments Limited; participating shareholder Navigator Technology Limited, whose ultimate beneficial owner is Zheng Fuhua.",
+      "investment_amount_text": "HK$155,626,000",
+      "evidence": "Harvest... is a fund established in February 2022... Cayman Islands segregated portfolio company... HGI is a wholly-owned subsidiary of Harvest Fund Management Co., Ltd (HFM), one of the first ten public fund management companies.",
+      "source_page": 307
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Harvest's classification as a long-only asset manager vehicle is inferred from its manager HFM being a public fund management company; the chapter does not state the fund's client base. Domicile recorded as other (Cayman Islands fund) because the chapter gives no clear ultimate parent domicile. Ultimate parent for Harvest left null as the chapter does not state the controlling entity of the fund. Investor amounts are the stated subscription amounts at the Offer Price assumptions in the chapter; the table gives per-investor amounts only as the investment amount column."
+}

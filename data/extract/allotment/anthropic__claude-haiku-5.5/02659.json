@@ -1,0 +1,80 @@
+{
+  "offer_price_hkd": 26.38,
+  "offer_shares_total": 37911700,
+  "hk_public_offer_subscription_multiple": 3526.34,
+  "international_offer_subscription_multiple": 6.59,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 97,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "AnkeBio (Hong Kong) Co., Limited",
+      "shares_allocated": 4245600,
+      "pct_of_offer_shares": 11.2,
+      "pct_of_total_issued_shares_after": 1.3,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-09",
+      "source_page": 5
+    },
+    {
+      "name": "Derivatives China Alpha Fund SPC (acting for and on behalf of Derivatives China Fundamental Fund SP)",
+      "shares_allocated": 1895300,
+      "pct_of_offer_shares": 5.0,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-06-09",
+      "source_page": 5
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited (in connection with the Zhonghe OTC Swaps)",
+      "shares_allocated": 1463200,
+      "pct_of_offer_shares": 3.86,
+      "pct_of_total_issued_shares_after": 0.45,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-06-09",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 20.06,
+  "waiver_allottees": [
+    {
+      "name": "Prudence SPC I (acting for and on behalf of Core SP)",
+      "shares_allocated": 2200000,
+      "pct_of_offer_shares": 5.8,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Mr. Ling Chao (凌超)",
+      "shares_allocated": 1890000,
+      "pct_of_offer_shares": 4.99,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "Begonia No. 2 LPF (海棠貳號有限合夥基金)",
+      "shares_allocated": 540000,
+      "pct_of_offer_shares": 1.42,
+      "relationship": "A close associate of an existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 2000000,
+      "pct_of_offer_shares": 5.28,
+      "relationship": "A connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 11.2,
+  "top25_placees_pct_of_offer_shares": 76.99,
+  "notes": "Cornerstone lock-up dates are from page 8 table and all cornerstones share the same date. Figures assume the over-allotment option is not exercised; the placee concentration table is from page 13."
+}

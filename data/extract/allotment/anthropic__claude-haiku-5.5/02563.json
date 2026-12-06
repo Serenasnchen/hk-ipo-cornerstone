@@ -1,0 +1,52 @@
+{
+  "offer_price_hkd": 16.0,
+  "offer_shares_total": 14588000,
+  "hk_public_offer_subscription_multiple": 21.45,
+  "international_offer_subscription_multiple": 0.994,
+  "reallocation_or_clawback_triggered": true,
+  "number_of_international_placees": 109,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "WEALTH STRATEGY HOLDING LIMITED",
+      "shares_allocated": 4857600,
+      "pct_of_offer_shares": 33.3,
+      "pct_of_total_issued_shares_after": 1.33,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    },
+    {
+      "name": "NOVOTECH SG HOLDINGS PTE. LTD.",
+      "shares_allocated": 1442600,
+      "pct_of_offer_shares": 9.89,
+      "pct_of_total_issued_shares_after": 0.4,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    },
+    {
+      "name": "Baheal Wellness Industry International Trading Limited",
+      "shares_allocated": 961000,
+      "pct_of_offer_shares": 6.59,
+      "pct_of_total_issued_shares_after": 0.26,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    },
+    {
+      "name": "Silkywater Absolute Return LPF",
+      "shares_allocated": 3847200,
+      "pct_of_offer_shares": 26.37,
+      "pct_of_total_issued_shares_after": 1.06,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2025-04-30",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 76.15,
+  "waiver_allottees": [],
+  "top1_placee_pct_of_offer_shares": 33.3,
+  "top25_placees_pct_of_offer_shares": 87.88,
+  "notes": "Cornerstone lock-up end date 2025-04-30 is taken from the cornerstone lock-up table on page 11; the page 5 table shows no lock-up dates. No waiver allottees are separately disclosed."
+}

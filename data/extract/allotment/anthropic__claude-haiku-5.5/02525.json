@@ -1,0 +1,143 @@
+{
+  "offer_price_hkd": 212.8,
+  "offer_shares_total": 19550000,
+  "hk_public_offer_subscription_multiple": 168.65,
+  "international_offer_subscription_multiple": 14.09,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 237,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 1831500,
+      "pct_of_offer_shares": 9.37,
+      "pct_of_total_issued_shares_after": 1.2,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-03-15",
+      "source_page": 5
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 1025640,
+      "pct_of_offer_shares": 5.25,
+      "pct_of_total_issued_shares_after": 0.67,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-15",
+      "source_page": 5
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 1098900,
+      "pct_of_offer_shares": 5.62,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-15",
+      "source_page": 5
+    },
+    {
+      "name": "Grab Inc.",
+      "shares_allocated": 366300,
+      "pct_of_offer_shares": 1.87,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-15",
+      "source_page": 5
+    },
+    {
+      "name": "Hongda Group (Hong Kong) Co., Limited",
+      "shares_allocated": 732600,
+      "pct_of_offer_shares": 3.75,
+      "pct_of_total_issued_shares_after": 0.48,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-15",
+      "source_page": 5
+    },
+    {
+      "name": "Commando Global Fund",
+      "shares_allocated": 366300,
+      "pct_of_offer_shares": 1.87,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-03-15",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 27.73,
+  "waiver_allottees": [
+    {
+      "name": "HHLR Advisors, Ltd.",
+      "shares_allocated": 732500,
+      "pct_of_offer_shares": 3.75,
+      "relationship": "Existing shareholder; also a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Taikang Life Insurance Co., Ltd",
+      "shares_allocated": 218000,
+      "pct_of_offer_shares": 1.12,
+      "relationship": "Existing shareholder; also a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Hongda Group (Hong Kong) Co., Limited",
+      "shares_allocated": 365000,
+      "pct_of_offer_shares": 1.87,
+      "relationship": "Existing shareholder; also a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Shenzhen Commando Capital Management Co., Ltd.",
+      "shares_allocated": 238000,
+      "pct_of_offer_shares": 1.22,
+      "relationship": "Close associate of Commando Global Fund, a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Guotai Junan Investments (Hong Kong) Limited",
+      "shares_allocated": 313800,
+      "pct_of_offer_shares": 1.61,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 73000,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "ICBC Wealth Management Co., Ltd",
+      "shares_allocated": 42000,
+      "pct_of_offer_shares": 0.21,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "HSBC Global Asset Management (Hong Kong) Limited",
+      "shares_allocated": 36500,
+      "pct_of_offer_shares": 0.19,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 13.12,
+  "top25_placees_pct_of_offer_shares": 81.99,
+  "notes": "Reallocation marked N/A for both tranches, recorded as false. Cornerstone lock-up of March 15, 2026 is from the lock-up table; the cornerstone table itself lists Hongda Group's existing-shareholder flag as No while the waiver table describes it as an existing shareholder group, so the table flag was used."
+}

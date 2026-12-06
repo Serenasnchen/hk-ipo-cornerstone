@@ -1,0 +1,305 @@
+{
+  "offer_price_hkd": 30.6,
+  "offer_shares_total": 68166200,
+  "hk_public_offer_subscription_multiple": 1952.95,
+  "international_offer_subscription_multiple": 22.89,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 632,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Blue Lake Capital Opportunity Fund I, L.P.",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 5
+    },
+    {
+      "name": "China Universal Asset Management Co., Ltd",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 5
+    },
+    {
+      "name": "Dymon Asia Multi-Strategy Investment Master Fund",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 5
+    },
+    {
+      "name": "Fourier Capital Management Limited",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 5
+    },
+    {
+      "name": "GRANITE ASIA VIII INVESTMENTS PTE. LTD.",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 5
+    },
+    {
+      "name": "Greenwoods Asset Management Hong Kong Limited",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 6
+    },
+    {
+      "name": "GTCS Holdings Limited",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 6
+    },
+    {
+      "name": "HSG Growth VI Holdco F, Ltd.",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 6
+    },
+    {
+      "name": "Jain Global Master Fund Ltd",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 6
+    },
+    {
+      "name": "Perseverance Asset Management International (Singapore) Pte. Ltd.",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 6
+    },
+    {
+      "name": "Stoneylake Global Alpha Fund",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 6
+    },
+    {
+      "name": "WT Asset Management Limited",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 6
+    },
+    {
+      "name": "3W Fund Management Limited",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "pct_of_total_issued_shares_after": 0.6,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2026-04-20",
+      "source_page": 6
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 48.5,
+  "waiver_allottees": [
+    {
+      "name": "Blue Lake Capital Opportunity Fund",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "relationship": "Existing Shareholder and close associate of Shanghai Lansan Muyue Investment Center (L.P.), another existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GRANITE ASIA VIII INVESTMENTS PTE. LTD.",
+      "shares_allocated": 2543300,
+      "pct_of_offer_shares": 3.73,
+      "relationship": "Existing Shareholder and close associate of Seashine Capital Limited, another existing Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Zhou Keting",
+      "shares_allocated": 161700,
+      "pct_of_offer_shares": 0.24,
+      "relationship": "Close associate of the ultimate beneficial owner of Daniel and Owen Limited",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "CUAM Entities",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Dymon Asia Capital (Singapore) PTE Ltd",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Fourier Capital",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "GRANITE ASIA IX VCC ACTING FOR AND IN RESPECT OF GX ACCESS",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A close associate of an existing Shareholder who is also a Cornerstone Investor",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Greenwoods HK",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "GTCS Holdings",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "HCEP MANAGEMENT LIMITED",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "Jain Global Master Fund",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Perseverance Asset Management",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "Stoneylake Asset Management (Hong Kong) Limited",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A close associate of a Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "WT Asset Management",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "3W Fund",
+      "shares_allocated": 254300,
+      "pct_of_offer_shares": 0.37,
+      "relationship": "A Cornerstone Investor",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 8
+    },
+    {
+      "name": "CICC Financial Trading Limited",
+      "shares_allocated": 1429700,
+      "pct_of_offer_shares": 2.1,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "China Asset Management (Hong Kong) Limited",
+      "shares_allocated": 148800,
+      "pct_of_offer_shares": 0.22,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "CITIC Securities International Capital Management Limited",
+      "shares_allocated": 169500,
+      "pct_of_offer_shares": 0.25,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    },
+    {
+      "name": "UBS Asset Management (Singapore) Limited",
+      "shares_allocated": 763000,
+      "pct_of_offer_shares": 1.12,
+      "relationship": "Connected client",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 9
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 4.1,
+  "top25_placees_pct_of_offer_shares": 78.01,
+  "notes": "Claw-back shown as N/A and final HK shares equal initial 6,816,700, so treated as not triggered. The CUAM Entities (CUAM and China Universal (HK)) are listed as one cornerstone row; all cornerstone lock-ups end 2026-04-20 under voluntary undertaking."
+}

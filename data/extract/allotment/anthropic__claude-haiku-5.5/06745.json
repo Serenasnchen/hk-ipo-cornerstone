@@ -1,0 +1,197 @@
+{
+  "offer_price_hkd": 3.48,
+  "offer_shares_total": 352126000,
+  "hk_public_offer_subscription_multiple": 227.58,
+  "international_offer_subscription_multiple": 4.26,
+  "reallocation_or_clawback_triggered": false,
+  "number_of_international_placees": 110,
+  "has_cornerstone_investors": true,
+  "cornerstones": [
+    {
+      "name": "Beijing Yian and HTCI (in connection with the Beijing Yian OTC Swaps)",
+      "shares_allocated": 33774000,
+      "pct_of_offer_shares": 9.59,
+      "pct_of_total_issued_shares_after": 1.44,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Luhua Daosheng and HTCI (in connection with the Luhua Daosheng OTC Swaps)",
+      "shares_allocated": 13509000,
+      "pct_of_offer_shares": 3.84,
+      "pct_of_total_issued_shares_after": 0.58,
+      "existing_shareholder_or_associate": true,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Aurora SF (in connection with Binzhou Guotou Arrangement)",
+      "shares_allocated": 13219000,
+      "pct_of_offer_shares": 3.75,
+      "pct_of_total_issued_shares_after": 0.56,
+      "existing_shareholder_or_associate": null,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "China Hongqiao",
+      "shares_allocated": 16887000,
+      "pct_of_offer_shares": 4.8,
+      "pct_of_total_issued_shares_after": 0.72,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Hyperion Venture",
+      "shares_allocated": 6609000,
+      "pct_of_offer_shares": 1.88,
+      "pct_of_total_issued_shares_after": 0.28,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Tianto",
+      "shares_allocated": 22516000,
+      "pct_of_offer_shares": 6.39,
+      "pct_of_total_issued_shares_after": 0.96,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    },
+    {
+      "name": "Safewell",
+      "shares_allocated": 5747000,
+      "pct_of_offer_shares": 1.63,
+      "pct_of_total_issued_shares_after": 0.24,
+      "existing_shareholder_or_associate": false,
+      "lockup_end_date": "2027-01-09",
+      "source_page": 5
+    }
+  ],
+  "cornerstone_total_pct_of_offer_shares": 31.88,
+  "waiver_allottees": [
+    {
+      "name": "Aurora SF (in connection with Binzhou Guotou Arrangement)",
+      "shares_allocated": 13219000,
+      "pct_of_offer_shares": 3.75,
+      "relationship": "Binzhou Guotou is a close associate of Binzhou Antai Holding Group Co., Ltd., an Existing Minority Shareholder",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "HTCI (in connection with the Beijing Yian OTC Swaps)",
+      "shares_allocated": 33774000,
+      "pct_of_offer_shares": 9.59,
+      "relationship": "Connected client with consent under paragraph 1C(1) of the Placing Guidelines; HTCI is a close associate of an Existing Minority Shareholder",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "HTCI (in connection with the Luhua Daosheng OTC Swaps)",
+      "shares_allocated": 13509000,
+      "pct_of_offer_shares": 3.84,
+      "relationship": "Connected client with consent under paragraph 1C(1) of the Placing Guidelines; HTCI is a close associate of an Existing Minority Shareholder",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": true,
+      "source_page": 6
+    },
+    {
+      "name": "SSIF Asset Management SPC-SSI & Affluence Capital IPO Strategy Opportunity Segregated Portfolio",
+      "shares_allocated": 22000,
+      "pct_of_offer_shares": 0.01,
+      "relationship": "Managed by SSIF Asset Management SPC, a member of the same group as distributor SSI",
+      "relationship_category": "connected_client_of_underwriter",
+      "is_also_cornerstone": false,
+      "source_page": 6
+    },
+    {
+      "name": "China Hongqiao",
+      "shares_allocated": 16887000,
+      "pct_of_offer_shares": 4.8,
+      "relationship": "Cornerstone Investor; further allocation under waiver",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Tianto",
+      "shares_allocated": 22516000,
+      "pct_of_offer_shares": 6.39,
+      "relationship": "Cornerstone Investor; further allocation under waiver",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Safewell",
+      "shares_allocated": 8908000,
+      "pct_of_offer_shares": 2.53,
+      "relationship": "Cornerstone Investor; further allocation under waiver",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Hyperion Venture",
+      "shares_allocated": 5161000,
+      "pct_of_offer_shares": 1.47,
+      "relationship": "Cornerstone Investor; further allocation under waiver",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Aurora SF (in connection with the Arrangement with Jinan Junhua Changhong Investment Partnership (Limited Partnership))",
+      "shares_allocated": 31596000,
+      "pct_of_offer_shares": 8.97,
+      "relationship": "Aurora SF is a Cornerstone Investor, but the investment was in connection with Junhua Changhong, an independent third party",
+      "relationship_category": "other",
+      "is_also_cornerstone": true,
+      "source_page": 7
+    },
+    {
+      "name": "Oversea-Chinese Banking Corporation Limited",
+      "shares_allocated": 3774000,
+      "pct_of_offer_shares": 1.07,
+      "relationship": "Intermediate swap provider for Aurora SF investments linked to Binzhou Guotou and Junhua Changhong",
+      "relationship_category": "other",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "Yu Xinwei",
+      "shares_allocated": 10344000,
+      "pct_of_offer_shares": 2.94,
+      "relationship": "Ultimate beneficial owner (approximately 68.42% interest) of Beijing Yian, the Beijing Yian OTC Swaps ultimate client",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 7
+    },
+    {
+      "name": "SinoPro Securities Limited - Client's Account",
+      "shares_allocated": 13218000,
+      "pct_of_offer_shares": 3.75,
+      "relationship": "Managed by SinoPro Securities Limited on behalf of independent third-party clients; SinoPro is indirectly approximately 32.35% owned by Yu Xinwei",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    },
+    {
+      "name": "SinoPro Global Opportunities Open-Ended Fund Company - SinoPro Global Opportunities Fund III",
+      "shares_allocated": 2183000,
+      "pct_of_offer_shares": 0.62,
+      "relationship": "Managed by SinoPro Securities Limited, indirectly approximately 32.35% owned by Yu Xinwei; underlying investors are independent third parties",
+      "relationship_category": "existing_shareholder_or_associate",
+      "is_also_cornerstone": false,
+      "source_page": 8
+    }
+  ],
+  "top1_placee_pct_of_offer_shares": 16.9,
+  "top25_placees_pct_of_offer_shares": 85.61,
+  "notes": "Cornerstone lock-up ends 2027-01-09 for all seven investors (six months from expected listing on July 10, 2026). Aurora SF's existing-associate status is left null because the association runs through its ultimate client, and the Yu Xinwei and SinoPro categorisation is inferred from the stated ownership."
+}

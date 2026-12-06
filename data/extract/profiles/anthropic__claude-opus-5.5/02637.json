@@ -1,0 +1,18 @@
+{
+  "has_cornerstone_chapter": true,
+  "investors": [
+    {
+      "name": "Harvest International Premium Value (Secondary Market) Fund SPC acting on behalf of and for the account of Harvest Oriental SP",
+      "investor_type": "asset_manager_long_only",
+      "ultimate_parent": "Harvest Fund Management Co., Ltd.",
+      "domicile": "hong_kong_or_macau",
+      "related_to_issuer": false,
+      "relationship_note": null,
+      "investment_amount_text": "US$22.0 million",
+      "evidence": "Segregated portfolio company; fund manager HGCI principally engaged in asset management; management shares 91% held by HGI, wholly-owned subsidiary of Harvest Fund Management Co., Ltd.",
+      "source_page": 384
+    }
+  ],
+  "lockup_months": 6,
+  "notes": "Fund is Cayman Islands SPC managed by Hong Kong-based HGCI; HGI (91% of management shares) is owned by mainland China's Harvest Fund Management, while HGCI's largest beneficial owner is Chen Di. Harvest Oriental has four participating shareholders, none holding 30% or more. Ultimate parent is therefore ambiguous."
+}
