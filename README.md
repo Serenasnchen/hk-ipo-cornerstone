@@ -3,7 +3,8 @@
 **Using LLMs to turn 372 Hong Kong IPO filings into a dataset, and what it shows about the six-month cornerstone lock-up.**
 
 Sining Chen · CPSC 1710 final project, Yale University, Fall 2026 ·
-[Slides](presentation/Sining_Chen_Final_Presentation.pptx) · [Full results tables](research/results.md)
+[Slides (PDF)](presentation/Sining_Chen_Final_Presentation_v2.pdf) · [Slides (PowerPoint)](presentation/Sining_Chen_Final_Presentation_v2.pptx) ·
+[Full results tables](research/results.md)
 
 > **In one sentence:** LLMs read 658 HKEX documents for 372 IPOs (2023–2026) for about US$20 of API cost. A small
 > model matched a frontier model on hand-checked facts at 1/35 of the cost. The resulting dataset shows that prices
@@ -323,7 +324,7 @@ Notes:
 | `research/` | results tables, evaluations, literature notes |
 | `figures/` | charts |
 | `review/` | hand-check page and results |
-| `presentation/` | 5-minute talk (`Sining_Chen_Final_Presentation.pptx`, speaker notes hold the script), built by `build_slides.js` with pptxgenjs |
+| `presentation/` | 5-minute talk: `Sining_Chen_Final_Presentation_v2.pptx` (speaker notes hold the script) and a PDF copy, built by `build_slides_v2.js` with pptxgenjs |
 
 ---
 
